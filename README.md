@@ -2,6 +2,8 @@
 
 **四重神域 · Four Domains**　黑钟城区响起警报时，先找居民还是先守街垒，由你决定。也可以离开钟楼，去机械工厂接手装配线。到了最后一战，站进战旗的光圈，等炮阵就位，再亲手下令齐射。
 
+[下载 2.0.1 和高清成片](https://github.com/linghedev/TerraFalls/releases/tag/v2.0.1)　[视频目录、字幕与实机录像](VIDEOS.md)
+
 [玩家包 · Play](dist/v2.0.1/TerraFalls-2.0.1-Play.zip)　[仅模组 · Mod](dist/v2.0.1/Warhammer40kMod.tmod)　[源码与素材 · Source](dist/v2.0.1/TerraFalls-2.0.1-Source.zip)　[SHA-256](dist/v2.0.1/SHA256SUMS)
 
 **2.0.1 美术更新**　重绘 110 件武器、34 套战甲的 102 个部件和穿戴外观。丝绒无面咏者、巢心母体、折光终相各有 8 帧战斗动作。可打开 [装备对照](production/TerraFalls-Armada/export/TerraFalls-Armory.html) 或 [首领动作对照](production/TerraFalls-Armada/export/TerraFalls-Bosses.html) 查看实机贴图。
