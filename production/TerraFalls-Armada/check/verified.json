@@ -1,0 +1,313 @@
+{
+  "version": "2.0.1",
+  "tmod_sha256": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+  "print_counts": {
+    "drop": 212,
+    "pose": 80,
+    "hold": 194,
+    "render": 54,
+    "arm": 110,
+    "part": 102,
+    "suit": 34,
+    "walker": 5,
+    "npc": 249,
+    "supply": 79,
+    "envoy": 34,
+    "duelist": 34,
+    "foe": 34,
+    "goal": 34
+  },
+  "recordings": {
+    "Foundry": {
+      "frames": 1260,
+      "bosses": [],
+      "clearance_observations": 0,
+      "embedded": 0
+    },
+    "Heart": {
+      "frames": 480,
+      "bosses": [
+        "BroodheartMatriarch"
+      ],
+      "clearance_observations": 480,
+      "embedded": 0
+    },
+    "Armory": {
+      "frames": 1500,
+      "bosses": [],
+      "clearance_observations": 0,
+      "embedded": 0
+    },
+    "Pantheon": {
+      "frames": 3000,
+      "bosses": [
+        "BrassAvatar",
+        "OrchardColossus",
+        "RefractionAvatar",
+        "VelvetCantorNpc"
+      ],
+      "clearance_observations": 2522,
+      "embedded": 0
+    },
+    "Siege": {
+      "frames": 2300,
+      "bosses": [
+        "NecronOverlord",
+        "RefractionAvatar"
+      ],
+      "clearance_observations": 1612,
+      "embedded": 0
+    },
+    "Brood": {
+      "frames": 1500,
+      "bosses": [
+        "HiveTyrant"
+      ],
+      "clearance_observations": 943,
+      "embedded": 0
+    },
+    "Suit": {
+      "frames": 727,
+      "bosses": [],
+      "clearance_observations": 0,
+      "embedded": 0
+    },
+    "Ashes": {
+      "frames": 1080,
+      "bosses": [],
+      "clearance_observations": 0,
+      "embedded": 0
+    },
+    "Home": {
+      "frames": 655,
+      "bosses": [],
+      "clearance_observations": 0,
+      "embedded": 0
+    },
+    "Gate": {
+      "frames": 788,
+      "bosses": [],
+      "clearance_observations": 0,
+      "embedded": 0
+    },
+    "Passage": {
+      "frames": 170,
+      "bosses": [],
+      "clearance_observations": 0,
+      "embedded": 0
+    }
+  },
+  "films": {
+    "RallyLogo": {
+      "name": "RallyLogo",
+      "game_sha256": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+      "duration": 100.8,
+      "subtitles": {
+        "count": 33,
+        "shortest": 1.0,
+        "digest": "23068c9d399f0d06ca7adc5782e1d7ccfe0e9eb492ef67bcd1642b9b871a279b"
+      },
+      "master": {
+        "sha256": "1a9c1dd764bea1b8f4e515d9810ba01b451b52767e6736ad92faffc3ed1cc2cf",
+        "bytes": 424803319,
+        "frames": 6048,
+        "fps": 60,
+        "integrated_LUFS": -14.3,
+        "true_peak_dBTP": -1.7,
+        "light_fraction": 0.5658,
+        "black_intervals": [],
+        "end_card": {
+          "start_seconds": 96.26667,
+          "frames": 272,
+          "max_mean_error": 4.071
+        }
+      },
+      "share": {
+        "sha256": "b7ea563fbaae55d1549eb96b1ac99fcde6a18ece497db6650f9b63543c20b6de",
+        "bytes": 42322969,
+        "frames": 3024,
+        "fps": 30,
+        "integrated_LUFS": -14.4,
+        "true_peak_dBTP": -1.6,
+        "light_fraction": 0.5661,
+        "black_intervals": [],
+        "end_card": {
+          "start_seconds": 96.26667,
+          "frames": 136,
+          "max_mean_error": 4.843
+        }
+      }
+    },
+    "SagaLogo": {
+      "name": "SagaLogo",
+      "game_sha256": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+      "duration": 179.95,
+      "subtitles": {
+        "count": 33,
+        "shortest": 1.25,
+        "digest": "10c84802f8ec7a194e19a48267bf5c54fc30206b58028d53caa0894fd37e04c8"
+      },
+      "master": {
+        "sha256": "b81678e18f24e427ea4f3977c80173390926e1cc3e7635d0ce3c9a7121022e77",
+        "bytes": 761299883,
+        "frames": 10797,
+        "fps": 60,
+        "integrated_LUFS": -14.3,
+        "true_peak_dBTP": -2.2,
+        "light_fraction": 0.5435,
+        "black_intervals": [],
+        "end_card": {
+          "start_seconds": 175.41667,
+          "frames": 272,
+          "max_mean_error": 4.071
+        }
+      },
+      "share": {
+        "sha256": "f8adb0c345fe728bf76bc1aeb32119354bcd4227b70b72467a52ea847b4f8287",
+        "bytes": 75618118,
+        "frames": 5399,
+        "fps": 30,
+        "integrated_LUFS": -14.4,
+        "true_peak_dBTP": -1.6,
+        "light_fraction": 0.5423,
+        "black_intervals": [],
+        "end_card": {
+          "start_seconds": 175.43333,
+          "frames": 136,
+          "max_mean_error": 4.88
+        }
+      }
+    },
+    "Rally": {
+      "name": "Rally",
+      "game_sha256": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+      "duration": 113.566667,
+      "subtitles": {
+        "count": 37,
+        "shortest": 1.0,
+        "digest": "f56b8778e915f950cb398a85468d64c70a7826d8a730413278ed40d5c050e4b9"
+      },
+      "master": {
+        "sha256": "99ae6c39a0f9de02866dbe5377ce0088a89e7adf96ea73de5d4f5c76a99f3db5",
+        "bytes": 487866053,
+        "frames": 6814,
+        "fps": 60,
+        "integrated_LUFS": -14.3,
+        "true_peak_dBTP": -1.6,
+        "light_fraction": 0.5658,
+        "black_intervals": []
+      },
+      "share": {
+        "sha256": "b75a65ac1704beb78b400cbcb41de0507f63873609fba8db9012205b2b6c5894",
+        "bytes": 47649383,
+        "frames": 3407,
+        "fps": 30,
+        "integrated_LUFS": -14.4,
+        "true_peak_dBTP": -1.4,
+        "light_fraction": 0.5658,
+        "black_intervals": []
+      }
+    },
+    "Saga": {
+      "name": "Saga",
+      "game_sha256": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+      "duration": 193.016667,
+      "subtitles": {
+        "count": 37,
+        "shortest": 1.25,
+        "digest": "ba61b76763eddbce5e522e4ef4898d69329c7d025af23216346410e73e6cbb27"
+      },
+      "master": {
+        "sha256": "3a1c9bbe2a0d95dda85dc3a209ac9194f883cee1257855ec90f7ee1225d95b1f",
+        "bytes": 825454048,
+        "frames": 11581,
+        "fps": 60,
+        "integrated_LUFS": -14.3,
+        "true_peak_dBTP": -1.7,
+        "light_fraction": 0.5435,
+        "black_intervals": []
+      },
+      "share": {
+        "sha256": "e9d5c9236bfefdbb8b25dcc9b1455535d547eb57b5f75ecd9cec1b3b01c1a697",
+        "bytes": 81086974,
+        "frames": 5791,
+        "fps": 30,
+        "integrated_LUFS": -14.4,
+        "true_peak_dBTP": -1.5,
+        "light_fraction": 0.542,
+        "black_intervals": []
+      }
+    },
+    "Encounters": {
+      "name": "Encounters",
+      "game_sha256": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+      "duration": 17.3,
+      "subtitles": {
+        "count": 4,
+        "shortest": 2.28,
+        "digest": "15feb6266350eb28f6674afcbec3294ac7c84c36620bd3cf039632983eb5cdf0"
+      },
+      "master": {
+        "sha256": "763a5fa2ec2e6d54a2757117545bee0fd42b05d7a23a91b941004012bce55082",
+        "bytes": 63394546,
+        "frames": 1038,
+        "fps": 60,
+        "integrated_LUFS": -13.9,
+        "true_peak_dBTP": -3.2,
+        "light_fraction": 0.1352,
+        "black_intervals": []
+      },
+      "share": {
+        "sha256": "83faacd611a49064b5e33a24726a31da1ffc4540008443c5966ec6ed0787c758",
+        "bytes": 8552309,
+        "frames": 519,
+        "fps": 30,
+        "integrated_LUFS": -14.0,
+        "true_peak_dBTP": -3.2,
+        "light_fraction": 0.1324,
+        "black_intervals": []
+      }
+    },
+    "Walls": {
+      "name": "Walls",
+      "game_sha256": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+      "duration": 17.3,
+      "subtitles": {
+        "count": 5,
+        "shortest": 2.547,
+        "digest": "d391ae695aab6b0e3e3becf24e2fe8a9cc37971756dc325d275767482e53e6d1"
+      },
+      "master": {
+        "sha256": "bb2f3eefe2afcf231bec09460434ed4f3233314b7113facb5fdaf5c155bf3d1d",
+        "bytes": 65330742,
+        "frames": 1038,
+        "fps": 60,
+        "integrated_LUFS": -14.0,
+        "true_peak_dBTP": -2.4,
+        "light_fraction": 0.3521,
+        "black_intervals": []
+      },
+      "share": {
+        "sha256": "71e018a466c518a6c61e2e98b72db2ff3c055bda8e04f40fecd5added969f638",
+        "bytes": 8572552,
+        "frames": 519,
+        "fps": 30,
+        "integrated_LUFS": -14.1,
+        "true_peak_dBTP": -2.5,
+        "light_fraction": 0.3528,
+        "black_intervals": []
+      }
+    }
+  },
+  "single_card": {
+    "weapon_icons": 110,
+    "complete_suits": 34,
+    "frames_at_60fps": 272
+  },
+  "offline_plates": {
+    "equipment_pairs": 246,
+    "boss_poses": 24,
+    "boss_stills": 15,
+    "selectable_poster_entries": 388
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "build": "0dfc080be27ed03d9f5342c389d77a71614529b79098c44511b6a39e961530df",
+  "units": [
+    {
+      "name": "丝绒无面咏者",
+      "stage": "紫庭终曲",
+      "shots": [
+        {
+          "label": "降临",
+          "src": "divine_17_velvet_intro_boss.webp",
+          "sha256": "96f6a0a4c4f684dd2ff55b2eb44a955f81379a6493050f15dce417dbefe47891"
+        },
+        {
+          "label": "静默缺口",
+          "src": "divine_17_velvet_p2_alcove.webp",
+          "sha256": "29a166c4f1d955772d3290321aa602cd42582aaafc3bed3d2dbc439c33093779"
+        },
+        {
+          "label": "玫瑰花窗",
+          "src": "divine_17_velvet_p3_rose.webp",
+          "sha256": "b6020b2222c1fe03beeaa90c24fc7851245fa5bcaf09b40e1927196a5716d5f3"
+        },
+        {
+          "label": "终曲",
+          "src": "divine_17_velvet_p4_grandstrike.webp",
+          "sha256": "af2c601bccce315aeb56d015e76821852da6b675d66b93d2c31c911968de9e53"
+        },
+        {
+          "label": "实弹还击",
+          "src": "loadout_17_velvet_p2.webp",
+          "sha256": "cbecd930ddaf8cdaf3eae5f89dd0a7a0039bc4d00fab520b66a994d2a171d9a9"
+        }
+      ]
+    },
+    {
+      "name": "巢心母体",
+      "stage": "巢心深潜",
+      "shots": [
+        {
+          "label": "举镰预警",
+          "src": "champions_broodheart_telegraph.webp",
+          "sha256": "a2e26540dc1b89c70554968b7accb2290141f60ba4f6166a1da12067a67d155c"
+        },
+        {
+          "label": "虹吸",
+          "src": "champions_broodheart_siphon.webp",
+          "sha256": "3f25cb222e9497473d1d1bb5ebf29a4ccce9df098e39ffe35cbd28490520cb79"
+        },
+        {
+          "label": "反噬",
+          "src": "champions_broodheart_backlash.webp",
+          "sha256": "b6845caad1b615c62a488338312aa51ccd833693aeda56a7fbe8887c2969d13d"
+        },
+        {
+          "label": "第三阶段",
+          "src": "champions_broodheart_phase3.webp",
+          "sha256": "04c01a0acb5ebb2b99a5ddd5ac81b56ee57a9aac1405e72d02381dcdef989add"
+        },
+        {
+          "label": "二阶段交火",
+          "src": "champions_broodheart_phase2.webp",
+          "sha256": "b3aa2147ac9ceff53ce30c208300403c47b3b11947f7b42ec12721a339c65033"
+        }
+      ]
+    },
+    {
+      "name": "折光终相",
+      "stage": "折光星盘",
+      "shots": [
+        {
+          "label": "降临",
+          "src": "divine_16_refraction_p1.webp",
+          "sha256": "ccad42bfb8cd5adc650b4edc13f813469a3d39b5e92368370f0a1ee3be195153"
+        },
+        {
+          "label": "负空间",
+          "src": "divine_16_refraction_p2_negspace.webp",
+          "sha256": "4e75157ab820b73fc20bebe0f202ee42de19a3d967d6670cd1b41543b65291b4"
+        },
+        {
+          "label": "折射",
+          "src": "divine_16_refraction_p3_reflect.webp",
+          "sha256": "f93d3ed1fe6f3565ff072c5fbc684486b2ddf016d2026ff89beaafc4587d03c3"
+        },
+        {
+          "label": "反击",
+          "src": "divine_16_refraction_p4_counterfire.webp",
+          "sha256": "bbd7d9caaf34bc4c09925bd167efc539e9fefdb873ea646eaecfc28ff43f01e7"
+        },
+        {
+          "label": "实弹还击",
+          "src": "loadout_16_refraction_p1.webp",
+          "sha256": "a06ec03f88f5e34356cad1a35583adf940c7c433f0bde6b8b94164891e61fbc1"
+        }
+      ]
+    }
+  ]
+}
