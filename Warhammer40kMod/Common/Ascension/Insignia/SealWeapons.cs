@@ -1,0 +1,36 @@
+namespace Warhammer40kMod.Common.Ascension;
+
+public sealed class SealWeapon00 : InsigniaWeaponBase { public override int FactionIndex => 0; }
+public sealed class SealWeapon01 : InsigniaWeaponBase { public override int FactionIndex => 1; }
+public sealed class SealWeapon02 : InsigniaWeaponBase { public override int FactionIndex => 2; }
+public sealed class SealWeapon03 : InsigniaWeaponBase { public override int FactionIndex => 3; }
+public sealed class SealWeapon04 : InsigniaWeaponBase { public override int FactionIndex => 4; }
+public sealed class SealWeapon05 : InsigniaWeaponBase { public override int FactionIndex => 5; }
+public sealed class SealWeapon06 : InsigniaWeaponBase { public override int FactionIndex => 6; }
+public sealed class SealWeapon07 : InsigniaWeaponBase { public override int FactionIndex => 7; }
+public sealed class SealWeapon08 : InsigniaWeaponBase { public override int FactionIndex => 8; }
+public sealed class SealWeapon09 : InsigniaWeaponBase { public override int FactionIndex => 9; }
+public sealed class SealWeapon10 : InsigniaWeaponBase { public override int FactionIndex => 10; }
+public sealed class SealWeapon11 : InsigniaWeaponBase { public override int FactionIndex => 11; }
+public sealed class SealWeapon12 : InsigniaWeaponBase { public override int FactionIndex => 12; }
+public sealed class SealWeapon13 : InsigniaWeaponBase { public override int FactionIndex => 13; }
+public sealed class SealWeapon14 : InsigniaWeaponBase { public override int FactionIndex => 14; }
+public sealed class SealWeapon15 : InsigniaWeaponBase { public override int FactionIndex => 15; }
+public sealed class SealWeapon16 : InsigniaWeaponBase { public override int FactionIndex => 16; }
+public sealed class SealWeapon17 : InsigniaWeaponBase { public override int FactionIndex => 17; }
+public sealed class SealWeapon18 : InsigniaWeaponBase { public override int FactionIndex => 18; }
+public sealed class SealWeapon19 : InsigniaWeaponBase { public override int FactionIndex => 19; }
+public sealed class SealWeapon20 : InsigniaWeaponBase { public override int FactionIndex => 20; }
+public sealed class SealWeapon21 : InsigniaWeaponBase { public override int FactionIndex => 21; }
+public sealed class SealWeapon22 : InsigniaWeaponBase { public override int FactionIndex => 22; }
+public sealed class SealWeapon23 : InsigniaWeaponBase { public override int FactionIndex => 23; }
+public sealed class SealWeapon24 : InsigniaWeaponBase { public override int FactionIndex => 24; }
+public sealed class SealWeapon25 : InsigniaWeaponBase { public override int FactionIndex => 25; }
+public sealed class SealWeapon26 : InsigniaWeaponBase { public override int FactionIndex => 26; }
+public sealed class SealWeapon27 : InsigniaWeaponBase { public override int FactionIndex => 27; }
+public sealed class SealWeapon28 : InsigniaWeaponBase { public override int FactionIndex => 28; }
+public sealed class SealWeapon29 : InsigniaWeaponBase { public override int FactionIndex => 29; }
+public sealed class SealWeapon30 : InsigniaWeaponBase { public override int FactionIndex => 30; }
+public sealed class SealWeapon31 : InsigniaWeaponBase { public override int FactionIndex => 31; }
+public sealed class SealWeapon32 : InsigniaWeaponBase { public override int FactionIndex => 32; }
+public sealed class SealWeapon33 : InsigniaWeaponBase { public override int FactionIndex => 33; }

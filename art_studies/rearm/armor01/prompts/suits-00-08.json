@@ -1,0 +1,297 @@
+{
+  "batch": "armor01",
+  "suits_range": "00-08",
+  "grid": {
+    "cols": 3,
+    "rows": 3,
+    "order": "row-major (left-to-right, top-to-bottom)",
+    "layout_guide": "guides/3x3-layout-guide.png"
+  },
+  "references": {
+    "proportion_and_weight": "art_studies/armor/D/pixels/power-idle.png",
+    "faction_palette_legacy": "production/TerraFalls-Armada/check/suits.png",
+    "specs_source": "Warhammer40kMod/Common/Ascension/Regalia/RegaliaSpecs.cs",
+    "atlas_index": "production/TerraFalls-Armada/art/atlas.jsonl"
+  },
+  "shared_rules": {
+    "background": "#FF00FF",
+    "pose": "empty-handed neutral standing, eye-level right-facing side profile with slight 15-20deg 3/4 turn exposing a narrow strip of chest, flat aligned feet on one baseline, staggered boots with crisp small gap between legs",
+    "proportions": "width/height ~0.70, helmet ~30%, torso/pauldrons ~40%, greaves/boots ~30%",
+    "style": "Terraria chunky pixel art, industrial-gothic metallic volume, stair-stepped pixel edges, closed deep indigo-black 1px outer outline, top-down lighting, broad lit/mid/shadow color planes, minimal crisp rim highlights, narrow glowing eye slit, clear dark neck/waist/leg seam lines",
+    "constraints": "100% original industrial-gothic designs (no IP emblems/aquilas/skulls), no weapons, no props, no detached FX/auras, no ground shadow/base, no wide wings, no tall antennas, no long capes obscuring legs, no text or grid lines",
+    "final_delivery_spec": {
+      "canvas_px": [48, 56],
+      "logical_grid": [24, 28],
+      "pixel_pitch": 2,
+      "binary_alpha": true,
+      "bottom_y": 53,
+      "feet_bottom_edge": 54,
+      "visible_height_px": [46, 50]
+    }
+  },
+  "recommended_generate2dsprite_args": {
+    "target": "asset",
+    "mode": "single",
+    "rows": 3,
+    "cols": 3,
+    "cell_size": 384,
+    "label_prefix": "suit",
+    "fit_scale": 0.9,
+    "align": "bottom",
+    "shared_scale": true,
+    "component_mode": "largest",
+    "threshold": 100,
+    "edge_threshold": 150,
+    "trim_border": 0,
+    "edge_clean_depth": 3,
+    "component_padding": 0,
+    "min_component_area": 1,
+    "edge_touch_margin": 0,
+    "reject_edge_touch": true
+  },
+  "suits": [
+    {
+      "id": "00",
+      "index": 0,
+      "cell": { "row": 0, "col": 0 },
+      "key": "DarkAngels",
+      "atlas_suit_key": "Regalia00",
+      "atlas_parts": ["SealHelm00", "SealBody00", "SealLegs00"],
+      "theme_zh": "兜帽",
+      "label_zh": "暗黑天使",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#0D1A18",
+        "shade": "#133A28",
+        "mid": "#185234",
+        "light": "#5D8671",
+        "trim": "#DACEA8",
+        "accent": "#4CF8A8"
+      },
+      "landmarks": {
+        "helmet": "Draped bone-parchment cream monastic hood shadowing dark forest-emerald visor helm, flanked by two compact swept-back cream feather-vane fins on the temples",
+        "pauldrons": "Layered arched forest-emerald pauldrons with bone-cream trim and subtle chevron ridge",
+        "torso": "Bone-cream monastic tabard draped down center chest over segmented dark green plates, dark waist belt, compact green backpack with short rear hood-cloak hem stopping above knees",
+        "legs": "Sturdy forest-emerald greaves with short central cream tabard flap between thighs and flat-soled armored boots",
+        "eyes": "Narrow glowing mint-green (#4CF8A8) eye slit recessed under hood shadow"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, overall W/H ~0.70, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original hooded monastic sentinel design (no IP emblems, no eagles, no skulls): deep forest emerald green (#185234) armor with shade (#133A28), highlight (#5D8671), bone-parchment cream (#DACEA8) trim, closed dark pine-indigo outline (#0D1A18), and narrow glowing mint-green (#4CF8A8) eye slit. Draped bone-cream monastic hood casting shadow over the dark green visor helmet, with two compact swept-back cream feather-vane fins at the temples; arched layered green pauldrons rimmed in cream; bone-cream monastic tabard down center chest over segmented plates with clear dark neck and waist dividers; compact dark green backpack with short rear cloak hem stopping above the knees so legs remain completely unobstructed; sturdy green greaves with a short central cream tabard flap between thighs and heavy armored boots. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid lit/mid/shadow color planes, minimal crisp rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "01",
+      "index": 1,
+      "cell": { "row": 0, "col": 1 },
+      "key": "WhiteScars",
+      "atlas_suit_key": "Regalia01",
+      "atlas_parts": ["SealHelm01", "SealBody01", "SealLegs01"],
+      "theme_zh": "疾风",
+      "label_zh": "白色伤疤",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#1E202A",
+        "shade": "#8A8E96",
+        "mid": "#D8DEE4",
+        "light": "#E4E8EC",
+        "trim": "#C0242A",
+        "accent": "#6EEAFF"
+      },
+      "landmarks": {
+        "helmet": "Sleek sloped storm-white aero-helmet crowned with compact swept-back crimson topknot plume and jagged red cheek-stripe",
+        "pauldrons": "Sharp beveled storm-white pauldrons with crimson lacquer chevron trim",
+        "torso": "Streamlined lamellar white chestplate with diagonal crimson sash, dark waist divider, compact aero-thruster backpack with short red wind-ribbon tucked tightly behind upper back",
+        "legs": "Agile tapered white greaves with crimson knee guards and angular sprint-boots",
+        "eyes": "Razor-thin glowing arctic cyan (#6EEAFF) visor slit"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, overall W/H ~0.70, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original high-velocity storm raider design (no IP emblems, no eagles, no skulls): crisp storm-ceramic white (#D8DEE4) agile armor with cool steel shade (#8A8E96), bright ceramic highlight (#E4E8EC), crimson lacquer (#C0242A) trim, closed dark slate-indigo outline (#1E202A), and razor-thin glowing arctic cyan (#6EEAFF) visor slit. Sleek sloped white aero-helmet crowned with a compact swept-back crimson topknot plume and jagged crimson cheek-stripe; beveled angular white pauldrons edged with crimson chevron trim; streamlined lamellar white chestplate crossed by a diagonal crimson sash and clear dark waist belt; compact aerodynamic thruster backpack with a short crimson wind-ribbon tucked closely behind the upper back (clear of legs); agile tapered white greaves with crimson knee guards and angular sprint-boots. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "02",
+      "index": 2,
+      "cell": { "row": 0, "col": 2 },
+      "key": "SpaceWolves",
+      "atlas_suit_key": "Regalia02",
+      "atlas_parts": ["SealHelm02", "SealBody02", "SealLegs02"],
+      "theme_zh": "狼",
+      "label_zh": "太空野狼",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#1E2228",
+        "shade": "#485C6F",
+        "mid": "#6686A2",
+        "light": "#94AABE",
+        "trim": "#E0B848",
+        "accent": "#87E4FF"
+      },
+      "landmarks": {
+        "helmet": "Angular wolf-snout visored frost-grey helmet pointing right with two short pointed ear-ridges on top",
+        "pauldrons": "Heavy frost steel-blue-grey pauldrons topped with thick dark charcoal-brown wolf-pelt fur collar and burnished gold rim",
+        "torso": "Ornate steel-grey breastplate with carved geometric gold diamond-knot chest band, fur-trimmed waist belt, compact frost-pelt draped cleanly over backpack",
+        "legs": "Rugged frost-grey greaves with notched gold knee fangs and heavy clawed frost-tread boots",
+        "eyes": "Fierce narrow icy-cyan (#87E4FF) eye slit"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, overall W/H ~0.70, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original frost-wolf hunter design (no IP emblems, no eagles, no skulls): frost steel-blue-grey (#6686A2) rugged armor with shade (#485C6F), cold highlight (#94AABE), burnished nordic gold (#E0B848) trim, dark charcoal-brown wolf fur, closed dark outline (#1E2228), and fierce narrow icy-cyan (#87E4FF) eye slit. Unmistakable angular lupine wolf-snout helmet facing right with two short pointed ear-ridges on the crown; thick rugged wolf-pelt fur collar draped over heavy gold-rimmed pauldrons and compact backpack (kept close to back, clear of legs); ornate steel-grey chestplate with a carved geometric gold diamond-knot breastband and fur-edged waist belt; rugged steel greaves with notched gold knee-fang plates and sturdy clawed frost-tread boots. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "03",
+      "index": 3,
+      "cell": { "row": 1, "col": 0 },
+      "key": "ImperialFists",
+      "atlas_suit_key": "Regalia03",
+      "atlas_parts": ["SealHelm03", "SealBody03", "SealLegs03"],
+      "theme_zh": "堡垒",
+      "label_zh": "帝国之拳",
+      "heavy_suit": true,
+      "palette": {
+        "outline": "#1C1610",
+        "shade": "#896A1C",
+        "mid": "#D8A624",
+        "light": "#E4C166",
+        "trim": "#24242C",
+        "accent": "#FFE076"
+      },
+      "landmarks": {
+        "helmet": "Heavy flat-topped crenellated bastion siege-helm with matte dark-iron brow guard and high armored gorget collar",
+        "pauldrons": "Massive boxy stepped ochre-yellow fortress block pauldrons framed in thick matte gunmetal-charcoal bevels",
+        "torso": "Thick slab-sided fortress chest reactor plate with horizontal dark-iron brace bars, reinforced belt, and blocky armored siege generator pack",
+        "legs": "Extra-wide fortified pillar greaves with heavy dark-iron knee shields and massive anchored siege sabatons",
+        "eyes": "Narrow warm amber-gold (#FFE076) visor slit recessed under dark iron brow"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body heavy siege power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, sturdy heavy W/H ~0.72, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original bastion siege juggernaut design (no IP emblems, no fists, no eagles, no skulls): bold ochre-gold yellow (#D8A624) heavy fortress plate with ochre shade (#896A1C), sunlit highlight (#E4C166), matte gunmetal charcoal (#24242C) trim, closed dark umber-black outline (#1C1610), and warm amber-gold (#FFE076) narrow eye slit. Noticeably bulkier fortified silhouette; flat-topped crenellated bastion helm with dark iron brow plate and high armored gorget collar; massive boxy stepped yellow-and-charcoal fortress block pauldrons with clean corner rivets; slab-sided chest reactor plate braced by dark iron horizontal bars and a blocky siege pack; extra-wide fortified pillar greaves with dark iron knee shields and massive anchored sabatons. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "04",
+      "index": 4,
+      "cell": { "row": 1, "col": 1 },
+      "key": "BloodAngels",
+      "atlas_suit_key": "Regalia04",
+      "atlas_parts": ["SealHelm04", "SealBody04", "SealLegs04"],
+      "theme_zh": "天使",
+      "label_zh": "圣血天使",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#220E14",
+        "shade": "#78161D",
+        "mid": "#B61C24",
+        "light": "#CC6066",
+        "trim": "#EABC4A",
+        "accent": "#FF7642"
+      },
+      "landmarks": {
+        "helmet": "Sculpted golden face-mask crimson helmet topped with compact arched golden sunburst-halo crest close to the crown",
+        "pauldrons": "Swept royal-crimson pauldrons edged in sculpted golden feather-fluting",
+        "torso": "Sculpted ornate crimson-and-gold ribbed breastplate with compact neatly folded gold-tipped thruster feather-vanes tucked closely behind backpack (narrow, never wide wings)",
+        "legs": "Agile sculpted crimson greaves with gold shin ridges and winged-anklet armored boots",
+        "eyes": "Sharp glowing solar-amber (#FF7642) eye slit"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, overall W/H ~0.70, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original solar-halo angelic vanguard design (no IP emblems, no blood drops, no eagles, no skulls): deep royal crimson (#B61C24) ornate armor with crimson shade (#78161D), warm highlight (#CC6066), radiant sunlit gold (#EABC4A) trim, closed deep wine-black outline (#220E14), and sharp glowing solar-amber (#FF7642) eye slit. Sculpted golden face-mask crimson helmet crowned with a compact arched golden sunburst-halo crest sitting close to the brow; swept crimson pauldrons edged in sculpted golden feather-fluting; ornate sculpted crimson-and-gold ribbed chestplate with dark waist divider; compact neatly folded gold-tipped jump-thruster feather-vanes tucked tightly behind the backpack (strictly narrow and compact, NOT wide spread wings); agile crimson greaves with gold shin ridges and ornate armored boots. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "05",
+      "index": 5,
+      "cell": { "row": 1, "col": 2 },
+      "key": "IronHands",
+      "atlas_suit_key": "Regalia05",
+      "atlas_parts": ["SealHelm05", "SealBody05", "SealLegs05"],
+      "theme_zh": "机仆",
+      "label_zh": "钢铁之手",
+      "heavy_suit": true,
+      "palette": {
+        "outline": "#13151D",
+        "shade": "#272C36",
+        "mid": "#363C48",
+        "light": "#72767F",
+        "trim": "#B6C2D0",
+        "accent": "#66CEFF"
+      },
+      "landmarks": {
+        "helmet": "Cylindrical riveted dark-iron helmet with asymmetric machined-silver bionic monocle-lens housing on near eye and heavy ribbed respirator grille",
+        "pauldrons": "Heavy bolted dark-iron slab pauldrons with brushed silver cog-trimmed rims and compact hydraulic collar struts",
+        "torso": "Ribbed industrial bionic chest casing with exposed silver hydraulic piston-cables across abdomen and compact folded servo-strut backpack (no tall antenna)",
+        "legs": "Mechanical piston-strutted bionic greaves with silver shin rods and clamped industrial stomp-boots",
+        "eyes": "Crisp glowing electric diagnostic sky-blue (#66CEFF) bionic optic lens"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body heavy cybernetic power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, heavy W/H ~0.72, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original iron bionic servitor design (no IP emblems, no cog-skulls, no eagles): dark gunmetal charcoal (#363C48) heavy industrial plate with deep iron shade (#272C36), cool steel highlight (#72767F), cold machined steel-silver (#B6C2D0) trim, closed dark indigo-black outline (#13151D), and glowing electric sky-blue (#66CEFF) bionic optic lens. Heavy cybernetic silhouette; cylindrical riveted dark-iron helmet with an asymmetric silver bionic monocle-lens housing on the near eye and heavy ribbed metal respirator grille; bolted dark-iron slab pauldrons with brushed silver cog-trimmed rims; ribbed bionic chest casing with exposed silver hydraulic piston-cables at the waist and compact folded servo-strut backpack (no tall antenna); mechanical piston-strutted bionic greaves with silver shin rods and clamped iron stomp-boots. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "06",
+      "index": 6,
+      "cell": { "row": 2, "col": 0 },
+      "key": "Ultramarines",
+      "atlas_suit_key": "Regalia06",
+      "atlas_parts": ["SealHelm06", "SealBody06", "SealLegs06"],
+      "theme_zh": "蓝金老兵",
+      "label_zh": "极限战士",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#0F1A28",
+        "shade": "#1A3C73",
+        "mid": "#2254AA",
+        "light": "#6487C4",
+        "trim": "#E6BA4A",
+        "accent": "#74C6FF"
+      },
+      "landmarks": {
+        "helmet": "Classic rounded cobalt-blue tactical helmet crowned with compact antique-gold and ivory transverse centurion ridge crest",
+        "pauldrons": "Iconic large rounded cobalt pauldrons with thick burnished gold trim and a clean vertical white campaign stripe across near pauldron",
+        "torso": "Sloped cobalt breastplate with clean geometric gold chevron-shield breastplate ornament (original, no eagle), leather-gold utility belt, classic twin-vent blue backpack with short tucked command half-cape behind upper back",
+        "legs": "Fluted cobalt greaves with gold knee trims, short ivory front waist strip, broad armored boots",
+        "eyes": "Crisp glowing sky-cyan (#74C6FF) narrow visor slit"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, overall W/H ~0.70, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original cobalt-gold veteran tactical armor design (no IP emblems, no omegas, no eagles, no skulls): deep cobalt-ultramarine blue (#2254AA) power armor with navy shade (#1A3C73), cool blue highlight (#6487C4), antique veteran gold (#E6BA4A) trim, crisp white campaign stripe, closed deep midnight-blue outline (#0F1A28), and bright glowing sky-cyan (#74C6FF) visor slit. Classic rounded cobalt helmet topped with a compact antique-gold and ivory transverse centurion ridge crest; large rounded cobalt pauldrons edged in thick burnished gold with a clean vertical off-white stripe across the near pauldron; sloped cobalt chestplate featuring a clean geometric gold chevron-shield plate, dark utility belt, twin-vent blue backpack with a short tucked command half-cape behind upper back (never covering legs); fluted cobalt greaves with gold knee trims and broad heavy armored boots. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "07",
+      "index": 7,
+      "cell": { "row": 2, "col": 1 },
+      "key": "Salamanders",
+      "atlas_suit_key": "Regalia07",
+      "atlas_parts": ["SealHelm07", "SealBody07", "SealLegs07"],
+      "theme_zh": "熔炉",
+      "label_zh": "火蜥蜴",
+      "heavy_suit": true,
+      "palette": {
+        "outline": "#0F2219",
+        "shade": "#1A572C",
+        "mid": "#227E3A",
+        "light": "#64A575",
+        "trim": "#E29628",
+        "accent": "#FF862A"
+      },
+      "landmarks": {
+        "helmet": "Thick anvil-browed emerald heavy helmet with hammered copper jaw furnace vents and compact low-profile crown brazier crest glowing softly ember-orange",
+        "pauldrons": "Heavy layered drake-scale emerald pauldrons framed in thick hammered copper-amber rims",
+        "torso": "Heavy emerald chestplate with recessed molten-orange furnace grate across sternum, copper blacksmith apron-belt, compact twin-brazier forge backpack (no detached fire plumes)",
+        "legs": "Thick anvil-plated emerald greaves with copper knee plates and heavy cinder-proof forge sabatons",
+        "eyes": "Intense glowing molten-orange (#FF862A) narrow eye slit"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body heavy forge-smith power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, heavy W/H ~0.72, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original drake-forge heavy smith design (no IP emblems, no dragon heads, no eagles, no skulls): vivid forge-emerald green (#227E3A) heavy plate with forest shade (#1A572C), jade highlight (#64A575), hammered copper-amber (#E29628) trim, closed dark pine outline (#0F2219), and intense molten-orange (#FF862A) eye slit. Sturdy juggernaut silhouette; thick anvil-browed emerald helmet with copper jaw furnace vents and a compact low-profile crown brazier crest with subtle contained ember glow (no tall detached flames); heavy layered drake-scale emerald pauldrons framed in thick hammered copper rims; heavy emerald breastplate with a recessed molten-orange furnace grate across the sternum, copper smith apron-belt, and compact twin-brazier forge backpack; thick anvil-plated emerald greaves with copper knee plates and heavy cinder-proof forge sabatons. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    },
+    {
+      "id": "08",
+      "index": 8,
+      "cell": { "row": 2, "col": 2 },
+      "key": "RavenGuard",
+      "atlas_suit_key": "Regalia08",
+      "atlas_parts": ["SealHelm08", "SealBody08", "SealLegs08"],
+      "theme_zh": "暗鸦",
+      "label_zh": "暗鸦守卫",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#101119",
+        "shade": "#1E212C",
+        "mid": "#282C3A",
+        "light": "#686B75",
+        "trim": "#C0C8D8",
+        "accent": "#8E86F5"
+      },
+      "landmarks": {
+        "helmet": "Sleek elongated conical raven-beak stealth helmet pointing cleanly right with crisp pale-silver ridge highlight",
+        "pauldrons": "Compact low-profile matte-black recon pauldrons with pale silver-ash layered feather-edge trim",
+        "torso": "Streamlined tactical matte-black flak-plate chest with silver harness straps and waist pouches, compact stealth jump-pack with short tattered charcoal shadow-scarf tucked behind upper back clear of legs",
+        "legs": "Lean agile matte-black stealth greaves with pale silver knee accents and quiet curved recon boots",
+        "eyes": "Sharp spectral violet-lavender (#8E86F5) narrow eye slit along beak brow"
+      },
+      "prompt": "Single isolated Terraria chunky pixel-art full-body stealth recon power-armored warrior facing RIGHT in an empty-handed neutral standing pose (eye-level right side profile with slight 15-20 degree 3/4 turn showing a hint of chest, feet flat on horizontal baseline with staggered boots and small gap between legs, overall W/H ~0.68, helmet ~30% / torso ~40% / legs ~30% height) centered inside a square frame with generous solid flat #FF00FF magenta margins on all four sides. Original corvus shadow-wraith recon design (no IP emblems, no raven logos, no eagles, no skulls): stealth midnight-slate charcoal (#282C3A) recon plate with deep charcoal shade (#1E212C), cool slate highlight (#686B75), pale silver-ash (#C0C8D8) trim, closed deep indigo-black outline (#101119), and sharp spectral violet-lavender (#8E86F5) eye slit. Unmistakable sleek elongated conical raven-beak helmet pointing cleanly right with a crisp pale-silver beak-ridge highlight; compact low-profile matte-black pauldrons with pale silver layered feather-edge trim; streamlined tactical black flak-plate chest with silver harness straps and dark waist pouches; compact stealth jump-pack with a short tattered charcoal shadow-scarf tucked behind the upper back (clear of legs); lean agile matte-black greaves with silver knee accents and quiet curved recon boots. Crisp stair-stepped pixel edges (~24-28 logical pixels tall), top-down lighting, broad solid color planes, minimal rim highlights; NO weapons, NO props, NO floating FX, NO ground shadow, NO anti-aliasing, NO gritty micro-noise, NO text."
+    }
+  ]
+}

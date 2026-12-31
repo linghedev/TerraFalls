@@ -1,0 +1,39 @@
+{
+  "batch": "neon04",
+  "arm_indices": [46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+  "generator_tool": "Antigravity built-in image-generator subagent (Nano Banana / gemini-nano-banana-3)",
+  "layout_guide": {
+    "script": "/Users/linghe/.codex/skills/generate2dsprite/scripts/make_layout_guide.py",
+    "file": "guides/2x2-wide-guide.png",
+    "args": "--rows 2 --cols 2 --cell-width 640 --cell-height 360 --safe-margin-x 56 --safe-margin-y 48"
+  },
+  "packs": [
+    {
+      "name": "pack1_046-049",
+      "indices": [46, 47, 48, 49],
+      "prompt_file": "prompts/pack1_046-049.txt",
+      "raw_original": "raw/pack1_046-049.jpg",
+      "raw_png": "raw/pack1_046-049.png",
+      "process_cmd": "python3 /Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py process --input raw/pack1_046-049.png --output-dir processed/pack1_046-049 --target asset --mode sheet --rows 2 --cols 2 --cell-size 600 --label-prefix gun --fit-scale 0.92 --align center --component-mode largest --threshold 115 --edge-threshold 175 --trim-border 2 --edge-clean-depth 4 --component-padding 2 --min-component-area 30 --edge-touch-margin 0 --reject-edge-touch --prompt-file prompts/pack1_046-049.txt"
+    },
+    {
+      "name": "pack2_050-053",
+      "indices": [50, 51, 52, 53],
+      "prompt_file": "prompts/pack2_050-053.txt",
+      "raw_original": "raw/pack2_050-053.jpg",
+      "raw_png": "raw/pack2_050-053.png",
+      "process_cmd": "python3 /Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py process --input raw/pack2_050-053.png --output-dir processed/pack2_050-053 --target asset --mode sheet --rows 2 --cols 2 --cell-size 600 --label-prefix gun --fit-scale 0.92 --align center --component-mode largest --threshold 115 --edge-threshold 175 --trim-border 2 --edge-clean-depth 4 --component-padding 2 --min-component-area 30 --edge-touch-margin 0 --reject-edge-touch --prompt-file prompts/pack2_050-053.txt"
+    },
+    {
+      "name": "pack3_054-057",
+      "indices": [54, 55, 56, 57],
+      "prompt_file": "prompts/pack3_054-057.txt",
+      "raw_original": "raw/pack3_054-057.jpg",
+      "raw_png": "raw/pack3_054-057.png",
+      "process_cmd": "python3 /Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py process --input raw/pack3_054-057.png --output-dir processed/pack3_054-057 --target asset --mode sheet --rows 2 --cols 2 --cell-size 600 --label-prefix gun --fit-scale 0.92 --align center --component-mode largest --threshold 58 --edge-threshold 88 --trim-border 2 --edge-clean-depth 3 --component-padding 2 --min-component-area 30 --edge-touch-margin 0 --reject-edge-touch --prompt-file prompts/pack3_054-057.txt",
+      "notes": "Tighter magenta threshold (58/88) preserves 056 Graviton Flux Cannon's interior violet singularity core and flux arcs."
+    }
+  ],
+  "calibration_script": "calibrate.py",
+  "validation": "inspect_sprite.py --pitch 2 --strict passed on all 12 files in final/046.png..057.png (0 mixed_blocks, 0 partial_alpha, 0 edge touches, 13-15 colors each, 1-logical-cell transparent border on all 4 sides)."
+}

@@ -1,0 +1,74 @@
+{
+  "Items.VigilPrism.DisplayName": {
+    "zh": "守望棱镜",
+    "en": "Vigil Prism"
+  },
+  "Items.VigilPrism.Tooltip": {
+    "zh": "左键：发射贯穿灵能射线，命中前方棱镜后触发借镜折射与二次瞄准\n右键：在光标处部署悬浮棱镜（最多 2 面，超出自动替换最早一面）\n两面棱镜互通视线时，折射会串联出交错汇聚光束并提升穿甲（同发对单目标有伤害上限）\n受阻或同点重复部署不会消耗魔力，也不打断主射",
+    "en": "Left-click: Fires a piercing psychic lance that refracts off forward Vigil Mirrors with secondary aiming\nRight-click: Deploys a floating Vigil Mirror at the cursor (up to 2 active; oldest is replaced)\nWhen two mirrors share line of sight, refraction relays into staggered convergent crossfire with higher armor penetration (single-target burst capped per shot)\nBlocked or duplicate mirror clicks consume no mana and never interrupt primary fire"
+  },
+  "Items.BroodMortar.DisplayName": {
+    "zh": "虫巢孢囊迫击炮",
+    "en": "Brood Mortar"
+  },
+  "Items.BroodMortar.Tooltip": {
+    "zh": "左键：抛射生物孢囊，直接命中会附着敌人，落地则固定于地表（上限 5 枚）\n孢囊静置 0.6 秒后熟化膨胀，引爆伤害、范围与穿甲大幅提高并迸裂腐蚀滴液\n右键：按距准星由近及远逐枚触发突触引爆（3 枚以上收尾触发虫巢裂爆）；无孢囊时不会空触",
+    "en": "Left-click: Lobs parabolic bio-spore pods that latch onto enemies or anchor to terrain (up to 5 active)\nPods ripen after 0.6s for boosted blast damage, radius, armor penetration, and acid shrapnel\nRight-click: Triggers a staggered Synaptic Detonation across armed pods (3+ ends in a Brood Rupture); blocked when empty"
+  },
+  "Items.OathGlaive.DisplayName": {
+    "zh": "誓约战刃",
+    "en": "Oath Glaive"
+  },
+  "Items.OathGlaive.Tooltip": {
+    "zh": "左键：近战二段连击（宽幅月牙横斩 → 高穿甲前刺突进）\n右键：掷出回旋誓约战刃，在最远处悬停旋切后自动返手；飞行中再按右键立即高伤召回\n有效掷出或命敌后持刃接住返手战刃，获得 2.5 秒「誓约涌动」，下次左键强化为誓约断斩并放出金色月弧",
+    "en": "Left-click: Two-step polearm melee combo (wide Crescent Cleave -> high-penetration Impale Thrust)\nRight-click: Hurls the spinning Oath Glaive with an apex hover-spin and return; press right-click again mid-flight to Snap Recall\nCatching the returning glaive in hand after a full throw or enemy hit grants 2.5s of Oath Surge, upgrading your next left-click into an Oath Sever crescent wave"
+  },
+  "Projectiles.VigilMirrorProj.DisplayName": {
+    "zh": "守望棱镜锚点",
+    "en": "Vigil Mirror"
+  },
+  "Projectiles.VigilBeamProj.DisplayName": {
+    "zh": "守望棱镜射线",
+    "en": "Vigil Prism Beam"
+  },
+  "Projectiles.BroodPodProj.DisplayName": {
+    "zh": "虫巢孢囊",
+    "en": "Brood Spore Pod"
+  },
+  "Projectiles.BroodBlastProj.DisplayName": {
+    "zh": "孢囊裂爆",
+    "en": "Brood Spore Rupture"
+  },
+  "Projectiles.BroodGlobProj.DisplayName": {
+    "zh": "腐蚀孢滴",
+    "en": "Caustic Spore Glob"
+  },
+  "Projectiles.OathGlaiveSwingProj.DisplayName": {
+    "zh": "誓约战刃斩击",
+    "en": "Oath Glaive Strike"
+  },
+  "Projectiles.OathGlaiveThrowProj.DisplayName": {
+    "zh": "誓约回旋战刃",
+    "en": "Returning Oath Glaive"
+  },
+  "Projectiles.OathWaveProj.DisplayName": {
+    "zh": "誓约金弧",
+    "en": "Oath Crescent Wave"
+  },
+  "Trophies.VigilStatus": {
+    "zh": "当前悬浮棱镜：{0}/{1}",
+    "en": "Active Vigil Mirrors: {0}/{1}"
+  },
+  "Trophies.BroodStatus": {
+    "zh": "当前孢囊：{0}/{1}（已熟化 {2}）",
+    "en": "Active Spore Pods: {0}/{1} ({2} overripe)"
+  },
+  "Trophies.OathReady": {
+    "zh": "誓约涌动已就绪：下次左键释放誓约断斩",
+    "en": "Oath Surge ready: next left-click unleashes Oath Sever"
+  },
+  "Trophies.OathIdle": {
+    "zh": "有效掷出或命敌后接住返手战刃可触发「誓约涌动」",
+    "en": "Throw out or strike an enemy and catch the returning glaive to trigger Oath Surge"
+  }
+}

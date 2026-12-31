@@ -1,0 +1,702 @@
+{
+  "boss": "BroodheartMatriarch",
+  "boss_zh": "巢心母体",
+  "canvas_px": [
+    208,
+    192
+  ],
+  "logical_grid": [
+    104,
+    96
+  ],
+  "pitch": 2,
+  "thorax_abdomen_anchor_px": [
+    104,
+    96
+  ],
+  "provenance": {
+    "sheet1_00_03": {
+      "raw_file": "raw/sheet1.png",
+      "original_capture": "raw/sheet1_orig.jpg",
+      "prompt_file": "prompts/sheet1.txt",
+      "generator": "design sub-agent via built-in gemini-nano-banana-3 (succeeded on single retry after initial HTTP 503)",
+      "style_ref": "art_studies/rearm/boss-ref/campaign.png",
+      "layout_guide": "art_studies/rearm/boss-brood/guides/2x2-layout-guide.png",
+      "raw_size_px": [
+        1024,
+        1024
+      ],
+      "scale_from_quadrant_to_logical": 0.18625
+    },
+    "sheet2_04_07": {
+      "raw_file": "raw/sheet2.png",
+      "prompt_file": "prompts/sheet2.txt",
+      "generator": "parent thread via built-in image_gen (completed after design sub-agent hit HTTP 503; strictly generated from prompts/sheet2.txt + raw/sheet1.png identity reference)",
+      "identity_ref": "art_studies/rearm/boss-brood/raw/sheet1.png",
+      "layout_guide": "art_studies/rearm/boss-brood/guides/2x2-layout-guide.png",
+      "raw_size_px": [
+        1254,
+        1254
+      ],
+      "scale_from_quadrant_to_logical": 0.1617
+    }
+  },
+  "palette_size": 22,
+  "union_colors_used": 22,
+  "palette": [
+    {
+      "index": 0,
+      "name": "ink",
+      "rgb": [
+        16,
+        10,
+        26
+      ],
+      "hex": "#100A1A"
+    },
+    {
+      "index": 1,
+      "name": "chitin_abyss",
+      "rgb": [
+        40,
+        22,
+        62
+      ],
+      "hex": "#28163E"
+    },
+    {
+      "index": 2,
+      "name": "chitin_dark",
+      "rgb": [
+        63,
+        36,
+        94
+      ],
+      "hex": "#3F245E"
+    },
+    {
+      "index": 3,
+      "name": "chitin_mid",
+      "rgb": [
+        92,
+        57,
+        130
+      ],
+      "hex": "#5C3982"
+    },
+    {
+      "index": 4,
+      "name": "chitin_light",
+      "rgb": [
+        128,
+        88,
+        168
+      ],
+      "hex": "#8058A8"
+    },
+    {
+      "index": 5,
+      "name": "chitin_rim",
+      "rgb": [
+        170,
+        130,
+        206
+      ],
+      "hex": "#AA82CE"
+    },
+    {
+      "index": 6,
+      "name": "bone_abyss",
+      "rgb": [
+        74,
+        52,
+        48
+      ],
+      "hex": "#4A3430"
+    },
+    {
+      "index": 7,
+      "name": "bone_shadow",
+      "rgb": [
+        116,
+        88,
+        72
+      ],
+      "hex": "#745848"
+    },
+    {
+      "index": 8,
+      "name": "bone_mid",
+      "rgb": [
+        166,
+        136,
+        102
+      ],
+      "hex": "#A68866"
+    },
+    {
+      "index": 9,
+      "name": "bone_ivory",
+      "rgb": [
+        214,
+        188,
+        144
+      ],
+      "hex": "#D6BC90"
+    },
+    {
+      "index": 10,
+      "name": "bone_bright",
+      "rgb": [
+        245,
+        232,
+        194
+      ],
+      "hex": "#F5E8C2"
+    },
+    {
+      "index": 11,
+      "name": "flesh_dark",
+      "rgb": [
+        76,
+        20,
+        48
+      ],
+      "hex": "#4C1430"
+    },
+    {
+      "index": 12,
+      "name": "flesh_mid",
+      "rgb": [
+        116,
+        30,
+        68
+      ],
+      "hex": "#741E44"
+    },
+    {
+      "index": 13,
+      "name": "flesh_light",
+      "rgb": [
+        156,
+        48,
+        88
+      ],
+      "hex": "#9C3058"
+    },
+    {
+      "index": 14,
+      "name": "heart_dark",
+      "rgb": [
+        142,
+        22,
+        52
+      ],
+      "hex": "#8E1634"
+    },
+    {
+      "index": 15,
+      "name": "heart_crimson",
+      "rgb": [
+        188,
+        34,
+        68
+      ],
+      "hex": "#BC2244"
+    },
+    {
+      "index": 16,
+      "name": "heart_rose",
+      "rgb": [
+        226,
+        66,
+        96
+      ],
+      "hex": "#E24260"
+    },
+    {
+      "index": 17,
+      "name": "heart_pink",
+      "rgb": [
+        246,
+        114,
+        136
+      ],
+      "hex": "#F67288"
+    },
+    {
+      "index": 18,
+      "name": "heart_highlight",
+      "rgb": [
+        255,
+        174,
+        184
+      ],
+      "hex": "#FFAEB8"
+    },
+    {
+      "index": 19,
+      "name": "eye_dark",
+      "rgb": [
+        86,
+        136,
+        30
+      ],
+      "hex": "#56881E"
+    },
+    {
+      "index": 20,
+      "name": "eye_mid",
+      "rgb": [
+        154,
+        218,
+        52
+      ],
+      "hex": "#9ADA34"
+    },
+    {
+      "index": 21,
+      "name": "eye_bright",
+      "rgb": [
+        228,
+        255,
+        128
+      ],
+      "hex": "#E4FF80"
+    }
+  ],
+  "frames": [
+    {
+      "id": "00",
+      "sheet": 1,
+      "cell": [
+        0,
+        0
+      ],
+      "name_zh": "平稳悬浮",
+      "name_en": "Calm Hover Idle",
+      "state": "StepIdle (frame A)",
+      "source_origin": "design_subagent_builtin_gemini_nano_banana_3",
+      "raw_sheet": "raw/sheet1.png",
+      "prompt_file": "prompts/sheet1.txt",
+      "processed_dir": "processed/sheet1",
+      "status": "completed",
+      "clean_file": "clean/00.png",
+      "clean_size_px": [
+        512,
+        512
+      ],
+      "final_file": "final/00.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.18625,
+      "visible_size_px": [
+        140,
+        154
+      ],
+      "visible_bbox_px": [
+        36,
+        20,
+        176,
+        174
+      ],
+      "colors": 20,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    },
+    {
+      "id": "01",
+      "sheet": 1,
+      "cell": [
+        0,
+        1
+      ],
+      "name_zh": "呼吸鼓腹",
+      "name_en": "Breathing Sac Swell",
+      "state": "StepIdle (frame B) / Breath",
+      "source_origin": "design_subagent_builtin_gemini_nano_banana_3",
+      "raw_sheet": "raw/sheet1.png",
+      "prompt_file": "prompts/sheet1.txt",
+      "processed_dir": "processed/sheet1",
+      "status": "completed",
+      "clean_file": "clean/01.png",
+      "clean_size_px": [
+        512,
+        512
+      ],
+      "final_file": "final/01.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.18625,
+      "visible_size_px": [
+        144,
+        158
+      ],
+      "visible_bbox_px": [
+        38,
+        18,
+        182,
+        176
+      ],
+      "colors": 20,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    },
+    {
+      "id": "02",
+      "sheet": 1,
+      "cell": [
+        1,
+        0
+      ],
+      "name_zh": "收爪蓄力",
+      "name_en": "Coiling Claw Wind-up",
+      "state": "StepTelegraph (wind-up)",
+      "source_origin": "design_subagent_builtin_gemini_nano_banana_3",
+      "raw_sheet": "raw/sheet1.png",
+      "prompt_file": "prompts/sheet1.txt",
+      "processed_dir": "processed/sheet1",
+      "status": "completed",
+      "clean_file": "clean/02.png",
+      "clean_size_px": [
+        512,
+        512
+      ],
+      "final_file": "final/02.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.18625,
+      "visible_size_px": [
+        148,
+        154
+      ],
+      "visible_bbox_px": [
+        36,
+        22,
+        184,
+        176
+      ],
+      "colors": 21,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    },
+    {
+      "id": "03",
+      "sheet": 1,
+      "cell": [
+        1,
+        1
+      ],
+      "name_zh": "突袭张爪",
+      "name_en": "Lunge Strike Slash",
+      "state": "StepStrike (lunge / lash)",
+      "source_origin": "design_subagent_builtin_gemini_nano_banana_3",
+      "raw_sheet": "raw/sheet1.png",
+      "prompt_file": "prompts/sheet1.txt",
+      "processed_dir": "processed/sheet1",
+      "status": "completed",
+      "clean_file": "clean/03.png",
+      "clean_size_px": [
+        512,
+        512
+      ],
+      "final_file": "final/03.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.18625,
+      "visible_size_px": [
+        176,
+        154
+      ],
+      "visible_bbox_px": [
+        18,
+        18,
+        194,
+        172
+      ],
+      "colors": 20,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    },
+    {
+      "id": "04",
+      "sheet": 2,
+      "cell": [
+        0,
+        0
+      ],
+      "name_zh": "喷吐",
+      "name_en": "Spore Spit Barrage",
+      "state": "StepStrike (spore volley)",
+      "source_origin": "parent_thread_builtin_image_gen_from_sheet2_prompt_and_sheet1_ref",
+      "raw_sheet": "raw/sheet2.png",
+      "prompt_file": "prompts/sheet2.txt",
+      "processed_dir": "processed/sheet2",
+      "status": "completed",
+      "clean_file": "clean/04.png",
+      "clean_size_px": [
+        627,
+        627
+      ],
+      "final_file": "final/04.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.1617,
+      "visible_size_px": [
+        154,
+        154
+      ],
+      "visible_bbox_px": [
+        32,
+        20,
+        186,
+        174
+      ],
+      "colors": 21,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    },
+    {
+      "id": "05",
+      "sheet": 2,
+      "cell": [
+        0,
+        1
+      ],
+      "name_zh": "露出巢心",
+      "name_en": "Exposed Broodheart",
+      "state": "StepSiphon / StepExposed",
+      "source_origin": "parent_thread_builtin_image_gen_from_sheet2_prompt_and_sheet1_ref",
+      "raw_sheet": "raw/sheet2.png",
+      "prompt_file": "prompts/sheet2.txt",
+      "processed_dir": "processed/sheet2",
+      "status": "completed",
+      "clean_file": "clean/05.png",
+      "clean_size_px": [
+        627,
+        627
+      ],
+      "final_file": "final/05.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.1617,
+      "visible_size_px": [
+        174,
+        154
+      ],
+      "visible_bbox_px": [
+        24,
+        18,
+        198,
+        172
+      ],
+      "colors": 20,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    },
+    {
+      "id": "06",
+      "sheet": 2,
+      "cell": [
+        1,
+        0
+      ],
+      "name_zh": "侧身痛击",
+      "name_en": "Sideways Hit Recoil",
+      "state": "StepTransition / Stagger",
+      "source_origin": "parent_thread_builtin_image_gen_from_sheet2_prompt_and_sheet1_ref",
+      "raw_sheet": "raw/sheet2.png",
+      "prompt_file": "prompts/sheet2.txt",
+      "processed_dir": "processed/sheet2",
+      "status": "completed",
+      "clean_file": "clean/06.png",
+      "clean_size_px": [
+        627,
+        627
+      ],
+      "final_file": "final/06.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.1617,
+      "visible_size_px": [
+        154,
+        164
+      ],
+      "visible_bbox_px": [
+        28,
+        12,
+        182,
+        176
+      ],
+      "colors": 20,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    },
+    {
+      "id": "07",
+      "sheet": 2,
+      "cell": [
+        1,
+        1
+      ],
+      "name_zh": "崩溃收拢",
+      "name_en": "Collapse Curl",
+      "state": "StepDying (defeat collapse)",
+      "source_origin": "parent_thread_builtin_image_gen_from_sheet2_prompt_and_sheet1_ref",
+      "raw_sheet": "raw/sheet2.png",
+      "prompt_file": "prompts/sheet2.txt",
+      "processed_dir": "processed/sheet2",
+      "status": "completed",
+      "clean_file": "clean/07.png",
+      "clean_size_px": [
+        627,
+        627
+      ],
+      "final_file": "final/07.png",
+      "canvas_px": [
+        208,
+        192
+      ],
+      "logical_grid": [
+        104,
+        96
+      ],
+      "pitch": 2,
+      "anchor_px": [
+        104,
+        96
+      ],
+      "anchor_logical": [
+        52,
+        48
+      ],
+      "scale_from_quadrant_to_logical": 0.1617,
+      "visible_size_px": [
+        132,
+        144
+      ],
+      "visible_bbox_px": [
+        42,
+        26,
+        174,
+        170
+      ],
+      "colors": 18,
+      "mixed_blocks": 0,
+      "partial_alpha": 0,
+      "edges": []
+    }
+  ]
+}

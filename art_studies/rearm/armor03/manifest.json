@@ -1,0 +1,653 @@
+{
+  "batch": "armor03",
+  "suit_range": [
+    18,
+    25
+  ],
+  "grid_layout": {
+    "cols": 4,
+    "rows": 2
+  },
+  "pose": "eye-level side-right standing empty-handed idle, feet aligned flat to y=54 (bottom_y=53)",
+  "generation": {
+    "method": "built-in image-generator (Nano Banana)",
+    "raw_origin": "raw/raw-sheet-origin.jpg",
+    "raw_png": "raw/raw-sheet.png",
+    "layout_guide": "guides/4x2-layout-guide.png",
+    "prompt_sheet": "prompts/sheet-18-25.txt",
+    "prompt_per_suit": "prompts/per-suit-prompts.md",
+    "style_reference": "art_studies/armor/D/pixels/power-idle.png",
+    "color_reference": "production/TerraFalls-Armada/check/suits.png",
+    "specs_reference": "Warhammer40kMod/Common/Ascension/Regalia/RegaliaSpecs.cs"
+  },
+  "generate2dsprite_process": {
+    "script": "/Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py",
+    "params": {
+      "target": "asset",
+      "mode": "single",
+      "rows": 2,
+      "cols": 4,
+      "cell_size": 384,
+      "label_prefix": "suit",
+      "fit_scale": 0.9,
+      "align": "bottom",
+      "shared_scale": true,
+      "component_mode": "largest",
+      "threshold": 95,
+      "edge_threshold": 150,
+      "trim_border": 0,
+      "edge_clean_depth": 3,
+      "component_padding": 0,
+      "min_component_area": 1,
+      "edge_touch_margin": 0,
+      "reject_edge_touch": true
+    },
+    "meta_file": "processed/pipeline-meta.json",
+    "transparent_sheet": "processed/sheet-transparent.png"
+  },
+  "refinement_script": "refine.py",
+  "qc_sheets": {
+    "clean_4x2": "qc/clean-4x2.png",
+    "final_1x": "qc/final-1x.png",
+    "final_4x": "qc/final-4x.png",
+    "silhouette_4x": "qc/silhouette-4x.png"
+  },
+  "suits": [
+    {
+      "suit_id": 18,
+      "suit_code": "18",
+      "key": "BlackTemplars",
+      "label_zh": "黑色圣堂",
+      "atlas_suit_key": "Regalia18",
+      "atlas_part_indices": [
+        54,
+        55,
+        56
+      ],
+      "atlas_part_labels": [
+        "黑色圣堂 · 十字巨盔",
+        "黑色圣堂 · 誓言战袍甲",
+        "黑色圣堂 · 链誓护腿"
+      ],
+      "bulk_class": "standard",
+      "raw_grid_cell": {
+        "row": 1,
+        "col": 1
+      },
+      "processed_frame": "processed/suit-1.png",
+      "clean_png": "clean/18.png",
+      "final_png": "final/18.png",
+      "palette_hex": [
+        "#141524",
+        "#262938",
+        "#3E4254",
+        "#60667C",
+        "#8E94A8",
+        "#8A8070",
+        "#BCB29E",
+        "#E4DECE",
+        "#F6F4EA",
+        "#946A2C",
+        "#DAAC4A",
+        "#FFE076",
+        "#544840"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          10,
+          6,
+          40,
+          54
+        ],
+        "physical_width": 30,
+        "physical_height": 48,
+        "bottom_y": 53,
+        "colors": 13,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 278,
+        "uniform_solid_blocks": 278,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    },
+    {
+      "suit_id": 19,
+      "suit_code": "19",
+      "key": "GreyKnights",
+      "label_zh": "灰骑士",
+      "atlas_suit_key": "Regalia19",
+      "atlas_part_indices": [
+        57,
+        58,
+        59
+      ],
+      "atlas_part_labels": [
+        "灰骑士 · 灵盾兜帽盔",
+        "灰骑士 · 圣银重甲",
+        "灰骑士 · 驱魔重靴"
+      ],
+      "bulk_class": "heavy",
+      "raw_grid_cell": {
+        "row": 1,
+        "col": 2
+      },
+      "processed_frame": "processed/suit-2.png",
+      "clean_png": "clean/19.png",
+      "final_png": "final/19.png",
+      "palette_hex": [
+        "#141826",
+        "#364054",
+        "#606E86",
+        "#92A2BA",
+        "#C2D0E2",
+        "#EAF2FC",
+        "#885E22",
+        "#C69434",
+        "#F0C85C",
+        "#3AA6D6",
+        "#84ECFF",
+        "#DCFCFF"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          6,
+          6,
+          42,
+          54
+        ],
+        "physical_width": 36,
+        "physical_height": 48,
+        "bottom_y": 53,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 326,
+        "uniform_solid_blocks": 326,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    },
+    {
+      "suit_id": 20,
+      "suit_code": "20",
+      "key": "Deathwatch",
+      "label_zh": "死亡守望",
+      "atlas_suit_key": "Regalia20",
+      "atlas_part_indices": [
+        60,
+        61,
+        62
+      ],
+      "atlas_part_labels": [
+        "死亡守望 · 测距战术盔",
+        "死亡守望 · 银肩胸甲",
+        "死亡守望 · 猎异护腿"
+      ],
+      "bulk_class": "standard",
+      "raw_grid_cell": {
+        "row": 1,
+        "col": 3
+      },
+      "processed_frame": "processed/suit-3.png",
+      "clean_png": "clean/20.png",
+      "final_png": "final/20.png",
+      "palette_hex": [
+        "#121422",
+        "#242838",
+        "#3A4052",
+        "#5C6478",
+        "#7E8A9E",
+        "#B4C0D2",
+        "#E6EEF8",
+        "#4A342A",
+        "#76563E",
+        "#AC2226",
+        "#F8423A",
+        "#FFAE8A"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          10,
+          6,
+          38,
+          54
+        ],
+        "physical_width": 28,
+        "physical_height": 48,
+        "bottom_y": 53,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 222,
+        "uniform_solid_blocks": 222,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    },
+    {
+      "suit_id": 21,
+      "suit_code": "21",
+      "key": "BlackLegion",
+      "label_zh": "黑色军团",
+      "atlas_suit_key": "Regalia21",
+      "atlas_part_indices": [
+        63,
+        64,
+        65
+      ],
+      "atlas_part_labels": [
+        "黑色军团 · 獠牙战帅盔",
+        "黑色军团 · 八芒星重甲",
+        "黑色军团 · 裂爪重靴"
+      ],
+      "bulk_class": "heavy",
+      "raw_grid_cell": {
+        "row": 1,
+        "col": 4
+      },
+      "processed_frame": "processed/suit-4.png",
+      "clean_png": "clean/21.png",
+      "final_png": "final/21.png",
+      "palette_hex": [
+        "#12101E",
+        "#222030",
+        "#38364A",
+        "#58566E",
+        "#7C5624",
+        "#B88A36",
+        "#E8BC5A",
+        "#B09E80",
+        "#EADCC0",
+        "#8448C8",
+        "#C67EFF",
+        "#F0D0FF"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          6,
+          6,
+          44,
+          54
+        ],
+        "physical_width": 38,
+        "physical_height": 48,
+        "bottom_y": 53,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 336,
+        "uniform_solid_blocks": 336,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    },
+    {
+      "suit_id": 22,
+      "suit_code": "22",
+      "key": "BloodRavens",
+      "label_zh": "鲜血鸦",
+      "atlas_suit_key": "Regalia22",
+      "atlas_part_indices": [
+        66,
+        67,
+        68
+      ],
+      "atlas_part_labels": [
+        "鲜血鸦 · 智库圣物盔",
+        "鲜血鸦 · 秘典胸甲",
+        "鲜血鸦 · 铭记护腿"
+      ],
+      "bulk_class": "standard",
+      "raw_grid_cell": {
+        "row": 2,
+        "col": 1
+      },
+      "processed_frame": "processed/suit-5.png",
+      "clean_png": "clean/22.png",
+      "final_png": "final/22.png",
+      "palette_hex": [
+        "#18101C",
+        "#501620",
+        "#862028",
+        "#B23236",
+        "#D6564C",
+        "#887256",
+        "#BCA886",
+        "#E2D4B2",
+        "#F6EED4",
+        "#48444E",
+        "#80808E",
+        "#FFC644",
+        "#FFF2A6"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          10,
+          6,
+          40,
+          54
+        ],
+        "physical_width": 30,
+        "physical_height": 48,
+        "bottom_y": 53,
+        "colors": 9,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 271,
+        "uniform_solid_blocks": 271,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    },
+    {
+      "suit_id": 23,
+      "suit_code": "23",
+      "key": "Carcharodons",
+      "label_zh": "鲨人战团",
+      "atlas_suit_key": "Regalia23",
+      "atlas_part_indices": [
+        69,
+        70,
+        71
+      ],
+      "atlas_part_labels": [
+        "鲨人战团 · 鲨鳍猎盔",
+        "鲨人战团 · 放逐胸甲",
+        "鲨人战团 · 深渊护腿"
+      ],
+      "bulk_class": "standard",
+      "raw_grid_cell": {
+        "row": 2,
+        "col": 2
+      },
+      "processed_frame": "processed/suit-6.png",
+      "clean_png": "clean/23.png",
+      "final_png": "final/23.png",
+      "palette_hex": [
+        "#121622",
+        "#363E4A",
+        "#566270",
+        "#7C8A98",
+        "#A6B2BE",
+        "#CCD2D6",
+        "#EEF2F6",
+        "#563E2C",
+        "#845E40",
+        "#2EA8B2",
+        "#6EEEEC",
+        "#D2FEFC"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          10,
+          4,
+          38,
+          54
+        ],
+        "physical_width": 28,
+        "physical_height": 50,
+        "bottom_y": 53,
+        "colors": 9,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 265,
+        "uniform_solid_blocks": 265,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    },
+    {
+      "suit_id": 24,
+      "suit_code": "24",
+      "key": "ImperialGuard",
+      "label_zh": "帝国卫队",
+      "atlas_suit_key": "Regalia24",
+      "atlas_part_indices": [
+        72,
+        73,
+        74
+      ],
+      "atlas_part_labels": [
+        "帝国卫队 · 战术护目盔",
+        "帝国卫队 · 指挥防弹甲",
+        "帝国卫队 · 行军战靴"
+      ],
+      "bulk_class": "slim",
+      "raw_grid_cell": {
+        "row": 2,
+        "col": 3
+      },
+      "processed_frame": "processed/suit-7.png",
+      "clean_png": "clean/24.png",
+      "final_png": "final/24.png",
+      "palette_hex": [
+        "#14161C",
+        "#303E2A",
+        "#4E643E",
+        "#748C58",
+        "#9CB076",
+        "#7A6C4E",
+        "#A8966E",
+        "#D0BE92",
+        "#4C3626",
+        "#765638",
+        "#444A54",
+        "#CC3024",
+        "#FF6034",
+        "#FFCA70"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          12,
+          6,
+          36,
+          54
+        ],
+        "physical_width": 24,
+        "physical_height": 48,
+        "bottom_y": 53,
+        "colors": 11,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 199,
+        "uniform_solid_blocks": 199,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    },
+    {
+      "suit_id": 25,
+      "suit_code": "25",
+      "key": "Custodes",
+      "label_zh": "帝皇禁军",
+      "atlas_suit_key": "Regalia25",
+      "atlas_part_indices": [
+        75,
+        76,
+        77
+      ],
+      "atlas_part_labels": [
+        "帝皇禁军 · 金锥羽冠盔",
+        "帝皇禁军 · 黄金重甲",
+        "帝皇禁军 · 禁卫重靴"
+      ],
+      "bulk_class": "heavy",
+      "raw_grid_cell": {
+        "row": 2,
+        "col": 4
+      },
+      "processed_frame": "processed/suit-8.png",
+      "clean_png": "clean/25.png",
+      "final_png": "final/25.png",
+      "palette_hex": [
+        "#1C1216",
+        "#764A18",
+        "#B27A22",
+        "#E2B038",
+        "#FCDA6C",
+        "#FFF4BA",
+        "#70161E",
+        "#AE2228",
+        "#E03E3A",
+        "#34A8D4",
+        "#84EEFF",
+        "#DCFCFF"
+      ],
+      "metrics": {
+        "canvas": [
+          48,
+          56
+        ],
+        "pitch": 2,
+        "physical_bbox": [
+          10,
+          4,
+          38,
+          54
+        ],
+        "physical_width": 28,
+        "physical_height": 50,
+        "bottom_y": 53,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 258,
+        "uniform_solid_blocks": 258,
+        "edges": [],
+        "strict_pass": true
+      },
+      "landmarks_physical": {
+        "neck_y": 18,
+        "waist_y": 32,
+        "ankle_y": 48,
+        "foot_bottom_y": 54
+      },
+      "landmarks_logical": {
+        "neck_y": 9,
+        "waist_y": 16,
+        "ankle_y": 24,
+        "foot_bottom_row": 26
+      }
+    }
+  ]
+}

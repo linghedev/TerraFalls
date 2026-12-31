@@ -1,0 +1,290 @@
+Localhost. Sol and Luna are isolated test characters. Server and clients used the same package.
+
+[rift host]
+1 None Idle 0 left=0 hp=0 masks=0/0  boss=- t=0 bossLife=0
+15 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None boss=- t=0 bossLife=0
+76 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+300 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+313 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=239 bossLife=0
+386 ACTIVE Inbound id=0 owner=255 ai=12/1/1 dmg=0
+433 ACTIVE Inbound id=1 owner=255 ai=13/1/2 dmg=0
+440 ACTIVE SupportRocket id=2 owner=0 ai=50696/5268/0 dmg=168
+450 ACTIVE SupportRocket id=3 owner=0 ai=50760/5268/0 dmg=168
+458 ACTIVE SupportRocket id=4 owner=0 ai=50824/5268/0 dmg=168
+464 ACTIVE SupportPulse id=5 owner=0 ai=0/0/0 dmg=137
+468 ACTIVE SupportRocket id=2 owner=0 ai=50888/5268/0 dmg=168
+473 ACTIVE SupportPulse id=6 owner=0 ai=0/0/0 dmg=137
+476 ACTIVE SupportRocket id=3 owner=0 ai=50952/5268/0 dmg=168
+480 ACTIVE SupportPulse id=5 owner=0 ai=0/0/0 dmg=137
+486 ACTIVE SupportRocket id=4 owner=0 ai=51016/5268/0 dmg=168
+489 ACTIVE SupportPulse id=6 owner=0 ai=0/0/0 dmg=137
+494 ACTIVE SupportRocket id=2 owner=0 ai=51080/5268/0 dmg=168
+496 ACTIVE SupportPulse id=5 owner=0 ai=0/0/0 dmg=137
+503 ACTIVE SupportRocket id=3 owner=0 ai=51144/5268/0 dmg=168
+506 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.Knight boss=- t=46 bossLife=0
+507 ACTIVE SupportPulse id=6 owner=0 ai=0/0/0 dmg=137
+513 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.-1.Knight boss=- t=39 bossLife=0
+517 ACTIVE SupportPulse id=4 owner=0 ai=0/0/0 dmg=137
+527 ACTIVE SupportPulse id=2 owner=0 ai=0/0/0 dmg=137
+552 Rift Fighting 1 left=7 hp=100 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.-1.Knight boss=- t=5400 bossLife=0
+554 ACTIVE SupportPulse id=2 owner=1 ai=1/0/0 dmg=335
+557 Rift Fighting 1 left=6 hp=100 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.-1.Knight boss=- t=5395 bossLife=0
+559 Rift Fighting 1 left=6 hp=100 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.55.Knight boss=- t=5393 bossLife=0
+566 Rift Fighting 1 left=6 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5386 bossLife=0
+600 Rift Fighting 1 left=6 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5352 bossLife=0
+601 Rift Fighting 1 left=5 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5351 bossLife=0
+635 Rift Fighting 1 left=4 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5317 bossLife=0
+680 Rift Fighting 1 left=3 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5272 bossLife=0
+701 Rift Fighting 1 left=2 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5251 bossLife=0
+750 Rift Fighting 1 left=1 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5202 bossLife=0
+779 Rift Break 2 left=8 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=220 bossLife=0
+792 ACTIVE SupportRocket id=1 owner=1 ai=51411/5256/1 dmg=102
+792 ACTIVE SupportRocket id=2 owner=1 ai=51411/5256/1 dmg=102
+792 ACTIVE SupportRocket id=4 owner=1 ai=51411/5256/1 dmg=102
+792 ACTIVE SupportRocket id=5 owner=1 ai=51411/5256/1 dmg=102
+792 ACTIVE SupportRocket id=6 owner=1 ai=51411/5256/1 dmg=102
+792 ACTIVE SupportRocket id=7 owner=1 ai=51411/5256/1 dmg=102
+803 ACTIVE SupportPulse id=3 owner=0 ai=2/0/0 dmg=134
+824 ACTIVE SupportPulse id=0 owner=1 ai=0/0/0 dmg=83
+825 ACTIVE SupportPulse id=7 owner=1 ai=0/0/0 dmg=83
+828 ACTIVE SupportPulse id=6 owner=1 ai=0/0/0 dmg=83
+830 ACTIVE SupportPulse id=5 owner=1 ai=0/0/0 dmg=83
+832 ACTIVE SupportPulse id=4 owner=1 ai=0/0/0 dmg=83
+835 ACTIVE SupportPulse id=2 owner=1 ai=0/0/0 dmg=83
+900 Rift Break 2 left=8 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=99 bossLife=0
+976 ACTIVE SupportRocket id=1 owner=1 ai=51411/5256/1 dmg=102
+976 ACTIVE SupportRocket id=2 owner=1 ai=51411/5256/1 dmg=102
+976 ACTIVE SupportRocket id=3 owner=1 ai=51411/5256/1 dmg=102
+976 ACTIVE SupportRocket id=4 owner=1 ai=51411/5256/1 dmg=102
+976 ACTIVE SupportRocket id=5 owner=1 ai=51411/5256/1 dmg=102
+976 ACTIVE SupportRocket id=6 owner=1 ai=51411/5256/1 dmg=102
+987 ACTIVE SupportPulse id=7 owner=0 ai=2/0/0 dmg=134
+999 Rift Fighting 2 left=8 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5400 bossLife=0
+1008 ACTIVE SupportPulse id=11 owner=1 ai=0/0/0 dmg=83
+1009 ACTIVE SupportPulse id=6 owner=1 ai=0/0/0 dmg=83
+1010 Rift Fighting 2 left=7 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5389 bossLife=0
+1012 ACTIVE SupportPulse id=12 owner=1 ai=0/0/0 dmg=83
+1014 ACTIVE SupportPulse id=4 owner=1 ai=0/0/0 dmg=83
+1016 ACTIVE SupportPulse id=3 owner=1 ai=0/0/0 dmg=83
+1019 ACTIVE SupportPulse id=2 owner=1 ai=0/0/0 dmg=83
+1047 Rift Fighting 2 left=6 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5352 bossLife=0
+1081 Rift Fighting 2 left=5 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5318 bossLife=0
+1125 Rift Fighting 2 left=4 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5274 bossLife=0
+1145 ACTIVE SupportRocket id=7 owner=1 ai=50791/5256/1 dmg=102
+1145 ACTIVE SupportRocket id=8 owner=1 ai=50791/5256/1 dmg=102
+1145 ACTIVE SupportRocket id=9 owner=1 ai=50791/5256/1 dmg=102
+1145 ACTIVE SupportRocket id=10 owner=1 ai=50791/5256/1 dmg=102
+1145 ACTIVE SupportRocket id=11 owner=1 ai=50791/5256/1 dmg=102
+1145 ACTIVE SupportRocket id=12 owner=1 ai=50791/5256/1 dmg=102
+1157 Rift Fighting 2 left=3 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5242 bossLife=0
+1163 ACTIVE SupportPulse id=14 owner=0 ai=2/0/0 dmg=134
+1177 ACTIVE SupportPulse id=3 owner=1 ai=0/0/0 dmg=83
+1179 ACTIVE SupportPulse id=5 owner=1 ai=0/0/0 dmg=83
+1181 ACTIVE SupportPulse id=6 owner=1 ai=0/0/0 dmg=83
+1182 Rift Fighting 2 left=2 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=- t=5217 bossLife=0
+1184 ACTIVE SupportPulse id=2 owner=1 ai=0/0/0 dmg=83
+1186 ACTIVE SupportPulse id=1 owner=1 ai=0/0/0 dmg=83
+1189 ACTIVE SupportPulse id=4 owner=1 ai=0/0/0 dmg=83
+1197 Rift Fighting 2 left=2 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.-1.None boss=- t=5202 bossLife=0
+1200 Rift Fighting 2 left=2 hp=100 masks=0/0 Luna.0.54.Dreadnought,Sol.1.-1.None boss=- t=5199 bossLife=0
+1217 Rift Fighting 2 left=2 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5182 bossLife=0
+1231 Rift Fighting 2 left=1 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5168 bossLife=0
+1250 Rift Break 3 left=10 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=220 bossLife=0
+1470 Rift Fighting 3 left=10 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5400 bossLife=0
+1500 Rift Fighting 3 left=10 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5370 bossLife=0
+1508 Rift Fighting 3 left=9 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5362 bossLife=0
+1559 Rift Fighting 3 left=8 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5311 bossLife=0
+1578 Rift Fighting 3 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5292 bossLife=0
+1635 Rift Fighting 3 left=6 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5235 bossLife=0
+1656 Rift Fighting 3 left=5 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5214 bossLife=0
+1688 Rift Fighting 3 left=4 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5182 bossLife=0
+1704 Rift Fighting 3 left=3 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5166 bossLife=0
+1725 Rift Fighting 3 left=2 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5145 bossLife=0
+1780 Rift Fighting 3 left=1 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5090 bossLife=0
+1800 Rift Fighting 3 left=1 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=5070 bossLife=0
+1831 Rift Won 3 left=0 hp=100 masks=1/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=180 bossLife=0
+2011 None Idle 3 left=0 hp=100 masks=1/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+2073 None Idle 3 left=0 hp=100 masks=1/0  boss=- t=0 bossLife=0
+2091 None Idle 3 left=0 hp=100 masks=1/0 Luna.0.-1.None boss=- t=0 bossLife=0
+2100 None Idle 3 left=0 hp=100 masks=1/0 Luna.0.-1.None boss=- t=0 bossLife=0
+2184 None Idle 3 left=0 hp=100 masks=1/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+2400 None Idle 3 left=0 hp=100 masks=1/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+2446 None Idle 3 left=0 hp=100 masks=1/0 Sol.1.-1.None boss=- t=0 bossLife=0
+
+[rift Sol]
+10 both ready, held=亚空间信标 at {X:51121 Y:5280}
+146 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=239 bossLife=0
+300 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=79 bossLife=0
+319 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.Knight boss=- t=60 bossLife=0
+325 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.-1.Knight boss=- t=54 bossLife=0
+1586 Rift Won 3 left=0 hp=100 masks=1/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=179 bossLife=0
+1786 result None Idle 3 left=0 hp=100 masks=1/0 owned=8 mount=None support=2019 refit=1283 allground=0 postboss=0
+
+[rift Sol after rejoin]
+10 both ready, held=亚空间信标 at {X:51176 Y:5280}
+156 cue=False joined Sol masks=1/0 mount=None support=1863 refit=1127
+
+[rift Luna]
+18 both ready, held=Warp Beacon at {X:51231 Y:5280}
+171 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=239 bossLife=0
+300 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=99 bossLife=0
+337 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.None,Sol.1.-1.Knight boss=- t=62 bossLife=0
+343 Rift Rally 1 left=7 hp=100 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.-1.Knight boss=- t=56 bossLife=0
+1584 Rift Won 3 left=0 hp=100 masks=1/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=179 bossLife=0
+1784 result None Idle 3 left=0 hp=100 masks=1/0 owned=8 mount=None support=478 refit=709 allground=0 postboss=0
+
+[rift Luna after rejoin]
+25 both ready, held=Warp Beacon at {X:51176 Y:5280}
+156 cue=False joined Luna masks=1/0 mount=None support=322 refit=553
+
+[six commanders host]
+1 None Idle 0 left=0 hp=0 masks=0/0  boss=- t=0 bossLife=0
+12 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None boss=- t=0 bossLife=0
+107 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+300 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+333 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=NecronOverlord t=0 bossLife=12750
+405 ACTIVE Inbound id=0 owner=255 ai=12/1/1 dmg=0
+460 ACTIVE SupportRocket id=2 owner=0 ai=50696/5268/0 dmg=168
+469 ACTIVE SupportRocket id=3 owner=0 ai=50760/5268/0 dmg=168
+473 ACTIVE Inbound id=4 owner=255 ai=13/1/2 dmg=0
+478 ACTIVE SupportRocket id=5 owner=0 ai=50824/5268/0 dmg=168
+483 ACTIVE SupportPulse id=6 owner=0 ai=0/0/0 dmg=137
+486 ACTIVE SupportRocket id=2 owner=0 ai=50888/5268/0 dmg=168
+491 ACTIVE SupportPulse id=7 owner=0 ai=0/0/0 dmg=137
+496 ACTIVE SupportRocket id=8 owner=0 ai=50952/5268/0 dmg=168
+498 ACTIVE SupportPulse id=6 owner=0 ai=0/0/0 dmg=137
+505 ACTIVE SupportRocket id=5 owner=0 ai=51016/5268/0 dmg=168
+505 ACTIVE SupportPulse id=7 owner=0 ai=0/0/0 dmg=137
+513 ACTIVE SupportRocket id=2 owner=0 ai=51080/5268/0 dmg=168
+516 ACTIVE SupportPulse id=6 owner=0 ai=0/0/0 dmg=137
+522 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.-1.None boss=NecronOverlord t=0 bossLife=12750
+523 ACTIVE SupportRocket id=7 owner=0 ai=51144/5268/0 dmg=168
+526 ACTIVE SupportPulse id=8 owner=0 ai=0/0/0 dmg=137
+535 ACTIVE SupportPulse id=5 owner=0 ai=0/0/0 dmg=137
+543 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.Dreadnought,Sol.1.-1.Knight boss=NecronOverlord t=0 bossLife=12750
+549 ACTIVE SupportPulse id=2 owner=0 ai=0/0/0 dmg=137
+575 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.54.Dreadnought,Sol.1.-1.Knight boss=NecronOverlord t=0 bossLife=12750
+593 ACTIVE SupportPulse id=2 owner=1 ai=1/0/0 dmg=335
+596 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=NecronOverlord t=0 bossLife=12750
+600 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=NecronOverlord t=0 bossLife=12750
+806 ACTIVE SupportPulse id=3 owner=0 ai=2/0/0 dmg=134
+829 ACTIVE SupportRocket id=3 owner=1 ai=51525/5071/1 dmg=102
+829 ACTIVE SupportRocket id=5 owner=1 ai=51525/5071/1 dmg=102
+829 ACTIVE SupportRocket id=9 owner=1 ai=51525/5071/1 dmg=102
+829 ACTIVE SupportRocket id=10 owner=1 ai=51525/5071/1 dmg=102
+829 ACTIVE SupportRocket id=16 owner=1 ai=51525/5071/1 dmg=102
+829 ACTIVE SupportRocket id=17 owner=1 ai=51525/5071/1 dmg=102
+860 ACTIVE SupportPulse id=7 owner=1 ai=0/0/0 dmg=83
+863 ACTIVE SupportPulse id=18 owner=1 ai=0/0/0 dmg=83
+866 ACTIVE SupportPulse id=19 owner=1 ai=0/0/0 dmg=83
+869 ACTIVE SupportPulse id=4 owner=1 ai=0/0/0 dmg=83
+872 ACTIVE SupportPulse id=20 owner=1 ai=0/0/0 dmg=83
+875 ACTIVE SupportPulse id=5 owner=1 ai=0/0/0 dmg=83
+900 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=NecronOverlord t=0 bossLife=8153
+990 ACTIVE SupportPulse id=5 owner=0 ai=2/0/0 dmg=134
+1200 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.54.Dreadnought,Sol.1.55.Knight boss=NecronOverlord t=0 bossLife=4281
+1214 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.55.Knight boss=NecronOverlord t=0 bossLife=4212
+1241 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=NecronOverlord t=0 bossLife=3835
+1500 None Idle 0 left=0 hp=0 masks=0/0 Luna.0.-1.None,Sol.1.-1.None boss=NecronOverlord t=0 bossLife=1394
+1638 None Idle 0 left=0 hp=0 masks=0/32 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+1771 None Idle 0 left=0 hp=0 masks=0/32 Luna.0.-1.None,Sol.1.-1.None boss=HiveTyrant t=0 bossLife=11400
+1800 None Idle 0 left=0 hp=0 masks=0/32 Luna.0.-1.None,Sol.1.-1.None boss=HiveTyrant t=0 bossLife=11400
+2100 None Idle 0 left=0 hp=0 masks=0/32 Luna.0.-1.None,Sol.1.-1.None boss=HiveTyrant t=0 bossLife=8999
+2400 None Idle 0 left=0 hp=0 masks=0/32 Luna.0.-1.None,Sol.1.-1.None boss=HiveTyrant t=0 bossLife=5783
+2700 None Idle 0 left=0 hp=0 masks=0/32 Luna.0.-1.None,Sol.1.-1.None boss=HiveTyrant t=0 bossLife=3300
+3000 None Idle 0 left=0 hp=0 masks=0/32 Luna.0.-1.None,Sol.1.-1.None boss=HiveTyrant t=0 bossLife=710
+3050 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+3183 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=Bloodthirster t=0 bossLife=17100
+3300 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=Bloodthirster t=0 bossLife=16213
+3600 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=Bloodthirster t=0 bossLife=13040
+3900 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=Bloodthirster t=0 bossLife=9891
+4200 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=Bloodthirster t=0 bossLife=7117
+4500 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=Bloodthirster t=0 bossLife=3888
+4800 None Idle 0 left=0 hp=0 masks=0/48 Luna.0.-1.None,Sol.1.-1.None boss=Bloodthirster t=0 bossLife=2762
+5046 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+5100 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+5180 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=19800
+5400 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=17789
+5700 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=15045
+6000 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=12092
+6300 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=9414
+6600 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=6363
+6900 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=4260
+7200 None Idle 0 left=0 hp=0 masks=0/49 Luna.0.-1.None,Sol.1.-1.None boss=GreatUncleanOne t=0 bossLife=1416
+7353 None Idle 0 left=0 hp=0 masks=0/51 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+7487 None Idle 0 left=0 hp=0 masks=0/51 Luna.0.-1.None,Sol.1.-1.None boss=LordOfChange t=0 bossLife=14775
+7500 None Idle 0 left=0 hp=0 masks=0/51 Luna.0.-1.None,Sol.1.-1.None boss=LordOfChange t=0 bossLife=14775
+7800 None Idle 0 left=0 hp=0 masks=0/51 Luna.0.-1.None,Sol.1.-1.None boss=LordOfChange t=0 bossLife=12782
+8100 None Idle 0 left=0 hp=0 masks=0/51 Luna.0.-1.None,Sol.1.-1.None boss=LordOfChange t=0 bossLife=9247
+8400 None Idle 0 left=0 hp=0 masks=0/51 Luna.0.-1.None,Sol.1.-1.None boss=LordOfChange t=0 bossLife=5980
+8700 None Idle 0 left=0 hp=0 masks=0/51 Luna.0.-1.None,Sol.1.-1.None boss=LordOfChange t=0 bossLife=3343
+8997 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+9000 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+9130 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=KeeperOfSecrets t=0 bossLife=15150
+9300 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=KeeperOfSecrets t=0 bossLife=13974
+9600 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=KeeperOfSecrets t=0 bossLife=10452
+9900 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=KeeperOfSecrets t=0 bossLife=7448
+10200 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=KeeperOfSecrets t=0 bossLife=4189
+10500 None Idle 0 left=0 hp=0 masks=0/55 Luna.0.-1.None,Sol.1.-1.None boss=KeeperOfSecrets t=0 bossLife=1076
+10606 None Idle 0 left=0 hp=0 masks=0/63 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+10800 None Idle 0 left=0 hp=0 masks=0/63 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+11076 None Idle 0 left=0 hp=0 masks=0/63 Sol.1.-1.None boss=- t=0 bossLife=0
+11100 None Idle 0 left=0 hp=0 masks=0/63 Sol.1.-1.None boss=- t=0 bossLife=0
+
+[after server restart]
+1 None Idle 0 left=0 hp=0 masks=0/63  boss=- t=0 bossLife=0
+17 None Idle 0 left=0 hp=0 masks=0/63 Luna.0.-1.None boss=- t=0 bossLife=0
+84 None Idle 0 left=0 hp=0 masks=0/63 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+300 None Idle 0 left=0 hp=0 masks=0/63 Luna.0.-1.None,Sol.1.-1.None boss=- t=0 bossLife=0
+
+[six commanders Sol]
+10 both ready, held=王朝冠冕 at {X:51121 Y:5280}
+1352 WIN 32 next=1 hostiles=0
+2748 WIN 48 next=2 hostiles=0
+4725 WIN 49 next=3 hostiles=0
+7018 WIN 51 next=4 hostiles=0
+8642 WIN 55 next=5 hostiles=0
+10236 WIN 63 next=6 hostiles=0
+10421 VICTORY-DISPLAY pending=False clock=0
+10631 VICTORY-DISPLAY pending=False clock=0
+10747 SUCCESS None Idle 0 left=0 hp=0 masks=0/63 bossdrop=CrownShard*5,CeramiteBar*7,WarpEssence*3,TyrantFang*4,CeramiteBar*13,NecrodermisShard*1,CeramiteScrap*1,BloodEmber*5,CeramiteBar*7,NecrodermisShard*1,CeramiteScrap*5,BoltRound*12,PrismEye*4,RotHeart*5,CeramiteBar*6,WarpEssence*1,TyranidChitin*1
+
+[six commanders Sol after rejoin]
+10 both ready, held=王朝冠冕 at {X:51176 Y:5280}
+156 cue=False joined Sol masks=0/63 mount=None support=0 refit=0
+
+[six commanders Luna]
+40 both ready, held=Royal Crown at {X:51231 Y:5280}
+1420 WIN 32 next=1 hostiles=0
+2816 WIN 48 next=2 hostiles=0
+4794 WIN 49 next=3 hostiles=0
+7086 WIN 51 next=4 hostiles=0
+8710 WIN 55 next=5 hostiles=0
+10303 WIN 63 next=6 hostiles=0
+10488 VICTORY-DISPLAY pending=False clock=0
+10698 VICTORY-DISPLAY pending=False clock=0
+10716 SUCCESS None Idle 0 left=0 hp=0 masks=0/63 bossdrop=CrownShard*5,CeramiteBar*7,WarpEssence*3,TyrantFang*4,CeramiteBar*13,NecrodermisShard*1,CeramiteScrap*1,BloodEmber*5,CeramiteBar*7,NecrodermisShard*1,CeramiteScrap*5,BoltRound*12,PrismEye*4,RotHeart*5,CeramiteBar*6,WarpEssence*1,TyranidChitin*1
+
+[six commanders Luna after rejoin]
+19 both ready, held=Royal Crown at {X:51176 Y:5280}
+156 cue=False joined Luna masks=0/63 mount=None support=0 refit=0
+
+[final objective fixture Sol]
+10 WIN 55 next=5 hostiles=0
+1546 WIN 63 next=6 hostiles=0
+1731 VICTORY-DISPLAY pending=True clock=118
+1941 VICTORY-DISPLAY pending=False clock=316
+2057 SUCCESS None Idle 0 left=0 hp=0 masks=7/63 bossdrop=DiscordPearl*3,CeramiteBar*7
+
+[final objective fixture rejoin Sol]
+156 cue=False joined Sol masks=7/63 mount=None support=0 refit=0
+
+[final objective fixture Luna]
+50 WIN 55 next=5 hostiles=0
+1614 WIN 63 next=6 hostiles=0
+1799 VICTORY-DISPLAY pending=True clock=118
+2009 VICTORY-DISPLAY pending=False clock=316
+2027 SUCCESS None Idle 0 left=0 hp=0 masks=7/63 bossdrop=DiscordPearl*3,CeramiteBar*7
+
+[final objective fixture rejoin Luna]
+156 cue=False joined Luna masks=7/63 mount=None support=0 refit=0

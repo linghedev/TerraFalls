@@ -1,0 +1,469 @@
+{
+  "all_frames_strict_pass": true,
+  "frames": [
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/00.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 7704,
+          "colors": 19,
+          "partial_alpha": 0,
+          "bbox": [
+            14,
+            16,
+            144,
+            154
+          ],
+          "bottom_y": 153,
+          "edges": [],
+          "occupied_blocks": 1926,
+          "mixed_blocks": 0,
+          "solid_blocks": 1926,
+          "uniform_solid_blocks": 1926
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/01.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 8256,
+          "colors": 19,
+          "partial_alpha": 0,
+          "bbox": [
+            8,
+            14,
+            150,
+            154
+          ],
+          "bottom_y": 153,
+          "edges": [],
+          "occupied_blocks": 2064,
+          "mixed_blocks": 0,
+          "solid_blocks": 2064,
+          "uniform_solid_blocks": 2064
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/02.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 7864,
+          "colors": 18,
+          "partial_alpha": 0,
+          "bbox": [
+            20,
+            24,
+            146,
+            148
+          ],
+          "bottom_y": 147,
+          "edges": [],
+          "occupied_blocks": 1966,
+          "mixed_blocks": 0,
+          "solid_blocks": 1966,
+          "uniform_solid_blocks": 1966
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/03.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 8820,
+          "colors": 18,
+          "partial_alpha": 0,
+          "bbox": [
+            6,
+            12,
+            156,
+            154
+          ],
+          "bottom_y": 153,
+          "edges": [],
+          "occupied_blocks": 2205,
+          "mixed_blocks": 0,
+          "solid_blocks": 2205,
+          "uniform_solid_blocks": 2205
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/04.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 7276,
+          "colors": 19,
+          "partial_alpha": 0,
+          "bbox": [
+            14,
+            18,
+            144,
+            152
+          ],
+          "bottom_y": 151,
+          "edges": [],
+          "occupied_blocks": 1819,
+          "mixed_blocks": 0,
+          "solid_blocks": 1819,
+          "uniform_solid_blocks": 1819
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/05.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 7612,
+          "colors": 18,
+          "partial_alpha": 0,
+          "bbox": [
+            12,
+            32,
+            148,
+            148
+          ],
+          "bottom_y": 147,
+          "edges": [],
+          "occupied_blocks": 1903,
+          "mixed_blocks": 0,
+          "solid_blocks": 1903,
+          "uniform_solid_blocks": 1903
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/06.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 6848,
+          "colors": 19,
+          "partial_alpha": 0,
+          "bbox": [
+            4,
+            10,
+            138,
+            132
+          ],
+          "bottom_y": 131,
+          "edges": [],
+          "occupied_blocks": 1712,
+          "mixed_blocks": 0,
+          "solid_blocks": 1712,
+          "uniform_solid_blocks": 1712
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/final/07.png",
+      "frame": [
+        176,
+        160
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 7868,
+          "colors": 18,
+          "partial_alpha": 0,
+          "bbox": [
+            14,
+            34,
+            144,
+            148
+          ],
+          "bottom_y": 147,
+          "edges": [],
+          "occupied_blocks": 1967,
+          "mixed_blocks": 0,
+          "solid_blocks": 1967,
+          "uniform_solid_blocks": 1967
+        }
+      ]
+    }
+  ],
+  "atlas_1x8": {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-prism/checks/atlas_1x8_transparent.png",
+    "frame": [
+      176,
+      160
+    ],
+    "grid": [
+      1,
+      8
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 7704,
+        "colors": 19,
+        "partial_alpha": 0,
+        "bbox": [
+          14,
+          16,
+          144,
+          154
+        ],
+        "bottom_y": 153,
+        "edges": [],
+        "occupied_blocks": 1926,
+        "mixed_blocks": 0,
+        "solid_blocks": 1926,
+        "uniform_solid_blocks": 1926
+      },
+      {
+        "index": 1,
+        "col": 0,
+        "row": 1,
+        "visible": 8256,
+        "colors": 19,
+        "partial_alpha": 0,
+        "bbox": [
+          8,
+          14,
+          150,
+          154
+        ],
+        "bottom_y": 153,
+        "edges": [],
+        "occupied_blocks": 2064,
+        "mixed_blocks": 0,
+        "solid_blocks": 2064,
+        "uniform_solid_blocks": 2064
+      },
+      {
+        "index": 2,
+        "col": 0,
+        "row": 2,
+        "visible": 7864,
+        "colors": 18,
+        "partial_alpha": 0,
+        "bbox": [
+          20,
+          24,
+          146,
+          148
+        ],
+        "bottom_y": 147,
+        "edges": [],
+        "occupied_blocks": 1966,
+        "mixed_blocks": 0,
+        "solid_blocks": 1966,
+        "uniform_solid_blocks": 1966
+      },
+      {
+        "index": 3,
+        "col": 0,
+        "row": 3,
+        "visible": 8820,
+        "colors": 18,
+        "partial_alpha": 0,
+        "bbox": [
+          6,
+          12,
+          156,
+          154
+        ],
+        "bottom_y": 153,
+        "edges": [],
+        "occupied_blocks": 2205,
+        "mixed_blocks": 0,
+        "solid_blocks": 2205,
+        "uniform_solid_blocks": 2205
+      },
+      {
+        "index": 4,
+        "col": 0,
+        "row": 4,
+        "visible": 7276,
+        "colors": 19,
+        "partial_alpha": 0,
+        "bbox": [
+          14,
+          18,
+          144,
+          152
+        ],
+        "bottom_y": 151,
+        "edges": [],
+        "occupied_blocks": 1819,
+        "mixed_blocks": 0,
+        "solid_blocks": 1819,
+        "uniform_solid_blocks": 1819
+      },
+      {
+        "index": 5,
+        "col": 0,
+        "row": 5,
+        "visible": 7612,
+        "colors": 18,
+        "partial_alpha": 0,
+        "bbox": [
+          12,
+          32,
+          148,
+          148
+        ],
+        "bottom_y": 147,
+        "edges": [],
+        "occupied_blocks": 1903,
+        "mixed_blocks": 0,
+        "solid_blocks": 1903,
+        "uniform_solid_blocks": 1903
+      },
+      {
+        "index": 6,
+        "col": 0,
+        "row": 6,
+        "visible": 6848,
+        "colors": 19,
+        "partial_alpha": 0,
+        "bbox": [
+          4,
+          10,
+          138,
+          132
+        ],
+        "bottom_y": 131,
+        "edges": [],
+        "occupied_blocks": 1712,
+        "mixed_blocks": 0,
+        "solid_blocks": 1712,
+        "uniform_solid_blocks": 1712
+      },
+      {
+        "index": 7,
+        "col": 0,
+        "row": 7,
+        "visible": 7868,
+        "colors": 18,
+        "partial_alpha": 0,
+        "bbox": [
+          14,
+          34,
+          144,
+          148
+        ],
+        "bottom_y": 147,
+        "edges": [],
+        "occupied_blocks": 1967,
+        "mixed_blocks": 0,
+        "solid_blocks": 1967,
+        "uniform_solid_blocks": 1967
+      }
+    ]
+  }
+}

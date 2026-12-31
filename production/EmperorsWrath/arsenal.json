@@ -1,0 +1,34 @@
+{
+  "Items.Chainsword.Tooltip": {
+    "zh": "左键：三段锯齿连斩，依次下劈、反手挑锯与重型终结，施加「链锯撕裂」\n右键按住：高转速持续锯切并迅速升高引擎热量\n引擎红温时伤害与穿甲提升；锯切蓄热后接左键可释放过载撕裂终结斩\n“为了帝皇！”",
+    "en": "Left-click: Three-hit chainsword combo (cleave, rising rip, heavy finisher) inflicting Chainsword Rend\nHold Right-click: Continuous high-RPM sawing that builds engine heat\nRedline heat boosts damage and armor penetration; slash after heated sawing for an Overrev Ripper Finisher\n'For the Emperor!'"
+  },
+  "Items.Eviscerator.Tooltip": {
+    "zh": "按住左键蓄力，松开横扫，满蓄力造成 3.35 倍伤害\n按住右键重型持续锯切并加热引擎，红温可加快蓄力并强化穿甲",
+    "en": "Hold left-click to charge, release for a sweeping cleave up to 3.35× damage\nHold right-click for heavy sawing that heats the engine, speeding charge and adding armor penetration at redline"
+  },
+  "Items.Bolter.Tooltip": {
+    "zh": "消耗 .75 爆弹，命中后弹芯嵌入目标并触发二段质量反应内爆\n左键全自动稳定连射，右键三连精准点射，第三发为高穿甲强爆克拉肯弹",
+    "en": "Fires .75 Bolt Rounds that embed on impact for a two-stage mass-reactive implosion\nLeft-click: Steady automatic fire. Right-click: Controlled 3-round burst ending in a high-penetration Kraken round"
+  },
+  "Items.ThunderHammer.Tooltip": {
+    "zh": "左键轻点快速震砸并沿地面放出雷霆震波；按住蓄力释放更强震地冲击与连锁电弧\n右键发动脉冲跃击重砸（坐骑上为原地满蓄力震击），冷却 2.5 秒",
+    "en": "Tap left-click for a quick slam and ground Seismic Wave; hold to charge for heavy shockwaves and chain lightning\nRight-click for a Thunder Leap-Slam (in-place Disruption Smash while mounted), 2.5s cooldown"
+  },
+  "Projectiles.ChainswordSlash.DisplayName": {
+    "zh": "链锯连斩",
+    "en": "Chainsword Combo Slash"
+  },
+  "Projectiles.ThunderHammerSwing.DisplayName": {
+    "zh": "雷霆战锤重击",
+    "en": "Thunder Hammer Smash"
+  },
+  "Projectiles.ThunderImpact.DisplayName": {
+    "zh": "雷霆震地冲击",
+    "en": "Thunder Disruption Shockwave"
+  },
+  "Projectiles.ThunderArc.DisplayName": {
+    "zh": "雷霆连锁电弧",
+    "en": "Thunder Chain Arc"
+  }
+}

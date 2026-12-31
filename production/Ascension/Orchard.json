@@ -1,0 +1,314 @@
+{
+  "Ascension.Orchard.Title": {
+    "zh": "腐朽花园",
+    "en": "Rot Orchard"
+  },
+  "Ascension.Orchard.StatusGate": {
+    "zh": "需先通关「腐败熔井」",
+    "en": "Clear Wells of Rot first"
+  },
+  "Ascension.Orchard.StatusReady": {
+    "zh": "在地表开阔处挑战腐朽花园",
+    "en": "Challenge the Rot Orchard on open ground"
+  },
+  "Ascension.Orchard.StatusReplay": {
+    "zh": "已通关 · 开场可用「再战快进」跳过",
+    "en": "Cleared · Use Skip Intro on rematch"
+  },
+  "Ascension.Orchard.StatusIntro": {
+    "zh": "腐根蔓生：温室穹顶正在苏醒",
+    "en": "Creeping roots emerge as the conservatory awakens"
+  },
+  "Ascension.Orchard.StatusIntroSkip": {
+    "zh": "温室苏醒中 · 星图「再战快进」可跳过",
+    "en": "Conservatory awakening · Use Skip Intro in War Atlas"
+  },
+  "Ascension.Orchard.StatusShift": {
+    "zh": "阶段蜕变中（进入第 {0} 阶段）",
+    "en": "Metamorphosis underway (entering Phase {0})"
+  },
+  "Ascension.Orchard.StatusP1": {
+    "zh": "阶段 I：高速尾刺对决，击碎心囊可净化腐蚀",
+    "en": "Phase I: High-speed stinger duel; shatter Heart Pods to cleanse Rot"
+  },
+  "Ascension.Orchard.StatusP2": {
+    "zh": "阶段 II：躲避破土根刺，借燃明净炉与心囊清腐",
+    "en": "Phase II: Evade growing roots; cleanse at lit Braziers or Heart Pods"
+  },
+  "Ascension.Orchard.StatusP3": {
+    "zh": "阶段 III：呼吸温室降临！避开玻璃碎雨并破心囊断息",
+    "en": "Phase III: Breathing Greenhouse! Dodge glass cascades and shatter Heart Pods"
+  },
+  "Ascension.Orchard.StatusP4": {
+    "zh": "阶段 IV：喷火兵与医疗兵增援！距腐穹合拢还剩 {0} 秒",
+    "en": "Phase IV: Flamer & Medic relief! {0}s until the Greenhouse closes"
+  },
+  "Ascension.Orchard.StatusVictory": {
+    "zh": "腐穹崩解，晨光重临",
+    "en": "The conservatory shatters into dawn"
+  },
+  "Ascension.Orchard.StatusWithdraw": {
+    "zh": "枯园雾霭正在退散",
+    "en": "The decaying garden withdraws"
+  },
+  "Ascension.Orchard.AlreadyActive": {
+    "zh": "枯园决战已经在进行中。",
+    "en": "The Orchard final encounter is already active."
+  },
+  "Ascension.Orchard.NeedGate": {
+    "zh": "尚未通关「腐败熔井」，腐朽花园仍未开启。",
+    "en": "Clear Wells of Rot before challenging the Rot Orchard."
+  },
+  "Ascension.Orchard.Busy": {
+    "zh": "当前已有大型战役或首领战进行中，请先结束当前战事。",
+    "en": "Another major battle or boss is currently active."
+  },
+  "Ascension.Orchard.NeedClean": {
+    "zh": "请关闭调试/练习状态并以存活状态发起正式挑战。",
+    "en": "Disable practice/debug aids and be alive to begin an official challenge."
+  },
+  "Ascension.Orchard.NeedSurface": {
+    "zh": "请在开阔地表稳固地面上发起枯园决战。",
+    "en": "Start the Orchard encounter on open surface ground."
+  },
+  "Ascension.Orchard.Begin": {
+    "zh": "苍白根须刺破地脉——腐朽的玻璃温室正在天际展开！",
+    "en": "Pale roots fracture the soil — a decaying conservatory unfurls across the sky!"
+  },
+  "Ascension.Orchard.SkipHint": {
+    "zh": "提示：你已击败过此首领，开场期间可在战区星图点击「再战快进」直入一阶段。",
+    "en": "Tip: Use Skip Intro in the War Atlas during the intro to jump straight into Phase I."
+  },
+  "Ascension.Orchard.IntroSkipped": {
+    "zh": "开场演化已跳过——花骸巨兽直接破茧而出！",
+    "en": "Entrance skipped — the Mutating Colossus bursts straight from the bulb!"
+  },
+  "Ascension.Orchard.PurgeNotCombat": {
+    "zh": "仅在枯园正式交战期间可激发净炉脉冲。",
+    "en": "Sanctum Purge can only be triggered during active Orchard combat."
+  },
+  "Ascension.Orchard.TooFar": {
+    "zh": "你离枯园战区太远了。",
+    "en": "You are too far from the Orchard arena."
+  },
+  "Ascension.Orchard.PurgeCooling": {
+    "zh": "净炉脉冲充能中（剩余 {0} 秒）。",
+    "en": "Sanctum Purge is recharging ({0}s remaining)."
+  },
+  "Ascension.Orchard.PurgeNeedAnchor": {
+    "zh": "靠近燃明的圣焰净炉或医疗兵洁净光束即可触发净炉脉冲。",
+    "en": "Stand near a lit Sanctum Brazier or the Apothecary Medic beam to fire Sanctum Purge."
+  },
+  "Ascension.Orchard.PurgeFired": {
+    "zh": "净炉圣焰轰然扩散——腐蚀退散，蔓生根刺被焚毁！",
+    "en": "Sanctum Purge ignites — Virulent Rot recedes and creeping roots burn away!"
+  },
+  "Ascension.Orchard.Phase1": {
+    "zh": "【阶段 I】枯园花骸舒展尾刺！避开琥珀突刺线，击碎心囊净化腐蚀。",
+    "en": "[Phase I] The Orchard Colossus unfolds its stingers! Sidestep amber lunges and shatter Heart Pods."
+  },
+  "Ascension.Orchard.Shift2": {
+    "zh": "巨兽胸廓裂开，根网撕裂花圃地貌——净炉正被根须绞扼！",
+    "en": "The Colossus splits its rib-crown as creeping roots divide the garden — one Brazier is choking!"
+  },
+  "Ascension.Orchard.Phase2": {
+    "zh": "【阶段 II】蔓生根刺破土而出！前往燃明净炉或摧毁心囊以清腐并解封火盆。",
+    "en": "[Phase II] Growing roots erupt! Cleanse at the lit Brazier or destroy Heart Pods to free both refuges."
+  },
+  "Ascension.Orchard.Shift3": {
+    "zh": "整片苍穹化作呼吸的腐朽温室，向战场张开玻璃巨颚！",
+    "en": "The entire sky becomes a breathing conservatory, opening its glass maw over the arena!"
+  },
+  "Ascension.Orchard.Phase3": {
+    "zh": "【阶段 III】腐穹吐息！躲避天降玻璃碎雨，击碎心囊可打断巨穹呼吸并重创核心！",
+    "en": "[Phase III] The Sky Greenhouse inhales! Dodge glass-shard columns and break Heart Pods to rupture its breath!"
+  },
+  "Ascension.Orchard.Shift4": {
+    "zh": "腐穹进入终末合拢！空降轨迹划破毒雾——喷火先锋与药剂医疗兵突入战场！",
+    "en": "The Conservatory begins to snap shut! Drop trails pierce the canopy — Flamethrower & Medic relief arrives!"
+  },
+  "Ascension.Orchard.Phase4": {
+    "zh": "【阶段 IV】借助医疗兵蓝光清腐，击碎心囊引导喷火兵过载延缓合拢计时！",
+    "en": "[Phase IV] Cleanse inside the Medic Sanctuary and shatter Heart Pods to trigger Flamer Overload & buy time!"
+  },
+  "Ascension.Orchard.PodCleansed": {
+    "zh": "心囊碎裂！净化汁液驱散腐蚀，花骸核心暴露！",
+    "en": "Heart Pod shattered! Purging sap strips Rot and exposes the Colossus core!"
+  },
+  "Ascension.Orchard.PodRuptureSky": {
+    "zh": "心囊崩断！天穹温室呼吸受挫，玻璃碎雨中断，核心大幅暴露！",
+    "en": "Heart Pod ruptured! The Sky Greenhouse chokes, cancelling its cascade and exposing the core!"
+  },
+  "Ascension.Orchard.FlamerOverload": {
+    "zh": "喷火先锋齐射过载！焚焦花骸核心并击退腐穹合拢计时！",
+    "en": "Flamethrower Vanguard fires Promethium Overload — scorching the Colossus and extending the timer!"
+  },
+  "Ascension.Orchard.TimerWarn": {
+    "zh": "警告：腐朽温室将在 {0} 秒后彻底合拢！击碎心囊或速杀花骸！",
+    "en": "WARNING: The Breathing Greenhouse snaps shut in {0}s! Break Heart Pods or finish the Colossus!"
+  },
+  "Ascension.Orchard.Collapsing": {
+    "zh": "圣焰贯穿枯园核心！铁骨玻璃穹顶在晨光中寸寸崩塌！",
+    "en": "Promethium pierces the Orchard heart — the iron-and-glass dome collapses into dawn!"
+  },
+  "Ascension.Orchard.Victory": {
+    "zh": "枯园终局已破！获赐圣遗物「枯园净炉」，解锁专属铸造配方。",
+    "en": "The Decaying Orchard falls! Awarded the Blight-Purge Censer relic and unlocked its Imperial Forge recipe."
+  },
+  "Ascension.Orchard.AbandonWarn": {
+    "zh": "战区内已无存活守卫，枯园将于数秒后撤离。",
+    "en": "No active defenders in the Orchard arena — encounter withdrawing soon."
+  },
+  "Ascension.Orchard.Withdrawn": {
+    "zh": "枯园雾霭合拢退去，战场完好如初。",
+    "en": "The Orchard mists withdraw, leaving the land undisturbed."
+  },
+  "Ascension.Orchard.Annihilated": {
+    "zh": "腐朽温室彻底合拢，吞噬了整片战区！",
+    "en": "The Breathing Greenhouse snaps shut, devouring the arena!"
+  },
+  "Ascension.Orchard.DeathAnnihilation": {
+    "zh": "{0} 被合拢的腐穹温室吞没了。",
+    "en": "{0} was devoured by the closing Breathing Greenhouse."
+  },
+  "Ascension.Orchard.DeathRoots": {
+    "zh": "{0} 被破土而出的腐园棘根贯穿了。",
+    "en": "{0} was impaled by erupting Orchard roots."
+  },
+  "Ascension.Orchard.RelicCondition": {
+    "zh": "通关「腐朽花园」后解锁",
+    "en": "Unlocked after clearing Rot Orchard"
+  },
+  "Ascension.Orchard.TagIntro": {
+    "zh": "苏醒中",
+    "en": "AWAKENING"
+  },
+  "Ascension.Orchard.TagWin": {
+    "zh": "净化完成",
+    "en": "PURIFIED"
+  },
+  "Ascension.Orchard.TagWithdraw": {
+    "zh": "撤离中",
+    "en": "WITHDRAWING"
+  },
+  "Ascension.Orchard.TagPhase": {
+    "zh": "阶段 {0}/4",
+    "en": "Phase {0}/4"
+  },
+  "Ascension.Orchard.HudRot": {
+    "zh": "腐蚀 {0}%",
+    "en": "ROT {0}%"
+  },
+  "Ascension.Orchard.HudCleansed": {
+    "zh": "圣洁庇护（腐蚀 {0}%）",
+    "en": "CLEANSED ({0}% ROT)"
+  },
+  "Ascension.Orchard.HudTimer": {
+    "zh": "腐穹合拢  {0}:{1:00}",
+    "en": "CLOSES  {0}:{1:00}"
+  },
+  "Ascension.Orchard.TipReturn": {
+    "zh": "请返回枯园战区（{0} 秒后撤离）",
+    "en": "Return to the Orchard arena ({0}s before withdrawal)"
+  },
+  "Ascension.Orchard.TipIntro": {
+    "zh": "腐根蔓延，温室花骸即将破茧",
+    "en": "Roots spread beneath you — brace for emergence"
+  },
+  "Ascension.Orchard.TipIntroSkip": {
+    "zh": "开场中 · 星图「再战快进」可跳过",
+    "en": "Intro · Use Skip Intro in War Atlas"
+  },
+  "Ascension.Orchard.TipVictory": {
+    "zh": "枯园崩解，正在发放圣遗物与战利品",
+    "en": "Canopy collapsing — claiming victory rewards"
+  },
+  "Ascension.Orchard.TipExposed": {
+    "zh": "核心暴露！猛攻花骸（剩余 {0} 秒）",
+    "en": "CORE EXPOSED! Punish the Colossus ({0}s)"
+  },
+  "Ascension.Orchard.TipCleanseBrazier": {
+    "zh": "腐蚀过高！前往燃明净炉或击碎心囊",
+    "en": "High Rot! Move to a lit Brazier or break a Heart Pod"
+  },
+  "Ascension.Orchard.TipCleanseMedic": {
+    "zh": "腐蚀过高！步入医疗兵青光区域迅速净化",
+    "en": "High Rot! Step into the Medic cyan sanctuary to cleanse"
+  },
+  "Ascension.Orchard.TipPods": {
+    "zh": "击碎搏动心囊以清腐、解封净炉并暴露核心",
+    "en": "Destroy Heart Pods to purge Rot and expose the core"
+  },
+  "Ascension.Orchard.TipPodsP4": {
+    "zh": "击碎心囊引导喷火兵过载，延缓合拢计时！",
+    "en": "Break Heart Pods for Flamer Overload & +timer!"
+  },
+  "Ascension.Orchard.TipP1": {
+    "zh": "避开琥珀突刺线与三连尾刺扇射",
+    "en": "Dodge amber lunge lines and tri-stinger fans"
+  },
+  "Ascension.Orchard.TipP2": {
+    "zh": "躲避地面棘根裂隙，留意燃明净炉位置",
+    "en": "Sidestep ground root fissures and track the lit Brazier"
+  },
+  "Ascension.Orchard.TipP3": {
+    "zh": "避开天穹玻璃碎雨柱，破心囊打断吸气",
+    "en": "Evade sky glass-shard columns; break Pods to disrupt breath"
+  },
+  "Ascension.Orchard.TipP4": {
+    "zh": "依托医疗兵清腐，与喷火兵协同速决花骸！",
+    "en": "Hold the Medic sanctuary and finish the Colossus before closure!"
+  },
+  "NPCs.OrchardColossus.DisplayName": {
+    "zh": "枯园花骸",
+    "en": "Orchard Colossus"
+  },
+  "NPCs.OrchardHeartPod.DisplayName": {
+    "zh": "腐脉心囊",
+    "en": "Vascular Heart Pod"
+  },
+  "Bestiary.OrchardColossus": {
+    "zh": "无面铁骨与碎玻璃构筑的畸变花园化身。以尾刺与根网施压，借苍穹温室吞噬整片战区。",
+    "en": "A faceless, mutating conservatory organism of rusted arches and blighted sap. Shatter its Heart Pods and hold the cleansing braziers."
+  },
+  "Bestiary.OrchardHeartPod": {
+    "zh": "扎根于腐脉的搏动心囊。击碎它可释放净化汁液、驱散腐蚀并令花骸核心暴露。",
+    "en": "A pulsing vascular pod feeding the Colossus and sky canopy. Shattering it purges Rot and exposes the core."
+  },
+  "Projectiles.OrchardHazardProj.DisplayName": {
+    "zh": "枯园毒刺",
+    "en": "Orchard Blight Spine"
+  },
+  "Projectiles.OrchardAllyFlameProj.DisplayName": {
+    "zh": "先遣净火",
+    "en": "Vanguard Promethium"
+  },
+  "Projectiles.OrchardRelicBolt.DisplayName": {
+    "zh": "净炉火花",
+    "en": "Censer Purge Bolt"
+  },
+  "Buffs.OrchardBlightBuff.DisplayName": {
+    "zh": "枯园腐蚀",
+    "en": "Orchard Virulent Rot"
+  },
+  "Buffs.OrchardBlightBuff.Description": {
+    "zh": "持续侵蚀生命；高腐蚀会削减生命上限。前往燃明净炉、医疗兵光域或击碎心囊即可净化",
+    "en": "Steady health attrition; high Rot erodes max life. Cleanse at lit Braziers, Medic beams, or by breaking Heart Pods"
+  },
+  "Buffs.OrchardCleansedBuff.DisplayName": {
+    "zh": "净炉圣洁",
+    "en": "Sanctified Cleanse"
+  },
+  "Buffs.OrchardCleansedBuff.Description": {
+    "zh": "抵御枯园环境腐蚀，攻击伤害提高 10%",
+    "en": "Shielded from ambient Orchard Rot and +10% damage"
+  },
+  "Items.OrchardCenserRelic.DisplayName": {
+    "zh": "枯园净炉",
+    "en": "Blight-Purge Censer"
+  },
+  "Items.OrchardCenserRelic.Tooltip": {
+    "zh": "枯园终局圣遗物：+6 防御，+6% 伤害减免，免疫中毒与剧毒，降低 35% 枯园腐蚀累积\n战斗中每 12 秒（或生命低于 72% 受击时）绽放净焰：回复 28 生命、驱散毒火流血并释放 3 枚追踪净火弹，令目标 4 秒内受到 +8% 伤害",
+    "en": "Orchard Final Relic: +6 defense, +6% endurance, immune to Poison/Venom/Acid Venom, -35% Orchard Rot gain\nEvery 12s in combat (or when struck below 72% life), blooms a Cleanse Ring: restores 28 life, clears blight/fire/bleed debuffs, and fires 3 homing Purge Bolts marking foes for +8% damage taken (4s)"
+  }
+}

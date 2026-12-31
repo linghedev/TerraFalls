@@ -1,0 +1,138 @@
+{
+  "target": "asset",
+  "mode": "sheet",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/linghe/project/terraria/art_studies/rearm/neon02/raw/pack03_legion_blades.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 3,
+  "cols": 1,
+  "cell_size": 512,
+  "fit_scale": 0.92,
+  "trim_border": 0,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "weapon-1",
+    "weapon-2",
+    "weapon-3"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1152,
+        288
+      ],
+      "component_mode": "largest",
+      "component_count": 2,
+      "selected_component_area": 113516,
+      "selected_component_bbox": [
+        36,
+        18,
+        1112,
+        270
+      ],
+      "crop_bbox": [
+        36,
+        18,
+        1112,
+        270
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        110
+      ],
+      "paste_position": [
+        20,
+        201
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        288,
+        1152,
+        576
+      ],
+      "component_mode": "largest",
+      "component_count": 4,
+      "selected_component_area": 115285,
+      "selected_component_bbox": [
+        36,
+        18,
+        1107,
+        270
+      ],
+      "crop_bbox": [
+        36,
+        18,
+        1107,
+        270
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        110
+      ],
+      "paste_position": [
+        20,
+        201
+      ]
+    },
+    {
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        576,
+        1152,
+        864
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 115276,
+      "selected_component_bbox": [
+        54,
+        9,
+        1116,
+        279
+      ],
+      "crop_bbox": [
+        54,
+        9,
+        1116,
+        279
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        119
+      ],
+      "paste_position": [
+        20,
+        196
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

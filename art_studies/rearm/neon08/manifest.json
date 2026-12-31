@@ -1,0 +1,434 @@
+[
+  {
+    "index": 94,
+    "key": "Chainsword",
+    "label": "阿斯塔特链锯剑",
+    "file": "final/094.png",
+    "grip": [
+      6,
+      6
+    ],
+    "tip": [
+      32,
+      6
+    ],
+    "logical_size": [
+      34,
+      14
+    ],
+    "pixel_size": [
+      68,
+      28
+    ],
+    "pitch": 2,
+    "colors": 13,
+    "source_pack": "pack01_blades",
+    "source_slot": 0,
+    "status": "completed"
+  },
+  {
+    "index": 95,
+    "key": "Eviscerator",
+    "label": "双手链锯巨剑·剔骨者",
+    "file": "final/095.png",
+    "grip": [
+      8,
+      6
+    ],
+    "tip": [
+      35,
+      6
+    ],
+    "logical_size": [
+      37,
+      14
+    ],
+    "pixel_size": [
+      74,
+      28
+    ],
+    "pitch": 2,
+    "colors": 14,
+    "source_pack": "pack01_blades",
+    "source_slot": 1,
+    "status": "completed"
+  },
+  {
+    "index": 96,
+    "key": "PowerSword",
+    "label": "动力剑",
+    "file": "final/096.png",
+    "grip": [
+      7,
+      6
+    ],
+    "tip": [
+      33,
+      6
+    ],
+    "logical_size": [
+      35,
+      14
+    ],
+    "pixel_size": [
+      70,
+      28
+    ],
+    "pitch": 2,
+    "colors": 13,
+    "source_pack": "pack01_blades",
+    "source_slot": 2,
+    "status": "completed"
+  },
+  {
+    "index": 97,
+    "key": "Chainaxe",
+    "label": "恐虐链锯斧",
+    "file": "final/097.png",
+    "grip": [
+      11,
+      8
+    ],
+    "tip": [
+      31,
+      13
+    ],
+    "logical_size": [
+      34,
+      19
+    ],
+    "pixel_size": [
+      68,
+      38
+    ],
+    "pitch": 2,
+    "colors": 13,
+    "source_pack": "pack01_blades",
+    "source_slot": 3,
+    "status": "completed"
+  },
+  {
+    "index": 98,
+    "key": "ThunderHammer",
+    "label": "雷霆战锤",
+    "file": "final/098.png",
+    "grip": [
+      11,
+      8
+    ],
+    "tip": [
+      32,
+      8
+    ],
+    "logical_size": [
+      34,
+      18
+    ],
+    "pixel_size": [
+      68,
+      36
+    ],
+    "pitch": 2,
+    "colors": 14,
+    "source_pack": "pack02_heavy_staves",
+    "source_slot": 0,
+    "status": "completed"
+  },
+  {
+    "index": 99,
+    "key": "StormLance",
+    "label": "六印风暴长矛",
+    "file": "final/099.png",
+    "grip": [
+      12,
+      7
+    ],
+    "tip": [
+      35,
+      7
+    ],
+    "logical_size": [
+      37,
+      15
+    ],
+    "pixel_size": [
+      74,
+      30
+    ],
+    "pitch": 2,
+    "colors": 15,
+    "source_pack": "pack02_heavy_staves",
+    "source_slot": 1,
+    "status": "completed"
+  },
+  {
+    "index": 100,
+    "key": "Bolter",
+    "label": "阿斯塔特爆弹枪",
+    "file": "final/100.png",
+    "grip": [
+      5,
+      14
+    ],
+    "tip": [
+      29,
+      8
+    ],
+    "logical_size": [
+      31,
+      22
+    ],
+    "pixel_size": [
+      62,
+      44
+    ],
+    "pitch": 2,
+    "colors": 11,
+    "source_pack": "pack03_imperial_guns",
+    "source_slot": 0,
+    "status": "completed"
+  },
+  {
+    "index": 101,
+    "key": "Lasgun",
+    "label": "帝国激光枪",
+    "file": "final/101.png",
+    "grip": [
+      10,
+      9
+    ],
+    "tip": [
+      33,
+      4
+    ],
+    "logical_size": [
+      35,
+      14
+    ],
+    "pixel_size": [
+      70,
+      28
+    ],
+    "pitch": 2,
+    "colors": 10,
+    "source_pack": "pack03_imperial_guns",
+    "source_slot": 1,
+    "status": "completed"
+  },
+  {
+    "index": 102,
+    "key": "PlasmaGun",
+    "label": "帝国等离子枪",
+    "file": "final/102.png",
+    "grip": [
+      8,
+      12
+    ],
+    "tip": [
+      33,
+      8
+    ],
+    "logical_size": [
+      35,
+      18
+    ],
+    "pixel_size": [
+      70,
+      36
+    ],
+    "pitch": 2,
+    "colors": 14,
+    "source_pack": "pack03_imperial_guns",
+    "source_slot": 2,
+    "status": "completed"
+  },
+  {
+    "index": 103,
+    "key": "GaussFlayer",
+    "label": "高斯剥离枪",
+    "file": "final/103.png",
+    "grip": [
+      9,
+      13
+    ],
+    "tip": [
+      34,
+      7
+    ],
+    "logical_size": [
+      36,
+      18
+    ],
+    "pixel_size": [
+      72,
+      36
+    ],
+    "pitch": 2,
+    "colors": 12,
+    "source_pack": "pack04_exotic_guns",
+    "source_slot": 0,
+    "status": "completed"
+  },
+  {
+    "index": 104,
+    "key": "Meltagun",
+    "label": "热熔枪",
+    "file": "final/104.png",
+    "grip": [
+      5,
+      13
+    ],
+    "tip": [
+      32,
+      7
+    ],
+    "logical_size": [
+      34,
+      19
+    ],
+    "pixel_size": [
+      68,
+      38
+    ],
+    "pitch": 2,
+    "colors": 16,
+    "source_pack": "pack03_imperial_guns",
+    "source_slot": 3,
+    "status": "completed"
+  },
+  {
+    "index": 105,
+    "key": "SonicBlaster",
+    "label": "噪音音爆枪",
+    "file": "final/105.png",
+    "grip": [
+      8,
+      13
+    ],
+    "tip": [
+      33,
+      8
+    ],
+    "logical_size": [
+      35,
+      18
+    ],
+    "pixel_size": [
+      70,
+      36
+    ],
+    "pitch": 2,
+    "colors": 13,
+    "source_pack": "pack04_exotic_guns",
+    "source_slot": 1,
+    "status": "completed"
+  },
+  {
+    "index": 106,
+    "key": "WarpStaff",
+    "label": "亚空间火焰法杖",
+    "file": "final/106.png",
+    "grip": [
+      13,
+      7
+    ],
+    "tip": [
+      35,
+      7
+    ],
+    "logical_size": [
+      37,
+      15
+    ],
+    "pixel_size": [
+      74,
+      30
+    ],
+    "pitch": 2,
+    "colors": 14,
+    "source_pack": "pack02_heavy_staves",
+    "source_slot": 3,
+    "status": "completed"
+  },
+  {
+    "index": 107,
+    "key": "OathGlaive",
+    "label": "誓约战刃",
+    "file": "final/107.png",
+    "grip": [
+      12,
+      7
+    ],
+    "tip": [
+      34,
+      6
+    ],
+    "logical_size": [
+      36,
+      14
+    ],
+    "pixel_size": [
+      72,
+      28
+    ],
+    "pitch": 2,
+    "colors": 14,
+    "source_pack": "pack02_heavy_staves",
+    "source_slot": 2,
+    "status": "completed"
+  },
+  {
+    "index": 108,
+    "key": "VigilPrism",
+    "label": "守望棱镜",
+    "file": "final/108.png",
+    "grip": [
+      12,
+      9
+    ],
+    "tip": [
+      34,
+      9
+    ],
+    "logical_size": [
+      36,
+      18
+    ],
+    "pixel_size": [
+      72,
+      36
+    ],
+    "pitch": 2,
+    "colors": 15,
+    "source_pack": "pack04_exotic_guns",
+    "source_slot": 2,
+    "status": "completed"
+  },
+  {
+    "index": 109,
+    "key": "BroodMortar",
+    "label": "虫巢孢囊迫击炮",
+    "file": "final/109.png",
+    "grip": [
+      9,
+      13
+    ],
+    "tip": [
+      32,
+      8
+    ],
+    "logical_size": [
+      35,
+      19
+    ],
+    "pixel_size": [
+      70,
+      38
+    ],
+    "pitch": 2,
+    "colors": 15,
+    "source_pack": "pack04_exotic_guns",
+    "source_slot": 3,
+    "status": "completed"
+  }
+]

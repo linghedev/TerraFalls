@@ -1,0 +1,78 @@
+{
+  "Ascension.Bastions.Title": {
+    "zh": "永固据点",
+    "en": "Bastions"
+  },
+  "Ascension.Bastions.GenPass": {
+    "zh": "正在构筑五大永固地标与三十四处势力驻所",
+    "en": "Constructing five permanent bastions and thirty-four faction halls"
+  },
+  "Ascension.Bastions.Site0": {
+    "zh": "黑钟城区",
+    "en": "Blackbell Ward"
+  },
+  "Ascension.Bastions.Site1": {
+    "zh": "圣焰大教堂",
+    "en": "Ember Cathedral"
+  },
+  "Ascension.Bastions.Site2": {
+    "zh": "机械工厂",
+    "en": "The Works"
+  },
+  "Ascension.Bastions.Site3": {
+    "zh": "地下虫巢",
+    "en": "Underhive"
+  },
+  "Ascension.Bastions.Site4": {
+    "zh": "折叠王陵",
+    "en": "Folded Sepulchre"
+  },
+  "Ascension.Bastions.StatusSummary": {
+    "zh": "地标已落位 {0}/{1}，势力驻所 {2}/{3}",
+    "en": "Landmarks established: {0}/{1}, faction posts: {2}/{3}"
+  },
+  "Ascension.Bastions.StatusPresent": {
+    "zh": "{0}：已在本世界建立",
+    "en": "{0}: Established in world"
+  },
+  "Ascension.Bastions.StatusPresentSky": {
+    "zh": "{0}：已通过覆土空堡建立",
+    "en": "{0}: Established (Covered-Earth Sky Vault)"
+  },
+  "Ascension.Bastions.StatusAbsent": {
+    "zh": "{0}：未建立（可安全补建）",
+    "en": "{0}: Absent (safe retrofit available)"
+  },
+  "Ascension.Bastions.InvalidSite": {
+    "zh": "无效的地标编号，请输入 0 至 4。",
+    "en": "Invalid landmark ID. Use 0 through 4."
+  },
+  "Ascension.Bastions.AlreadyPresent": {
+    "zh": "{0} 已存在于当前世界，不会重复生成。",
+    "en": "{0} is already established in this world and will not be overwritten."
+  },
+  "Ascension.Bastions.Busy": {
+    "zh": "当前有重大战役或首领战进行中，请结束后再补建地标。",
+    "en": "Wait until the current battle or major event ends before retrofitting a bastion."
+  },
+  "Ascension.Bastions.Cooldown": {
+    "zh": "补建指令冷却中，请稍候再试。",
+    "en": "Bastion retrofit is cooling down. Try again in a moment."
+  },
+  "Ascension.Bastions.PlacedGround": {
+    "zh": "地标【{0}】已在安全空域落位，所有势力驻所已开放。",
+    "en": "Landmark [{0}] has been established safely with all faction chambers open."
+  },
+  "Ascension.Bastions.PlacedUnderground": {
+    "zh": "地下地标【{0}】已在未开发的深层岩体中安全落位。",
+    "en": "Underground landmark [{0}] has been established in pristine cavern bedrock."
+  },
+  "Ascension.Bastions.PlacedSky": {
+    "zh": "地标【{0}】已通过安全覆土空堡形式落位于空旷天域。",
+    "en": "Landmark [{0}] has been established as a covered-earth sky vault in open sky."
+  },
+  "Ascension.Bastions.NoSafeSpace": {
+    "zh": "未找到完全空旷且不破坏现有建筑、液体、容器或机关的安全空间，未能补建【{0}】。",
+    "en": "Could not find a completely unobstructed space without touching existing builds, liquids, containers, or mechanisms for [{0}]."
+  }
+}

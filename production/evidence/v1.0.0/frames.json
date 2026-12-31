@@ -1,0 +1,398 @@
+{
+  "initial-en": {
+    "performance": {
+      "mode": "isolated, sound muted",
+      "screenWidth": 1280,
+      "screenHeight": 720
+    },
+    "fire": {
+      "potionDelay": 0,
+      "held": "Healing Potion",
+      "potions": 3,
+      "shells": 2
+    },
+    "heal": {
+      "life": 46,
+      "after": 100,
+      "potionDelay": 3600,
+      "potions": 2
+    },
+    "benchmark": {
+      "calm": {
+        "peakNpcs": 1,
+        "peakShots": 0,
+        "updateMs": {
+          "count": 300,
+          "median": 0.647,
+          "p95": 0.811,
+          "p99": 1.029,
+          "max": 1.935
+        },
+        "drawIntervalMs": {
+          "count": 299,
+          "median": 16.541,
+          "p95": 19.53,
+          "p99": 20.285,
+          "max": 20.439
+        }
+      },
+      "battle": {
+        "peakNpcs": 28,
+        "peakShots": 17,
+        "updateMs": {
+          "count": 540,
+          "median": 1.063,
+          "p95": 1.6,
+          "p99": 3.503,
+          "max": 54.622
+        },
+        "drawIntervalMs": {
+          "count": 539,
+          "median": 16.644,
+          "p95": 19.864,
+          "p99": 21.492,
+          "max": 69.387
+        }
+      },
+      "shells": 25,
+      "rockets": 6
+    }
+  },
+  "sustained-zh": {
+    "performance": {
+      "mode": "isolated, sound muted",
+      "screenWidth": 1280,
+      "screenHeight": 720
+    },
+    "fire": {
+      "potionDelay": 0,
+      "held": "治疗药水",
+      "potions": 3,
+      "shells": 2
+    },
+    "heal": {
+      "life": 46,
+      "after": 100,
+      "potionDelay": 3600,
+      "potions": 2
+    },
+    "benchmark": {
+      "calm": {
+        "peakNpcs": 1,
+        "peakShots": 0,
+        "updateMs": {
+          "count": 300,
+          "median": 0.64,
+          "p95": 0.758,
+          "p99": 0.905,
+          "max": 2.14,
+          "peakTick": 331,
+          "over25": 0,
+          "over50": 0
+        },
+        "drawIntervalMs": {
+          "count": 299,
+          "median": 16.647,
+          "p95": 19.028,
+          "p99": 20.247,
+          "max": 20.608,
+          "peakTick": 331,
+          "over25": 0,
+          "over50": 0
+        },
+        "collections": [
+          91,
+          144,
+          244,
+          350
+        ],
+        "reinforcements": [],
+        "windows": [
+          {
+            "start": 92,
+            "end": 390,
+            "draw": {
+              "count": 299,
+              "median": 16.647,
+              "p95": 19.028,
+              "p99": 20.247,
+              "max": 20.608,
+              "peakTick": 331,
+              "over25": 0,
+              "over50": 0
+            }
+          }
+        ]
+      },
+      "battle": {
+        "peakNpcs": 28,
+        "peakShots": 18,
+        "updateMs": {
+          "count": 1800,
+          "median": 0.975,
+          "p95": 1.242,
+          "p99": 1.821,
+          "max": 18.303,
+          "peakTick": 770,
+          "over25": 0,
+          "over50": 0
+        },
+        "drawIntervalMs": {
+          "count": 1799,
+          "median": 16.578,
+          "p95": 19.264,
+          "p99": 20.341,
+          "max": 33.341,
+          "peakTick": 770,
+          "over25": 2,
+          "over50": 0
+        },
+        "collections": [
+          601,
+          620,
+          696,
+          772,
+          845,
+          917,
+          988,
+          1060,
+          1132,
+          1208,
+          1285,
+          1368,
+          1452,
+          1534,
+          1618,
+          1696,
+          1779,
+          1863,
+          1946,
+          2029,
+          2112,
+          2195,
+          2276,
+          2360
+        ],
+        "reinforcements": [
+          680
+        ],
+        "windows": [
+          {
+            "start": 602,
+            "end": 1200,
+            "draw": {
+              "count": 599,
+              "median": 16.533,
+              "p95": 19.375,
+              "p99": 21.096,
+              "max": 33.341,
+              "peakTick": 770,
+              "over25": 2,
+              "over50": 0
+            }
+          },
+          {
+            "start": 1201,
+            "end": 1800,
+            "draw": {
+              "count": 600,
+              "median": 16.589,
+              "p95": 19.27,
+              "p99": 20.246,
+              "max": 23.756,
+              "peakTick": 1641,
+              "over25": 0,
+              "over50": 0
+            }
+          },
+          {
+            "start": 1801,
+            "end": 2400,
+            "draw": {
+              "count": 600,
+              "median": 16.598,
+              "p95": 19.041,
+              "p99": 19.966,
+              "max": 20.357,
+              "peakTick": 2367,
+              "over25": 0,
+              "over50": 0
+            }
+          }
+        ]
+      },
+      "shells": 65,
+      "rockets": 6
+    }
+  },
+  "sustained-en": {
+    "performance": {
+      "mode": "isolated, sound muted",
+      "screenWidth": 1280,
+      "screenHeight": 720
+    },
+    "fire": {
+      "potionDelay": 0,
+      "held": "Healing Potion",
+      "potions": 3,
+      "shells": 2
+    },
+    "heal": {
+      "life": 46,
+      "after": 100,
+      "potionDelay": 3600,
+      "potions": 2
+    },
+    "benchmark": {
+      "calm": {
+        "peakNpcs": 1,
+        "peakShots": 0,
+        "updateMs": {
+          "count": 300,
+          "median": 0.644,
+          "p95": 0.816,
+          "p99": 1.182,
+          "max": 5.388,
+          "peakTick": 104,
+          "over25": 0,
+          "over50": 0
+        },
+        "drawIntervalMs": {
+          "count": 299,
+          "median": 16.697,
+          "p95": 19.48,
+          "p99": 20.74,
+          "max": 40.83,
+          "peakTick": 259,
+          "over25": 1,
+          "over50": 0
+        },
+        "collections": [
+          91,
+          108,
+          172,
+          240,
+          314
+        ],
+        "reinforcements": [],
+        "windows": [
+          {
+            "start": 92,
+            "end": 390,
+            "draw": {
+              "count": 299,
+              "median": 16.697,
+              "p95": 19.48,
+              "p99": 20.74,
+              "max": 40.83,
+              "peakTick": 259,
+              "over25": 1,
+              "over50": 0
+            }
+          }
+        ]
+      },
+      "battle": {
+        "peakNpcs": 28,
+        "peakShots": 19,
+        "updateMs": {
+          "count": 1800,
+          "median": 0.957,
+          "p95": 1.215,
+          "p99": 1.644,
+          "max": 17.674,
+          "peakTick": 770,
+          "over25": 0,
+          "over50": 0
+        },
+        "drawIntervalMs": {
+          "count": 1799,
+          "median": 16.672,
+          "p95": 19.557,
+          "p99": 20.407,
+          "max": 34.395,
+          "peakTick": 770,
+          "over25": 3,
+          "over50": 0
+        },
+        "collections": [
+          601,
+          626,
+          696,
+          764,
+          831,
+          896,
+          960,
+          1024,
+          1088,
+          1153,
+          1223,
+          1296,
+          1371,
+          1447,
+          1521,
+          1599,
+          1675,
+          1752,
+          1826,
+          1903,
+          1978,
+          2055,
+          2130,
+          2207,
+          2282,
+          2359
+        ],
+        "reinforcements": [
+          680
+        ],
+        "windows": [
+          {
+            "start": 602,
+            "end": 1200,
+            "draw": {
+              "count": 599,
+              "median": 16.74,
+              "p95": 19.425,
+              "p99": 20.28,
+              "max": 34.395,
+              "peakTick": 770,
+              "over25": 3,
+              "over50": 0
+            }
+          },
+          {
+            "start": 1201,
+            "end": 1800,
+            "draw": {
+              "count": 600,
+              "median": 16.615,
+              "p95": 19.554,
+              "p99": 20.094,
+              "max": 21.374,
+              "peakTick": 1495,
+              "over25": 0,
+              "over50": 0
+            }
+          },
+          {
+            "start": 1801,
+            "end": 2400,
+            "draw": {
+              "count": 600,
+              "median": 16.673,
+              "p95": 19.652,
+              "p99": 20.656,
+              "max": 21.088,
+              "peakTick": 2287,
+              "over25": 0,
+              "over50": 0
+            }
+          }
+        ]
+      },
+      "shells": 65,
+      "rockets": 6
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "Items.BrassAnvilHeart.DisplayName": {
+    "zh": "黄铜熔炉之心",
+    "en": "Heart of the Brass Crucible"
+  },
+  "Items.BrassAnvilHeart.Tooltip": {
+    "zh": "弑日铜域终局圣物\n+10 防御，+12% 全伤害，+8% 暴击率，免疫流血与灼烧\n命中积蓄熔炉热度，满 100 时触发破甲交叉熔斩\n格挡、破招或受击时释放黄铜震荡波并获得淬炼增益",
+    "en": "Final relic of the Murdered Sun domain\n+10 defense, +12% all damage, +8% crit chance, immune to Bleeding and On Fire\nWeapon hits build Crucible Heat; at 100 Heat unleashes an armor-piercing cross-cleave\nParrying, clashing, or taking a hit fires a Brass Shockwave and grants Crucible Tempered"
+  },
+  "NPCs.BrassAvatar.DisplayName": {
+    "zh": "黄铜熔炉化身",
+    "en": "Crucible of Brass"
+  },
+  "Bestiary.BrassAvatar": {
+    "zh": "悬于弑日之下的无面巨型兵器熔炉化身，以高速拼刀、坠链与天穹巨剑裁决凡世。",
+    "en": "A faceless colossal weapon-forge projection forged beneath a murdered sun, judging mortals with high-speed clashes, falling chains, and a sky-borne greatsword."
+  },
+  "Projectiles.BrassDeflectableProj.DisplayName": {
+    "zh": "金兆铜刃波",
+    "en": "Golden-Sign Brass Cleaver"
+  },
+  "Projectiles.BrassChainProj.DisplayName": {
+    "zh": "熔炉坠链",
+    "en": "Falling Forge Chain"
+  },
+  "Projectiles.BrassSkySwordProj.DisplayName": {
+    "zh": "天穹神机巨剑",
+    "en": "Sky-Engine Greatsword"
+  },
+  "Projectiles.BrassSlagProj.DisplayName": {
+    "zh": "血渣烈弹",
+    "en": "Molten Blood-Slag"
+  },
+  "Projectiles.BrassGunlineSalvoProj.DisplayName": {
+    "zh": "友军炮线齐射",
+    "en": "Allied Gunline Salvo"
+  },
+  "Projectiles.BrassAnvilCleaveProj.DisplayName": {
+    "zh": "铁砧碎甲斩",
+    "en": "Anvil Sundering Cleave"
+  },
+  "Buffs.BrassTemperedBuff.DisplayName": {
+    "zh": "熔炉淬炼",
+    "en": "Crucible Tempered"
+  },
+  "Buffs.BrassTemperedBuff.Description": {
+    "zh": "+16% 全伤害，+14% 攻速，+15% 移速，+12 护甲穿透",
+    "en": "+16% damage, +14% attack speed, +15% movement speed, +12 armor penetration"
+  },
+  "Ascension.Brass.Title": {
+    "zh": "黄铜熔炉",
+    "en": "Brass Crucible"
+  },
+  "Ascension.Brass.RelicHeat": {
+    "zh": "当前熔炉热度：{0}%",
+    "en": "Crucible Heat: {0}%"
+  },
+  "Ascension.Brass.StatusLocked": {
+    "zh": "需先通关「熔桥血战」",
+    "en": "Clear Blood on the Bridge first"
+  },
+  "Ascension.Brass.StatusReady": {
+    "zh": "在地表开阔处挑战黄铜熔炉",
+    "en": "Challenge the Brass Crucible on open surface"
+  },
+  "Ascension.Brass.StatusCleared": {
+    "zh": "已通关 · 开场可用「再战快进」跳过",
+    "en": "Cleared · Use Skip Intro on rematch"
+  },
+  "Ascension.Brass.StatusIntro": {
+    "zh": "弑日垂落，熔炉化身正在塑形",
+    "en": "The murdered sun bleeds; the forge avatar coalesces"
+  },
+  "Ascension.Brass.StatusIntroSkip": {
+    "zh": "开场演出中 · 星图「再战快进」可跳过",
+    "en": "Intro active · Use Skip Intro in War Atlas"
+  },
+  "Ascension.Brass.StatusP1": {
+    "zh": "金光星芒：挥斩、格挡或「反制」破招",
+    "en": "Golden glint: strike, parry, or Counter to clash"
+  },
+  "Ascension.Brass.StatusP2": {
+    "zh": "战场崩裂：击碎锚链，警戒熔渣潮",
+    "en": "Battlefield split: smash chains, watch slag tide"
+  },
+  "Ascension.Brass.StatusP2Tide": {
+    "zh": "熔渣喷涌预警！进入两侧钢铁庇护阵",
+    "en": "Slag Tide incoming! Enter either Refuge Ward"
+  },
+  "Ascension.Brass.StatusP3": {
+    "zh": "天穹神机现身 · 弹反巨剑震波击伤神体",
+    "en": "Sky Engine rises · Deflect sword discs to crack it"
+  },
+  "Ascension.Brass.StatusP3Sword": {
+    "zh": "天穹巨剑斩落！迅速撤离红色斩区",
+    "en": "Giant Sky Sword falling! Clear the impact corridor"
+  },
+  "Ascension.Brass.StatusP4": {
+    "zh": "湮灭倒计时 {0} 秒 · 弹反或驻守友军旗阵充能",
+    "en": "Annihilation in {0}s · Deflect or rally at Banners"
+  },
+  "Ascension.Brass.StatusP4Ready": {
+    "zh": "湮灭 {0} 秒 · 炮线就绪（满充能或「炮阵齐射」）",
+    "en": "Annihilation {0}s · Gunline ready (100% or Gunline)"
+  },
+  "Ascension.Brass.StatusWon": {
+    "zh": "弑日合拢，天地归宁",
+    "en": "The murdered sun seals; the battlefield restores"
+  },
+  "Ascension.Brass.StatusRetreat": {
+    "zh": "铜域退散，已安全撤离",
+    "en": "The Brass Crucible recedes cleanly"
+  },
+  "Ascension.Brass.NeedBlood": {
+    "zh": "需先通关「熔桥血战」，才能挑战黄铜熔炉化身。",
+    "en": "Clear Blood on the Bridge before challenging the Crucible of Brass."
+  },
+  "Ascension.Brass.IntroNoSkipFirst": {
+    "zh": "首次挑战无法跳过登场演出；凯旋后可使用星图「再战快进」跳过。",
+    "en": "The opening cannot be skipped on your first clear; Skip Intro unlocks after victory."
+  },
+  "Ascension.Brass.IntroSkipped": {
+    "zh": "已跳过熔炉降临演出，立即进入第一阶段拼刀！",
+    "en": "Opening skipped — engaging Phase I duel immediately!"
+  },
+  "Ascension.Brass.Busy": {
+    "zh": "当前已有大型战役或首领战进行中，或处于演练/调试状态。",
+    "en": "Another major battle is active or your character is in practice/debug mode."
+  },
+  "Ascension.Brass.NeedSurface": {
+    "zh": "请站在开阔的地表平地处开启黄铜熔炉决战。",
+    "en": "Stand on open surface ground to begin the Brass Crucible encounter."
+  },
+  "Ascension.Brass.Awaken": {
+    "zh": "天穹裂开，一轮淌血的弑日悬于头顶——黄铜熔炉化身正在铸成！",
+    "en": "The sky splits beneath a murdered sun — the Crucible of Brass is forging!"
+  },
+  "Ascension.Brass.SkipHint": {
+    "zh": "提示：已击败过本首领，可在战区星图点击「再战快进」跳过登场演出。",
+    "en": "Tip: Use Skip Intro in the War Atlas to skip the entrance."
+  },
+  "Ascension.Brass.FocusOutOfBattle": {
+    "zh": "仅在黄铜熔炉战场范围内才能架起铁锋拼刀势。",
+    "en": "Iron Clash Focus can only be raised inside the Brass Crucible battle."
+  },
+  "Ascension.Brass.FocusCooling": {
+    "zh": "铁锋拼刀势冷却中（剩余 {0} 秒）。",
+    "en": "Iron Clash Focus cooling down ({0}s)."
+  },
+  "Ascension.Brass.GunlineUnavailable": {
+    "zh": "友军炮线仅在第四阶段终局对决中部署支援。",
+    "en": "Allied Gunline orders are only available during Phase IV."
+  },
+  "Ascension.Brass.GunlineDeploying": {
+    "zh": "友军炮线正在两侧抢占阵地，请稍候！",
+    "en": "Allied Gunline is still deploying on the flanks!"
+  },
+  "Ascension.Brass.GunlineCharging": {
+    "zh": "友军炮线齐射充能不足（当前 {0}%，需 50% 以上或弹反金光斩）。",
+    "en": "Gunline Broadside needs at least 50% charge ({0}% ready; deflect golden strikes or rally at banners)."
+  },
+  "Ascension.Brass.Phase1Call": {
+    "zh": "【一阶段 · 烈刃拼杀】金光星芒袭来时挥斩、格挡或按战场交互键「反制」破招！",
+    "en": "[Phase I · High-Speed Clash] Strike, parry, or Counter on golden glints to stagger!"
+  },
+  "Ascension.Brass.Phase2Call": {
+    "zh": "【二阶段 · 战场崩裂】铁砧撼地，熔渣潮涌——躲入钢铁庇护阵并击碎坠链！",
+    "en": "[Phase II · Battlefield Shatter] Ground fractures open — shelter in Refuge Wards and smash chains!"
+  },
+  "Ascension.Brass.Phase3Call": {
+    "zh": "【三阶段 · 天穹神机】巨炉神体笼罩天际！避开巨剑斩落并弹反震波反击！",
+    "en": "[Phase III · Towering Sky Engine] The distant forge god rises! Dodge the giant sword and deflect its shock-discs!"
+  },
+  "Ascension.Brass.Phase4Call": {
+    "zh": "弑日斩刃垂落！在旗阵旁充能，指挥友军齐射破甲。",
+    "en": "The sky blade falls! Charge the guns at a banner and order a broadside to break its guard."
+  },
+  "Ascension.Brass.CollapseCall": {
+    "zh": "黄铜熔炉化身核心崩碎，弑日正在闭合……",
+    "en": "The Crucible of Brass fractures open — the murdered sun begins to close..."
+  },
+  "Ascension.Brass.VictoryCall": {
+    "zh": "弑日铜域已告平息！每位参战者获得了终局圣物【黄铜熔炉之心】！",
+    "en": "The Murdered Sun is silenced! Eligible defenders receive the Heart of the Brass Crucible!"
+  },
+  "Ascension.Brass.VictoryNoReward": {
+    "zh": "黄铜熔炉化身已被击破（调试/演练状态下不发放正式奖励）。",
+    "en": "Crucible of Brass defeated (no progression reward granted under debug/practice state)."
+  },
+  "Ascension.Brass.BroadsideFired": {
+    "zh": "友军炮线全线齐射！湮灭巨刃被击退 {0} 秒，首领护甲粉碎！",
+    "en": "ALLIED GUNLINE FULL BROADSIDE! Annihilation pushed back +{0}s and Boss Guard shattered!"
+  },
+  "Ascension.Brass.AnnihilationWipe": {
+    "zh": "弑日湮灭巨刃坠落！铜域吞没了整片战场……",
+    "en": "The Annihilation Blade falls — the Brass Domain consumes the battlefield!"
+  },
+  "Ascension.Brass.WithdrawCall": {
+    "zh": "战场已无人留守，黄铜熔炉化身收回铜域并撤离。",
+    "en": "No defenders remain; the Crucible of Brass withdraws and restores the sky."
+  },
+  "Ascension.Brass.SlagTideWarn": {
+    "zh": "地面裂隙沸腾！快进入两侧钢铁庇护阵躲避熔渣喷涌！",
+    "en": "Fissures boiling! Move into either Steel-Gold Refuge Ward!"
+  },
+  "Ascension.Brass.SkySwordWarn": {
+    "zh": "天穹神机举起巨剑！撤出斩落走廊并准备弹反震波！",
+    "en": "Sky Engine hoists its giant sword! Clear the corridor and deflect the shock-discs!"
+  },
+  "Ascension.Brass.GunlineArrive": {
+    "zh": "帝国炮线强行突入两翼！弹反金光斩或靠近战旗充能，触发全线齐射击退湮灭！",
+    "en": "ALLIED GUNLINE BREAKS IN ON BOTH FLANKS! Deflect golden strikes or rally at the banners to unleash Broadsides!"
+  },
+  "Ascension.Brass.DeathSlagTide": {
+    "zh": "{0} 被崩裂战场喷涌的血渣熔潮吞噬。",
+    "en": "{0} was consumed by the erupting blood-slag tide."
+  },
+  "Ascension.Brass.DeathAnnihilation": {
+    "zh": "{0} 陨落于弑日铜域的终末湮灭斩之下。",
+    "en": "{0} fell beneath the Murdered Sun's Annihilation Blade."
+  },
+  "Ascension.Brass.PhaseIntro": {
+    "zh": "降临",
+    "en": "DESCENT"
+  },
+  "Ascension.Brass.Phase1Tag": {
+    "zh": "1/4 · 烈刃拼杀",
+    "en": "1/4 · CLASH"
+  },
+  "Ascension.Brass.Phase2Tag": {
+    "zh": "2/4 · 战场崩裂",
+    "en": "2/4 · SHATTER"
+  },
+  "Ascension.Brass.Phase3Tag": {
+    "zh": "3/4 · 天穹神机",
+    "en": "3/4 · SKY ENGINE"
+  },
+  "Ascension.Brass.Phase4Tag": {
+    "zh": "4/4 · 炮线破灭",
+    "en": "4/4 · GUNLINE"
+  },
+  "Ascension.Brass.PhaseWinTag": {
+    "zh": "凯旋复原",
+    "en": "VICTORY"
+  },
+  "Ascension.Brass.PhaseEndTag": {
+    "zh": "撤离复原",
+    "en": "WITHDRAWN"
+  },
+  "Ascension.Brass.FocusActive": {
+    "zh": "拼刀势!",
+    "en": "CLASH!"
+  },
+  "Ascension.Brass.FocusReady": {
+    "zh": "反制就绪",
+    "en": "CLASH RDY"
+  },
+  "Ascension.Brass.ReturnArena": {
+    "zh": "返回战区 {0} {1} 格 · {2} 秒后撤离",
+    "en": "Return {0} {1} tiles · {2}s withdrawal"
+  },
+  "Ascension.Brass.TipStagger": {
+    "zh": "破招硬直 {0:0.0}s — 护甲洞开，全力输出！",
+    "en": "CLASH STAGGER {0:0.0}s — CORE EXPOSED!"
+  },
+  "Ascension.Brass.TipGoldenSign": {
+    "zh": "★ 金光兆象：挥斩 / 格挡 / 战场交互键「反制」破招！",
+    "en": "★ GOLDEN SIGN: Strike / Parry / Counter to DEFLECT!"
+  },
+  "Ascension.Brass.TipSlagTide": {
+    "zh": "▲ 熔渣潮预警：进入两侧绿金庇护阵！",
+    "en": "▲ SLAG TIDE: Enter Steel-Gold Refuge Wards!"
+  },
+  "Ascension.Brass.TipSkySword": {
+    "zh": "▼ 天穹巨剑斩落：远离红金走廊，弹反震波！",
+    "en": "▼ GIANT SKY SWORD: Clear corridor, deflect shock-discs!"
+  },
+  "Ascension.Brass.HudGunlineIncoming": {
+    "zh": "友军炮线正在强行突入两翼……",
+    "en": "Allied Gunline breaking into flanks..."
+  },
+  "Ascension.Brass.HudGunlineReady": {
+    "zh": "友军齐射就绪 {0}%（满充能自动或按战场交互键齐射）",
+    "en": "Gunline Broadside {0}% (Auto at 100% or Gunline)"
+  },
+  "Ascension.Brass.HudGunlineCharge": {
+    "zh": "友军炮线充能 {0}%（弹反金刃 / 靠近战旗）",
+    "en": "Gunline Charge {0}% (Deflect / Rally at Banner)"
+  }
+}

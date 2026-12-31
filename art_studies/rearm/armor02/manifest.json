@@ -1,0 +1,658 @@
+{
+  "batch": "armor02",
+  "suits_range": "09-17",
+  "grid": {
+    "cols": 3,
+    "rows": 3
+  },
+  "generator": {
+    "model": "built-in Nano Banana (image-generator)",
+    "raw_original": "raw/raw-sheet-original.jpg",
+    "raw_sheet_png": "raw/raw-sheet.png",
+    "prompt_file": "prompt.txt",
+    "layout_guide": "references/3x3-layout-guide.png",
+    "style_reference": "../../armor/D/pixels/power-idle.png"
+  },
+  "generate2dsprite_process": {
+    "output_dir": "processed",
+    "pipeline_meta": "processed/pipeline-meta.json",
+    "command": "python3 /Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py process --input art_studies/rearm/armor02/raw/raw-sheet.png --output-dir art_studies/rearm/armor02/processed --target asset --mode single --rows 3 --cols 3 --cell-size 384 --label-prefix suit --fit-scale 0.88 --align bottom --shared-scale --component-mode largest --threshold 90 --edge-threshold 135 --trim-border 0 --edge-clean-depth 3 --component-padding 0 --min-component-area 1 --edge-touch-margin 0 --reject-edge-touch --prompt-file art_studies/rearm/armor02/prompt.txt",
+    "edge_touch_frames": []
+  },
+  "clean_spec": {
+    "script": "extract_clean.py",
+    "canvas_px": [
+      384,
+      384
+    ],
+    "feet_bottom_y": 360,
+    "alpha": "binary (0 or 255)",
+    "magenta_fringe_px": 0
+  },
+  "final_spec": {
+    "script": "build_final.py",
+    "canvas_px": [
+      48,
+      56
+    ],
+    "logical_grid": [
+      24,
+      28
+    ],
+    "pitch": 2,
+    "feet_bottom_y": 54,
+    "last_visible_row": 53,
+    "px_per_cell_x": 12.0,
+    "px_per_cell_y": 13.75,
+    "strict_inspect_all_passed": true
+  },
+  "preview": {
+    "clean_3x3": "preview/clean-sheet-3x3.png",
+    "review_1x_4x": "preview/review-1x-4x.png"
+  },
+  "suits": [
+    {
+      "suit_id": 9,
+      "suit_code": "09",
+      "key": "EmperorsChildren",
+      "name_zh": "帝皇之子",
+      "title_en": "Violet Duelist Plate",
+      "grid_row_col": [
+        0,
+        0
+      ],
+      "regalia_colors": {
+        "primary": "#8C2C9A",
+        "trim": "#EABE4C",
+        "accent": "#FF70D6"
+      },
+      "silhouette": "Sweeping curved aristocratic helmet plume, scalloped fluted wing-ridge pauldrons, ornate fluted purple-gold chest, compact tucked back sash",
+      "files": {
+        "clean": "clean/09.png",
+        "final": "final/09.png"
+      },
+      "final_bbox": [
+        6,
+        4,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        50
+      ],
+      "aspect_w_over_h": 0.72,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 16,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 118,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 14,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 319,
+        "uniform_solid_blocks": 319,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 10,
+      "suit_code": "10",
+      "key": "IronWarriors",
+      "name_zh": "钢铁勇士",
+      "title_en": "Siege Hazard Heavy Plate",
+      "grid_row_col": [
+        0,
+        1
+      ],
+      "regalia_colors": {
+        "primary": "#626872",
+        "trim": "#E4B424",
+        "accent": "#FF9C38"
+      },
+      "silhouette": "Boxy iron-grate siege greathelm, massive hazard-striped fortress pauldrons, heavy hazard belt and reactor backpack, thick trench sabatons",
+      "files": {
+        "clean": "clean/10.png",
+        "final": "final/10.png"
+      },
+      "final_bbox": [
+        6,
+        8,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        46
+      ],
+      "aspect_w_over_h": 0.783,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 14,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 105,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          7
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 13,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 334,
+        "uniform_solid_blocks": 334,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 11,
+      "suit_code": "11",
+      "key": "NightLords",
+      "name_zh": "午夜领主",
+      "title_en": "Midnight Terror Plate",
+      "grid_row_col": [
+        0,
+        2
+      ],
+      "regalia_colors": {
+        "primary": "#1E2C66",
+        "trim": "#AC2430",
+        "accent": "#70B2FF"
+      },
+      "silhouette": "Swept-back crimson bat-ear wing fins on terror helm, sharp barbed crimson-edged pauldrons, spiked midnight torso, clawed greaves and short dark cape",
+      "files": {
+        "clean": "clean/11.png",
+        "final": "final/11.png"
+      },
+      "final_bbox": [
+        6,
+        4,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        50
+      ],
+      "aspect_w_over_h": 0.72,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 16,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 118,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 14,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 340,
+        "uniform_solid_blocks": 340,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 12,
+      "suit_code": "12",
+      "key": "WorldEaters",
+      "name_zh": "吞世者",
+      "title_en": "Crimson Twin-Crest Plate",
+      "grid_row_col": [
+        1,
+        0
+      ],
+      "regalia_colors": {
+        "primary": "#9E181E",
+        "trim": "#C89236",
+        "accent": "#FF4434"
+      },
+      "silhouette": "Twin tall flared vertical brass crest-ears on snarling helm, spiked brass-rimmed berserker pauldrons, crossed diagonal brass chest chains",
+      "files": {
+        "clean": "clean/12.png",
+        "final": "final/12.png"
+      },
+      "final_bbox": [
+        6,
+        4,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        50
+      ],
+      "aspect_w_over_h": 0.72,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 16,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 118,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 14,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 338,
+        "uniform_solid_blocks": 338,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 13,
+      "suit_code": "13",
+      "key": "DeathGuard",
+      "name_zh": "死亡守卫",
+      "title_en": "Corroded Plague Heavy Plate",
+      "grid_row_col": [
+        1,
+        1
+      ],
+      "regalia_colors": {
+        "primary": "#667C44",
+        "trim": "#A68842",
+        "accent": "#8EE856"
+      },
+      "silhouette": "Single central forehead bone horn and respirator snout helm, bulbous corroded dome pauldrons, barrel-chested ribbed heavy plate with chemical tank",
+      "files": {
+        "clean": "clean/13.png",
+        "final": "final/13.png"
+      },
+      "final_bbox": [
+        4,
+        6,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        38,
+        48
+      ],
+      "aspect_w_over_h": 0.792,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 16,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 118,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 13,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 341,
+        "uniform_solid_blocks": 341,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 14,
+      "suit_code": "14",
+      "key": "ThousandSons",
+      "name_zh": "千子",
+      "title_en": "Cerulean Pharaoh Plate",
+      "grid_row_col": [
+        1,
+        2
+      ],
+      "regalia_colors": {
+        "primary": "#1A7898",
+        "trim": "#E4BA48",
+        "accent": "#5EF4FF"
+      },
+      "silhouette": "Tall flat-topped striped blue-and-gold pharaonic crown helm, layered beveled gold-edged pauldrons, arcane chest jewel and crisp waist tabard",
+      "files": {
+        "clean": "clean/14.png",
+        "final": "final/14.png"
+      },
+      "final_bbox": [
+        6,
+        4,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        50
+      ],
+      "aspect_w_over_h": 0.72,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 14,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 105,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          7
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 14,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 321,
+        "uniform_solid_blocks": 321,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 15,
+      "suit_code": "15",
+      "key": "SonsOfHorus",
+      "name_zh": "荷鲁斯之子",
+      "title_en": "Sea-Green Warlord Heavy Plate",
+      "grid_row_col": [
+        2,
+        0
+      ],
+      "regalia_colors": {
+        "primary": "#348072",
+        "trim": "#E4B84A",
+        "accent": "#78F6D0"
+      },
+      "silhouette": "Angular warlord helm with sweeping gold-ringed black topknot, wide layered spiked cataphract pauldrons, faceted heavy chest and armored tassets",
+      "files": {
+        "clean": "clean/15.png",
+        "final": "final/15.png"
+      },
+      "final_bbox": [
+        6,
+        4,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        50
+      ],
+      "aspect_w_over_h": 0.72,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 16,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 118,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 14,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 331,
+        "uniform_solid_blocks": 331,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 16,
+      "suit_code": "16",
+      "key": "WordBearers",
+      "name_zh": "怀言者",
+      "title_en": "Burgundy Horned Covenant Plate",
+      "grid_row_col": [
+        2,
+        1
+      ],
+      "regalia_colors": {
+        "primary": "#7E1828",
+        "trim": "#545662",
+        "accent": "#F24A80"
+      },
+      "silhouette": "Curved twin cold-iron brow horns on zealot helm, pointed iron-edged pauldrons with cream oath-ribbon, burgundy reliquary cuirass and short parchment tabard",
+      "files": {
+        "clean": "clean/16.png",
+        "final": "final/16.png"
+      },
+      "final_bbox": [
+        6,
+        4,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        50
+      ],
+      "aspect_w_over_h": 0.72,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 16,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 118,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 14,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 324,
+        "uniform_solid_blocks": 324,
+        "edges": []
+      }
+    },
+    {
+      "suit_id": 17,
+      "suit_code": "17",
+      "key": "AlphaLegion",
+      "name_zh": "阿尔法军团",
+      "title_en": "Teal Serpent-Scale Plate",
+      "grid_row_col": [
+        2,
+        2
+      ],
+      "regalia_colors": {
+        "primary": "#1C7E88",
+        "trim": "#B2CAD4",
+        "accent": "#60F8D6"
+      },
+      "silhouette": "Sleek serrated dorsal serpent-fin crest helm, overlapping hexagonal-scale silver-trimmed pauldrons, streamlined tactical teal chest and utility belt",
+      "files": {
+        "clean": "clean/17.png",
+        "final": "final/17.png"
+      },
+      "final_bbox": [
+        6,
+        6,
+        42,
+        54
+      ],
+      "visible_size_px": [
+        36,
+        48
+      ],
+      "aspect_w_over_h": 0.75,
+      "bottom_y": 53,
+      "landmarks_final_px": {
+        "visor_y": 16,
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54
+      },
+      "landmarks_clean_px": {
+        "visor_y": 118,
+        "neck_y": 139,
+        "waist_y": 235,
+        "ankle_y": 332,
+        "feet_bottom_y": 360
+      },
+      "visor_logical_cells": [
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boot_gap_logical_x": 12,
+      "inspect_strict": {
+        "passed": true,
+        "colors": 13,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "occupied_blocks": 296,
+        "uniform_solid_blocks": 296,
+        "edges": []
+      }
+    }
+  ]
+}

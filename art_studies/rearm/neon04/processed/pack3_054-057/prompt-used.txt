@@ -1,0 +1,43 @@
+Produce one 2x2 wide-cell pixel-art weapon prop pack containing 4 completely distinct, original sci-fi heavy energy and rail firearms for a 2D side-scrolling action game, arranged in EXACTLY 2 rows by 2 columns of equal wide horizontal cells (16:9 landscape aspect ratio).
+
+Use the two reference images:
+1) Use art_studies/plasma-01/raw.png as the STYLE AND MATERIAL REFERENCE ONLY: match its exact chunky low-resolution 2D arcade pixel-art density (as if each weapon is ~30 to 37 logical pixels wide, upscaled with large uniform crisp square pixels), thick 1-logical-pixel dark blackish-indigo outer and structural keyline, deep blue-black shadows, 3-step top-lit metallic bevel highlights (dark steel / mid gunmetal / bright pearl-silver top rim), selective warm brass/gold/jade clasps, and crisp glowing energy cores, using ~12 to 16 flat colors per weapon. Do NOT copy the plasma gun silhouette or any existing IP logos or insignia.
+2) Use art_studies/rearm/neon04/guides/2x2-wide-guide.png as a LAYOUT-ONLY REFERENCE to understand the 2 rows x 2 columns of wide horizontal invisible slots, generous centering, spacing, and safe padding. Do NOT draw any boxes, rectangles, dashed lines, crosshairs, labels, numbers, borders, or grey guide background.
+
+ABSOLUTE GLOBAL RULES:
+- Background is 100% uniform SOLID flat bright magenta (#FF00FF) chroma key everywhere, zero gradients, zero drop shadows, zero magenta inside any weapon.
+- Every weapon is a STATIC, standalone, strictly horizontal orthographic pure side-view profile facing DIRECTLY RIGHT (+X muzzle on the right, buttstock/grip on the left). Never angled, never diagonal, never isometric, never pointing up.
+- NO muzzle flash, NO laser beams, NO energy blasts, NO smoke, NO glow halos, NO floating detached sparks, NO hands, NO text, NO numbers, NO UI, NO cell borders or divider lines.
+- Each of the 4 weapons must sit comfortably centered inside the central 70% safe zone of its own invisible cell with generous solid magenta margin on all four sides. Nothing may touch or cross cell boundaries.
+- CRITICAL: Each weapon must have a COMPLETELY DIFFERENT silhouette, stock shape, grip/trigger negative space, receiver body, radiator/core/ring/rail feature, and barrel/muzzle contour. NO palette swaps or shared base body.
+- Crisp flat pixel blocks only: NO gradients, NO anti-aliasing, NO dithering, NO painterly brushwork, NO blurry edges, NO tiny noisy microdetail.
+
+CELL ASSIGNMENTS (read left-to-right, top-to-bottom):
+
+TOP-LEFT CELL (Weapon 1 - Thermal Ray Culverin):
+A heavy siege thermal-ray culverin cannon with burgundy armor and glowing radiator coils. Proportions ~2.4:1 wide.
+- Left: heavy stepped dark-steel shoulder stock with a deep burgundy cheek pad; stout angled brace grip with a sharp angular notched trigger-guard negative space.
+- Center: broad beveled deep-burgundy / oxblood armored thermal core housing topped by a raised notched burnished-brass heat rail, with a small ribbed dark-iron coolant cylinder tucked underneath.
+- Right: thick ribbed dark-iron barrel jacket revealing THREE wide glowing incandescent vermilion-orange vertical thermal radiator coil slots separated by chunky dark cooling ribs; ends at far right in a tall, wide, chamfered titanium-and-brass concave emitter dish/bell shroud noticeably taller than the barrel.
+- Palette: deep indigo keyline, deep wine-burgundy armored plates, dark gunmetal ribs & stock, warm burnished brass rail & trim, blazing incandescent vermilion-orange & pale yellow-white glowing coil windows.
+
+TOP-RIGHT CELL (Weapon 2 - Pulse Accelerator Carbine):
+An ultra-sleek, crisp, angular white-ceramic high-tech bullpup pulse carbine. Proportions ~2.4:1 wide.
+- Left: smooth sloped white-ceramic bullpup rear receiver body (NO separate skinny stock — the angled ceramic rear cheek block forms the butt!) with a forward-canted futuristic dark-slate pistol grip set toward mid-rear and a sharp trapezoidal trigger cutout.
+- Center: clean chamfered cool white and pale ice-grey ceramic upper shroud with cobalt-blue technical panel recesses, topped by a sleek flush low-profile hooded holographic sight; directly beneath the forend sits a compact cobalt-blue underslung markerlight projector pod with a crisp bright azure-cyan front lens dot.
+- Right: sleek split twin forward-swept upper and lower white-and-steel accelerator rails with a crisp glowing azure-cyan energy strip running through the horizontal slot between them, ending in sharp swept-back chamfered rail tips.
+- Palette: deep indigo keyline, crisp ceramic white & pale ice-grey plates, cobalt-blue accent panels, dark slate-navy underframe & grip, vibrant glowing azure-cyan accelerator core & markerlight dot.
+
+BOTTOM-LEFT CELL (Weapon 3 - Graviton Flux Cannon):
+A heavy, bulbous alien-arcane titanium and seafoam-jade graviton flux cannon with concentric gyroscopic muzzle rings. Proportions ~2.1:1 wide.
+- Left: compact heavy counterweighted dark-slate rear block stock with a curved pistol grip and an open rounded D-shaped trigger-guard negative space.
+- Center: distinct BULBOUS, rounded-octagonal titanium-grey flux chamber (visibly rounder and more swollen than any angular rifle!) framing a bright glowing circular royal-violet & lilac-white singularity core window in the center of its flank.
+- Right: unmistakable open gyroscopic emitter front — a thick neck supporting TWO tall vertical seafoam-jade / verdigris metallic concentric emitter rings (with clear open magenta gap between the rings!) bridged at top and bottom by two curved titanium-and-violet flux stabilizer arcs framing an open muzzle aperture.
+- Palette: deep indigo keyline, cold slate-titanium & pale lavender-grey armor, metallic seafoam-jade / verdigris gyro rings, deep charcoal stock & grip, luminous royal-violet & lilac-white singularity core and arc tips.
+
+BOTTOM-RIGHT CELL (Weapon 4 - Twin-Rail Siege Marksman):
+A monumental, ultra-long endgame electromagnetic twin-rail siege sniper cannon (widest and most imposing silhouette). Proportions ~2.6:1 wide.
+- Left: heavy notched dark-steel siege anchor buttstock (flat recoil pad with an angled lower strut creating a triangular hollow cutout) and thick braced grip with crisp angular trigger guard.
+- Center: massive dark fortress-navy electromagnetic breech block topped on its spine by THREE distinct raised glowing electric-cyan rectangular capacitor bank blocks in a stepped row; directly beneath the breech and forend runs a sleek burnished-gold recoil stabilizer bar.
+- Right: colossal, ultra-long TWIN PARALLEL SPLIT ELECTROMAGNETIC RAIL BEAMS (thick silver-titanium upper rail and solid steel-blue lower rail) separated by a deep, unmistakable horizontal open corridor all the way to the right tip, lined internally with a crisp glowing ice-cyan accelerator strip and banded by beveled gold-and-steel rail clamps.
+- Palette: deep indigo keyline, dark fortress navy-steel breech & stock, cold silver-titanium & pearl-white top rail bevels, regal burnished gold recoil bar & rail clamps, bright electric ice-cyan capacitor banks & central rail slot.

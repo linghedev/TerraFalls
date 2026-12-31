@@ -1,0 +1,218 @@
+{
+  "Ascension.Broodheart.Title": {
+    "zh": "巢心深潜",
+    "en": "Broodheart"
+  },
+  "Ascension.Broodheart.TitleEscalated": {
+    "zh": "巢心深潜 · 深度肃清",
+    "en": "Broodheart · Escalated Purge"
+  },
+  "Ascension.Broodheart.BossTitle": {
+    "zh": "巢心母体",
+    "en": "Broodheart Matriarch"
+  },
+  "Ascension.Broodheart.Busy": {
+    "zh": "另一场大型战事正在进行，待当前战场清空后再进入巢心。",
+    "en": "Another major battle is already underway. Clear the current theatre first."
+  },
+  "Ascension.Broodheart.NotClean": {
+    "zh": "必须处于存活、正常战斗且非演练/调试状态下才能发起巢心突袭。",
+    "en": "You must be alive and in normal non-practice combat status to assault the Broodheart."
+  },
+  "Ascension.Broodheart.TooFar": {
+    "zh": "距离地下虫巢过远，请靠近地下虫巢内部战区后再行动。",
+    "en": "Too far from the Underhive. Approach the Underhive chamber first."
+  },
+  "Ascension.Broodheart.NeedClearFirst": {
+    "zh": "请先完成一次常规「巢心深潜」，再开启深度肃清。",
+    "en": "Complete a standard Broodheart run once before launching an Escalated Purge."
+  },
+  "Ascension.Broodheart.Start": {
+    "zh": "虫巢孵化室苏醒！摧毁孵化囊或发动热灼脉冲击穿感染循环，别让它们孵化成群。",
+    "en": "The hive hatchery awakens! Destroy the incubators or trigger Thermal Cauterize before they hatch swarms."
+  },
+  "Ascension.Broodheart.StartEscalated": {
+    "zh": "巢心深度肃清启动！四座强化孵化囊同步脉动，虫巢感染正在急速抬升。",
+    "en": "Escalated Broodheart Purge active! Four reinforced incubators pulse in unison as infection surges."
+  },
+  "Ascension.Broodheart.BossAwakens": {
+    "zh": "孵化室岩层崩裂！巢心母体正从地底虫腔破壳升起！",
+    "en": "The chamber floor splits open! The Broodheart Matriarch is hauling itself from the subterranean cavity!"
+  },
+  "Ascension.Broodheart.BossEngage": {
+    "zh": "巢心母体进入交战！击破其链接的孵化囊，在虹吸引导时反制打断以暴露核心！",
+    "en": "Broodheart Matriarch engaged! Break its linked incubators and shatter siphoned nodes to expose its core!"
+  },
+  "Ascension.Broodheart.Phase2": {
+    "zh": "巢心母体进入二阶段：双巢共鸣与灵能虹吸已启动，击碎标记孵化囊即可强行破甲！",
+    "en": "Phase 2: Twin-Clutch resonance & Synaptic Siphon active! Shatter the marked incubator to stagger the Matriarch!"
+  },
+  "Ascension.Broodheart.Phase3": {
+    "zh": "巢心母体进入终局阶段：甲壳崩裂，高能孢囊与交叉毒鞭全面加速！",
+    "en": "Phase 3: Carapace fracturing! Bio-lash barrages and siphon cycles have accelerated!"
+  },
+  "Ascension.Broodheart.HatcheryPurged": {
+    "zh": "孵化囊已肃清 ({0}/{1})，虫巢感染回落。",
+    "en": "Hatchery purged ({0}/{1}). Hive infection subsides."
+  },
+  "Ascension.Broodheart.WaveHatched": {
+    "zh": "一座孵化囊完成孵化，放出虫群并推高感染至 {0}%！",
+    "en": "An incubator hatched a brood wave! Hive infection spikes to {0}%!"
+  },
+  "Ascension.Broodheart.VictoryFirst": {
+    "zh": "巢心母体彻底崩解！虫巢核心已肃清，战利品「巢心共生腺」已送达参战守军。",
+    "en": "The Broodheart Matriarch collapses! Hive interior cleared — the Broodheart Symbiote has been awarded!"
+  },
+  "Ascension.Broodheart.VictoryRepeat": {
+    "zh": "巢心再次肃清！（累计 {0} 次 · 精通 {1} 阶）战利品补给与共生腺增幅已提升。",
+    "en": "Hive interior purged again! ({0} clears · Mastery Tier {1}) Bonus spoils and Symbiote attunement increased."
+  },
+  "Ascension.Broodheart.Retreated": {
+    "zh": "已执行战术撤离，虫巢战区实体与残留孢毒已清空。",
+    "en": "Tactical withdrawal complete. All brood units and residual hazards have cleared."
+  },
+  "Ascension.Broodheart.Withdrawn": {
+    "zh": "战区无人留守，虫巢攻势已安全撤回，可随时重整再战。",
+    "en": "No defenders remained in the chamber. The hive assault has withdrawn cleanly for another attempt."
+  },
+  "Ascension.Broodheart.CauterizeNoBattle": {
+    "zh": "热灼脉冲仅在孵化室或母体交战阶段可用。",
+    "en": "Thermal Cauterize is only available during active Hatchery or Matriarch combat."
+  },
+  "Ascension.Broodheart.CauterizeCooldown": {
+    "zh": "热灼脉冲冷却中：剩余 {0} 秒。",
+    "en": "Thermal Cauterize recharging: {0}s remaining."
+  },
+  "Ascension.Broodheart.NoActiveRetreat": {
+    "zh": "当前没有进行中的巢心突袭。",
+    "en": "No active Broodheart assault to withdraw from."
+  },
+  "Ascension.Broodheart.StatusReport": {
+    "zh": "[巢心状态] {0}",
+    "en": "[Broodheart] {0}"
+  },
+  "Ascension.Broodheart.StatusCleared": {
+    "zh": "巢心已肃清 ({0} 次 · 精通 {1}/3 阶) · 可重复挑战或发起深度肃清",
+    "en": "Hive cleared ({0}x · Mastery {1}/3) · Replay or launch Escalated Purge"
+  },
+  "Ascension.Broodheart.StatusReady": {
+    "zh": "已抵达地下虫巢 · 可发起巢心深潜",
+    "en": "At Underhive · Ready to begin Broodheart"
+  },
+  "Ascension.Broodheart.StatusLocate": {
+    "zh": "前往地下虫巢发起巢心深潜",
+    "en": "Travel to the Underhive to assault the interior hatchery"
+  },
+  "Ascension.Broodheart.ObjHatchery": {
+    "zh": "肃清孵化囊 {0}/{1} · 感染 {2}%（按战场交互键灼烧）",
+    "en": "Purge hatcheries {0}/{1} · Inf {2}% (Cauterize to suppress)"
+  },
+  "Ascension.Broodheart.ObjIntro": {
+    "zh": "巢心母体正在破岩而出，做好迎战准备",
+    "en": "Broodheart Matriarch emerging from the fissure — brace for impact"
+  },
+  "Ascension.Broodheart.ObjExposed": {
+    "zh": "核心暴露！承受 +65% 伤害 · 剩余 {0:0.0} 秒",
+    "en": "CORE EXPOSED! +65% damage taken · {0:0.0}s"
+  },
+  "Ascension.Broodheart.ObjSiphon": {
+    "zh": "灵能虹吸！击破或热灼金色标记孵化囊打断首领 · 感染 {0}%",
+    "en": "SIPHON! Break or Cauterize the marked incubator to stagger · Inf {0}%"
+  },
+  "Ascension.Broodheart.ObjBoss": {
+    "zh": "击败巢心母体 ({0}/3) · 抑制孵化囊 · 感染 {1}%",
+    "en": "Slay Matriarch ({0}/3) · Control incubators · Inf {1}%"
+  },
+  "Ascension.Broodheart.ObjDefeat": {
+    "zh": "巢心母体核心过载崩解中...",
+    "en": "Broodheart Matriarch core collapsing..."
+  },
+  "Ascension.Broodheart.ObjWon": {
+    "zh": "虫巢肃清 · 感染正在消退",
+    "en": "Hive Purged · Infection receding"
+  },
+  "Ascension.Broodheart.ObjLost": {
+    "zh": "已撤离 · 战区已清空，可随时重战",
+    "en": "Withdrawn · Chamber cleared for another attempt"
+  },
+  "Ascension.Broodheart.ReturnChamber": {
+    "zh": "{0} 返回巢心战区 · {1} 格 · {2} 秒后撤离",
+    "en": "{0} Return to Hive chamber · {1} tiles · {2}s"
+  },
+  "Ascension.Broodheart.CauterizeReady": {
+    "zh": "灼烧就绪",
+    "en": "CAUTERIZE"
+  },
+  "Ascension.Broodheart.CauterizeCd": {
+    "zh": "灼烧 {0}s",
+    "en": "BURN {0}s"
+  },
+  "Ascension.Broodheart.BarInfection": {
+    "zh": "感染 {0}%",
+    "en": "Inf {0}%"
+  },
+  "Ascension.Broodheart.BarHatchery": {
+    "zh": "孵化囊 {0}/{1}",
+    "en": "Sacs {0}/{1}"
+  },
+  "Ascension.Broodheart.BarExposed": {
+    "zh": "破甲暴露 +65%",
+    "en": "EXPOSED +65%"
+  },
+  "Ascension.Broodheart.BarPhase": {
+    "zh": "阶段 {0}/3",
+    "en": "Phase {0}/3"
+  },
+  "Ascension.Broodheart.MapIncubator": {
+    "zh": "虫巢孵化囊",
+    "en": "Brood Incubator"
+  },
+  "Ascension.Broodheart.MapSiphon": {
+    "zh": "虹吸孵化囊 (反制目标)",
+    "en": "Siphoned Incubator (Counterplay Target)"
+  },
+  "Ascension.Broodheart.GlandMastery": {
+    "zh": "巢心精通 {0}/3 阶：全伤害 +{1}% · 防御 +{2}",
+    "en": "Broodheart Mastery Tier {0}/3: +{1}% damage · +{2} defense"
+  },
+  "Items.BroodheartGland.DisplayName": {
+    "zh": "巢心共生腺",
+    "en": "Broodheart Symbiote"
+  },
+  "Items.BroodheartGland.Tooltip": {
+    "zh": "从巢心母体剥离的活性灵能腺体\n免疫中毒、剧毒与虫巢生物感染，+8% 暴击率，+2 生命再生\n攻击积蓄至多 6 层生物质，满层或受击反击时释放追踪毒刺齐射并汲取生命\n在地下虫巢内装备时，热灼脉冲冷却降至 5 秒且压制效率大幅提升",
+    "en": "Living synaptic gland severed from the Broodheart Matriarch\nGrants immunity to Poison, Venom, and Hive Bio-Infection; +8% crit chance, +2 life regen\nAttacks build up to 6 Biomass stacks, firing homing venomous bio-spines and siphoning health\nInside the Underhive, cuts Thermal Cauterize cooldown to 5s and boosts incubation rollback"
+  },
+  "NPCs.BroodheartIncubator.DisplayName": {
+    "zh": "虫巢孵化囊",
+    "en": "Brood Incubator"
+  },
+  "NPCs.BroodheartMatriarch.DisplayName": {
+    "zh": "巢心母体",
+    "en": "Broodheart Matriarch"
+  },
+  "Projectiles.BroodheartSporeProj.DisplayName": {
+    "zh": "巢心孢雷",
+    "en": "Broodheart Spore Mine"
+  },
+  "Projectiles.BroodheartLashProj.DisplayName": {
+    "zh": "甲壳毒鞭",
+    "en": "Chitin Bio-Lash"
+  },
+  "Projectiles.BroodheartAcidPoolProj.DisplayName": {
+    "zh": "蚀骨酸池",
+    "en": "Caustic Infection Pool"
+  },
+  "Projectiles.BroodheartSymbioteBolt.DisplayName": {
+    "zh": "共生灵能毒刺",
+    "en": "Symbiote Bio-Spine"
+  },
+  "Buffs.BroodheartInfectionDebuff.DisplayName": {
+    "zh": "虫巢生物感染",
+    "en": "Hive Bio-Infection"
+  },
+  "Buffs.BroodheartInfectionDebuff.Description": {
+    "zh": "蚀骨孢毒正在侵蚀护甲与生命再生；发动热灼脉冲或装备巢心共生腺可立即清除",
+    "en": "Caustic spores erode defense and life regeneration; clear with Thermal Cauterize or Broodheart Symbiote"
+  }
+}

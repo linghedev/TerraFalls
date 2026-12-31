@@ -1,0 +1,3 @@
+art_studies/campaign/reference/stand.png
+art_studies/campaign/reference/v0.1.3/Chainsword.png
+art_studies/campaign/reference/v0.1.3/Eviscerator.png

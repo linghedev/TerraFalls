@@ -1,0 +1,196 @@
+{
+  "batch": "neon02",
+  "arm_range": [
+    17,
+    33
+  ],
+  "generator": "Antigravity built-in image-generator (Nano Banana)",
+  "style_reference": "art_studies/plasma-01/PlasmaGun.png",
+  "pixel_pitch": 2,
+  "safe_margin_logical_cells": 1,
+  "outline_rgb": [
+    18,
+    20,
+    38
+  ],
+  "packs": [
+    {
+      "name": "pack01_tactical_rifles",
+      "raw_file": "raw/pack01_tactical_rifles.png",
+      "raw_original": "raw/pack01_tactical_rifles.orig.jpg",
+      "prompt_file": "prompts/pack01_tactical_rifles.txt",
+      "layout_guide": "layout-guides/2x2-wide-guide.png",
+      "grid": {
+        "rows": 2,
+        "cols": 2
+      },
+      "slots_row_major": [
+        17,
+        20,
+        24,
+        27
+      ],
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 2,
+        "cols": 2,
+        "cell_size": 512,
+        "label_prefix": "weapon",
+        "fit_scale": 0.92,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 100,
+        "edge_threshold": 150,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "component_padding": 0,
+        "min_component_area": 1,
+        "edge_touch_margin": 0,
+        "reject_edge_touch": true
+      }
+    },
+    {
+      "name": "pack02_heavy_xenos_guns",
+      "raw_file": "raw/pack02_heavy_xenos_guns.png",
+      "raw_original": "raw/pack02_heavy_xenos_guns.orig.jpg",
+      "prompt_file": "prompts/pack02_heavy_xenos_guns.txt",
+      "layout_guide": "layout-guides/2x2-wide-guide.png",
+      "grid": {
+        "rows": 2,
+        "cols": 2
+      },
+      "slots_row_major": [
+        26,
+        28,
+        32,
+        33
+      ],
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 2,
+        "cols": 2,
+        "cell_size": 512,
+        "label_prefix": "weapon",
+        "fit_scale": 0.92,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 100,
+        "edge_threshold": 150,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "component_padding": 0,
+        "min_component_area": 1,
+        "edge_touch_margin": 0,
+        "reject_edge_touch": true
+      }
+    },
+    {
+      "name": "pack03_legion_blades",
+      "raw_file": "raw/pack03_legion_blades.png",
+      "raw_original": "raw/pack03_legion_blades.orig.jpg",
+      "prompt_file": "prompts/pack03_legion_blades.txt",
+      "layout_guide": "layout-guides/3x1-ultrawide-guide.png",
+      "grid": {
+        "rows": 3,
+        "cols": 1
+      },
+      "slots_row_major": [
+        18,
+        21,
+        29
+      ],
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 3,
+        "cols": 1,
+        "cell_size": 512,
+        "label_prefix": "weapon",
+        "fit_scale": 0.92,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 100,
+        "edge_threshold": 150,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "component_padding": 0,
+        "min_component_area": 1,
+        "edge_touch_margin": 0,
+        "reject_edge_touch": true
+      }
+    },
+    {
+      "name": "pack04_polearms_scepter",
+      "raw_file": "raw/pack04_polearms_scepter.png",
+      "raw_original": "raw/pack04_polearms_scepter.orig.jpg",
+      "prompt_file": "prompts/pack04_polearms_scepter.txt",
+      "layout_guide": "layout-guides/3x1-ultrawide-guide.png",
+      "grid": {
+        "rows": 3,
+        "cols": 1
+      },
+      "slots_row_major": [
+        19,
+        22,
+        25
+      ],
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 3,
+        "cols": 1,
+        "cell_size": 512,
+        "label_prefix": "weapon",
+        "fit_scale": 0.92,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 100,
+        "edge_threshold": 150,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "component_padding": 0,
+        "min_component_area": 1,
+        "edge_touch_margin": 0,
+        "reject_edge_touch": true
+      }
+    },
+    {
+      "name": "pack05_savage_xenos_melee",
+      "raw_file": "raw/pack05_savage_xenos_melee.png",
+      "raw_original": "raw/pack05_savage_xenos_melee.orig.jpg",
+      "prompt_file": "prompts/pack05_savage_xenos_melee.txt",
+      "layout_guide": "layout-guides/3x1-ultrawide-guide.png",
+      "grid": {
+        "rows": 3,
+        "cols": 1
+      },
+      "slots_row_major": [
+        23,
+        30,
+        31
+      ],
+      "alignment_note": "Bottom padded +36px solid #FF00FF (864->900px) so equal thirds (300/600/900) separate all 3 weapons cleanly with zero edge touch.",
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 3,
+        "cols": 1,
+        "cell_size": 512,
+        "label_prefix": "weapon",
+        "fit_scale": 0.92,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 100,
+        "edge_threshold": 150,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "component_padding": 0,
+        "min_component_area": 1,
+        "edge_touch_margin": 0,
+        "reject_edge_touch": true
+      }
+    }
+  ]
+}

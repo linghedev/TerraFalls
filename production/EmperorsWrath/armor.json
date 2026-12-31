@@ -1,0 +1,58 @@
+{
+  "Items.AstartesHelmet.SetBonus": {
+    "zh": "空中再次跳跃可启动喷射背包，免疫摔落伤害\n双击左/右发动方向喷射冲刺（配合上/下可斜向推进）\n空中按住下并按跳跃发动俯冲落地冲击\n+8 防御，+8% 伤害减免，近战及远程伤害提高 15%\n免疫流血与着火",
+    "en": "Jump again in midair to fire the jump jets. Negates fall damage\nDouble-tap Left/Right for a directional thruster dash (hold Up/Down to angle)\nHold Down + Jump in midair for a powered dive-slam shockwave\n8 defense, 8% damage reduction, 15% more melee and ranged damage\nImmune to bleeding and fire"
+  },
+  "Items.TerminatorHelmet.SetBonus": {
+    "zh": "铁光环每 15 秒格挡一次可闪避攻击\n双击左/右发动重装短距冲撞；空中按住下并按跳跃发动终结者重压震地\n伤害提高 20%，伤害减免提高 12%，更易吸引敌人\n免疫流血、着火、中毒与剧毒",
+    "en": "Iron Halo blocks one dodgeable hit every 15 seconds\nDouble-tap Left/Right for a heavy ceramite ram-dash; hold Down + Jump in midair for a dreadnought drop-slam\n20% increased damage, 12% damage reduction, increased aggro\nImmune to bleeding, fire, poison and venom"
+  },
+  "Projectiles.ThrusterDashWake.DisplayName": {
+    "zh": "喷射冲刺冲击波",
+    "en": "Thruster Dash Wake"
+  },
+  "Projectiles.ThrusterSlamWave.DisplayName": {
+    "zh": "动力甲俯冲震击",
+    "en": "Power Armor Dive-Slam"
+  },
+  "Projectiles.ThrusterGroundRipple.DisplayName": {
+    "zh": "动力甲震地余波",
+    "en": "Power Armor Seismic Ripple"
+  },
+  "ArmorHud.Thruster": {
+    "zh": "喷射燃料",
+    "en": "Thruster Fuel"
+  },
+  "ArmorHud.Reactor": {
+    "zh": "反应堆能量",
+    "en": "Reactor Charge"
+  },
+  "ArmorHud.DashReady": {
+    "zh": "冲刺就绪",
+    "en": "Dash Ready"
+  },
+  "ArmorHud.DiveReady": {
+    "zh": "俯冲就绪",
+    "en": "Dive Ready"
+  },
+  "ArmorHud.IronHaloReady": {
+    "zh": "铁光环就绪",
+    "en": "Iron Halo Ready"
+  },
+  "ArmorHud.IronHaloCharging": {
+    "zh": "铁光环充能 {0}s",
+    "en": "Iron Halo {0}s"
+  },
+  "ArmorHud.Locked": {
+    "zh": "载具/受控中",
+    "en": "Locked"
+  },
+  "Manual.A4": {
+    "zh": "头盔、胸甲、护腿组成动力甲。胸甲提供两种路线，穿齐后自带喷射背包。",
+    "en": "Combine helmet, breastplate and greaves for full Power Armor with a jump pack."
+  },
+  "Manual.B4": {
+    "zh": "空中再跳升空，双击左右方向冲刺，空中按住下加跳跃发动俯冲落地冲击。",
+    "en": "Double-jump in midair, double-tap Left/Right to thruster-dash, or Down + Jump midair to dive-slam."
+  }
+}

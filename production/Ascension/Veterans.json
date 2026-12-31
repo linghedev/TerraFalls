@@ -1,0 +1,138 @@
+{
+  "Ascension.Veterans.Hint.Lasgun": {
+    "zh": "右键：高能过载点射（3秒冷却，发射穿透灼痕激光，后坐并伴随电池散热硬直；实敌连穿3目标或击杀缩短冷却）",
+    "en": "Right-click: Hot-Shot Overcharge (3s CD, piercing beam leaving a scorching ion scar with thermal vent recovery; hitting 3+ or slaying real foes trims cooldown)"
+  },
+  "Ascension.Veterans.Hint.GaussFlayer": {
+    "zh": "右键：分子剥离链弧（4秒冷却，命中后向周围最多3名敌人跳电并施加剥离裂解；对已受灵液目标触发 +35% 原子碎裂）",
+    "en": "Right-click: Molecular Flay Tether (4s CD, chains emerald arcs to up to 3 nearby foes and applies Gauss Rift; +35% Atom-Strip Rupture vs Ichor-afflicted targets)"
+  },
+  "Ascension.Veterans.Hint.Meltagun": {
+    "zh": "右键：熔渣破甲热矛（4.5秒冷却，聚焦长程高穿甲热矛并在落点留下2.5秒炽热熔渣池，伴随强烈后冲反推）",
+    "en": "Right-click: Slag-Breach Thermal Lance (4.5s CD, focused 340px armor-piercing lance leaving a 2.5s Molten Slag Vent; heavy backblast recoil)"
+  },
+  "Ascension.Veterans.Hint.SonicBlaster": {
+    "zh": "右键：共振碎音脉冲（3.5秒冷却，消耗2.25倍魔力，投放三拍扩散共振冲击并施加碎音裂纹；末拍对混乱或裂纹目标多造成 40% 伤害）",
+    "en": "Right-click: Resonant Shatter Pulse (3.5s CD, 2.25x mana; plants a 3-beat harmonic shatter inflicting Discord Fracture, +40% final-beat damage vs Confused/Fractured foes)"
+  },
+  "Ascension.Veterans.Hint.WarpStaff": {
+    "zh": "右键：亚空间裂隙涡旋（5秒冷却，消耗2.5倍魔力并短暂降低防御；在光标处撕开持续3秒的牵引裂隙，左键亚空间火球穿过可充能至多3层，坍缩放出追踪碎片）",
+    "en": "Right-click: Immaterium Singularity Rift (5s CD, 2.5x mana, brief -6 defense strain; opens a 3s pulling rift at cursor that LMB warp bolts charge up to 3x before collapsing into homing shards)"
+  },
+  "Ascension.Veterans.Hint.PowerSword": {
+    "zh": "右键：动力场格挡与反刺（3.5秒冷却，举剑维持0.45秒 45% 减伤格挡；成功格挡敌击立即反刺突进并放出双电弧且冷却减半，否则结束时向前突刺）",
+    "en": "Right-click: Disruption Field Guard (3.5s CD, 0.45s stance with 45% DR; blocking an enemy hit triggers a 2.1x Riposte Lunge + twin arcs and halves cooldown, otherwise ends in a forward thrust)"
+  },
+  "Ascension.Veterans.Hint.Chainaxe": {
+    "zh": "右键：处决突进裂斩（3.5秒冷却，蓄力咆哮后向前突进重劈，继承残血处决并施加2.5秒鲁莽势头 -8 防御/+10% 攻速；斩杀实敌返还 60% 冷却并加速）",
+    "en": "Right-click: Executioner's Cleave-Lunge (3.5s CD, windup roar into a heavy execute cleave lunge; inflicts 2.5s Reckless Momentum -8 def/+10% melee speed; real-enemy kills refund 60% CD + Swiftness)"
+  },
+  "Ascension.Veterans.Hint.StormLance": {
+    "zh": "右键：风暴跃击与引雷标枪（4.5秒冷却，沿瞄准突刺并插下持续3.5秒的风暴引雷塔；左键风暴新星在其附近爆发时会召下连锁天雷）",
+    "en": "Right-click: Tempest Vault & Conduit Slam (4.5s CD, spear-vaults along aim and plants a 3.5s Storm Conduit Spire that answers nearby LMB Storm Novas with chained sky-bolts)"
+  },
+  "Ascension.Veterans.Status.Ready": {
+    "zh": "右键战技：已就绪",
+    "en": "Alt-fire: Ready"
+  },
+  "Ascension.Veterans.Status.Cooldown": {
+    "zh": "右键战技冷却中：{0:0.0} 秒",
+    "en": "Alt-fire recharging: {0:0.0}s"
+  },
+  "Ascension.Veterans.Status.MeltaSlagActive": {
+    "zh": "熔渣热池激活中（再次右键将替换旧热池）",
+    "en": "Molten Slag Vent active (recasting replaces current vent)"
+  },
+  "Ascension.Veterans.Status.WarpRiftActive": {
+    "zh": "亚空间裂隙已展开 · 充能 {0}/3（用左键火球穿过强化坍缩）",
+    "en": "Warp Rift open · Charges {0}/3 (fire LMB warp bolts through to empower collapse)"
+  },
+  "Ascension.Veterans.Status.StormSpireActive": {
+    "zh": "风暴引雷塔已就位（左键投矛在附近引爆风暴即可触发天雷）",
+    "en": "Storm Conduit Spire planted (detonate LMB Storm Nova nearby to trigger sky-bolts)"
+  },
+  "Projectiles.VeteransLasHotshotProj.DisplayName": {
+    "zh": "高能过载激光",
+    "en": "Hot-Shot Las Beam"
+  },
+  "Projectiles.VeteransGaussArcProj.DisplayName": {
+    "zh": "分子剥离链弧",
+    "en": "Molecular Flay Arc"
+  },
+  "Projectiles.VeteransMeltaLanceProj.DisplayName": {
+    "zh": "熔渣破甲热矛",
+    "en": "Slag-Breach Thermal Lance"
+  },
+  "Projectiles.VeteransMeltaSlagProj.DisplayName": {
+    "zh": "炽热熔渣热池",
+    "en": "Molten Slag Vent"
+  },
+  "Projectiles.VeteransSonicPulseProj.DisplayName": {
+    "zh": "共振碎音脉冲",
+    "en": "Resonant Shatter Pulse"
+  },
+  "Projectiles.VeteransWarpRiftProj.DisplayName": {
+    "zh": "亚空间裂隙涡旋",
+    "en": "Immaterium Singularity Rift"
+  },
+  "Projectiles.VeteransWarpShardProj.DisplayName": {
+    "zh": "亚空间裂隙碎片",
+    "en": "Warp Rift Shard"
+  },
+  "Projectiles.VeteransPowerGuardProj.DisplayName": {
+    "zh": "动力场格挡反刺",
+    "en": "Disruption Guard Riposte"
+  },
+  "Projectiles.VeteransPowerRiposteArcProj.DisplayName": {
+    "zh": "反击动力电弧",
+    "en": "Riposte Power Arc"
+  },
+  "Projectiles.VeteransChainaxeRushProj.DisplayName": {
+    "zh": "处决突进裂斩",
+    "en": "Executioner's Cleave-Lunge"
+  },
+  "Projectiles.VeteransStormVaultProj.DisplayName": {
+    "zh": "风暴跃击穿刺",
+    "en": "Tempest Vault Impale"
+  },
+  "Projectiles.VeteransStormSpireProj.DisplayName": {
+    "zh": "风暴引雷塔",
+    "en": "Storm Conduit Spire"
+  },
+  "Projectiles.VeteransStormBoltProj.DisplayName": {
+    "zh": "风暴引雷天殛",
+    "en": "Tempest Conduit Sky-Bolt"
+  },
+  "Buffs.VeteransGaussRiftDebuff.DisplayName": {
+    "zh": "分子剥离裂解",
+    "en": "Gauss Molecular Rift"
+  },
+  "Buffs.VeteransGaussRiftDebuff.Description": {
+    "zh": "护甲被分子弧剥离 -12 防御并持续受到侵蚀伤害",
+    "en": "Molecular flay strips -12 defense and deals continuous disintegration damage"
+  },
+  "Buffs.VeteransDiscordDebuff.DisplayName": {
+    "zh": "碎音裂纹",
+    "en": "Discord Fracture"
+  },
+  "Buffs.VeteransDiscordDebuff.Description": {
+    "zh": "声波共振震裂护体，-10 防御且承受伤害提高 12%",
+    "en": "Harmonic resonance fractures guard: -10 defense and +12% damage taken"
+  },
+  "Buffs.VeteransWarpStrainDebuff.DisplayName": {
+    "zh": "亚空间反噬负载",
+    "en": "Warp Channel Strain"
+  },
+  "Buffs.VeteransWarpStrainDebuff.Description": {
+    "zh": "维持亚空间裂隙期间防御降低 6 点",
+    "en": "Channeling an open Immaterium rift lowers defense by 6"
+  },
+  "Buffs.VeteransRecklessDebuff.DisplayName": {
+    "zh": "鲁莽处决势头",
+    "en": "Reckless Momentum"
+  },
+  "Buffs.VeteransRecklessDebuff.Description": {
+    "zh": "防御降低 8 点，近战攻击速度提高 10%",
+    "en": "Defense reduced by 8, melee attack speed increased by 10%"
+  }
+}

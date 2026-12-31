@@ -1,0 +1,28 @@
+Produce a 2x2 wide-cell 2D pixel-art weapon sprite pack (4 distinct high-tech heavy sci-fi ordnance weapons in 2 rows of 2 wide horizontal cells, 16:9 landscape aspect ratio) for a Terraria-style side-scrolling action game.
+
+Visual style reference: match the chunky, bold pixel-art craftsmanship of PlasmaGun.png — crisp large uniform square pixels (designed at roughly 28 to 36 logical pixels wide per weapon, shown cleanly upscaled), strict 1-pixel blackish-indigo (#0E0F18) closed outer keyline around every silhouette, 3-step top-lit metallic shading (dark blue-grey shadow, mid steel, bright pearl-silver top edge highlight), warm copper-brass fittings, crisp luminous energy cores, about 12 to 16 flat colors per weapon. No gradients, no soft anti-aliasing, no glow halos, no dithering, no micro-noise, no existing IP logos or insignia.
+
+Layout reference: use 2x2-wide-layout-guide.png ONLY to understand the 2 rows by 2 columns of equal wide invisible horizontal slots, centering, spacing, and generous safe padding on all four sides of each weapon. Do NOT reproduce any guide boxes, blue rectangles, dashed crosshairs, borders, lines, frames, text, numbers, or white background.
+
+CRITICAL ORIENTATION, COLOR & CONTAINMENT:
+- Every weapon is a pure orthographic flat 2D side profile, strictly horizontal, pointing directly RIGHT (+X).
+- Grips, capacitor stocks, and turret bases are on the left/bottom; emitters, rails, barrels, and claws face directly RIGHT.
+- Static standalone items only: NO hands, NO characters, NO laser beams, NO muzzle flash, NO floating detached sparks, NO drop shadows, NO UI, NO text or labels.
+- CRITICAL CHROMA-KEY COLOR RULE: NO weapon may contain hot pink or #FF00FF magenta! For the bottom-right Singularity Grav-Cannon's purple core orb, strictly use deep royal indigo-violet (#4B1E8C), rich amethyst violet (#8B46D6), and pale cool lavender-white (#DCD0FF) — completely distinct from the #FF00FF background!
+- Every weapon fits comfortably within the central 70% of its invisible wide cell, with generous uninterrupted solid #FF00FF magenta margin on all four sides. No part may cross or touch any cell boundary.
+
+THE 4 WEAPONS (dramatically different silhouettes, strong negative space and tech contrast):
+
+1. TOP-LEFT CELL (Predator Twin Lascannon):
+A long, sleek, predatory twin-barrel heavy laser cannon pointing RIGHT. On the left: a stepped armored dark-steel rear capacitor housing topped with THREE prominent protruding vertical copper-brass heatsink cooling fins, and a distinct raked charcoal pistol grip with trigger guard underneath; extending far RIGHT are TWO long, lean parallel silver-steel emitter rails separated by a crisp horizontal gap bridged by a chunky copper-brass power busbar clamp; terminating at far right in twin thick flared emitter hoods holding intense glowing crimson-ruby focusing lenses with tiny bright peach-white centers.
+
+2. TOP-RIGHT CELL (Tarantula Heavy Auto-Sentry):
+A compact, armored, squat deployable heavy automatic sentry turret unit facing RIGHT (compact boxy silhouette, clearly distinct from rifles). Main body: a heavy sloped charcoal-gunmetal armored turret chassis with a raised top carry/sensor rail, a prominent recessed glowing bright-cyan fire-control optic visor screen on its left flank, and a bold hazard-yellow warning stripe across the forward armor plate; tucked neatly underneath: sturdy folded dark-brass tripod skid legs forming a compact base; jutting RIGHT from the front armor face: TWO stout, heavy short-barreled twin rotary autocannon stubs with dark muzzle bores.
+
+3. BOTTOM-LEFT CELL (Valkyrie Rail Accelerator Cannon):
+A very long, aggressive open-channel electromagnetic split-prong railgun pointing RIGHT. On the left: a heavy angular dark blue-steel breech assembly and shoulder stock with a clear charcoal pistol grip and hydraulic recoil piston below; extending far RIGHT are TWO thick parallel burnished bronze-brass and steel outer accelerator rails framing a wide open central negative-space channel; suspended cleanly inside that central gap are THREE chunky upright glowing electric-cyan and ice-white electromagnetic induction rings linked by a thin glowing cyan central track, ending in heavy notched angled rail tips at far right.
+
+4. BOTTOM-RIGHT CELL (Singularity Grav-Imploder Cannon):
+A bulky, unmistakable clawed containment heavy cannon pointing RIGHT. On the left: a massive rounded-square heavy slate-iron containment drum and ribbed power core with top-lit steel highlights and a thick ergonomic rear pistol grip underneath; projecting RIGHT from the heavy drum are THREE sculpted curved gilded-brass graviton flux prongs (an upper curved claw, a lower curved claw, and a shorter central stabilizer jaw) framing an open cage that suspends a bold, glowing spherical singularity core orb colored in deep indigo-violet, rich amethyst purple, and cool pale lavender-white (NEVER hot pink or magenta).
+
+BACKGROUND: 100% solid uniform flat bright magenta #FF00FF everywhere outside the four weapons. Pure flat chroma-key #FF00FF, zero gradients, zero grid lines, zero borders, zero text.

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<PropertyGroup>
+		<!-- macOS default Steam path -->
+		<tMLSteamPath Condition="'$(tMLSteamPath)' == '' and Exists('$(HOME)/Library/Application Support/Steam/steamapps/common/tModLoader/tMLMod.targets')">$(HOME)/Library/Application Support/Steam/steamapps/common/tModLoader/</tMLSteamPath>
+		<!-- Linux default Steam path -->
+		<tMLSteamPath Condition="'$(tMLSteamPath)' == '' and Exists('$(HOME)/.local/share/Steam/steamapps/common/tModLoader/tMLMod.targets')">$(HOME)/.local/share/Steam/steamapps/common/tModLoader/</tMLSteamPath>
+		<!-- Windows default Steam path -->
+		<tMLSteamPath Condition="'$(tMLSteamPath)' == '' and Exists('C:/Program Files (x86)/Steam/steamapps/common/tModLoader/tMLMod.targets')">C:/Program Files (x86)/Steam/steamapps/common/tModLoader/</tMLSteamPath>
+	</PropertyGroup>
+	<Import Project="$(tMLSteamPath)tMLMod.targets" />
+</Project>

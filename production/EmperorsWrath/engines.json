@@ -1,0 +1,42 @@
+{
+  "Support.SalvoFiring": {
+    "zh": "齐射中",
+    "en": "SALVO"
+  },
+  "Support.DropSlam": {
+    "zh": "空降震地",
+    "en": "DROP SLAM"
+  },
+  "Support.DropReady": {
+    "zh": "空降震地",
+    "en": "DROP SLAM"
+  },
+  "Items.DreadnoughtCore.Tooltip": {
+    "zh": "在开阔地表呼叫无畏，持续 35 秒\n左键旋转机炮（每 4 发附带高爆弹），高热时加速\n地面右键震地余震，空中右键发动空降震地\n按 V 或坐骑键离舱，整备 25 秒",
+    "en": "Deploy on open surface terrain for 35s\nLeft-click for rotary autocannon (every 4th round explodes, spins faster when hot)\nRight-click on ground for seismic slam with aftershock, or in midair for a drop-slam\nV or Quick Mount to exit. 25s refit"
+  },
+  "Items.KnightCore.Tooltip": {
+    "zh": "在开阔地表呼叫重型骑士，持续 45 秒\n左键高穿甲重炮并触发震荡爆裂，右键肩部六联仓顺序锁定齐射\n按 V 或坐骑键离舱，整备 35 秒",
+    "en": "Deploy on open surface terrain for 45s\nLeft-click for piercing battle cannon with concussive bursts\nRight-click for a staggered six-pod lock-on missile salvo\nV or Quick Mount to exit. 35s refit"
+  },
+  "Items.AirstrikePod.Tooltip": {
+    "zh": "标定一段地表航线，呼叫雷翼沿 8 条弹道投放重型空袭火箭\n支援频道冷却 35 秒，可反复使用",
+    "en": "Designate a surface bombing corridor for an eight-lane Thunderwing heavy rocket run\nReusable. Shares a 35s radio cooldown"
+  },
+  "Items.OrbitalTargeter.Tooltip": {
+    "zh": "先标定轰击走廊，8 秒内再按一次确认\n短暂聚能后 2 秒落下最强轨道光柱与地面冲击波，操作者需撤出红线\n支援频道冷却 60 秒",
+    "en": "Designate the strike corridor and activate again within 8s to confirm\nAfter a brief orbital charge, the strongest lance beam and ground shockwave strike in 2s; clear the red lines\nReusable. Shares a 60s radio cooldown"
+  },
+  "Manual.B9": {
+    "zh": "持续 35 秒。左键旋转机炮每 4 发高爆，地面或空中右键发动震地与余震。",
+    "en": "35s of rotary cannon fire (every 4th round explodes) plus grounded or midair seismic slams."
+  },
+  "Manual.B10": {
+    "zh": "持续 45 秒。左键穿甲重炮，右键肩部六联发射仓顺序锁定目标齐射。",
+    "en": "45s of heavy piercing cannon fire and a staggered six-pod lock-on missile salvo."
+  },
+  "Manual.B11": {
+    "zh": "先标定再确认，聚能后落下最强轨道光柱并触发地面扩散冲击波。也可呼叫空投与雷翼 8 弹道空袭。",
+    "en": "Mark and confirm for a charged orbital lance and ground shockwave, or call resupply pods and 8-lane Thunderwing runs."
+  }
+}

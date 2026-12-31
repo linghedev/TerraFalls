@@ -1,0 +1,3 @@
+art_studies/campaign/reference/stand.png
+art_studies/campaign/reference/v0.1.3/Bolter.png
+art_studies/campaign/reference/v0.1.3/PlasmaGun.png

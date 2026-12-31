@@ -1,0 +1,6145 @@
+UI.PlasmaHeat: 等离子热量
+
+DeathMessages: {
+	PlasmaOverheat: "{0} 的等离子枪在过载时炸膛，被炽热等离子瞬间蒸发了。"
+	Orbital: "{0} 没能及时离开自己标记的轰击区。"
+}
+
+Bestiary: {
+	ChaosSpaceMarine: 背叛帝皇的阿斯塔特叛徒。身披腐化陶钢动力甲，使用混沌爆弹枪倾泻致命连射。
+	KhorneBloodletter: 血神恐虐的狂暴恶魔步兵。渴求鲜血与颅骨，会高速飞扑并以地狱之刃撕裂猎物。
+	NurglePlaguebearer: 慈父纳垢的腐朽仆从。步伐沉重却极其耐打，浑身弥漫着令人作呕的剧毒瘟疫。
+	TzeentchPinkHorror: 万变之主奸奇的诡变恶魔。会施放亚空间魔火，并在被击杀时分裂为两只蓝色惧妖。
+	TzeentchBlueHorror: 由粉红惧妖死亡分裂出的怨怒小恶魔，依旧会发射灼烧灵魂的亚空间魔火。
+	SlaaneshDaemonette: 欢愉王子色孽的敏捷恶魔。以令人目眩的速度冲刺扑击，巨螯能轻易撕裂护甲。
+	TyranidHormagaunt: 泰伦虫巢的近战先锋群。依赖虫群突触高速突袭并跃起用镰刀利爪撕碎一切血肉。
+	NecronWarrior: 沉睡千万年后苏醒的太空死灵步兵。手持高斯剥离枪，并在濒危时启动再生协议自我修复。
+	Termagant: 与武士虫保持突触连接时，会更快地连发三枚毒刺。
+	TyranidWarrior: 青色连线标出了受其强化的虫群。斩断最后一条连接会让它们短暂虚弱。
+	Scarab: 会俯冲撞击，也会修复附近的死灵战士和剥皮者。
+	FlayedOne: 披着破败的斗篷接近，冲刺前会露出身形。
+	Nurgling: 雨天常见的瘟疫小鬼，蹦跳着散播毒素。
+	Berserker: 越接近死亡，冲锋就越频繁。跳过地面的红色预警线。
+	PlagueMarine: 从背罐喷出三团腐蚀液。落地后仍会留下有毒积液。
+	RubricMarine: 施放符文弹后会尝试闪到目标身后。
+	NoiseMarine: 每次锁定后发出三道逐渐扩大的声波，能迟滞脚步。
+	NecronOverlord: 王冠获得复活球的能量。先摧毁球体，再穿过高斯扫射的起始边缘。
+	ReanimationOrb: 金属外壳里封存着一次复活协议。
+	Bloodthirster: 巨斧蓄势时先锁定一条直线。血量越低，下一次冲锋越快。
+	GreatUncleanOne: 避开腐蚀积液，摧毁孢囊阻止治疗。
+	BlightBud: 金环闭合时会为大不净者恢复生命。
+	LordOfChange: 羽翼之下映出幻影。击碎镜片，避开传送落点。
+	MirrorShard: 镜面会独立投射法术，毁掉它即可驱散幻影。
+	KeeperOfSecrets: 轻盈的步伐隐藏着音波陷阱。远离粉色圆环的中心。
+	HiveTyrant: 暴君呼唤突触守卫，随后从空中俯冲，在毒刺雨中寻找缺口。
+	BrassAvatar: 悬于弑日之下的无面巨型兵器熔炉化身，以高速拼刀、坠链与天穹巨剑裁决凡世。
+	OrchardColossus: 无面铁骨与碎玻璃构筑的畸变花园化身。以尾刺与根网施压，借苍穹温室吞噬整片战区。
+	OrchardHeartPod: 扎根于腐脉的搏动心囊。击碎它可释放净化汁液、驱散腐蚀并令花骸核心暴露。
+	VelvetCantorNpc: 无面、无声、仅以视觉韵律丈量生死的丝绒圣殿最终化身。其高速处决轨迹与穹顶活体玫瑰窗共同将战区织为致命乐章。
+	VelvetResonatorNpc: 从崩塌管风琴中坠落的共鸣核心。击碎它可打断圣殿合唱震波并使无面咏者失衡。
+	VelvetShackleNpc: 缠绕在友军静默信标周围的活体玫瑰枷锁。击破它可大幅加速静默长枪充能。
+	ApothecaryAstralWarden: 守住共鸣点。守卫逼近时，阵地比追杀它更重要。
+	ApothecaryWarpConduit: 裂隙通过导管扰乱觉醒仪式。
+	ApothecaryWarpEcho: 失控的念头在护圈外聚成一团。
+	BroodheartIncubator: 茧壁越亮，破壳越近。热能灼烧可延缓孵化。
+	BroodheartMatriarch: 母兽与卵囊共享神经。切断明亮的连线，甲壳下就会露出弱点。
+	EnvoysEmissary: 各地驻有联络人。抵达据点后可以向他们领取任务。
+	EpitaphChoirNode: 光环勾勒出声浪的节拍。波峰之间有一条路。
+	EpitaphTombGate: 王陵守卫从这里取回丢失的身体。
+	OutridersAzureDrone: 青色连线校准友军的火力。先击落它可以扰乱瞄准。
+	OutridersAzureMarksman: 一道细线掠过护甲，紧接着就是狙击弹。
+	OutridersAzureSuit: 喷射背包让战甲在两次齐射间不断换位。
+	OutridersCoilWalker: 线圈逐次点亮，放电前会有短暂的停顿。
+	OutridersScrapRunner: 以废铁为盾，紧跟卡车冲入刚刚撞开的缺口。
+	OutridersScrapSkirmisher: 它总在车队侧翼寻找射击角度。
+	OutridersScrapTruck: 引擎升温，铲刃放低，下一刻整条街都是它的跑道。
+	OutridersServoSkitter: 维修指令早已损坏，拆卸功能却仍旧完好。
+	OutridersSiegeAutomaton: 它沉重的步伐正朝装配架而来。
+	PortentsAnomalyNpc: 预兆成形后，周围的怪物也会被卷进战场。
+	PortentsNodeNpc: 污染通过这个节点向四周蔓延。
+	RefractionAvatar: 星盘内有数十道影子，只有一条轨迹通向真实的核心。
+	RefractionPrismNodeNpc: 来自远方的光束在这里折转。
+	ScourgeCounterNode: 战场的裂口也给守军留下了反制的机会。
+	TrialsFoeNpc: 教官按当地战法布置的对手。
+	TrialsObjectiveNpc: 试炼中的目标会在下一阶段改变用途。
+	WatchShockBomb: 街垒挡不住冲击波。趁引信还在燃烧时拦截它。
+}
+
+Buffs: {
+	ChainsawBleed: {
+		DisplayName: 链锯撕裂
+		Description: 锯齿造成的深层撕裂伤正在持续流血
+	}
+
+	PlasmaOverheat: {
+		DisplayName: 等离子过热
+		Description: 武器线圈过载熔毁！正在灼烧，暂时无法再次使用过载模式
+	}
+
+	IronHalo: {
+		DisplayName: 铁光环充能
+		Description: 护盾正在恢复，暂时无法格挡
+	}
+
+	DreadnoughtLink: {
+		DisplayName: 无畏机甲驾驶舱
+		Description: 防御 +17，减伤 7%，免疫击退与坠落伤害
+	}
+
+	KnightLink: {
+		DisplayName: 帝国骑士驾驶舱
+		Description: 防御 +28，减伤 10%，免疫击退与坠落伤害
+	}
+
+	BrassTemperedBuff: {
+		Description: +16% 全伤害，+14% 攻速，+15% 移速，+12 护甲穿透
+		DisplayName: 熔炉淬炼
+	}
+
+	BroodheartInfectionDebuff: {
+		Description: 蚀骨孢毒正在侵蚀护甲与生命再生；发动热灼脉冲或装备巢心共生腺可立即清除
+		DisplayName: 虫巢生物感染
+	}
+
+	CanticlesAegisBuff: {
+		Description: +8 防御、5% 减伤与额外魔力再生
+		DisplayName: 破法庇护
+	}
+
+	CanticlesChoirBuff: {
+		Description: +12% 魔法伤害、+18% 移动速度与强化魔力再生
+		DisplayName: 苍穹圣咏共鸣
+	}
+
+	CanticlesVitalityBuff: {
+		Description: 靠近生灵圣泉时提升生命与魔力再生
+		DisplayName: 生灵圣泉滋养
+	}
+
+	CohortBuff70: {
+		Description: 铁颅伺服体正在环绕警戒并响应探照齐射指令
+		DisplayName: 铁颅伺服编队
+	}
+
+	CohortBuff71: {
+		Description: 黄铜三足哨炮已部署就位；取消增益可立即撤收所有哨炮
+		DisplayName: 三足哨炮阵地
+	}
+
+	CohortBuff72: {
+		Description: 甲壳撕裂幼体成群结队跟随猎杀目标
+		DisplayName: 甲壳撕裂虫群
+	}
+
+	CohortBuff73: {
+		Description: 苍蓝护盾浮机正在环绕护卫，可随时展开联防脉冲壁
+		DisplayName: 苍蓝护盾浮机群
+	}
+
+	CohortBuff74: {
+		Description: 圣焰铜炉塔正在灼烧来敌；取消增益可立即撤收
+		DisplayName: 圣焰铜炉阵线
+	}
+
+	CohortBuff75: {
+		Description: 翠金甲虫构装已连入矩阵，随时执行相位高斯聚焦
+		DisplayName: 翠金甲虫矩阵
+	}
+
+	CohortBuff76: {
+		Description: 废铁旋翼机正在高空盘旋待命俯冲轰炸
+		DisplayName: 废铁旋翼中队
+	}
+
+	CohortBuff77: {
+		Description: 苍穹截击浮翼正在高速巡航并标定敌军目标
+		DisplayName: 苍穹截击中队
+	}
+
+	CohortBuff78: {
+		Description: 弧光特斯拉塔已并网通电；取消增益可立即撤收
+		DisplayName: 弧光高压电网
+	}
+
+	CohortBuff79: {
+		Description: 亚空间折镜灵仆正在跃迁织网
+		DisplayName: 折镜灵仆星环
+	}
+
+	CohortBuff80: {
+		Description: 重型攻城自动机兵正在推进并待命全弹齐射
+		DisplayName: 攻城机兵连队
+	}
+
+	CohortBuff81: {
+		Description: 金辉轨道中继碑已悬停校准轨道光矛；取消增益可立即撤收
+		DisplayName: 金辉轨道中继网
+	}
+
+	CohortWardBuff: {
+		Description: 防御力 +8，伤害减免 +5%
+		DisplayName: 联防脉冲护壁
+	}
+
+	ColossusLink: {
+		Description: 正在驾驭重型攻城巨像：厚重装甲分担 40% 首领伤害并免疫击退与摔伤
+		DisplayName: 巨像神经联接
+	}
+
+	ConvoyRallyBuff: {
+		Description: 全伤害 +8%，防御 +6，移动速度 +10%
+		DisplayName: 纵队鼓舞
+	}
+
+	EdgeDoomBuff: {
+		Description: 空间裂痕缠身，持续流失生命并在重击下引爆虚空交叉裂隙
+		DisplayName: 裂隙裁决
+	}
+
+	EdgeExposedBuff: {
+		Description: 受到的近战伤害提高 16%，会被先锋战壕短刃的突刺处决
+		DisplayName: 破绽暴露
+	}
+
+	EdgeSunderBuff: {
+		Description: 护甲被高温击穿，承受额外穿甲伤害并持续灼烧
+		DisplayName: 熔甲碎裂
+	}
+
+	EpitaphCadenceBuff: {
+		Description: 移动速度提高 14%，近战与魔法暴击率提高 8%
+		DisplayName: 律动共振
+	}
+
+	InsigniaHexBuff: {
+		Description: 持续灼烧生命，在暗祈法阵终末被引爆造成高额伤害并回复法力
+		DisplayName: 暗祈诅咒
+	}
+
+	InsigniaMiasmaBuff: {
+		Description: 瘴气内防御 +8 且免疫中毒与剧毒，穿过云雾的枯萎弹会被强化
+		DisplayName: 瘟疫瘴气庇护
+	}
+
+	InsigniaVowBuff: {
+		Description: 战旗光环内近战伤害 +12% 且免疫击退，偶次斩击释放双圣光弧
+		DisplayName: 远征誓言战旗
+	}
+
+	OrchardBlightBuff: {
+		Description: 持续侵蚀生命；高腐蚀会削减生命上限。前往燃明净炉、医疗兵光域或击碎心囊即可净化
+		DisplayName: 枯园腐蚀
+	}
+
+	OrchardCleansedBuff: {
+		Description: 抵御枯园环境腐蚀，攻击伤害提高 10%
+		DisplayName: 净炉圣洁
+	}
+
+	OrdnanceBraceBuff: {
+		Description: 免疫击退，防御 +10，减伤 +8%，远程伤害 +10%，移速略微降低
+		DisplayName: 重炮装甲支架
+	}
+
+	OrdnanceGravCrushBuff: {
+		Description: 受到强重力场挤压，防御降低 14 点且移动受阻
+		DisplayName: 引力碾压
+	}
+
+	OrdnanceVentedBuff: {
+		Description: 魔法伤害 +14%，移动速度 +14%，魔力回复与线圈冷却大幅提升
+		DisplayName: 热能排泄涌流
+	}
+
+	OutridersArtilleryBuff: {
+		Description: 自律重型攻城火炮已在战场部署并待命齐射
+		DisplayName: 重型攻城炮阵
+	}
+
+	OutridersJetSuitBuff: {
+		Description: 正驾驶蔚蓝喷射战甲：矢量悬停喷射、+16 防御、2 台联动战术无人机护航
+		DisplayName: 蔚蓝喷射战甲
+	}
+
+	OutridersScrapRigBuff: {
+		Description: 正驾驶武装废铁战车：+18 防御、高速冲撞、可发射车顶双联防空炮
+		DisplayName: 废铁冲撞战车
+	}
+
+	PortentsBloodWardBuff: {
+		Description: 血月污染已被净化：防御 +4，伤害 +5%
+		DisplayName: 净月庇佑
+	}
+
+	PortentsHiveWardBuff: {
+		Description: 丛林虫巢已清除：生命再生 +2，移速 +5%
+		DisplayName: 滤毒生息
+	}
+
+	PortentsRuinWardBuff: {
+		Description: 地牢遗迹已稳定：护甲穿透 +6 并照亮四周
+		DisplayName: 空间稳态
+	}
+
+	PortentsSurgeBuff: {
+		Description: 伤害 +20%，移速 +15%，并免疫地牢空间折叠冲击
+		DisplayName: 稳态反击
+	}
+
+	PortentsWarWardBuff: {
+		Description: 首领升级战线已胜：防御 +4，伤害 +5%
+		DisplayName: 百战护佑
+	}
+
+	RefractionAegisBuff: {
+		Description: 移动速度 +15%，免疫击退
+		DisplayName: 相位清明
+	}
+
+	ReliquaryCenserCooldownBuff: {
+		Description: 圣火净化正在重新凝聚
+		DisplayName: 圣火余温
+	}
+
+	ReliquaryFlameBuff: {
+		Description: 圣堂之火照亮四周，可用来点燃冷炉
+		DisplayName: 携行圣火
+	}
+
+	ReliquaryFoldCooldownBuff: {
+		Description: 折跃立方匙正在重新校准空间坐标
+		DisplayName: 相位冷却
+	}
+
+	ReliquaryPhaseBuff: {
+		Description: 刚刚穿过空间折叠，移速提升并处于相位缓冲
+		DisplayName: 折跃相位
+	}
+
+	ReliquaryStrideBuff: {
+		Description: +16%移动速度，强化跳跃并免疫摔落伤害
+		DisplayName: 守望疾行
+	}
+
+	ReliquaryWatchBuff: {
+		Description: 声波共鸣正在标示周围的敌人与隐藏宝藏
+		DisplayName: 钟鸣共鸣
+	}
+
+	ScourgeBlightedBuff: {
+		Description: 腐息侵蚀护甲，并强化净火回燃爆破
+		DisplayName: 疫塔腐蚀
+	}
+
+	VelvetCadenceBuff: {
+		Description: +18% 伤害减免，+25% 移动速度，+12% 暴击率
+		DisplayName: 静默韵律
+	}
+
+	VelvetInStepBuff: {
+		Description: 精准穿越视觉脉冲安全缺口：+12% 全伤害与移动速度
+		DisplayName: 踏入节拍
+	}
+
+	WatchResolve: {
+		Description: +8 防御，+10% 伤害，+15% 移速与额外生命恢复
+		DisplayName: 守望坚志
+	}
+
+	ApothecaryAuspexDebuff: {
+		Description: 机魂瞄准标记：受到的伤害提高10%
+		DisplayName: 鸟卜仪锁定
+	}
+
+	ApothecaryFurnaceCooldownBuff: {
+		Description: 应急生命熔炉正在重新蓄能
+		DisplayName: 贝利撒留熔炉冷却
+	}
+
+	ApothecaryGeneSurgeBuff: {
+		Description: 拉拉曼凝血全速运转：大幅提高生命再生、减伤12%并免疫流血/中毒/寒冷/破甲
+		DisplayName: 基因激昂
+	}
+
+	ApothecaryOverdriveBuff: {
+		Description: 提高远程与召唤伤害、暴击率及防御
+		DisplayName: 机魂过载
+	}
+
+	ApothecaryPrescienceDebuff: {
+		Description: 预知灵能暴露弱点：防御降低10点且受伤提高8%
+		DisplayName: 预知洞穿
+	}
+
+	ApothecaryPsyAegisBuff: {
+		Description: 念动力偏转护幕：提升防御、减伤10%并免疫击退
+		DisplayName: 灵能护盾
+	}
+
+	ApothecaryReflexBuff: {
+		Description: 提高近战攻击速度与近战伤害
+		DisplayName: 神经反射加速
+	}
+
+	ApothecarySunderedDebuff: {
+		Description: 近战改造震击削减12点防御
+		DisplayName: 破甲裂创
+	}
+
+	VeteransDiscordDebuff: {
+		Description: 声波共振震裂护体，-10 防御且承受伤害提高 12%
+		DisplayName: 碎音裂纹
+	}
+
+	VeteransGaussRiftDebuff: {
+		Description: 护甲被分子弧剥离 -12 防御并持续受到侵蚀伤害
+		DisplayName: 分子剥离裂解
+	}
+
+	VeteransRecklessDebuff: {
+		Description: 防御降低 8 点，近战攻击速度提高 10%
+		DisplayName: 鲁莽处决势头
+	}
+
+	VeteransWarpStrainDebuff: {
+		Description: 维持亚空间裂隙期间防御降低 6 点
+		DisplayName: 亚空间反噬负载
+	}
+}
+
+Tiles.ImperialForge.MapEntry: 帝国铸造台
+
+Items: {
+	CeramiteScrap: {
+		DisplayName: 腐化陶钢碎片
+		Tooltip: 从混沌重甲上剥落的陶钢残片，可在帝国铸造台净化锻造为陶钢锭
+	}
+
+	CeramiteBar: {
+		DisplayName: 陶钢锭
+		Tooltip: 人类帝国军工核心合金，用于锻造阿斯塔特动力甲与重型武装
+	}
+
+	TyranidChitin: {
+		DisplayName: 泰伦甲壳
+		Tooltip: 异常坚韧的异形生物外骨骼，可用于升级双手链锯巨剑
+	}
+
+	NecrodermisShard: {
+		DisplayName: 活体金属碎片
+		Tooltip: 蕴含自我修复特性的太空死灵合金，泛着诡异的翠绿微光
+	}
+
+	WarpEssence: {
+		DisplayName: 亚空间精华
+		Tooltip: 凝结的灵能在空中漂浮，靠近 8 格内即可拾取
+	}
+
+	ImperialForgeItem: {
+		DisplayName: 帝国铸造台
+		Tooltip: 用于锻造陶钢锭、链锯剑、爆弹枪、等离子枪与阿斯塔特动力甲
+	}
+
+	BoltRound: {
+		DisplayName: .75 爆弹
+		Tooltip: 爆弹枪弹药，弹芯嵌入目标后引爆
+	}
+
+	Chainsword: {
+		DisplayName: 阿斯塔特链锯剑
+		Tooltip:
+			'''
+			左键：三段锯齿连斩，依次下劈、反手挑锯与重型终结，施加「链锯撕裂」
+			右键按住：高转速持续锯切并迅速升高引擎热量
+			引擎红温时伤害与穿甲提升；锯切蓄热后接左键可释放过载撕裂终结斩
+			“为了帝皇！”
+			'''
+	}
+
+	Eviscerator: {
+		DisplayName: 双手链锯巨剑·剔骨者
+		Tooltip:
+			'''
+			按住左键蓄力，松开横扫，满蓄力造成 3.35 倍伤害
+			按住右键重型持续锯切并加热引擎，红温可加快蓄力并强化穿甲
+			'''
+	}
+
+	Bolter: {
+		DisplayName: 阿斯塔特爆弹枪
+		Tooltip:
+			'''
+			消耗 .75 爆弹，命中后弹芯嵌入目标并触发二段质量反应内爆
+			左键全自动稳定连射，右键三连精准点射，第三发为高穿甲强爆克拉肯弹
+			'''
+	}
+
+	PlasmaGun: {
+		DisplayName: 帝国等离子枪
+		Tooltip:
+			'''
+			左键稳定射击，热量 +14。右键过载穿透，热量 +34
+			过载达到 100 热量会炸膛
+			随身携带等离子过载核心可启用双目标追踪
+			'''
+	}
+
+	AstartesHelmet: {
+		DisplayName: 阿斯塔特动力头盔
+		Tooltip:
+			'''
+			增加 6% 伤害与 5% 暴击率
+			星际战士动力甲组件
+			'''
+		SetBonus:
+			'''
+			空中再次跳跃可启动喷射背包，免疫摔落伤害
+			双击左/右发动方向喷射冲刺（配合上/下可斜向推进）
+			空中按住下并按跳跃发动俯冲落地冲击
+			+8 防御，+8% 伤害减免，近战及远程伤害提高 15%
+			免疫流血与着火
+			'''
+	}
+
+	AstartesBreastplate: {
+		DisplayName: 阿斯塔特动力胸甲
+		Tooltip:
+			'''
+			免疫击退
+			增加 8% 近战与远程伤害
+			'''
+	}
+
+	AstartesGreaves: {
+		DisplayName: 阿斯塔特动力护腿
+		Tooltip: 增加 12% 移动速度与 6% 暴击率
+	}
+
+	Lasgun: {
+		DisplayName: 帝国激光枪
+		Tooltip: 发射贯穿红光，无需弹药
+	}
+
+	PowerSword: {
+		DisplayName: 动力剑
+		Tooltip: 挥剑释放短程电弧，可穿过三名敌人
+	}
+
+	Meltagun: {
+		DisplayName: 热熔枪
+		Tooltip:
+			'''
+			短程锥形热流，灼烧敌人
+			近身命中额外造成 68% 伤害
+			'''
+	}
+
+	GaussFlayer: {
+		DisplayName: 高斯剥离枪
+		Tooltip: 剥离护甲，对已受灵液影响的目标多造成 18% 伤害
+	}
+
+	ThunderHammer: {
+		DisplayName: 雷霆战锤
+		Tooltip:
+			'''
+			左键轻点快速震砸并沿地面放出雷霆震波；按住蓄力释放更强震地冲击与连锁电弧
+			右键发动脉冲跃击重砸（坐骑上为原地满蓄力震击），冷却 2.5 秒
+			'''
+	}
+
+	Chainaxe: {
+		DisplayName: 恐虐链锯斧
+		Tooltip:
+			'''
+			撕裂敌人，对生命值不足 40% 的敌人额外造成 55% 伤害
+			斩杀后短暂加速
+			'''
+	}
+
+	SonicBlaster: {
+		DisplayName: 噪音音爆枪
+		Tooltip: 音浪逐渐扩张，击退并扰乱敌人
+	}
+
+	WarpStaff: {
+		DisplayName: 亚空间火焰法杖
+		Tooltip: 发射诅咒火种，爆裂后分出三枚追踪余烬
+	}
+
+	StormLance: {
+		DisplayName: 六印风暴长矛
+		Tooltip:
+			'''
+			投掷长矛，命中后引发扩散的风暴
+			由六位首领的遗物共同锻成
+			'''
+	}
+
+	ScoutHelmet: {
+		DisplayName: 侦察兵兜帽
+		Tooltip: 获得夜视，远程暴击率提高 5%
+		SetBonus:
+			'''
+			远程伤害提高 13%，跳得更高，仇恨降低
+			20% 几率不消耗弹药
+			'''
+	}
+
+	ScoutBreastplate: {
+		DisplayName: 侦察兵作战服
+		Tooltip: 伤害提高 5%
+	}
+
+	ScoutGreaves: {
+		DisplayName: 侦察兵绑腿
+		Tooltip: 移动速度提高 16%
+	}
+
+	TerminatorHelmet: {
+		DisplayName: 终结者重盔
+		Tooltip: 显示附近生物，暴击率提高 9%
+		SetBonus:
+			'''
+			铁光环每 15 秒格挡一次可闪避攻击
+			双击左/右发动重装短距冲撞；空中按住下并按跳跃发动终结者重压震地
+			伤害提高 20%，伤害减免提高 12%，更易吸引敌人
+			免疫流血、着火、中毒与剧毒
+			'''
+	}
+
+	TerminatorBreastplate: {
+		DisplayName: 终结者重型胸甲
+		Tooltip: 免疫击退，生命上限提高 60，伤害提高 10%
+	}
+
+	TerminatorGreaves: {
+		DisplayName: 终结者动力护腿
+		Tooltip: 免疫摔落伤害，移动速度降低 9%
+	}
+
+	RageCog: {
+		DisplayName: 狂怒锯轮
+		Tooltip: 吞世者狂战士的武器部件
+	}
+
+	BlightCell: {
+		DisplayName: 腐蚀储罐
+		Tooltip: 瘟疫战士的高压毒罐
+	}
+
+	RunePlate: {
+		DisplayName: 符文甲片
+		Tooltip: 红字战士留下的灵能导体
+	}
+
+	Resonator: {
+		DisplayName: 噪音谐振器
+		Tooltip: 噪音战士的音波放大器
+	}
+
+	RiftSeal: {
+		DisplayName: 裂隙封印
+		Tooltip: 击退亚空间风暴的凭证，可制作战帮武器和大魔信物
+	}
+
+	HiveSynapse: {
+		DisplayName: 虫巢突触核
+		Tooltip: 守住虫袭防线的奖励，可制作无畏机甲核心和暴君信物
+	}
+
+	DynastySigil: {
+		DisplayName: 王朝密印
+		Tooltip: 平息墓穴苏醒，可制作高斯武器和霸主信物
+	}
+
+	BloodEmber: {
+		DisplayName: 浴血余烬
+		Tooltip: 嗜血狂魔留下的碎片，可锻造终结者胸甲
+	}
+
+	RotHeart: {
+		DisplayName: 腐败之心
+		Tooltip: 大不净者的心核，可锻造终结者胸甲
+	}
+
+	PrismEye: {
+		DisplayName: 万变之羽
+		Tooltip: 万变魔君的羽毛，可锻造终结者重盔
+	}
+
+	DiscordPearl: {
+		DisplayName: 失谐珍珠
+		Tooltip: 守密者的宝珠，可锻造终结者护腿
+	}
+
+	TyrantFang: {
+		DisplayName: 暴君镰爪
+		Tooltip: 虫巢暴君的爪刃，可锻造终结者护腿
+	}
+
+	CrownShard: {
+		DisplayName: 不朽王冠碎片
+		Tooltip: 死灵霸主的王冠碎片，可锻造终结者重盔
+	}
+
+	WarpBeacon: {
+		DisplayName: 亚空间信标
+		Tooltip:
+			'''
+			在地表召来亚空间风暴
+			守住三波进攻，取得裂隙封印。可重复使用
+			'''
+	}
+
+	HiveLure: {
+		DisplayName: 虫巢诱饵
+		Tooltip:
+			'''
+			在地表立即引发虫袭，守住信标获得突触核
+			携带时右键使用战地手册可预约黄昏防守。可重复使用
+			'''
+	}
+
+	TombKey: {
+		DisplayName: 墓穴秘钥
+		Tooltip:
+			'''
+			在地表唤醒死灵王朝
+			守住三波进攻，取得王朝密印。可重复使用
+			'''
+	}
+
+	VictoryStandard: {
+		DisplayName: 泰拉守望者勋章
+		Tooltip:
+			'''
+			六方战果铸成的勋章
+			伤害提高 10%，法力上限提高 40，生命再生加快
+			'''
+	}
+
+	BloodSigil: {
+		DisplayName: 鲜血战印
+		Tooltip:
+			'''
+			在地表召唤嗜血狂魔，可重复使用
+			右键在地表空地开启「熔桥血战」，需守住裂隙防线
+			'''
+	}
+
+	PlagueCenser: {
+		DisplayName: 瘟疫香炉
+		Tooltip:
+			'''
+			在地表召唤大不净者，可重复使用
+			右键在地表空地开启「腐败熔井」，需守住裂隙防线
+			'''
+	}
+
+	ShiftingEye: {
+		DisplayName: 万变之眼
+		Tooltip:
+			'''
+			地表左键召唤万变魔君
+			右键开启战役「亚空间降临」
+			首胜后再次右键可跳过序幕，可重复使用
+			'''
+	}
+
+	SirenPearl: {
+		DisplayName: 诱惑宝珠
+		Tooltip:
+			'''
+			在地表召唤守密者，可重复使用
+			右键在地表空地开启「共鸣圣殿」，需守住裂隙防线
+			'''
+	}
+
+	BroodFang: {
+		DisplayName: 虫巢獠牙
+		Tooltip:
+			'''
+			地表左键召唤虫巢暴君
+			右键开启战役「虫巢降临」
+			破土或决战时可再次右键借调帝国骑士，每人每场一次。獠牙可重复使用
+			'''
+	}
+
+	RoyalCrown: {
+		DisplayName: 王朝冠冕
+		Tooltip:
+			'''
+			在地表召唤太空死灵霸主，可重复使用
+			右键在地表空地开启「复苏王座」，需守住王朝防线
+			'''
+	}
+
+	DropFlare: {
+		DisplayName: 补给空投信标
+		Tooltip:
+			'''
+			指向地表空地，呼叫可开启的补给箱
+			支援频道冷却 45 秒，可反复使用
+			'''
+	}
+
+	SupplyCrate: {
+		DisplayName: 空投补给箱
+		Tooltip: 右键开启，内有爆弹和药水
+	}
+
+	AirstrikePod: {
+		DisplayName: 雷翼空袭信标
+		Tooltip:
+			'''
+			标定一段地表航线，呼叫雷翼沿 8 条弹道投放重型空袭火箭
+			支援频道冷却 35 秒，可反复使用
+			'''
+	}
+
+	OrbitalTargeter: {
+		DisplayName: 轨道打击指示仪
+		Tooltip:
+			'''
+			先标定轰击走廊，8 秒内再按一次确认
+			短暂聚能后 2 秒落下最强轨道光柱与地面冲击波，操作者需撤出红线
+			支援频道冷却 60 秒
+			'''
+	}
+
+	DreadnoughtCore: {
+		DisplayName: 无畏机甲核心
+		Tooltip:
+			'''
+			在开阔地表呼叫无畏，持续 35 秒
+			左键旋转机炮（每 4 发附带高爆弹），高热时加速
+			地面右键震地余震，空中右键发动空降震地
+			按 V 或坐骑键离舱，整备 25 秒
+			'''
+	}
+
+	KnightCore: {
+		DisplayName: 帝国骑士核心
+		Tooltip:
+			'''
+			在开阔地表呼叫重型骑士，持续 45 秒
+			左键高穿甲重炮并触发震荡爆裂，右键肩部六联仓顺序锁定齐射
+			按 V 或坐骑键离舱，整备 35 秒
+			'''
+	}
+
+	FieldManual: {
+		DisplayName: 泰拉战地手册
+		Tooltip:
+			'''
+			左键查看装备、战术和当前世界的战役进度
+			携带虫巢诱饵时，在地表右键布防，再次右键取消
+			'''
+	}
+
+	OverchargeCore: {
+		DisplayName: 等离子过载核心
+		Tooltip:
+			'''
+			放在物品栏即可生效，无需装备
+			过载弹直飞约 5 格，分叉追踪两个不同的可见目标
+			目标不足时仍会穿透。存入箱子可恢复直线射击
+			'''
+	}
+
+	BroodMortar: {
+		DisplayName: 虫巢孢囊迫击炮
+		Tooltip:
+			'''
+			左键：抛射生物孢囊，直接命中会附着敌人，落地则固定于地表（上限 5 枚）
+			孢囊静置 0.6 秒后熟化膨胀，引爆伤害、范围与穿甲大幅提高并迸裂腐蚀滴液
+			右键：按距准星由近及远逐枚触发突触引爆（3 枚以上收尾触发虫巢裂爆）；无孢囊时不会空触
+			'''
+	}
+
+	OathGlaive: {
+		DisplayName: 誓约战刃
+		Tooltip:
+			'''
+			左键：近战二段连击（宽幅月牙横斩 → 高穿甲前刺突进）
+			右键：掷出回旋誓约战刃，在最远处悬停旋切后自动返手；飞行中再按右键立即高伤召回
+			有效掷出或命敌后持刃接住返手战刃，获得 2.5 秒「誓约涌动」，下次左键强化为誓约断斩并放出金色月弧
+			'''
+	}
+
+	VigilPrism: {
+		DisplayName: 守望棱镜
+		Tooltip:
+			'''
+			左键：发射贯穿灵能射线，命中前方棱镜后触发借镜折射与二次瞄准
+			右键：在光标处部署悬浮棱镜（最多 2 面，超出自动替换最早一面）
+			两面棱镜互通视线时，折射会串联出交错汇聚光束并提升穿甲（同发对单目标有伤害上限）
+			受阻或同点重复部署不会消耗魔力，也不打断主射
+			'''
+	}
+
+	BrassAnvilHeart: {
+		DisplayName: 黄铜熔炉之心
+		Tooltip:
+			'''
+			弑日铜域终局圣物
+			+10 防御，+12% 全伤害，+8% 暴击率，免疫流血与灼烧
+			命中积蓄熔炉热度，满 100 时触发破甲交叉熔斩
+			格挡、破招或受击时释放黄铜震荡波并获得淬炼增益
+			'''
+	}
+
+	BroodheartGland: {
+		DisplayName: 巢心共生腺
+		Tooltip:
+			'''
+			从巢心母体剥离的活性灵能腺体
+			免疫中毒、剧毒与虫巢生物感染，+8% 暴击率，+2 生命再生
+			攻击积蓄至多 6 层生物质，满层或受击反击时释放追踪毒刺齐射并汲取生命
+			在地下虫巢内装备时，热灼脉冲冷却降至 5 秒且压制效率大幅提升
+			'''
+	}
+
+	ColossusControlRelay: {
+		DisplayName: 巨像控制信标
+		Tooltip:
+			'''
+			左键：部署 / 登机 / 召回巨像泰坦
+			右键：撤回驻场巨像，或在机械工厂船坞推进总装
+			驾驶中：左键重型等离子炮，右键肩载攻城光矛，坐骑键驻场（下+坐骑键撤回）
+			'''
+	}
+
+	ConvoyVoxBaton: {
+		DisplayName: 统帅通讯指挥杖
+		Tooltip:
+			'''
+			左键：向光标呼叫一发可越过室内屋顶的高抛撼地炮弹
+			右键：发出战术通讯脉冲，发射三连压制激光并获得 10 秒【纵队鼓舞】
+			当装甲纵队在场时，右键同时调度实机炮阵实施三发齐射
+			'''
+	}
+
+	EpitaphPhaseScythe: {
+		DisplayName: 墓界相位镰
+		Tooltip:
+			'''
+			复苏王座战利品
+			左键：挥出穿墙高穿甲的翡翠相位镰弧；若场上存在相位门，同步触发门体交叉射线
+			右键：在光标处撕开空间相位门，立即向自身轴线贯射高伤维度高斯光束并赋予律动加速
+			'''
+	}
+
+	EpitaphSirenLyre: {
+		DisplayName: 回响圣竖琴
+		Tooltip:
+			'''
+			共鸣圣殿战利品
+			左键：以三拍律动释放穿透声波，第三拍迸发强化金色渐强浪并附加减速与暗影焰
+			右键：在光标处部署浮空调音锚；声波穿过锚点时触发立体共鸣爆发并赋予律动加速
+			'''
+	}
+
+	OrchardCenserRelic: {
+		DisplayName: 枯园净炉
+		Tooltip:
+			'''
+			枯园终局圣遗物：+6 防御，+6% 伤害减免，免疫中毒与剧毒，降低 35% 枯园腐蚀累积
+			战斗中每 12 秒（或生命低于 72% 受击时）绽放净焰：回复 28 生命、驱散毒火流血并释放 3 枚追踪净火弹，令目标 4 秒内受到 +8% 伤害
+			'''
+	}
+
+	OutridersArtilleryBeacon: {
+		DisplayName: 重型攻城火炮信标
+		Tooltip:
+			'''
+			左键：在光标附近平整地面部署自律重型攻城火炮与 2 台近防伺服机
+			炮台自动抛射高爆穿甲重炮轰击远处敌军
+			右键：标定光标坐标，呼叫 3 发超载覆盖炮击齐射（4秒冷却）
+			'''
+	}
+
+	OutridersArtilleryCore: {
+		DisplayName: 攻城重炮核心
+		Tooltip:
+			'''
+			高能双轨炮膛电容核心
+			可在铁砧或铸造台打造重型攻城火炮信标
+			'''
+	}
+
+	OutridersAzureOptic: {
+		DisplayName: 蔚蓝联动光芯
+		Tooltip:
+			'''
+			来自蔚蓝无人机与射手的精密陶瓷传感器
+			用于锻造蔚蓝喷射战甲信标
+			'''
+	}
+
+	OutridersCogPlate: {
+		DisplayName: 铸炉齿轮装甲板
+		Tooltip:
+			'''
+			机械军团制式黄铜齿轮护板
+			用于组装便携式重型攻城火炮
+			'''
+	}
+
+	OutridersJetHarnessCore: {
+		DisplayName: 矢量喷射矩阵
+		Tooltip:
+			'''
+			轻量化双翼矢量推进核心
+			可在铁砧或铸造台打造蔚蓝喷射战甲信标
+			'''
+	}
+
+	OutridersJetSuitBeacon: {
+		DisplayName: 蔚蓝喷射战甲信标
+		Tooltip:
+			'''
+			未驾驶时左键：着装蔚蓝喷射战甲并展开 2 台联动无人机（按坐骑键解除）
+			空中长按跳跃键进行矢量悬停喷射，+16 防御且免疫摔落
+			驾驶时左键：双联脉冲磁轨炮，联动无人机同步集火标记目标
+			驾驶时右键：矢量喷射突进并齐射 4 枚追踪微导弹（3秒冷却）
+			'''
+	}
+
+	OutridersRigCore: {
+		DisplayName: 战车涡轮核心
+		Tooltip:
+			'''
+			咆哮不止的双缸涡轮增压引擎
+			可在铁砧或铸造台打造废铁冲撞战车钥匙
+			'''
+	}
+
+	OutridersScrapAlloy: {
+		DisplayName: 废铁铆接合金
+		Tooltip:
+			'''
+			从废铁战车与冲锋步兵残骸拆解的厚重金属板
+			用于锻造可驾驶的废铁冲撞战车
+			'''
+	}
+
+	OutridersScrapRigKey: {
+		DisplayName: 废铁冲撞战车钥匙
+		Tooltip:
+			'''
+			未驾驶时左键：部署并驾驶武装废铁冲撞战车（按坐骑键下车）
+			驾驶时高速行驶自动以尖刺撞角碾压敌人，+18 防御与击退免疫
+			驾驶时左键：齐射车顶双联废铁防空炮
+			驾驶时右键：涡轮冲撞爆发（3.5秒冷却）
+			'''
+	}
+
+	PortentsBloodCharm: {
+		DisplayName: 血月净化星盘
+		Tooltip:
+			'''
+			免疫流血
+			夜晚伤害提高 5%、暴击率提高 5%（血月期间提升至 8% / 10%）
+			血月期间击杀敌人回复 4 点生命（1.5 秒冷却）
+			'''
+	}
+
+	PortentsHiveFilter: {
+		DisplayName: 虫巢滤毒面甲
+		Tooltip:
+			'''
+			免疫中毒与剧毒，生命再生提高 2（在丛林中提高至 4）
+			生命值不低于 50% 时攻击速度提高 8%（在丛林中额外提高 6% 伤害）
+			'''
+	}
+
+	PortentsRuinCompass: {
+		DisplayName: 空间残响罗盘
+		Tooltip:
+			'''
+			免疫破甲，移动速度提高 8%，护甲穿透提高 10
+			身处地牢或地下时强化起步机动并散发柔和翡翠辉光
+			'''
+	}
+
+	PortentsWarBanner: {
+		DisplayName: 战火升级军旗徽章
+		Tooltip:
+			'''
+			伤害提高 5%（每净化 1 项世界异象额外 +1%），防御 +4，移速 +8%
+			在首领战或世界事件中击杀敌人可获得 4 秒 +8% 战意伤害加成
+			'''
+	}
+
+	RefractionLens: {
+		DisplayName: 折光星仪冠
+		Tooltip:
+			'''
+			全职业伤害 +10%，暴击率 +6%，移速 +12% 并提升跳跃机动
+			折光神盾（14 秒冷却）：承受重击时折射 35% 伤害，发射 3 道折光反击星矛并获得 2.5 秒相位清明
+			折光暴击回响（1.2 秒冷却）：暴击时从侧翼镜点折返一道晶体星矛追击目标
+			'''
+	}
+
+	ReliquaryBioGland: {
+		DisplayName: 突触信息素腺体
+		Tooltip:
+			'''
+			地下虫巢圣匣专属探索饰品
+			免疫中毒与剧毒，+1召唤栏位，+8%远程与召唤伤害
+			每9秒释放信息素标记最近敌人并附加涂油与剧毒；击杀敌人时爆出酸液孢子云
+			'''
+	}
+
+	ReliquaryDynamoCoil: {
+		DisplayName: 伏特电网线圈
+		Tooltip:
+			'''
+			机械工厂圣匣专属探索饰品
+			+10%移动速度，+12%挖掘速度
+			移动时积蓄静电，满蓄后下次攻击释放最多跳弹3个目标的连锁电弧（3秒冷却）
+			'''
+	}
+
+	ReliquaryPhaseKey: {
+		DisplayName: 折跃立方匙
+		Tooltip:
+			'''
+			折叠王陵圣匣专属探索遗物
+			左键：向光标安全空间折跃（不卡墙），获得短暂相位闪避并在落点释放静滞脉冲（7秒冷却）
+			右键：部署持续16秒的个人折跃锚点，再次右键可随时从远处瞬间折返锚点（5秒冷却）
+			'''
+	}
+
+	ReliquarySacredCenser: {
+		DisplayName: 圣火提炉
+		Tooltip:
+			'''
+			圣焰大教堂圣匣专属探索饰品
+			散发温暖圣堂光芒；生命高于50%时获得+6%减伤与生命再生
+			生命跌破45%或陷入灼烧/暗影焰时自动触发圣火净化：驱散火系减益、回复28点生命并灼烧周围敌人（24秒冷却）
+			'''
+	}
+
+	ReliquaryWatchBell: {
+		DisplayName: 守望钟铎
+		Tooltip:
+			'''
+			黑钟城区圣匣专属探索遗物
+			敲响后发出金色共鸣波，震退近身敌人
+			赋予自己与附近友军8秒守望疾行（+16%移速、强化跳跃、免疫摔落）与侦测宝藏/敌人感知（10秒冷却）
+			'''
+	}
+
+	ScourgeBlightCenser: {
+		DisplayName: 疫塔净火炉
+		Tooltip:
+			'''
+			左键抛射腐息孢囊，残留毒雾并腐蚀目标（最多 3 团）
+			右键发射净火引信，引爆附近全部孢子云触发回燃爆破
+			'''
+	}
+
+	ScourgeFurnaceCleaver: {
+		DisplayName: 熔炉断桥斧
+		Tooltip:
+			'''
+			左键重劈熔铁弧光并积蓄炉渣热能（最高 3 层）
+			右键释放断桥熔渣冲击波，消耗热能强化宽度与爆发
+			'''
+	}
+
+	SealBody00: {
+		DisplayName: 暗黑天使 · 圣袍胸甲
+		Tooltip: 免疫击退，远程伤害提高 10%，生命上限提高 20，伤害减免提高 4%
+	}
+
+	SealBody01: {
+		DisplayName: 白色疤痕 · 闪电战甲
+		Tooltip: 免疫击退，近战伤害提高 9%，伤害减免提高 3%
+	}
+
+	SealBody02: {
+		DisplayName: 太空野狼 · 狼裘胸甲
+		Tooltip: 免疫击退，近战伤害提高 10%，生命上限提高 20，伤害减免提高 4%
+	}
+
+	SealBody03: {
+		DisplayName: 帝国之拳 · 禁卫重甲
+		Tooltip: 免疫击退，全伤害提高 10%，生命上限提高 60，伤害减免提高 6%
+	}
+
+	SealBody04: {
+		DisplayName: 圣血天使 · 羽翼胸甲
+		Tooltip: 免疫击退，近战伤害提高 11%，生命上限提高 20，伤害减免提高 4%
+	}
+
+	SealBody05: {
+		DisplayName: 钢铁之手 · 伺服重甲
+		Tooltip: 免疫击退，远程伤害提高 10%，生命上限提高 50，伤害减免提高 6%
+	}
+
+	SealBody06: {
+		DisplayName: 极限战士 · 圣典胸甲
+		Tooltip: 免疫击退，全伤害提高 10%，生命上限提高 25，伤害减免提高 4%
+	}
+
+	SealBody07: {
+		DisplayName: 火蜥蜴 · 火山重甲
+		Tooltip: 免疫击退，全伤害提高 10%，生命上限提高 50，伤害减免提高 5%
+	}
+
+	SealBody08: {
+		DisplayName: 暗鸦守卫 · 影羽胸甲
+		Tooltip: 免疫击退，近战伤害提高 10%，伤害减免提高 3%
+	}
+
+	SealBody09: {
+		DisplayName: 帝皇之子 · 音律胸甲
+		Tooltip: 免疫击退，魔法伤害提高 10%，伤害减免提高 3%
+	}
+
+	SealBody10: {
+		DisplayName: 钢铁勇士 · 警戒重甲
+		Tooltip: 免疫击退，远程伤害提高 11%，生命上限提高 45，伤害减免提高 5%
+	}
+
+	SealBody11: {
+		DisplayName: 午夜领主 · 午夜胸甲
+		Tooltip: 免疫击退，近战伤害提高 10%，生命上限提高 10，伤害减免提高 3%
+	}
+
+	SealBody12: {
+		DisplayName: 吞世者 · 链颅胸甲
+		Tooltip: 免疫击退，近战伤害提高 12%，生命上限提高 30，伤害减免提高 4%
+	}
+
+	SealBody13: {
+		DisplayName: 死亡守卫 · 腐铠重甲
+		Tooltip: 免疫击退，全伤害提高 9%，生命上限提高 70，伤害减免提高 7%
+	}
+
+	SealBody14: {
+		DisplayName: 千子 · 圣甲虫法袍甲
+		Tooltip: 免疫击退，魔法伤害提高 11%，伤害减免提高 4%
+	}
+
+	SealBody15: {
+		DisplayName: 荷鲁斯之子 · 矛尖重甲
+		Tooltip: 免疫击退，全伤害提高 11%，生命上限提高 50，伤害减免提高 5%
+	}
+
+	SealBody16: {
+		DisplayName: 怀言者 · 圣约法袍甲
+		Tooltip: 免疫击退，魔法伤害提高 10%，生命上限提高 10，伤害减免提高 4%
+	}
+
+	SealBody17: {
+		DisplayName: 阿尔法军团 · 幻鳞胸甲
+		Tooltip: 免疫击退，远程伤害提高 10%，生命上限提高 10，伤害减免提高 3%
+	}
+
+	SealBody18: {
+		DisplayName: 黑色圣堂 · 誓言战袍甲
+		Tooltip: 免疫击退，近战伤害提高 11%，生命上限提高 35，伤害减免提高 5%
+	}
+
+	SealBody19: {
+		DisplayName: 灰骑士 · 圣银重甲
+		Tooltip: 免疫击退，近战伤害提高 10%，生命上限提高 50，伤害减免提高 6%
+	}
+
+	SealBody20: {
+		DisplayName: 死亡守望 · 银肩胸甲
+		Tooltip: 免疫击退，远程伤害提高 10%，生命上限提高 20，伤害减免提高 4%
+	}
+
+	SealBody21: {
+		DisplayName: 黑色军团 · 八芒星重甲
+		Tooltip: 免疫击退，全伤害提高 12%，生命上限提高 50，伤害减免提高 5%
+	}
+
+	SealBody22: {
+		DisplayName: 鲜血鸦 · 秘典胸甲
+		Tooltip: 免疫击退，魔法伤害提高 10%，生命上限提高 15，伤害减免提高 4%
+	}
+
+	SealBody23: {
+		DisplayName: 鲨人战团 · 放逐胸甲
+		Tooltip: 免疫击退，近战伤害提高 11%，生命上限提高 20，伤害减免提高 4%
+	}
+
+	SealBody24: {
+		DisplayName: 帝国卫队 · 指挥防弹甲
+		Tooltip: 免疫击退，远程伤害提高 10%，生命上限提高 25，伤害减免提高 4%
+	}
+
+	SealBody25: {
+		DisplayName: 帝皇禁军 · 黄金重甲
+		Tooltip: 免疫击退，近战伤害提高 12%，生命上限提高 60，伤害减免提高 6%
+	}
+
+	SealBody26: {
+		DisplayName: 战斗修女 · 圣焰战甲
+		Tooltip: 免疫击退，魔法伤害提高 10%，生命上限提高 20，伤害减免提高 5%
+	}
+
+	SealBody27: {
+		DisplayName: 机械神教 · 齿轮义体甲
+		Tooltip: 免疫击退，召唤伤害提高 11%，生命上限提高 20，伤害减免提高 4%，仆从上限 +1
+	}
+
+	SealBody28: {
+		DisplayName: 泰坦军团 · 反应堆重甲
+		Tooltip: 免疫击退，全伤害提高 12%，生命上限提高 80，伤害减免提高 7%
+	}
+
+	SealBody29: {
+		DisplayName: 混沌联军 · 裂隙魔甲
+		Tooltip: 免疫击退，全伤害提高 12%，生命上限提高 25，伤害减免提高 4%
+	}
+
+	SealBody30: {
+		DisplayName: 泰伦虫巢 · 突触骨甲
+		Tooltip: 免疫击退，召唤伤害提高 11%，生命上限提高 35，伤害减免提高 4%，仆从上限 +1
+	}
+
+	SealBody31: {
+		DisplayName: 太空死灵 · 活体金属甲
+		Tooltip: 免疫击退，魔法伤害提高 10%，生命上限提高 50，伤害减免提高 6%
+	}
+
+	SealBody32: {
+		DisplayName: 兽人废铁 · 铆钉格纹甲
+		Tooltip: 免疫击退，近战伤害提高 12%，生命上限提高 50，伤害减免提高 5%
+	}
+
+	SealBody33: {
+		DisplayName: 钛帝国 · 苍蓝机动胸甲
+		Tooltip: 免疫击退，远程伤害提高 11%，生命上限提高 20，伤害减免提高 4%
+	}
+
+	SealHelm00: {
+		DisplayName: 暗黑天使 · 兜帽翼盔
+		SetBonus:
+			'''
+			远程伤害 +16%，防御 +8，减伤 +8%
+			穿甲 +10，暴击 +6%，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			等离子过热持续加速冷却；远程暴击额外排出 10 点等离子热量
+			'''
+		Tooltip: 远程暴击率提高 8%，远程穿甲提高 6，获得夜视
+	}
+
+	SealHelm01: {
+		DisplayName: 白色疤痕 · 疾风顶盔
+		SetBonus:
+			'''
+			近战伤害 +14%，远程伤害 +10%，防御 +6，减伤 +6%
+			穿甲 +6，暴击 +5%，近战攻速 +10%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落
+			移动速度越快，近战与远程伤害最高额外提高 18%
+			'''
+		Tooltip: 近战暴击率提高 7%，近战穿甲提高 4
+	}
+
+	SealHelm02: {
+		DisplayName: 太空野狼 · 霜牙狼盔
+		SetBonus:
+			'''
+			近战伤害 +18%，防御 +8，减伤 +8%
+			穿甲 +8，暴击 +6%，近战攻速 +12%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			近战攻击施加霜冻灼烧；近距击杀敌人回复 6 点生命
+			'''
+		Tooltip: 近战暴击率提高 7%，近战穿甲提高 5，探测附近生物
+	}
+
+	SealHelm03: {
+		DisplayName: 帝国之拳 · 堡垒重盔
+		SetBonus:
+			'''
+			全伤害 +16%，防御 +12，减伤 +12%
+			穿甲 +10，暴击 +5%，哨兵 +1
+			终结者动力甲与铁光环、翼飞时长 +0.4 秒、免疫摔落
+			立足地面时防御 +10 且全伤害 +16%；受击时向近身敌人反震
+			'''
+		Tooltip: 全暴击率提高 6%，全穿甲提高 6，探测附近生物
+	}
+
+	SealHelm04: {
+		DisplayName: 圣血天使 · 圣光面甲
+		SetBonus:
+			'''
+			近战伤害 +18%，防御 +8，减伤 +8%
+			穿甲 +8，暴击 +6%，近战攻速 +8%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.5 秒、免疫摔落
+			滞空时近战伤害 +22%、近战暴击 +8%；近战击杀触发短暂生命涌动
+			'''
+		Tooltip: 近战暴击率提高 8%，近战穿甲提高 5
+	}
+
+	SealHelm05: {
+		DisplayName: 钢铁之手 · 义眼重盔
+		SetBonus:
+			'''
+			远程伤害 +14%，全伤害 +6%，防御 +10，减伤 +12%
+			穿甲 +12，暴击 +5%，哨兵 +1，再生 +3
+			终结者动力甲与铁光环、翼飞时长 +0.5 秒、免疫摔落
+			生命不低于 50% 时全伤害 +15%、穿甲 +16
+			'''
+		Tooltip: 远程暴击率提高 7%，远程穿甲提高 8，获得夜视，探测附近生物
+	}
+
+	SealHelm06: {
+		DisplayName: 极限战士 · 冠羽指挥盔
+		SetBonus:
+			'''
+			全伤害 +16%，防御 +9，减伤 +9%
+			穿甲 +10，暴击 +8%，全攻速 +6%，法力上限 +20，法耗 -12%，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			均衡全能战术增幅：兼顾弹药节约、法力消耗降低与稳态回复
+			'''
+		Tooltip: 全暴击率提高 8%，全穿甲提高 6，法力上限提高 20，探测附近生物
+	}
+
+	SealHelm07: {
+		DisplayName: 火蜥蜴 · 龙鳞熔炉盔
+		SetBonus:
+			'''
+			全伤害 +16%，防御 +10，减伤 +11%
+			穿甲 +10，暴击 +5%
+			终结者动力甲与铁光环、喷射跳、翼飞时长 +0.6 秒、免疫摔落
+			免疫熔岩；所有攻击施加地狱火，对燃烧敌伤害 +18%，受击爆发热浪
+			'''
+		Tooltip: 全暴击率提高 7%，全穿甲提高 6
+	}
+
+	SealHelm08: {
+		DisplayName: 暗鸦守卫 · 鸦喙潜影盔
+		SetBonus:
+			'''
+			近战伤害 +14%，远程伤害 +10%，防御 +6，减伤 +6%
+			穿甲 +14，暴击 +10%，近战攻速 +6%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.3 秒、免疫摔落
+			暴击伤害 +15%；暴击斩杀触发 3 秒影幕加速与隐匿
+			'''
+		Tooltip: 近战暴击率提高 10%，近战穿甲提高 8，获得夜视，探测附近生物
+	}
+
+	SealHelm09: {
+		DisplayName: 帝皇之子 · 华羽决斗盔
+		SetBonus:
+			'''
+			魔法伤害 +16%，近战伤害 +12%，防御 +6，减伤 +6%
+			穿甲 +8，暴击 +8%，魔法攻速 +12%，法力上限 +40，法耗 -12%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落
+			生命不低于 85% 时魔法与近战伤害 +20%、暴击 +10%；暴击可震晕非首领敌人
+			'''
+		Tooltip: 魔法暴击率提高 9%，魔法穿甲提高 5，法力上限提高 30
+	}
+
+	SealHelm10: {
+		DisplayName: 钢铁勇士 · 铁栅攻城盔
+		SetBonus:
+			'''
+			远程伤害 +18%，防御 +10，减伤 +10%
+			穿甲 +16，暴击 +6%，远程攻速 +4%，哨兵 +1，20% 几率省弹
+			终结者动力甲与铁光环、翼飞时长 +0.4 秒、免疫摔落
+			攻击施加灵液破甲，对首领与高防敌人伤害 +16%
+			'''
+		Tooltip: 远程暴击率提高 7%，远程穿甲提高 10，探测附近生物
+	}
+
+	SealHelm11: {
+		DisplayName: 午夜领主 · 蝠翼恐吓盔
+		SetBonus:
+			'''
+			近战伤害 +16%，防御 +7，减伤 +7%
+			穿甲 +10，暴击 +8%，近战攻速 +8%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落
+			夜间或地下伤害 +18%、暴击 +12%；攻击施加暗影焰，对减益敌伤害 +18%
+			'''
+		Tooltip: 近战暴击率提高 9%，近战穿甲提高 6，获得夜视，探测附近生物
+	}
+
+	SealHelm12: {
+		DisplayName: 吞世者 · 屠夫双冠盔
+		SetBonus:
+			'''
+			近战伤害 +20%，防御 +6，减伤 +8%
+			穿甲 +10，暴击 +6%，近战攻速 +14%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			随失血最高额外提高 24% 近战伤害；近战施加链锯流血，近战击杀回血 6 点
+			'''
+		Tooltip: 近战暴击率提高 8%，近战穿甲提高 8
+	}
+
+	SealHelm13: {
+		DisplayName: 死亡守卫 · 独角毒面盔
+		SetBonus:
+			'''
+			全伤害 +14%，防御 +12，减伤 +14%
+			穿甲 +8，暴击 +4%，再生 +5
+			终结者动力甲与铁光环、翼飞时长 +0.3 秒、免疫摔落
+			攻击施加酸毒，对中毒/酸毒/灵液敌人伤害 +15%，极高生命恢复与全毒免疫
+			'''
+		Tooltip: 全暴击率提高 5%，全穿甲提高 6
+	}
+
+	SealHelm14: {
+		DisplayName: 千子 · 法老冠冕盔
+		SetBonus:
+			'''
+			魔法伤害 +22%，防御 +7，减伤 +8%
+			穿甲 +12，暴击 +10%，法力上限 +80，法耗 -20%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落
+			大幅强化法力回复速率与法力上限，奥术施法连绵不绝
+			'''
+		Tooltip: 魔法暴击率提高 9%，魔法穿甲提高 6，法力上限提高 60，获得夜视，探测附近生物
+	}
+
+	SealHelm15: {
+		DisplayName: 荷鲁斯之子 · 战帅冠盔
+		SetBonus:
+			'''
+			全伤害 +18%，防御 +10，减伤 +11%
+			穿甲 +14，暴击 +8%，全攻速 +6%
+			终结者动力甲与铁光环、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			对首领及 300 血以上精英目标伤害 +18%
+			'''
+		Tooltip: 全暴击率提高 9%，全穿甲提高 10，探测附近生物
+	}
+
+	SealHelm16: {
+		DisplayName: 怀言者 · 铭文角冠盔
+		SetBonus:
+			'''
+			魔法伤害 +16%，召唤伤害 +14%，防御 +7，减伤 +8%
+			穿甲 +10，暴击 +6%，法力上限 +60，法耗 -15%，仆从 +1
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落
+			攻击施加暗影焰；击杀敌人后 4 秒内暴击 +12%、移速 +15%
+			'''
+		Tooltip: 魔法暴击率提高 8%，魔法穿甲提高 6，法力上限提高 40，仆从上限 +1
+	}
+
+	SealHelm17: {
+		DisplayName: 阿尔法军团 · 蛇鳞嵴盔
+		SetBonus:
+			'''
+			远程伤害 +16%，防御 +7，减伤 +7%
+			穿甲 +14，暴击 +8%，远程攻速 +5%，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落
+			18 格外远程命中伤害 +20%；10% 几率触发幻影闪避（3 秒冷却）
+			'''
+		Tooltip: 远程暴击率提高 10%，远程穿甲提高 8，获得夜视，探测附近生物
+	}
+
+	SealHelm18: {
+		DisplayName: 黑色圣堂 · 十字巨盔
+		SetBonus:
+			'''
+			近战伤害 +20%，防御 +10，减伤 +10%
+			穿甲 +10，暴击 +6%，近战攻速 +10%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			手持近战武器时额外获得 +10 防御，免疫混乱与混沌灼烧
+			'''
+		Tooltip: 近战暴击率提高 7%，近战穿甲提高 6
+	}
+
+	SealHelm19: {
+		DisplayName: 灰骑士 · 灵盾兜帽盔
+		SetBonus:
+			'''
+			近战伤害 +16%，魔法伤害 +16%，防御 +10，减伤 +12%
+			穿甲 +12，暴击 +6%，近战攻速 +6%，法力上限 +60，法耗 -15%
+			终结者动力甲与铁光环、喷射跳、翼飞时长 +0.9 秒、免疫摔落
+			对混沌、恶魔与首领目标伤害 +20%，免疫混沌类减益
+			'''
+		Tooltip: 近战暴击率提高 8%，近战穿甲提高 8，法力上限提高 40，探测附近生物
+	}
+
+	SealHelm20: {
+		DisplayName: 死亡守望 · 测距战术盔
+		SetBonus:
+			'''
+			远程伤害 +18%，防御 +8，减伤 +8%
+			穿甲 +14，暴击 +10%，远程攻速 +6%，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落
+			对泰伦、死灵等异形与首领目标伤害 +20%，自带生物探测与夜视
+			'''
+		Tooltip: 远程暴击率提高 10%，远程穿甲提高 10，获得夜视，探测附近生物
+	}
+
+	SealHelm21: {
+		DisplayName: 黑色军团 · 獠牙战帅盔
+		SetBonus:
+			'''
+			全伤害 +18%，防御 +10，减伤 +10%
+			穿甲 +14，暴击 +8%，全攻速 +6%，法力上限 +40，法耗 -10%
+			终结者动力甲与铁光环、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			攻击施加咒火，全面强化全系伤害、穿甲与生存能力
+			'''
+		Tooltip: 全暴击率提高 9%，全穿甲提高 10，法力上限提高 20，探测附近生物
+	}
+
+	SealHelm22: {
+		DisplayName: 鲜血鸦 · 智库圣物盔
+		SetBonus:
+			'''
+			魔法伤害 +16%，远程伤害 +14%，防御 +7，减伤 +7%
+			穿甲 +10，暴击 +10%，魔法攻速 +4%，法力上限 +60，法耗 -15%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落
+			对处于减益状态的目标伤害 +14%，兼顾魔法与远程高暴击
+			'''
+		Tooltip: 魔法暴击率提高 10%，魔法穿甲提高 6，法力上限提高 40，获得夜视，探测附近生物
+	}
+
+	SealHelm23: {
+		DisplayName: 鲨人战团 · 鲨鳍猎盔
+		SetBonus:
+			'''
+			近战伤害 +18%，防御 +7，减伤 +8%
+			穿甲 +14，暴击 +6%，近战攻速 +10%
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落
+			近战施加链锯流血；对半血以下敌人伤害 +22%；完全水下行动自由
+			'''
+		Tooltip: 近战暴击率提高 8%，近战穿甲提高 8，获得夜视，探测附近生物
+	}
+
+	SealHelm24: {
+		DisplayName: 帝国卫队 · 战术护目盔
+		SetBonus:
+			'''
+			远程伤害 +18%，召唤伤害 +12%，防御 +8，减伤 +8%
+			穿甲 +10，暴击 +8%，远程攻速 +6%，仆从 +1，哨兵 +1，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.7 秒、免疫摔落
+			站定射击时防御 +8、远程攻速 +10%；额外 15% 几率不消耗弹药
+			'''
+		Tooltip: 远程暴击率提高 9%，远程穿甲提高 6，仆从上限 +1，获得夜视，探测附近生物
+	}
+
+	SealHelm25: {
+		DisplayName: 帝皇禁军 · 金锥羽冠盔
+		SetBonus:
+			'''
+			近战伤害 +22%，防御 +10，减伤 +12%
+			穿甲 +14，暴击 +8%，近战攻速 +12%，再生 +3
+			终结者动力甲与铁光环、喷射跳、翼飞时长 +1.2 秒、免疫摔落
+			近战暴击触发 2.5 秒金辉迅捷（近战攻速 +14%、移速 +12%）
+			'''
+		Tooltip: 近战暴击率提高 10%，近战穿甲提高 10，探测附近生物
+	}
+
+	SealHelm26: {
+		DisplayName: 战斗修女 · 圣花面甲盔
+		SetBonus:
+			'''
+			魔法伤害 +18%，远程伤害 +14%，防御 +8，减伤 +10%
+			穿甲 +10，暴击 +8%，魔法攻速 +6%，法力上限 +60，法耗 -15%，再生 +3
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落
+			攻击施加地狱火且对燃烧敌伤害 +16%；低血受击触发信仰圣盾回复（20 秒冷却）
+			'''
+		Tooltip: 魔法暴击率提高 8%，魔法穿甲提高 6，法力上限提高 40
+	}
+
+	SealHelm27: {
+		DisplayName: 机械神教 · 红兜义眼盔
+		SetBonus:
+			'''
+			召唤伤害 +22%，远程伤害 +16%，防御 +8，减伤 +8%
+			穿甲 +12，暴击 +6%，召唤攻速 +4%，法力上限 +40，法耗 -10%，仆从 +1，哨兵 +2，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落
+			受击时释放近程电弧反击并施加感电，大幅强化召唤与炮台协同
+			'''
+		Tooltip: 召唤暴击率提高 6%，召唤穿甲提高 8，法力上限提高 20，仆从上限 +1，获得夜视，探测附近生物
+	}
+
+	SealHelm28: {
+		DisplayName: 泰坦军团 · 城垛冠冕盔
+		SetBonus:
+			'''
+			全伤害 +20%，防御 +14，减伤 +15%
+			穿甲 +16，暴击 +6%，哨兵 +1，再生 +3，20% 几率省弹
+			终结者动力甲与铁光环、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			最高防重型机甲外壳；攻击施加持久灵液破甲，压倒性承伤与穿透
+			'''
+		Tooltip: 全暴击率提高 8%，全穿甲提高 12，获得夜视，探测附近生物
+	}
+
+	SealHelm29: {
+		DisplayName: 混沌联军 · 魔角冠盔
+		SetBonus:
+			'''
+			全伤害 +18%，防御 +8，减伤 +9%
+			穿甲 +12，暴击 +8%，全攻速 +8%，法力上限 +40，法耗 -12%，仆从 +1
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落
+			攻击轮换施加暗影焰/咒火/灵液；击杀恢复 4 点生命与 15 点法力
+			'''
+		Tooltip: 全暴击率提高 9%，全穿甲提高 8，法力上限提高 40，仆从上限 +1
+	}
+
+	SealHelm30: {
+		DisplayName: 泰伦虫巢 · 骨嵴颚盔
+		SetBonus:
+			'''
+			召唤伤害 +20%，近战伤害 +16%，防御 +8，减伤 +8%
+			穿甲 +10，暴击 +6%，召唤攻速 +8%，仆从 +1，再生 +4
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落
+			攻击施加酸毒，暴击飞溅酸液孢子；兼具高再生与水陆敏捷
+			'''
+		Tooltip: 召唤暴击率提高 7%，召唤穿甲提高 6，仆从上限 +1，获得夜视，探测附近生物
+	}
+
+	SealHelm31: {
+		DisplayName: 太空死灵 · 法老死面盔
+		SetBonus:
+			'''
+			魔法伤害 +18%，远程伤害 +16%，防御 +10，减伤 +12%
+			穿甲 +16，暴击 +8%，法力上限 +60，法耗 -15%，再生 +5
+			终结者动力甲与铁光环、喷射跳、翼飞时长 +0.9 秒、免疫摔落
+			攻击施加灵液剥甲；生命低于 50% 时活体金属再生暴涨（额外 +7/秒）
+			'''
+		Tooltip: 魔法暴击率提高 8%，魔法穿甲提高 10，法力上限提高 40，获得夜视，探测附近生物
+	}
+
+	SealHelm32: {
+		DisplayName: 兽人废铁 · 铁颚废料盔
+		SetBonus:
+			'''
+			近战伤害 +20%，远程伤害 +18%，防御 +8，减伤 +8%
+			穿甲 +10，暴击 +6%，近战攻速 +12%，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落
+			受击触发 4 秒哇啊啊狂潮（近战/远程伤害 +15%、移速 +16%）；额外 15% 省弹
+			'''
+		Tooltip: 近战暴击率提高 8%，近战穿甲提高 6
+	}
+
+	SealHelm33: {
+		DisplayName: 钛帝国 · 苍蓝传感战盔
+		SetBonus:
+			'''
+			远程伤害 +20%，召唤伤害 +14%，防御 +7，减伤 +8%
+			穿甲 +14，暴击 +10%，远程攻速 +6%，仆从 +1，哨兵 +1，20% 几率省弹
+			阿斯塔特动力甲、喷射跳、翼飞时长 +1.7 秒、免疫摔落
+			最强飞行时长增幅；16 格外命中伤害 +18%，兼具无人机召唤与高远程暴击
+			'''
+		Tooltip: 远程暴击率提高 10%，远程穿甲提高 10，仆从上限 +1，获得夜视，探测附近生物
+	}
+
+	SealLegs00: {
+		DisplayName: 暗黑天使 · 圣袍护腿
+		Tooltip: 移动速度提高 14%，跳跃高度提升，远程攻速提高 4%，暴击率提高 5%
+	}
+
+	SealLegs01: {
+		DisplayName: 白色疤痕 · 掠风护腿
+		Tooltip: 移动速度提高 22%，跳跃高度提升，近战攻速提高 8%，暴击率提高 5%
+	}
+
+	SealLegs02: {
+		DisplayName: 太空野狼 · 霜爪护腿
+		Tooltip: 移动速度提高 16%，跳跃高度提升，近战攻速提高 8%，暴击率提高 4%
+	}
+
+	SealLegs03: {
+		DisplayName: 帝国之拳 · 锚固重靴
+		Tooltip: 移动速度提高 6%，跳跃高度提升，暴击率提高 4%，免疫摔落伤害
+	}
+
+	SealLegs04: {
+		DisplayName: 圣血天使 · 翔翼护腿
+		Tooltip: 移动速度提高 16%，跳跃高度提升，近战攻速提高 8%，暴击率提高 5%
+	}
+
+	SealLegs05: {
+		DisplayName: 钢铁之手 · 活塞重腿
+		Tooltip: 移动速度提高 8%，跳跃高度提升，远程攻速提高 4%，暴击率提高 4%，免疫摔落伤害
+	}
+
+	SealLegs06: {
+		DisplayName: 极限战士 · 凯旋护腿
+		Tooltip: 移动速度提高 15%，跳跃高度提升，全攻速提高 6%，暴击率提高 5%
+	}
+
+	SealLegs07: {
+		DisplayName: 火蜥蜴 · 熔岩重靴
+		Tooltip: 移动速度提高 10%，跳跃高度提升，全攻速提高 4%，暴击率提高 4%，免疫摔落伤害
+	}
+
+	SealLegs08: {
+		DisplayName: 暗鸦守卫 · 疾影护腿
+		Tooltip: 移动速度提高 20%，跳跃高度提升，近战攻速提高 8%，暴击率提高 7%
+	}
+
+	SealLegs09: {
+		DisplayName: 帝皇之子 · 迅捷护腿
+		Tooltip: 移动速度提高 18%，跳跃高度提升，魔法攻速提高 10%，暴击率提高 6%
+	}
+
+	SealLegs10: {
+		DisplayName: 钢铁勇士 · 壕沟重靴
+		Tooltip: 移动速度提高 8%，跳跃高度提升，远程攻速提高 4%，暴击率提高 4%，免疫摔落伤害
+	}
+
+	SealLegs11: {
+		DisplayName: 午夜领主 · 利爪护腿
+		Tooltip: 移动速度提高 18%，跳跃高度提升，近战攻速提高 8%，暴击率提高 6%
+	}
+
+	SealLegs12: {
+		DisplayName: 吞世者 · 狂奔护腿
+		Tooltip: 移动速度提高 16%，跳跃高度提升，近战攻速提高 12%，暴击率提高 5%
+	}
+
+	SealLegs13: {
+		DisplayName: 死亡守卫 · 锈蚀重靴
+		Tooltip: 移动速度提高 5%，跳跃高度提升，暴击率提高 4%，免疫摔落伤害
+	}
+
+	SealLegs14: {
+		DisplayName: 千子 · 秘法护腿
+		Tooltip: 移动速度提高 14%，跳跃高度提升，魔法攻速提高 6%，暴击率提高 6%
+	}
+
+	SealLegs15: {
+		DisplayName: 荷鲁斯之子 · 先锋重靴
+		Tooltip: 移动速度提高 12%，跳跃高度提升，全攻速提高 6%，暴击率提高 6%，免疫摔落伤害
+	}
+
+	SealLegs16: {
+		DisplayName: 怀言者 · 经卷护腿
+		Tooltip: 移动速度提高 14%，跳跃高度提升，魔法攻速提高 5%，暴击率提高 5%
+	}
+
+	SealLegs17: {
+		DisplayName: 阿尔法军团 · 幽步护腿
+		Tooltip: 移动速度提高 18%，跳跃高度提升，远程攻速提高 6%，暴击率提高 7%
+	}
+
+	SealLegs18: {
+		DisplayName: 黑色圣堂 · 链誓护腿
+		Tooltip: 移动速度提高 15%，跳跃高度提升，近战攻速提高 9%，暴击率提高 5%
+	}
+
+	SealLegs19: {
+		DisplayName: 灰骑士 · 驱魔重靴
+		Tooltip: 移动速度提高 12%，跳跃高度提升，近战攻速提高 6%，暴击率提高 5%，免疫摔落伤害
+	}
+
+	SealLegs20: {
+		DisplayName: 死亡守望 · 猎异护腿
+		Tooltip: 移动速度提高 16%，跳跃高度提升，远程攻速提高 6%，暴击率提高 6%
+	}
+
+	SealLegs21: {
+		DisplayName: 黑色军团 · 裂爪重靴
+		Tooltip: 移动速度提高 12%，跳跃高度提升，全攻速提高 6%，暴击率提高 6%，免疫摔落伤害
+	}
+
+	SealLegs22: {
+		DisplayName: 鲜血鸦 · 铭记护腿
+		Tooltip: 移动速度提高 15%，跳跃高度提升，魔法攻速提高 5%，暴击率提高 7%
+	}
+
+	SealLegs23: {
+		DisplayName: 鲨人战团 · 深渊护腿
+		Tooltip: 移动速度提高 18%，跳跃高度提升，近战攻速提高 10%，暴击率提高 5%
+	}
+
+	SealLegs24: {
+		DisplayName: 帝国卫队 · 行军战靴
+		Tooltip: 移动速度提高 16%，跳跃高度提升，远程攻速提高 6%，暴击率提高 6%
+	}
+
+	SealLegs25: {
+		DisplayName: 帝皇禁军 · 禁卫重靴
+		Tooltip: 移动速度提高 18%，跳跃高度提升，近战攻速提高 10%，暴击率提高 6%，免疫摔落伤害
+	}
+
+	SealLegs26: {
+		DisplayName: 战斗修女 · 圣誓护腿
+		Tooltip: 移动速度提高 16%，跳跃高度提升，魔法攻速提高 6%，暴击率提高 6%
+	}
+
+	SealLegs27: {
+		DisplayName: 机械神教 · 伺服义腿
+		Tooltip: 移动速度提高 15%，跳跃高度提升，召唤攻速提高 6%，暴击率提高 5%
+	}
+
+	SealLegs28: {
+		DisplayName: 泰坦军团 · 液压重足
+		Tooltip: 移动速度提高 6%，跳跃高度提升，全攻速提高 4%，暴击率提高 5%，免疫摔落伤害
+	}
+
+	SealLegs29: {
+		DisplayName: 混沌联军 · 邪爪护腿
+		Tooltip: 移动速度提高 16%，跳跃高度提升，全攻速提高 8%，暴击率提高 6%
+	}
+
+	SealLegs30: {
+		DisplayName: 泰伦虫巢 · 掠食骨腿
+		Tooltip: 移动速度提高 18%，跳跃高度提升，召唤攻速提高 9%，暴击率提高 5%
+	}
+
+	SealLegs31: {
+		DisplayName: 太空死灵 · 骸骨护腿
+		Tooltip: 移动速度提高 10%，跳跃高度提升，魔法攻速提高 5%，暴击率提高 5%，免疫摔落伤害
+	}
+
+	SealLegs32: {
+		DisplayName: 兽人废铁 · 重踏废靴
+		Tooltip: 移动速度提高 15%，跳跃高度提升，近战攻速提高 10%，暴击率提高 5%
+	}
+
+	SealLegs33: {
+		DisplayName: 钛帝国 · 反关节战腿
+		Tooltip: 移动速度提高 18%，跳跃高度提升，远程攻速提高 6%，暴击率提高 6%
+	}
+
+	SealWeapon00: {
+		DisplayName: 卡利班等离子大剑炮
+		Tooltip:
+			'''
+			左键：发射穿透 1 次的稳定翠绿等离子弹，命中积蓄电容（上限 4 层）
+			右键：倾泻全部电容发射贯穿等离子歼灭光束，沿途留下 2 枚延迟爆裂离子球
+			'''
+	}
+
+	SealWeapon01: {
+		DisplayName: 巧高里斯风暴长刀
+		Tooltip:
+			'''
+			左键：高速三段弯刀连斩
+			右键：风暴疾驰冲锋，沿途唤出 3 道雷柱并使随后 2.5 秒内的斩击附带风暴电弧波
+			'''
+	}
+
+	SealWeapon02: {
+		DisplayName: 芬里斯霜牙战斧
+		Tooltip:
+			'''
+			左键：重型寒霜劈砍，施加霜火并积蓄猎嚎层数（上限 3 层）
+			右键：掷出回旋符文战斧并释放 1-3 头跃地幽灵霜狼，咬击霜火目标触发碎冰增伤
+			'''
+	}
+
+	SealWeapon03: {
+		DisplayName: 泰拉壁垒盾锤
+		Tooltip:
+			'''
+			左键：高击退重锤猛击；消耗充能释放金色壁垒冲击波
+			右键：架起持续 3.5 秒的黄金壁垒屏障，拦截常规敌方弹幕并为战锤充能（上限 3 层）
+			'''
+	}
+
+	SealWeapon04: {
+		DisplayName: 圣血羽翼长剑
+		Tooltip:
+			'''
+			左键：三段赤金剑舞，空中命中可获得短暂滞空浮力
+			右键：圣血天降，向光标俯冲重砸引爆炽焰冲击波并获得 3 秒攻速提升
+			'''
+	}
+
+	SealWeapon05: {
+		DisplayName: 美杜莎伺服重炮
+		Tooltip:
+			'''
+			左键：发射穿甲仿生弹丸标记伺服集火目标；靠近己方炮台开火可使其超频 2.5 秒
+			右键：消耗 12 法力在光标处部署悬浮蛇发伺服炮台（最多 2-3 座）自动集火标记敌人
+			'''
+	}
+
+	SealWeapon06: {
+		DisplayName: 马库拉格法典复合爆弹枪
+		Tooltip:
+			'''
+			消耗子弹，30% 概率不消耗弹药
+			左键：双发精准爆弹点射，叠加战术锁定（上限 3 层）
+			右键：发射三联装下挂战术齐射在目标处汇聚，对满锁目标触发额外破甲与增伤
+			'''
+	}
+
+	SealWeapon07: {
+		DisplayName: 诺克图恩火龙战锤
+		Tooltip:
+			'''
+			左键：熔岩铁砧重锤并溅射熔渣余烬，击中熔岩烙印目标触发 +35% 碎裂伤害
+			右键：向前方地形连续引爆 4 道火山喷泉，炙烤敌人并施加熔岩烙印
+			'''
+	}
+
+	SealWeapon08: {
+		DisplayName: 拯救者影袭闪电爪
+		Tooltip:
+			'''
+			左键：高速交替剪刃连爪，附带高穿甲与流血
+			右键：暗影瞬步闪现至光标安全落点并留下紫电爪痕走廊，随后 2 秒内首次左键必定暴击
+			'''
+	}
+
+	SealWeapon09: {
+		DisplayName: 禁卫谐音音波炮
+		Tooltip:
+			'''
+			左键：发射穿透扩散谐音环，减速非首领目标并附加音波回响
+			右键：释放三道不谐和狂潮扇面音波，引爆带有音波回响的敌人造成额外伤害
+			'''
+	}
+
+	SealWeapon10: {
+		DisplayName: 奥林匹亚攻城迫击炮
+		Tooltip:
+			'''
+			站立静止 0.6 秒进入攻城架设状态，炮弹伤害 +18% 且弹速提升
+			左键：抛射破甲破片榴弹，命中炸裂为 3 枚破片
+			右键：发射 4 发递进式抛物线徐进弹幕（不破坏地形）
+			'''
+	}
+
+	SealWeapon11: {
+		DisplayName: 诺斯特拉莫恐虐镰戟
+		Tooltip:
+			'''
+			左键：宽幅锯齿镰戟横扫，命中恐惧标记敌人时向周围最多 3 个目标连锁高压蓝电
+			右键：释放三道恐惧尖啸波削弱并标记敌人，同时向后纵跃脱离险境
+			'''
+	}
+
+	SealWeapon12: {
+		DisplayName: 努凯里亚屠夫双锯斧
+		Tooltip:
+			'''
+			左键：双锯斧狂斩叠加血怒层数（上限 5 层，低生命时积蓄更快），越砍越快
+			右键：消耗全部血怒释放旋转锯刃冲锋旋风，沿途甩出血色斩弧
+			'''
+	}
+
+	SealWeapon13: {
+		DisplayName: 巴巴鲁斯瘟疫香炉镰
+		Tooltip:
+			'''
+			左键：投出爆裂成腐蚀酸液的枯萎毒团；穿过己方瘴气云会增幅为超感染巨团
+			右键：部署持续 7 秒的瘟疫瘴气云（最多 2 处），身处云内防御 +8 并免疫毒素
+			'''
+	}
+
+	SealWeapon14: {
+		DisplayName: 普罗斯佩罗星界镰杖
+		Tooltip:
+			'''
+			左键：发射追踪星屑弹，同时在周身具现悬浮灵能镰刃（上限 4 把）
+			右键：御剑齐射，命令所有悬浮灵能镰刃高速锁定并贯穿光标处的敌人
+			'''
+	}
+
+	SealWeapon15: {
+		DisplayName: 克托尼亚矛尖利爪
+		Tooltip:
+			'''
+			左键：高穿甲战爪突刺与上挑连击
+			右键：矛尖斩首突进，贯穿敌阵并对生命低于 40% 的目标造成 +38% 处决伤害，附赠 3 秒先锋暴击增益
+			'''
+	}
+
+	SealWeapon16: {
+		DisplayName: 科尔基斯暗祈权杖
+		Tooltip:
+			'''
+			左键：发射双螺旋暗语符文弹，施加持续灼烧的「暗祈诅咒」
+			右键：在光标处铭刻持续 3.5 秒的暗祈法阵（上限 1 座），终末引爆阵内受诅咒目标并返还 15 法力
+			'''
+	}
+
+	SealWeapon17: {
+		DisplayName: 九头蛇镜像狙击卡宾
+		Tooltip:
+			'''
+			消耗子弹，35% 概率不消耗弹药
+			左键：高速消音精准狙击弹，同时触发所有己方全息替身同步射击破甲电磁弹
+			右键：后撤规避并在原地留下全息狙击替身（最多 2 个，持续 5.5 秒，不消耗子弹）
+			'''
+	}
+
+	SealWeapon18: {
+		DisplayName: 永恒远征圣剑
+		Tooltip:
+			'''
+			左键：宽幅祝圣大剑横扫并挥出金色热忱剑弧
+			右键：在脚下插下持续 8 秒的远征誓言战旗，光环内近战伤害 +12%、免击退且偶次斩击释放双圣光弧
+			'''
+	}
+
+	SealWeapon19: {
+		DisplayName: 泰坦复仇灵能戟
+		Tooltip:
+			'''
+			左键：灵能长戟劈斩并释放银蓝冲击新月（对混沌、恶魔与首领伤害 +25%）
+			右键：净化圣盾双环爆发，驱散常见负面减益、震退敌群，命中真实敌人返还 18 法力
+			'''
+	}
+
+	SealWeapon20: {
+		DisplayName: 守望要塞特种爆弹枪
+		Tooltip:
+			'''
+			消耗子弹，30% 概率不消耗弹药，对异形与首领伤害 +20%
+			左键：轮换发射四种特种弹药（狱火燃烧 -> 海怪高穿甲 -> 复仇爆裂 -> 龙焰贯穿）
+			右键：锁定当前弹种并倾泻三连发精准猎杀齐射
+			'''
+	}
+
+	SealWeapon21: {
+		DisplayName: 掠夺者裂隙魔爪
+		Tooltip:
+			'''
+			左键：亚空间魔刃横扫，消耗裂隙充能额外挥出裂隙斩波
+			右键：在光标处撕开斜向亚空间裂隙，聚拢非首领敌人后剧烈内爆并为武器充能
+			'''
+	}
+
+	SealWeapon22: {
+		DisplayName: 奥雷利亚秘典法杖
+		Tooltip:
+			'''
+			左键：发射追踪灵能窥视弹，以「预知」标记目标
+			右键：召唤 3 道错峰汇聚的琥珀遗物光束轰击预知目标或光标区，无视 40 防御并返还 8 法力
+			'''
+	}
+
+	SealWeapon23: {
+		DisplayName: 外暗虚空鲨锯斧
+		Tooltip:
+			'''
+			左键：凶猛锯齿咬斩，施加深度链锯流血
+			右键：深渊潜袭，隐入虚空雾气高速突进并以幽灵鲨颚噬咬处决低血目标（<35% 血量增伤 42% 并缩减冷却）
+			'''
+	}
+
+	SealWeapon24: {
+		DisplayName: 卡迪亚齐射机炮
+		Tooltip:
+			'''
+			消耗子弹，35% 概率不消耗弹药
+			左键：沉稳有力的重型步兵机炮连射
+			右键：向光标处发射绿色信号弹，短暂呼啸预警后召唤 3 发重型蜥蜴式炮击覆盖落点（不消耗子弹）
+			'''
+	}
+
+	SealWeapon25: {
+		DisplayName: 禁军金甲守护长戟
+		Tooltip:
+			'''
+			左键：疾速三段黄金长戟技法（横扫 -> 雷霆突刺 -> 圣弧收尾）
+			右键：由戟身双管爆弹膛瞬发三连黄金爆弹并激活「神盾战技」，随后 2.5 秒内挥砍加速且终结技附带金弧波
+			'''
+	}
+
+	SealWeapon26: {
+		DisplayName: 圣所圣焰焚炉戟
+		Tooltip:
+			'''
+			左键：喷射可控的祝圣金焰火流，持续焚烧积蓄信仰层数（上限 4 层）
+			右键：施行信仰奇迹，在光标处升起巍峨圣焰光柱（满层附带圣焰环爆），并触发安全冷却的微幅治疗
+			'''
+	}
+
+	SealWeapon27: {
+		DisplayName: 铸造世界电弧步枪
+		Tooltip:
+			'''
+			左键：高速电磁弹丸命中后向最多 2 名邻近敌人跳跃电弧
+			右键：部署悬浮黄铜伺服线圈塔（上限 1 座，持续 7 秒），向塔附近射击可向塔周敌群群发电弧脉冲
+			'''
+	}
+
+	SealWeapon28: {
+		DisplayName: 神机烈阳重炮
+		Tooltip:
+			'''
+			左键：发射高穿甲过热热熔炮弹，命中引发猛烈熔渣爆破
+			右键：0.55 秒激光预警后倾泻贯屏「火山光束」，造成毁灭性贯穿打击（不破坏地形）
+			'''
+	}
+
+	SealWeapon29: {
+		DisplayName: 八芒星混沌裂魂剑
+		Tooltip:
+			'''
+			左键：轮转四神相位挥斩并释放对应魔弹（鲜血流血 -> 瘟疫咒火 -> 万变影焰 -> 欢愉灵液）
+			右键：在光标处展开旋转八芒星魔阵，交替喷射四色混沌魔弹
+			'''
+	}
+
+	SealWeapon30: {
+		DisplayName: 虫巢突触毒鞭
+		Tooltip:
+			'''
+			左键：长距离生物毒鞭抽击并喷洒酸刺，施加「突触猎物」（+8 召唤标记伤害）与剧毒
+			右键：消耗 10 法力放出 2 只追踪撕裂者孢子（上限 4 只），优先围猎突触标记目标
+			'''
+	}
+
+	SealWeapon31: {
+		DisplayName: 王朝高斯战镰
+		Tooltip:
+			'''
+			左键：高穿甲翠绿超相位战镰横扫；若方尖碑在场则同步拉出贯穿敌阵的高斯连线光束
+			右键：在光标处悬置翠绿高斯牵引方尖碑（上限 1 座，持续 6 秒）构建交叉切割火网
+			'''
+	}
+
+	SealWeapon32: {
+		DisplayName: 俺寻思改装砍炮
+		Tooltip:
+			'''
+			消耗子弹，40% 概率不消耗弹药
+			左键：狂暴大散射废铁弹雨，概率夹带多段反弹的废铁螺母
+			右键：Waaagh! 火箭冲锋，点火前冲挥舞巨型红漆砍刀刺刀并齐射螺旋狂飙废铁火箭（不消耗子弹）
+			'''
+	}
+
+	SealWeapon33: {
+		DisplayName: 蓝甲轨道无人机卡宾
+		Tooltip:
+			'''
+			左键：双发湛蓝脉冲弹，命中目标施加「光学标记」（+14% 召唤伤害与 +10 穿甲）
+			右键：消耗 14 法力部署最多 2 架盘式护航无人机；2 架就绪时右键同步齐射三联装高能轨道光束轰击标记目标
+			'''
+	}
+
+	SealWeapon34: {
+		DisplayName: 先锋战壕短刃
+		Tooltip:
+			'''
+			左键：三段快节奏刺斩连击（迅刺、反手挑割、前冲突刺）
+			右键：后撤佯步并掷出穿透投刃，标记目标「破绽暴露」
+			第三段突刺命中「破绽暴露」目标必暴击并造成 1.6 倍交叉斩爆发
+			'''
+	}
+
+	SealWeapon35: {
+		DisplayName: 堡垒破门重槌
+		Tooltip:
+			'''
+			按住左键蓄力并松开砸下，随蓄力扩大碎地冲击并施加「熔甲碎裂」
+			按住右键举槌格挡（正面减伤 55% 并抗击退），松开释放破门撞击
+			格挡敌方攻击可瞬间充能满蓄，使下一次左键无需等待直接重砸
+			'''
+	}
+
+	SealWeapon36: {
+		DisplayName: 决斗军刀圆盾
+		Tooltip:
+			'''
+			左键：三拍流畅击剑连段（斜削、上挑、长距突刺）
+			右键：16 帧精准圆盾招架，无伤化解敌方攻击并击碎前方小型弹幕
+			招架成功后触发「反刺就绪」，下一次左键疾驰突刺必暴击并爆发青色交叉斩
+			'''
+	}
+
+	SealWeapon37: {
+		DisplayName: 战壕长柄戟
+		Tooltip:
+			'''
+			左键：宽幅横斩与长距直刺交替；戟尖甜点区命中造成 1.45 倍伤害并积攒「枪势」（最高 3 层）
+			地面右键：撑杆向前上方高跃，免疫本段坠落伤害
+			空中右键：斜向长枪俯冲下刺，消耗全部「枪势」引爆大范围猩红震地坑
+			'''
+	}
+
+	SealWeapon38: {
+		DisplayName: 锯齿钩刃砍刀
+		Tooltip:
+			'''
+			左键：沉重劈砍与反手上钩连招，施加「链锯撕裂」流血
+			右键：射出铁链钩刃，命中轻型敌人直接拉拽至身前，命中首领或重型目标则将自身高速牵引贴近
+			钩索命中后短时间内按左键，升级为「屠夫处决重劈」并引爆灼热血裂冲击
+			'''
+	}
+
+	SealWeapon39: {
+		DisplayName: 女武神双翼刃
+		Tooltip:
+			'''
+			左键：高速双翼交错连斩；滞空时化作 360° 双翼旋斩（+18% 伤害），命中敌人可借力微悬停（每次起跳最多 3 次）
+			地面右键：旋风升龙斩将自身送入空中并劈出青风冲击
+			空中右键：朝瞄准方向掷出双道交叉弧线的「剪风翼刃」
+			'''
+	}
+
+	SealWeapon40: {
+		DisplayName: 神盾塔枪
+		Tooltip:
+			'''
+			左键：盾护冲锋直刺，移动速度越快伤害越高（最高 +35%）
+			按住右键：架起圣金塔盾（减伤 65%、免疫击退、拦截前方小型弹幕）；举盾时按左键立即发动盾击反冲
+			塔盾承受敌方攻击后进入「圣盾超载」，下一次反冲释放宽幅圣金冲击锥
+			'''
+	}
+
+	SealWeapon41: {
+		DisplayName: 相位收割巨镰
+		Tooltip:
+			'''
+			左键：蓄势慢起后骤然闪斩的相位弧线，并在 14 帧后于原弧线触发高穿甲「相位回响斩」
+			右键：向前相位闪烁突进并在原地留下旋转翠绿「回旋镰环」，短暂悬停后高速飞回切割沿途敌人
+			'''
+	}
+
+	SealWeapon42: {
+		DisplayName: 熔炉链锤
+		Tooltip:
+			'''
+			按住左键：在身周高速旋舞链锤积攒「熔炉热量」；松开后沿弧线狠甩而出，撞击敌人或墙体引爆熔渣
+			链锤旋转或飞行中按右键：触发「热能泄压」，引爆全部热量造成大范围熔渣爆发并施加「熔甲碎裂」，同时将链锤疾速拉回
+			未甩出时按右键可直接快速直抛链锤
+			'''
+	}
+
+	SealWeapon43: {
+		DisplayName: 雷暴薙刀
+		Tooltip:
+			'''
+			左键：四拍雷暴演武（挑斩、横扫、下劈、第四拍突刺并发射贯穿分叉雷矢）
+			按住右键：进入居合收刀架势（自带雷暴招架窗口），导雷环亮起鸣响瞬间松开或招架成功，斩出贯穿 26 格并连锁三段雷爆的「零延迟裂空斩」
+			'''
+	}
+
+	SealWeapon44: {
+		DisplayName: 旭日铁砧巨剑
+		Tooltip:
+			'''
+			左键：三段震地巨剑连击（挑空上撩、广域横扫、顶峰停顿蓄光后轰落的「铁砧劈裂」并喷发旭日火柱），施加「熔甲碎裂」
+			地面右键：以巨剑插地构筑旭日壁垒（减伤 60%），受击时在攻击者脚下引爆旭日火柱并强化下一次劈裂
+			空中右键：剑尖朝下发动「流星铁砧坠落」砸出巨型烈阳喷泉
+			'''
+	}
+
+	SealWeapon45: {
+		DisplayName: 虚空冠冕处刑刃
+		Tooltip:
+			'''
+			左键：三阶君王处刑连斩，第三段「君王裂隙斩」投射贯穿虚空弯月波并施加「裂隙裁决」，命中已受裁决者引爆交叉虚空裂隙
+			右键：展开 18 帧「虚空镜障」化解攻击并反闪至敌侧降下冠冕裁决；镜障冷却期间按右键可发射远程「虚空系锚枪」远程引爆裂隙
+			'''
+	}
+
+	SealWeapon46: {
+		DisplayName: 战壕自动步枪
+		Tooltip:
+			'''
+			左键：稳定曳光弹连射，命中叠加最多 3 层「压制瞄准」
+			右键：下挂破片榴弹，消耗压制层数扩大爆破半径并增加破片（1.5 秒冷却）
+			'''
+	}
+
+	SealWeapon47: {
+		DisplayName: 破门战斗霰弹枪
+		Tooltip:
+			'''
+			左键：5 发钢针霰弹齐射，近距伤害提升 25% 并施加「破片撕甲」
+			右键：发射穿甲独头弹并借后坐力向后跃退；命中破片撕甲目标触发碎甲暴击（0.9 秒冷却）
+			'''
+	}
+
+	SealWeapon48: {
+		DisplayName: 圣炉喷火器
+		Tooltip:
+			'''
+			左键：加压燃油火流，穿透敌人并附着「燃油浸润」（33% 概率不消耗凝胶）
+			右键：发射引燃信号弹，瞬间引爆范围内所有燃油浸润目标（1.1 秒冷却，不耗弹）
+			'''
+	}
+
+	SealWeapon49: {
+		DisplayName: 守望长管激光枪
+		Tooltip:
+			'''
+			无需弹药
+			左键：瞬发精准赤红激光，命中标记「光学锁定」
+			右键：超载电容贯穿光束，引爆光学锁定目标造成额外 60% 暴击重创（1.4 秒冷却）
+			'''
+	}
+
+	SealWeapon50: {
+		DisplayName: 双联风暴爆弹枪
+		Tooltip:
+			'''
+			消耗 .75 爆弹，25% 概率不消耗弹药
+			左键：双管交替火箭爆弹压制，附带微型延时引爆
+			右键：5 发扇形延时海怪爆弹齐射，嵌入目标后阶梯式连续引爆（2.2 秒冷却）
+			'''
+	}
+
+	SealWeapon51: {
+		DisplayName: 尖塔毒针步枪
+		Tooltip:
+			'''
+			33% 概率不消耗子弹
+			左键：高速低后坐晶毒细针，在目标体内嵌入最多 6 层毒针并施加剧毒
+			右键：发射催化引爆镖，一次性引爆全部毒针并向四周溅射追踪毒刺（1 秒冷却）
+			'''
+	}
+
+	SealWeapon52: {
+		DisplayName: 电磁电弧卡宾枪
+		Tooltip:
+			'''
+			无需弹药
+			左键：高压电弧弹，命中向附近敌人跳电并激活沿途接地桩电网络
+			右键：发射铜芯接地桩（最多 2 根），钉入地形或敌人成为高压联锁中继（1.6 秒冷却）
+			'''
+	}
+
+	SealWeapon53: {
+		DisplayName: 旋转突击机炮
+		Tooltip:
+			'''
+			50% 概率不消耗子弹
+			左键：六管机炮持续预热加速，每 3 发打出曳光穿甲弹并累积枪管热量
+			右键：热量达到 20% 时泄压喷射，发射随热量大幅增伤的贫铀穿甲核弹（1.2 秒冷却，不耗弹）
+			'''
+	}
+
+	SealWeapon54: {
+		DisplayName: 热能射线长炮
+		Tooltip:
+			'''
+			无需弹药
+			左键：炽红热能爆燃射线，穿透目标并叠加最多 6 层「热能失稳」
+			右键：磁压坍缩脉冲，引爆目标热能层数触发连锁热爆并向周围扩散层数（1.5 秒冷却）
+			'''
+	}
+
+	SealWeapon55: {
+		DisplayName: 脉冲加速卡宾枪
+		Tooltip:
+			'''
+			40% 概率不消耗子弹
+			左键：双轨蔚蓝脉冲弹，自动拐弯追击被「标定激光」锁定的敌人并获得伤害与暴击加成
+			右键：发射标定激光锁定最多 3 名目标并发射微型追踪镖；击杀锁定目标额外释放双追踪镖（1.3 秒冷却，不耗弹）
+			'''
+	}
+
+	SealWeapon56: {
+		DisplayName: 引力通量炮
+		Tooltip:
+			'''
+			无需弹药
+			左键：引力脉冲波，对高防御目标附加碎甲重压伤害并施加「重压减速」
+			右键：发射悬停「奇点锚点」（最多 1 枚），牵引附近常规敌人并使穿过的引力波超载扩大（2.4 秒冷却）
+			'''
+	}
+
+	SealWeapon57: {
+		DisplayName: 双轨攻城狙击炮
+		Tooltip:
+			'''
+			左键：超音速钨芯导轨弹，穿透 4 名目标并留下音爆激波，命中为电容充能（最多 3 格）
+			右键：消耗全部电容释放双轨攻城电离光廊，电容量越高威力、宽度与破甲越恐怖（2 秒冷却）
+			'''
+	}
+
+	SealWeapon58: {
+		DisplayName: 占兆星盘
+		Tooltip:
+			'''
+			左键：依调谐发射贯星窄锋或三弧星扇，在命中处烙下占兆星印（最多 3 枚）
+			右键：存在星印时收束引爆星芒十字斩，并赋予下 3 次施法预见双翼追踪弹；无星印时零魔力切换调谐模式
+			'''
+	}
+
+	SealWeapon59: {
+		DisplayName: 炽灰香炉
+		Tooltip:
+			'''
+			左键：抛射炽灰火团，落地燃起滞留灼烧火盆（最多 3 座）
+			右键：连锁引爆所有火盆引发递增回燃火柱；若身处火盆附近则借热气流跃升脱身
+			'''
+	}
+
+	SealWeapon60: {
+		DisplayName: 念动音叉
+		Tooltip:
+			'''
+			左键：释放念力震波——斥力模式强击退并在撞墙时震裂，涡流模式穿透并向内牵引非首领敌人
+			右键：瞬间反转念力极性并发动方向跃迁（斥力后撤跳，涡流前突进）
+			'''
+	}
+
+	SealWeapon61: {
+		DisplayName: 生灵圣杯
+		Tooltip:
+			'''
+			左键：发射蜿蜒生灵噬带并施加毒蚀，命中真实战斗目标积攒生灵充能（最多 6 层）
+			右键：于指针处安置或迁移生灵圣泉提供回复增益；瞄准圣泉且充能≥2时触发爆裂溢流并限量回复生命
+			'''
+	}
+
+	SealWeapon62: {
+		DisplayName: 灵歌钟铃
+		Tooltip:
+			'''
+			左键：敲出穿墙灵能音弧（挽歌重震混乱，凯歌高速多穿），并留下滞留钟鸣回响（最多 3 枚）
+			右键：存在回响时敲响大教堂丧钟同步引爆并串联回响电弧；无回响时零魔力切换挽歌/凯歌
+			'''
+	}
+
+	SealWeapon63: {
+		DisplayName: 裂隙咒典
+		Tooltip:
+			'''
+			左键：书写当前符印咒弹（尖牙/枷锁/冠冕）并悬停一张符文咒页（最多 3 页）
+			右键：合拢咒典令全部咒页急飞向指针汇聚引爆，不同符印种类越多威力越强；无咒页时零魔力切换轮转/锁定
+			'''
+	}
+
+	SealWeapon64: {
+		DisplayName: 回秒沙漏
+		Tooltip:
+			'''
+			左键：发射时之针，每第 2 发在半空冻结一枚秒影晶菱（最多 4 枚）
+			右键：首次施法于脚下落锚并回放全部秒影射向指针；再次施法安全回溯至时间锚点，在起止两处引发碎时震波
+			'''
+	}
+
+	SealWeapon65: {
+		DisplayName: 破法牧杖
+		Tooltip:
+			'''
+			左键：发射破法矢，对混沌恶魔与首领增伤 25%；穿过自身穹盾后跃迁为爆裂净世枪
+			右键：展开或迁移破法穹盾（盾内获庇护并减缓敌方弹幕）；直接右键点击穹盾可碎盾震退并返还 12 魔力
+			'''
+	}
+
+	SealWeapon66: {
+		DisplayName: 唤雷电杆
+		Tooltip:
+			'''
+			左键：瞬发锯齿雷弧，命中已部署雷霆电桩时将贯通整座电网并劈向邻近敌人
+			右键：于指针处钉入雷霆电桩（最多 3 座）；对着电桩右键可过载全网拉出切割雷轨并引爆最旧电桩
+			'''
+	}
+
+	SealWeapon67: {
+		DisplayName: 以太织梭
+		Tooltip:
+			'''
+			左键：射出织梭针，落点钉入以太丝针（最多 4 枚）并在相邻丝针间自动织出切割丝线
+			右键：崩断全部以太丝线沿线斩裂，若最新丝针在 540 像素内且安全，则沿丝瞬间掠步换位
+			'''
+	}
+
+	SealWeapon68: {
+		DisplayName: 猩红圣咏仪刃
+		Tooltip:
+			'''
+			左键：挥斩猩红灵能弧刃并施加灵液，命中真实目标凝聚环绕诗节（最多 4 枚）
+			右键：存在诗节时向指针突进掠步并齐射断头灵光（满 4 诗节绽放猩红玫瑰爆）；无诗节时零魔力切换狂咏/刈咏
+			'''
+	}
+
+	SealWeapon69: {
+		DisplayName: 苍穹圣咏匣
+		Tooltip:
+			'''
+			左键：咏唱当前乐章（辉光圣枪 / 风暴双星 / 安魂重力球），穿过圣咏光环可触发质变强化
+			右键：部署圣咏光环（最多 2 座）并轮换下一乐章；对光环右键或按住下键右键触发苍穹终曲大审判并获圣咏增幅
+			'''
+	}
+
+	SealWeapon70: {
+		DisplayName: 铁颅伺服仪
+		Tooltip:
+			'''
+			召唤一枚悬浮的铁颅伺服体，占用 1 个仆从栏位，持续发射激光脉冲
+			右键指令「探照齐射」：所有伺服体锁定光标并齐射穿透光束（冷却 3.5 秒）
+			'''
+	}
+
+	SealWeapon71: {
+		DisplayName: 黄铜三足哨炮
+		Tooltip:
+			'''
+			在地面部署一座黄铜三足哨炮，占用 1 个哨兵栏位，倾泻双联实弹连射
+			右键指令「超频压制扇扫」：所有哨炮向光标方向倾泻 5 发高击退扇形连射（冷却 4.5 秒）
+			'''
+	}
+
+	SealWeapon72: {
+		DisplayName: 甲壳撕裂诱囊
+		Tooltip:
+			'''
+			召唤一只高速扑击的甲壳撕裂幼体，仅占 0.5 个仆从栏位，撕咬并施加中毒
+			右键指令「信息素狂跃」：全体幼体向光标标记区高速合围飞扑，造成 1.45 倍伤害并施加剧毒（冷却 4 秒）
+			'''
+	}
+
+	SealWeapon73: {
+		DisplayName: 苍蓝护盾浮机
+		Tooltip:
+			'''
+			召唤一台苍蓝护盾浮机，占用 1 个仆从栏位，环绕护卫并连射脉冲弹
+			右键指令「联防脉冲壁」：浮机集结于光标侧释放震退冲击波，并赋予自身 3 秒 +8 防御与 5% 减伤（冷却 6 秒）
+			'''
+	}
+
+	SealWeapon74: {
+		DisplayName: 圣焰铜炉塔
+		Tooltip:
+			'''
+			在地面竖起一座圣焰铜炉塔，占用 1 个哨兵栏位，向敌人扫射穿透狱火波
+			右键指令「圣焰冲霄」：所有铜炉塔与光标处同步喷发直冲天际的圣焰火柱（冷却 5 秒）
+			'''
+	}
+
+	SealWeapon75: {
+		DisplayName: 翠金甲虫构装
+		Tooltip:
+			'''
+			召唤一只高速折返突刺的翠金甲虫构装，占用 1 个仆从栏位，附带 14 穿甲并概率施加灵液
+			右键指令「相位高斯聚焦」：全体甲虫瞬移成阵环绕光标，齐射穿透高斯聚焦射线（冷却 5 秒）
+			'''
+	}
+
+	SealWeapon76: {
+		DisplayName: 废铁旋翼调度器
+		Tooltip:
+			'''
+			召唤一架低空盘旋的废铁旋翼机，占用 1 个仆从栏位，扫射曳光弹并周期投掷弹跳土雷
+			右键指令「俯冲轰炸编队」：全体旋翼机高速掠过光标上空，抛洒连片弹跳废铁炸弹（冷却 5.5 秒）
+			'''
+	}
+
+	SealWeapon77: {
+		DisplayName: 苍穹截击浮翼
+		Tooltip:
+			'''
+			召唤一架高速压弯的苍穹截击浮翼，占用 1 个仆从栏位，激光标定目标并双联齐射离子弹
+			右键指令「导引飞弹齐射」：所有浮翼标定光标并齐射成对曲弧追踪微导弹（冷却 5 秒）
+			'''
+	}
+
+	SealWeapon78: {
+		DisplayName: 弧光特斯拉塔
+		Tooltip:
+			'''
+			部署一座弧光特斯拉塔，占用 1 个哨兵栏位，释放可弹跳 3 次的链式闪电并自动与邻近电塔相连
+			右键指令「超荷链式放电」：所有电塔向光标倾泻高压电弧，并同步点燃塔间全部高压连线（冷却 5.5 秒）
+			'''
+	}
+
+	SealWeapon79: {
+		DisplayName: 亚空间折镜灵仆
+		Tooltip:
+			'''
+			召唤一只几何瞬移的折镜灵仆，占用 1 个仆从栏位，齐射三联暗影焰追踪碎弹
+			右键指令「万花筒折跃齐射」：所有灵仆瞬间折跃为环阵，向光标中心交错穿透折射光束（冷却 5 秒）
+			'''
+	}
+
+	SealWeapon80: {
+		DisplayName: 攻城自动机兵
+		Tooltip:
+			'''
+			召唤一台重型双足攻城自动机兵，占用 2 个仆从栏位，以 18 穿甲转管机炮推进并践踏敌阵
+			右键指令「攻城全弹齐射」：所有机兵架稳底盘，齐射肩部破甲导弹与过载热束（冷却 6.5 秒）
+			'''
+	}
+
+	SealWeapon81: {
+		DisplayName: 金辉轨道中继碑
+		Tooltip:
+			'''
+			在空中悬停部署一座金辉轨道中继碑，占用 1 个哨兵栏位，扫射 24 穿甲烈阳穿透光矛
+			右键指令「轨道三角光矛」：所有中继碑三角标定光标，短暂锁定后引落毁天灭地的轨道光矛（最多联动 4 座增强威力，冷却 7 秒）
+			'''
+	}
+
+	SealWeapon82: {
+		DisplayName: 堡垒肩扛火箭筒
+		Tooltip:
+			'''
+			左键：发射高速穿甲破甲弹，命中产生强后坐力与破甲爆裂
+			右键：发射空爆破片弹，飞至准星距离或碰撞时散射 5 枚跳弹破片
+			消耗 .75 爆弹，25% 几率不消耗弹药；不破坏地形与城镇 NPC
+			'''
+	}
+
+	SealWeapon83: {
+		DisplayName: 收割者双联重机炮
+		Tooltip:
+			'''
+			左键：双管交替连射并持续加速射速，每第 4 发为高爆曳光弹
+			右键：展开装甲支架（抗击退、+10 防御）并齐射 4 发防空空爆破片弹
+			消耗 .75 爆弹，预热或架设期间 40% 几率省弹
+			'''
+	}
+
+	SealWeapon84: {
+		DisplayName: 震地攻城迫击炮
+		Tooltip:
+			'''
+			左键：抛射重型震地迫击炮弹，落地引发冲击波与两次延迟余震
+			右键：投掷标定烟雾弹，在地面拉出预警走廊后呼唤 3 发错峰滚进炮击
+			消耗 .75 爆弹；绝不破坏地形或伤害友善单位
+			'''
+	}
+
+	SealWeapon85: {
+		DisplayName: 掠食者双联激光炮
+		Tooltip:
+			'''
+			左键：瞬发双束平行高穿甲激光，灼烧并点燃目标
+			右键：短按或按住汇聚瞄准线，释放 2.35 倍伤害的超载红宝石光矛与熔渣爆裂
+			内置电容供能，无需弹药或魔力
+			'''
+	}
+
+	SealWeapon86: {
+		DisplayName: 旋风集束弹幕架
+		Tooltip:
+			'''
+			左键：发射跃升母弹，在准星距离上空分裂为 6 枚错峰引爆的集束子雷
+			右键：平射 4 枚低空微导扇面火箭，自动微调追踪视野内敌对目标
+			消耗 .75 爆弹；绝不误伤城镇 NPC 与小动物
+			'''
+	}
+
+	SealWeapon87: {
+		DisplayName: 狼蛛重型自动炮台
+		Tooltip:
+			'''
+			左键：在准星地面部署装甲双联自动重炮台（最多同时存在 2 座）
+			右键：下达火控集火指令，令所有炮台转向准星并齐射 3 枚穿甲微火箭
+			不占用常规召唤栏位，自动规避友善单位与小动物
+			'''
+	}
+
+	SealWeapon88: {
+		DisplayName: 女武神磁轨加速炮
+		Tooltip:
+			'''
+			左键按住：三段电磁导轨蓄力，松开发射超高速贯通脱壳穿甲弹（最高 2.6 倍伤害）并带强烈后坐力
+			右键：瞬发速射磁轨弹，并释放近距离磁暴排气锥击退贴身敌人
+			消耗 .75 爆弹
+			'''
+	}
+
+	SealWeapon89: {
+		DisplayName: 奇点引力坍缩重炮
+		Tooltip:
+			'''
+			左键：发射脉冲引力井，轻柔牵引附近非首领敌人并施加「引力碾压」，随后内爆（最多 2 个）
+			右键：立刻连锁引爆全部活跃引力井，附加基于敌人生命上限的破甲碾压伤害
+			仅影响敌对目标，不扰动城镇 NPC 与地形
+			'''
+	}
+
+	SealWeapon90: {
+		DisplayName: 日怒重型等离子攻城炮
+		Tooltip:
+			'''
+			左键按住：蓄力发射大弧线太阳等离子攻城弹，爆炸后留下持续 2.5 秒的安全等离子余烬区
+			右键：热能排泄横扫，清空蓄积热量并解除过热锁定，释放等离子浪潮且获得「热能排泄」增益
+			高热量会短暂锁止左键而非致死
+			'''
+	}
+
+	SealWeapon91: {
+		DisplayName: 舰队宏炮齐射标定仪
+		Tooltip:
+			'''
+			左键：在地面拉出 5 道轨道预警走廊，警报后依次降下 5 发错峰舰队宏炮弹
+			右键：近距精确锁点，更快降下 3 发叠加穿甲钻地宏炮
+			清晰地面预警，绝不破坏物块或伤害城镇 NPC
+			'''
+	}
+
+	SealWeapon92: {
+		DisplayName: 圣盾光矛阵列呼唤器
+		Tooltip:
+			'''
+			左键：四阶段轨道光矛打击（走廊预警 -> 天穹裂隙开启 -> 持续阶梯光柱与地面激波 -> 冷却余烬）
+			右键：剪刀双光矛阵列，从左右两侧向中心夹击并触发中央压力环爆
+			遵循减闪安全上限，不破坏地形
+			'''
+	}
+
+	SealWeapon93: {
+		DisplayName: 旋风拂晓灭绝信标炮
+		Tooltip:
+			'''
+			左键：投射四阶段延迟旋风超级武器信标（锚定预警 -> 天穹钻探 -> 三轮错峰日冕火柱喷发 -> 冷却余烬场）
+			右键：若信标正在倒计时则立刻零耗魔紧急过载引爆；否则发射延迟爆裂的太阳光矛标枪
+			严格限制同时激活数量与闪光强度，绝不破坏世界地形或城镇
+			'''
+	}
+
+	VelvetSilencerDiapason: {
+		DisplayName: 静默丝绒音叉
+		Tooltip:
+			'''
+			+8 防御，+14% 全伤害，+10% 暴击率，+16% 移速与机动加速度
+			免疫沉默与混乱
+			寂静节拍：每第 4 次命中或踩中环绕视觉节拍点时，在目标身后织出延迟斩裂的紫金处决轨迹
+			静默护佑：单次承受 ≥15% 最大生命伤害时触发 2.5 秒韵律护盾并反击两枚静默金刃（冷却 10 秒）
+			'''
+	}
+
+	WatchBastionSignet: {
+		DisplayName: 街垒守军印戒
+		Tooltip:
+			'''
+			守望中士授予的防线徽记
+			+6 防御与 +8% 暴击率，立足地面或楼层时免疫击退
+			承受重击时激发「守望坚志」（6秒冷却）
+			'''
+	}
+
+	WatchLanternCharm: {
+		DisplayName: 守望提灯挂饰
+		Tooltip:
+			'''
+			灯卫授予的黑钟城区信物
+			+4 防御与持续生命恢复，并在黑暗中散发温暖提灯光
+			身处城镇居民、友军或守望战局附近时额外 +4 防御与 6% 减伤
+			'''
+	}
+
+	WatchSignalHorn: {
+		DisplayName: 钟区守望号角
+		Tooltip:
+			'''
+			黑钟城区守望战役的实战指令号角
+			左键：战中召集附近居民，或加固最近街垒并呼唤齐射
+			右键：战中立即展开提灯庇护穹顶或圣盾护墙抵御震爆
+			战外使用：查看黑钟城区双线战史与指引
+			'''
+	}
+}
+
+Projectiles: {
+	BoltProjectile.DisplayName: .75 爆弹
+	ChainswordSawProjectile.DisplayName: 链锯撕裂刃
+	PlasmaBoltProjectile.DisplayName: 等离子束
+	ChaosBoltProjectile.DisplayName: 混沌爆弹
+	WarpFlameProjectile.DisplayName: 亚空间魔火
+	GaussBeamProjectile.DisplayName: 高斯剥离射线
+	FieldRay.DisplayName: 能量束
+	GreatCleave.DisplayName: 剔骨者横扫
+	HostileVolley.DisplayName: 异界弹幕
+	MassDetonation.DisplayName: 质量反应内爆
+	PowerArc.DisplayName: 动力电弧
+	SeismicWave.DisplayName: 雷霆震波
+	StormJavelin.DisplayName: 风暴投矛
+	StormNova.DisplayName: 风暴新星
+	ReaperSweep.DisplayName: 王朝收割射线
+	Inbound.DisplayName: 战术指示
+	SupportPulse.DisplayName: 冲击波
+	SupportRocket.DisplayName: 支援火箭
+	CannonShell.DisplayName: 机甲炮弹
+	ChainswordSlash.DisplayName: 链锯连斩
+	DoctrineBladeProj.DisplayName: 军团战技刃影
+	DoctrineLanceProj.DisplayName: 军团战技光矛
+	DoctrineShockwaveProj.DisplayName: 军团战技冲击波
+	DoctrineZoneProj.DisplayName: 军团战技力场
+	ThrusterDashWake.DisplayName: 喷射冲刺冲击波
+	ThrusterGroundRipple.DisplayName: 动力甲震地余波
+	ThrusterSlamWave.DisplayName: 动力甲俯冲震击
+	ThunderArc.DisplayName: 雷霆连锁电弧
+	ThunderHammerSwing.DisplayName: 雷霆战锤重击
+	ThunderImpact.DisplayName: 雷霆震地冲击
+	BroodBlastProj.DisplayName: 孢囊裂爆
+	BroodGlobProj.DisplayName: 腐蚀孢滴
+	BroodPodProj.DisplayName: 虫巢孢囊
+	JudgementColumn.DisplayName: 灾厄凝视
+	OathGlaiveSwingProj.DisplayName: 誓约战刃斩击
+	OathGlaiveThrowProj.DisplayName: 誓约回旋战刃
+	OathWaveProj.DisplayName: 誓约金弧
+	VigilBeamProj.DisplayName: 守望棱镜射线
+	VigilMirrorProj.DisplayName: 守望棱镜锚点
+	BrassAnvilCleaveProj.DisplayName: 铁砧碎甲斩
+	BrassChainProj.DisplayName: 熔炉坠链
+	BrassDeflectableProj.DisplayName: 金兆铜刃波
+	BrassGunlineSalvoProj.DisplayName: 友军炮线齐射
+	BrassSkySwordProj.DisplayName: 天穹神机巨剑
+	BrassSlagProj.DisplayName: 血渣烈弹
+	BroodheartAcidPoolProj.DisplayName: 蚀骨酸池
+	BroodheartLashProj.DisplayName: 甲壳毒鞭
+	BroodheartSporeProj.DisplayName: 巢心孢雷
+	BroodheartSymbioteBolt.DisplayName: 共生灵能毒刺
+	CanticlesArcBeamProj.DisplayName: 圣咏灵光束
+	CanticlesAstralPinProj.DisplayName: 以太丝针
+	CanticlesBioFontProj.DisplayName: 生灵圣泉
+	CanticlesBrazierProj.DisplayName: 炽灰火盆
+	CanticlesChimeProj.DisplayName: 灵能钟弧
+	CanticlesChoirHaloProj.DisplayName: 圣咏光环
+	CanticlesChronoAnchorProj.DisplayName: 时间锚点
+	CanticlesChronoNeedleProj.DisplayName: 时之针
+	CanticlesCinderProj.DisplayName: 炽灰火团
+	CanticlesCrescentProj.DisplayName: 猩红灵弧
+	CanticlesDartProj.DisplayName: 占兆星矢
+	CanticlesEmpyreanShotProj.DisplayName: 苍穹圣咏弹
+	CanticlesHexBoltProj.DisplayName: 符印咒弹
+	CanticlesHexPageProj.DisplayName: 悬浮咒页
+	CanticlesLeechProj.DisplayName: 生灵噬带
+	CanticlesNullBoltProj.DisplayName: 破法矢
+	CanticlesNullWardProj.DisplayName: 破法穹盾
+	CanticlesOmenMarkProj.DisplayName: 占兆星印
+	CanticlesSecondEchoProj.DisplayName: 冻结秒影
+	CanticlesShuttleProj.DisplayName: 以太织梭针
+	CanticlesSigilBurstProj.DisplayName: 灵能圣印爆裂
+	CanticlesStormPylonProj.DisplayName: 雷霆电桩
+	CanticlesTollEchoProj.DisplayName: 钟鸣回响
+	CanticlesWaveProj.DisplayName: 念力震波
+	CohortBeamProj.DisplayName: 集群光束
+	CohortBlastProj.DisplayName: 集群冲击波
+	CohortBoltProj.DisplayName: 集群火力弹
+	CohortUnit70.DisplayName: 铁颅伺服体
+	CohortUnit71.DisplayName: 黄铜三足哨炮
+	CohortUnit72.DisplayName: 甲壳撕裂幼体
+	CohortUnit73.DisplayName: 苍蓝护盾浮机
+	CohortUnit74.DisplayName: 圣焰铜炉塔
+	CohortUnit75.DisplayName: 翠金甲虫构装
+	CohortUnit76.DisplayName: 废铁旋翼机
+	CohortUnit77.DisplayName: 苍穹截击浮翼
+	CohortUnit78.DisplayName: 弧光特斯拉塔
+	CohortUnit79.DisplayName: 折镜灵仆
+	CohortUnit80.DisplayName: 攻城自动机兵
+	CohortUnit81.DisplayName: 金辉轨道中继碑
+	ColossusPlasmaShell.DisplayName: 巨像等离子磁轨弹
+	ColossusShockwave.DisplayName: 巨像震荡冲击波
+	ColossusSiegeBeam.DisplayName: 巨像攻城震地光矛
+	ConvoyBatonShell.DisplayName: 撼地标定炮弹
+	ConvoyVoxBolt.DisplayName: 压制激光弹
+	EdgeChargeProj.DisplayName: 蓄力战技
+	EdgeFlailProj.DisplayName: 熔炉链锤头
+	EdgeGaleBladeProj.DisplayName: 剪风翼刃
+	EdgeGuardProj.DisplayName: 架势格挡
+	EdgeHookProj.DisplayName: 锯齿铁钩
+	EdgeImpactProj.DisplayName: 近战冲击波
+	EdgePhaseRingProj.DisplayName: 相位回旋镰环
+	EdgePlungeProj.DisplayName: 空中下刺
+	EdgeSwingProj.DisplayName: 锋刃斩击
+	EdgeTempestBoltProj.DisplayName: 雷暴居合裂闪
+	EdgeThrownDirkProj.DisplayName: 战壕投刃
+	EdgeVoidRiftProj.DisplayName: 虚空裂隙斩波
+	EpitaphChoirWave.DisplayName: 圣咏声弧
+	EpitaphEchoPulse.DisplayName: 立体共鸣爆发
+	EpitaphGateBeam.DisplayName: 相位高斯射线
+	EpitaphPhaseSlash.DisplayName: 相位镰弧
+	EpitaphResonanceWave.DisplayName: 共鸣音浪
+	EpitaphRiftGateProj.DisplayName: 空间裂隙门
+	EpitaphRiftLanceProj.DisplayName: 维度高斯枪束
+	EpitaphTuningAnchor.DisplayName: 浮空调音锚
+	FusilladeArcBoltProj.DisplayName: 电磁电弧弹
+	FusilladeArcLinkProj.DisplayName: 高压联锁电弧
+	FusilladeArcPylonProj.DisplayName: 铜芯接地桩
+	FusilladeBioSplinterProj.DisplayName: 剧毒追踪刺
+	FusilladeBreacherSlugProj.DisplayName: 破门穿甲独头弹
+	FusilladeBuckshotProj.DisplayName: 破门钢针霰弹
+	FusilladeCatalystDartProj.DisplayName: 催化引爆镖
+	FusilladeCollapsePulseProj.DisplayName: 磁压坍缩脉冲
+	FusilladeDepletedCoreProj.DisplayName: 贫铀穿甲核弹
+	FusilladeFlameJetProj.DisplayName: 圣炉燃油火流
+	FusilladeFlareCanisterProj.DisplayName: 引燃信号弹
+	FusilladeFlashBlastProj.DisplayName: 燃油闪爆
+	FusilladeFragGrenadeProj.DisplayName: 下挂破片榴弹
+	FusilladeGravitonWaveProj.DisplayName: 引力通量波
+	FusilladeLongLasBeamProj.DisplayName: 长管激光束
+	FusilladeMarkerBeamProj.DisplayName: 标定激光束
+	FusilladeMicroSeekerProj.DisplayName: 微型追踪镖
+	FusilladeNeedleProj.DisplayName: 晶毒细针
+	FusilladePulseBoltProj.DisplayName: 蔚蓝脉冲弹
+	FusilladeRailSlugProj.DisplayName: 超音速导轨弹
+	FusilladeRotaryRoundProj.DisplayName: 旋转机炮弹
+	FusilladeShrapnelProj.DisplayName: 破片弹片
+	FusilladeSiegeLanceProj.DisplayName: 双轨攻城光廊
+	FusilladeSingularityOrbProj.DisplayName: 奇点锚点
+	FusilladeStormBlastProj.DisplayName: 海怪连锁爆破
+	FusilladeStormBoltProj.DisplayName: 双联风暴爆弹
+	FusilladeThermalNovaProj.DisplayName: 热能连锁新星
+	FusilladeThermalRayProj.DisplayName: 爆燃热能射线
+	FusilladeTracerProj.DisplayName: 战壕曳光弹
+	InsigniaBeamProj.DisplayName: 徽记光束
+	InsigniaBladeProj.DisplayName: 徽记战刃
+	InsigniaBoltProj.DisplayName: 徽记弹药
+	InsigniaFieldProj.DisplayName: 徽记战术场域
+	InsigniaWingProj.DisplayName: 徽记战术体
+	OrchardAllyFlameProj.DisplayName: 先遣净火
+	OrchardHazardProj.DisplayName: 枯园毒刺
+	OrchardRelicBolt.DisplayName: 净炉火花
+	OrdnanceAutocannonProj.DisplayName: 重机炮弹丸
+	OrdnanceBarrageBeaconProj.DisplayName: 舰队宏炮信标
+	OrdnanceBlastProj.DisplayName: 重型军械爆裂
+	OrdnanceChargeProj.DisplayName: 重炮蓄力控制器
+	OrdnanceClusterBombletProj.DisplayName: 集束子雷
+	OrdnanceClusterCarrierProj.DisplayName: 集束母弹
+	OrdnanceCyclonicProj.DisplayName: 旋风灭绝信标
+	OrdnanceGravWellProj.DisplayName: 奇点引力井
+	OrdnanceLascannonFocusProj.DisplayName: 激光汇聚准星
+	OrdnanceLascannonProj.DisplayName: 重型激光炮束
+	OrdnanceMacroShellProj.DisplayName: 轨道宏炮弹
+	OrdnanceMicroMissileProj.DisplayName: 低空微导火箭
+	OrdnanceMortarFlareProj.DisplayName: 滚进炮击标定弹
+	OrdnanceMortarProj.DisplayName: 震地迫击炮弹
+	OrdnanceOrbitalLanceProj.DisplayName: 圣盾轨道光矛
+	OrdnancePlasmaSiegeProj.DisplayName: 日怒等离子攻城弹
+	OrdnanceRailSlugProj.DisplayName: 超高速磁轨穿甲弹
+	OrdnanceRocketProj.DisplayName: 堡垒肩扛火箭
+	OrdnanceSentryProj.DisplayName: 狼蛛自动重炮台
+	OrdnanceShrapnelProj.DisplayName: 空爆破片
+	OrdnanceSolarSpearProj.DisplayName: 延迟太阳光矛
+	OrdnanceThermalPoolProj.DisplayName: 等离子余烬区
+	OrdnanceVentArcProj.DisplayName: 热能排泄弧波
+	OutridersAllyArtilleryProj.DisplayName: 自律重型攻城炮
+	OutridersAllyDroneProj.DisplayName: 协同战术无人机
+	OutridersAllyServoProj.DisplayName: 炮台近防伺服机
+	OutridersArtilleryBlastProj.DisplayName: 攻城炮震爆冲击
+	OutridersArtilleryShellProj.DisplayName: 攻城高爆炮弹
+	OutridersEnemyShotProj.DisplayName: 边疆敌军弹药
+	OutridersRigFlakProj.DisplayName: 废铁防空爆弹
+	OutridersRigRamProj.DisplayName: 尖刺撞角冲击
+	OutridersSuitMissileProj.DisplayName: 蔚蓝追踪微导弹
+	OutridersSuitRailProj.DisplayName: 蔚蓝脉冲磁轨束
+	PortentsHazardProj.DisplayName: 异象天罚震波
+	RefractionEchoBoltProj.DisplayName: 折光回响矛
+	RefractionFoldedLanceProj.DisplayName: 折光星矛
+	RefractionMirrorSlashProj.DisplayName: 镜影斩波
+	RefractionNegSweepProj.DisplayName: 正空间晶格射线
+	RefractionSkyLanceProj.DisplayName: 天穹星仪矛
+	ReliquaryArcProj.DisplayName: 伏特连锁电弧
+	ReliquaryPulseProj.DisplayName: 圣匣共鸣波
+	ReliquarySporeProj.DisplayName: 突触酸液孢子云
+	ScourgeCleaverProj.DisplayName: 熔炉重劈
+	ScourgeHazardProj.DisplayName: 灾厄余波
+	ScourgeSlagWaveProj.DisplayName: 断桥熔渣波
+	ScourgeSparkBoltProj.DisplayName: 净火引信
+	ScourgeSporeCloudProj.DisplayName: 疫塔孢子云
+	ScourgeSporeOrbProj.DisplayName: 腐息孢囊
+	TrialsHazardProj.DisplayName: 试炼火力
+	VelvetCrescentProj.DisplayName: 五线谐振月刃
+	VelvetLanceSpearProj.DisplayName: 友军静默长枪
+	VelvetOrganPipeProj.DisplayName: 崩塌管风琴柱
+	VelvetPulseWaveProj.DisplayName: 丝绒节拍脉冲
+	VelvetRelicShardProj.DisplayName: 静默反击金刃
+	VelvetRelicTraceProj.DisplayName: 音叉处决轨迹
+	VelvetRoseBeamProj.DisplayName: 玫瑰天穹光枪
+	VelvetSunderProj.DisplayName: 现实裂隙
+	VelvetTraceProj.DisplayName: 处决轨迹弦
+	WatchRiftBolt.DisplayName: 裂隙破口弹
+	WatchShockWave.DisplayName: 亚空间震荡波
+	ApothecaryArcBolt.DisplayName: 鸟卜仪电弧矢
+	ApothecaryBioPulse.DisplayName: 生物震荡脉冲
+	ApothecaryCleaveArc.DisplayName: 动力斩击波
+	ApothecaryPsyLance.DisplayName: 灵焰穿刺枪
+	ApothecaryPsyWave.DisplayName: 亚空间冲击环
+	ApothecaryRitualAnchor.DisplayName: 星界觉醒方尖碑
+	ApothecaryWarpBolt.DisplayName: 亚空间异光弹
+	ApothecaryWarpShear.DisplayName: 星界裂隙光柱
+	VeteransChainaxeRushProj.DisplayName: 处决突进裂斩
+	VeteransGaussArcProj.DisplayName: 分子剥离链弧
+	VeteransLasHotshotProj.DisplayName: 高能过载激光
+	VeteransMeltaLanceProj.DisplayName: 熔渣破甲热矛
+	VeteransMeltaSlagProj.DisplayName: 炽热熔渣热池
+	VeteransPowerGuardProj.DisplayName: 动力场格挡反刺
+	VeteransPowerRiposteArcProj.DisplayName: 反击动力电弧
+	VeteransSonicPulseProj.DisplayName: 共振碎音脉冲
+	VeteransStormBoltProj.DisplayName: 风暴引雷天殛
+	VeteransStormSpireProj.DisplayName: 风暴引雷塔
+	VeteransStormVaultProj.DisplayName: 风暴跃击穿刺
+	VeteransWarpRiftProj.DisplayName: 亚空间裂隙涡旋
+	VeteransWarpShardProj.DisplayName: 亚空间裂隙碎片
+}
+
+NPCs: {
+	ChaosSpaceMarine.DisplayName: 混沌星际战士
+	KhorneBloodletter.DisplayName: 恐虐放血鬼
+	NurglePlaguebearer.DisplayName: 纳垢瘟疫携带者
+	TzeentchPinkHorror.DisplayName: 奸奇粉红惧妖
+	TzeentchBlueHorror.DisplayName: 奸奇蓝色惧妖
+	SlaaneshDaemonette.DisplayName: 色孽欲魔
+	TyranidHormagaunt.DisplayName: 泰伦刀虫
+	NecronWarrior.DisplayName: 太空死灵战士
+	Termagant.DisplayName: 泰伦枪虫
+	TyranidWarrior.DisplayName: 泰伦武士虫
+	Scarab.DisplayName: 冥工圣甲虫
+	FlayedOne.DisplayName: 死灵剥皮者
+	Nurgling.DisplayName: 纳垢灵
+	Berserker.DisplayName: 吞世者狂战士
+	PlagueMarine.DisplayName: 死亡守卫瘟疫战士
+	RubricMarine.DisplayName: 千子红字战士
+	NoiseMarine.DisplayName: 帝皇之子噪音战士
+	NecronOverlord.DisplayName: 太空死灵霸主
+	ReanimationOrb.DisplayName: 复活球
+	Bloodthirster.DisplayName: 嗜血狂魔
+	GreatUncleanOne.DisplayName: 大不净者
+	BlightBud.DisplayName: 腐生孢囊
+	LordOfChange.DisplayName: 万变魔君
+	MirrorShard.DisplayName: 幻象之镜
+	KeeperOfSecrets.DisplayName: 守密者
+	HiveTyrant.DisplayName: 虫巢暴君
+	BrassAvatar.DisplayName: 黄铜熔炉化身
+	BroodheartIncubator.DisplayName: 虫巢孵化囊
+	BroodheartMatriarch.DisplayName: 巢心母体
+	EnvoysEmissary.DisplayName: 远征使者
+	EpitaphChoirNode.DisplayName: 共鸣圣钟
+	EpitaphTombGate.DisplayName: 空间相位门塔
+	OrchardColossus.DisplayName: 枯园花骸
+	OrchardHeartPod.DisplayName: 腐脉心囊
+	OutridersAzureDrone.DisplayName: 蔚蓝联动无人机
+	OutridersAzureMarksman.DisplayName: 蔚蓝脉冲射手
+	OutridersAzureSuit.DisplayName: 蔚蓝喷射战甲
+	OutridersCoilWalker.DisplayName: 电弧线圈步行兵
+	OutridersScrapRunner.DisplayName: 废铁冲锋掠袭兵
+	OutridersScrapSkirmisher.DisplayName: 废铁防空炮手
+	OutridersScrapTruck.DisplayName: 废铁冲撞战车
+	OutridersServoSkitter.DisplayName: 黄铜伺服破坏蛛
+	OutridersSiegeAutomaton.DisplayName: 重型攻城自动机
+	PortentsAnomalyNpc.DisplayName: 异象核心实体
+	PortentsNodeNpc.DisplayName: 异象谐振节点
+	RefractionAvatar.DisplayName: 折光终相
+	RefractionPrismNodeNpc.DisplayName: 折光晶核
+	ScourgeCounterNode.DisplayName: 战区反制机关
+	TrialsFoeNpc.DisplayName: 试炼构体
+	TrialsObjectiveNpc.DisplayName: 试炼核心节点
+	VelvetCantorNpc.DisplayName: 丝绒无面咏者
+	VelvetResonatorNpc.DisplayName: 圣殿共鸣管核
+	VelvetShackleNpc.DisplayName: 玫瑰谐振枷锁
+	WatchShockBomb.DisplayName: 亚空间震爆弹
+	ApothecaryAstralWarden.DisplayName: 帷幕星界守望者
+	ApothecaryWarpConduit.DisplayName: 亚空间危厄导管
+	ApothecaryWarpEcho.DisplayName: 亚空间回响
+}
+
+Keybinds: {
+	DebugPanel.DisplayName: 开关单人调试面板
+	Eject.DisplayName: 离开机甲 / 虫巢战役借调骑士
+	LegionArt.DisplayName: 激活军团战技
+	LegionCodex.DisplayName: 开关军团战技选择界面
+	PowerParry.DisplayName: 动力甲精确格挡
+	VectorEvade.DisplayName: 动力甲八向矢量闪避
+	WarAtlas.DisplayName: 战区星图
+	ApothecaryPanel.DisplayName: 打开药剂师改造型录
+	ApothecarySkill.DisplayName: 药剂师主动技 / 仪典共鸣
+	BattleAction.DisplayName: 战场交互与反制
+}
+
+DebugPanel: {
+	ToDay: 切到白天 12:00
+	ToNight: 切到黑夜 00:00
+	TimeLockOn: 锁定时间：开启
+	TimeLockOff: 锁定时间：关闭
+	FlyOn: 飞行：开启
+	FlyOff: 飞行：关闭
+	GodOn: 无敌：开启
+	GodOff: 无敌：关闭
+	Title: 40K  调试
+	Kit: 领取装备包
+	Heal: 回满生命
+	Cool: 清空热量
+	Clear: 清除测试怪
+	Chaos: 混沌星际战士
+	Khorne: 恐虐放血鬼
+	Nurgle: 纳垢瘟疫携带者
+	Tzeentch: 奸奇粉红惧妖
+	Slaanesh: 色孽欲魔
+	Tyranid: 泰伦刀虫
+	Necron: 太空死灵战士
+	All: 召唤全部 7 只
+	Description: 打开战地手册与单人调试工具
+	Help: 用 /wh40k guide 查看战役。单人模式下用 /wh40k wrath 安全领取帝皇之怒体验包，或用 /wh40k ui 打开调试面板。
+	Single: 调试功能仅限存活的单人角色使用。
+	SpawnHelp: 可用 /wh40k spawn all 或在面板中选择怪物。
+	BadKit: 装备包可选 wrath / weapons / armor / support / signals / salvage / plasma
+	Given: 装备已发放。背包放不下的物品会留在脚边。
+	Play: 常用
+	KitTab: 武备
+	ChaosTab: 混沌
+	XenosTab: 异形
+	SiegeTab: 战役
+	SupportTab: 支援
+	PinkDrill: 粉红惧妖分裂
+	StraightDrill: 直线对照
+	SplitDrill: 双目标重演
+	Replay: 重置本场训练
+	RiftOn: 开启天空裂隙
+	RiftOff: 关闭天空裂隙
+	Guide: 战地手册
+	MoreWeapons: 进阶武器包
+	ExtraArmor: 护甲与勋章
+	SupportKit: 机甲与支援
+	Signals: 入侵与首领信物
+	Salvage: 战役材料包
+	PlasmaOnly: 领取枪与核心
+	Here: 在此重新布靶
+	StopDrill: 结束本场训练
+	Legion: 四神战帮
+	Xenos: 异形小队
+	Roster: 召唤全部 17 只
+	Hive: 虫巢入侵
+	Dynasty: 墓穴苏醒
+	Rift: 亚空间风暴
+	StopSiege: 结束演练
+	Dread: 无畏机甲
+	Knight: 帝国骑士
+	Bail: 离开机甲
+	Recharge: 重置支援冷却
+	Supply: 空投补给箱
+	Airstrike: 雷翼空袭
+	Orbital: 轨道打击标记
+	Confirm: 确认轨道打击
+	Cancel: 取消标记
+	GearNote: 信物会开启正式战役。背包满时请留意脚边。
+	BossNote: 面板演练不计战绩，不掉落战利品。
+	DrillNote: 在右侧留出 30 格，使用等离子枪右键过载。
+	RadioNote: 点击支援将瞄准身前 18 格。轨道打击需再确认。
+	SpawnNote: 清除操作只影响测试目标和演练。
+	WrathAlreadyReady: "[帝皇之怒] 体验装备已齐备（未重复发放，也未改动现有装备与世界战绩）。"
+	WrathCooled: "[帝皇之怒] 已重置机甲整备、支援冷却、军团战技冷却与等离子热量（未改变世界战绩或永久设置）。"
+	WrathGuideArmor: "  · 动力甲与武装：穿齐阿斯塔特三件套后空中再跳喷射、双击左右冲刺、空中下+跳俯冲；链锯剑三连/右键蓄热锯切，爆弹枪右键三连克拉肯弹，雷霆战锤蓄力震地/右键跃击。"
+	WrathGuideLegions: "  · 军团战技：穿齐动力甲或终结者套（机甲外且非靶场）按 {0} 释放战技、按 {1} 打开军团典籍；单人可在帝怒页或 /wh40k legion trial 临时试用全部 24 支军团。"
+	WrathGuidePanel: "  · 面板入口：按 O 或输入 /wh40k ui wrath 打开帝皇之怒页，可切换军团、开启/结束军团试用、重置冷却或发起不计战绩的演练。"
+	WrathGuideSupport: "  · 机甲与支援：在开阔地表部署无畏（地面/空中右键震地）或骑士（右键六联锁敌齐射），按 {0} 或坐骑键离舱；轨道打击需 8 秒内二次确认并撤出红线。"
+	WrathIssued: "[帝皇之怒] 已安全补齐 {0} 件装备与 {1} 发爆弹（未覆盖现有装备，未改变世界战绩或永久设置）。"
+	WrathIssuedBagArmor: "[帝皇之怒] 已安全发放 {0} 件核心装备与 {1} 发爆弹。已保留你当前穿戴的护甲，动力甲已放入空背包格（穿齐三件启用喷射背包与军团战技）。"
+	WrathIssuedEquipped: "[帝皇之怒] 已安全发放 {0} 件核心装备与 {1} 发爆弹，并已将动力甲穿入空闲护甲栏（未改变世界战绩或永久设置）。"
+	WrathLegionCodex: 军团典籍 [{0}]
+	WrathLegionCycle: 切换：{0}
+	WrathLegionNeedTrial: "[帝皇之怒] 「{0}」尚未在当前进度解锁。可在 O 面板帝怒页点击「开启军团试用」或输入 /wh40k legion trial 进行单人临时试用（不影响战绩）。"
+	WrathLegionNormalTag: 正常进度
+	WrathLegionStatus: "[帝皇之怒] 当前军团：{0} · {1} | 可用 {2}/{3}（{4}）| 冷却 {5:0.0}秒 | 快捷键：[{6}] 释放、[{7}] 典籍"
+	WrathLegionTrialAlready: "[帝皇之怒] 单人军团试用已在开启中（已重置战技冷却）；可在帝怒页点击「结束军团试用」或输入 /wh40k legion end 随时恢复。"
+	WrathLegionTrialEnded: "[帝皇之怒] 已结束军团试用，恢复正常进度解锁（未修改任何世界战绩或永久解锁）。"
+	WrathLegionTrialEndedRestored: "[帝皇之怒] 已结束军团试用并切回「{0}」，恢复正常进度解锁（未修改任何世界战绩或永久解锁）。"
+	WrathLegionTrialOff: 结束军团试用
+	WrathLegionTrialOn: 开启军团试用
+	WrathLegionTrialStarted: "[帝皇之怒] 已开启单人军团试用：可临时切换体验全部 24 支军团（按 {0} 选军团、按 {1} 放战技，穿齐动力甲生效）；结束试用或退出时自动恢复，不影响战绩与永久解锁。"
+	WrathLegionTrialTag: 试用中
+	WrathLegionUsage: 用法：/wh40k legion [ui|next|set <名称>|trial|end|cd|cast|status]
+	WrathNoSpace: "[帝皇之怒] 背包空位不足：需要 {0} 格空位，当前仅剩 {1} 格（还差 {2} 格）。未发放物品，也未覆盖现有装备；清出空位后再用 /wh40k wrath 或 O 面板启动。"
+	WrathNote: 单人安全体验 · 不覆盖装备 · 不改战绩与设置
+	WrathQuick: 帝皇之怒 · 安全领取体验装备包
+	WrathResetCd: 重置支援/战技冷却
+	WrathTab: 帝怒
+	WrathUsage: 用法：/wh40k wrath [pack|ui|guide|reset|legion]
+	WrathUsageBtn: 查看操作说明
+	ChapterBoardKnight: C 登机：借骑士
+	ChapterBrood: C：虫巢降临演练
+	ChapterBroodBoard: C：借用帝国骑士
+	ChapterBroodSkip: C：跳过序幕开战
+	ChapterEnded: "[三章演练] 已退出当前章节演练。"
+	ChapterExit: 退出章节演练
+	ChapterGuide: 三章图文指引
+	ChapterNameBrood: C 虫巢降临
+	ChapterNameVigil: A 亚空间降临
+	ChapterNeedBrood: "[三章演练] 仅在 C 虫巢降临演练的破土或决战阶段可借用帝国骑士。"
+	ChapterNeedOmen: "[三章演练] 仅在章节演练的序幕阶段可跳过序幕。"
+	ChapterSkipOmen: 二次跳过序幕
+	ChapterStatusActive: 当前演练：{0} · {1}
+	ChapterStatusFormal: 当前进行中：{0} · {1}（正式战）
+	ChapterStatusIdle: 当前演练：未启动 · 请在地表开阔处开启 A 或 C 演练
+	ChapterVigil: A：亚空间降临演练
+	ChapterVigilSkip: A：跳过序幕开战
+	ChapterWrathKit: B：帝皇之怒体验包
+	ChaptersNote: 单人章节演练 · 不计通关与掉落 · 重按同章可跳序幕或登机
+	ChaptersTab: 三章
+	PhaseDescent: 首领降临
+	PhaseDescentBrood: 巨兽破土（可借骑士）
+	PhaseDuel: 首领决战
+	PhaseDuelBrood: 暴君决战（可借骑士）
+	PhaseEnding: 战后收尾
+	PhaseOmen: 序幕（可重按跳过）
+	PhaseSiege: 围攻清敌
+}
+
+Configs: {
+	BattleOptions: {
+		DisplayName: 泰拉沦陷 · 画面与提示
+
+		CameraImpulse: {
+			Label: 镜头震动强度
+			Tooltip: 设为 0 可以完全关闭震动
+		}
+
+		ReduceFlashes: {
+			Label: 减弱闪光
+			Tooltip: 减弱辉光与闪电，减少粒子数量
+		}
+
+		ShowBattleSky: {
+			Label: 战场天空
+			Tooltip: 显示远景舰队、裂隙与极光
+		}
+
+		ShowCampaignGuide: {
+			Label: 显示战役提示
+			Tooltip: 显示入场提示，随时可用战地手册检查进度
+		}
+
+		ShowBossCues: {
+			Label: 首领招式提示
+			Tooltip: 在首领血条上方显示阶段、招式和蓄力进度
+		}
+	}
+
+	ExpeditionPolicy: {
+		AllowLegacyConstruction: {
+			Label: 允许在联机旧世界补建地标
+			Tooltip: 开启后，玩家可以在空地补建缺失的地标。完成后可关闭。
+		}
+		DisplayName: 战区施工许可
+	}
+
+	PortentsServerConfig: {
+		AllowNonHostToggles: {
+			Label: 允许联机访客切换异象开关
+			Tooltip: 关闭后，在多人服务器中仅限本机房主可启用、关闭或取消世界异象。
+		}
+
+		AutoTriggerWhenArmed: {
+			Label: 已启用异象满足条件时自动显现征兆
+			Tooltip: 关闭后，已启用的异象仅在玩家于战区星图点击「回应预兆」（或按战场交互键）时开启，不会自动倒计时。
+		}
+		DisplayName: 世界异象（私人世界与联机权限）
+
+		EnableWorldPortents: {
+			Label: 启用世界异象联动总开关
+			Tooltip: 关闭后本世界无法开启或触发任何原版世界联动异象，适合纯建筑或私人休闲存档。
+		}
+	}
+
+	VistasCompassMode: {
+		Always: {
+			Label: 始终显示
+		}
+
+		Auto: {
+			Label: 自动（地标附近）
+		}
+
+		Off: {
+			Label: 关闭
+		}
+		Tooltip: 选择地标方向与印记进度条的显示模式。
+	}
+
+	VistasConfig: {
+		AtmosphereIntensity: {
+			Label: 氛围强度
+			Tooltip: 调整地标天空、光照与氛围粒子的整体透明度与密度（0-100%）。
+		}
+
+		CompassMode: {
+			Label: 方向与进度指引条
+			Tooltip: 控制极简顶部指引条：自动（接近或位于地标内显示）、常驻（始终指向最近未肃清地标）、关闭。
+		}
+		DisplayName: 地标风貌与氛围
+
+		EnableAtmospherics: {
+			Label: 启用地标氛围效果
+			Tooltip: 在五处真实地标附近启用柔和过渡的哥特雨烬、教堂窗光、工坊蒸汽、异星孢子与翡翠墓穴符文。
+		}
+
+		LowEffectsMode: {
+			Label: 低特效模式
+			Tooltip: 大幅降低氛围粒子上限并关闭叠加辉光，保留清晰的地标建筑轮廓、入口路标与势力徽章。同时遵循减闪选项。
+		}
+
+		ShowDiscoveryToast: {
+			Label: 显示极简地标发现提示
+			Tooltip: 初次踏入或久别重返地标时在顶部中央短暂展示无遮挡地标横条，战斗中自动隐藏。
+		}
+
+		ShowLandmarkSky: {
+			Label: 显示地标远景天空与光色
+			Tooltip: 在地标附近绘制像素建筑远景天际线并微调环境光色。开启战斗天空或关闭战区天空时会自动让位。
+		}
+
+		ShowWorldMarkers: {
+			Label: 显示世界入口路标与势力徽章
+			Tooltip: 在地标入口绘制动态建筑路标，并在附近势力据点旁展示带阶位进度的像素纹章。
+		}
+	}
+}
+
+Campaign: {
+	ArriveBlood: 嗜血狂魔已降临！
+	FelledBlood: 嗜血狂魔已被击败。
+	ArrivePlague: 大不净者已降临！
+	FelledPlague: 大不净者已被击败。
+	ArriveChange: 万变魔君已降临！
+	FelledChange: 万变魔君已被击败。
+	ArriveSecrets: 守密者已降临！
+	FelledSecrets: 守密者已被击败。
+	ArriveTyrant: 虫巢暴君已降临！
+	FelledTyrant: 虫巢暴君已被击败。
+	ArriveOverlord: 太空死灵霸主已降临！
+	FelledOverlord: 太空死灵霸主已被击败。
+	Busy: 已有战事，请等战场平息。
+	Cooling: 信标冷却中，还需 {0} 秒。
+	Surface: 请在地表开阔处使用。
+	NoGround: 附近没有可用的落点，请移到空旷地面。
+	Armed: 诱饵已布置。下个黄昏留在这里，准备迎战虫巢。
+	Disarmed: 已取消黄昏防守。
+	NeedLure: 背包中需要虫巢诱饵。
+	StartRift: 天空撕开了裂口。守住金色信标！
+	StartHive: 突触信号逼近。先切断虫群的青色连线！
+	StartDynasty: 地底响起金属震鸣。摧毁修复部队！
+	Wave: 第 {0} 波，共 {1} 个目标。
+	Break: 防线已修复，准备迎战第 {0} 波。
+	VictoryRift: 裂口已封闭，混沌舰队退去。
+	VictoryHive: 突触沉寂，虫群溃散。
+	VictoryDynasty: 王朝再次陷入长眠。
+	Defeat: 防线失守。冷却结束后可以重新部署信标。
+	Complete: 三条防线，六位首领。泰拉守住了。
+	Resume: 信标重新上线，继续第 {0} 波。
+	Abandon: 防线无人驻守！请在倒计时结束前赶回信标。
+	Retreat: 战场归于沉寂，可以再次使用信物。
+	Held: 泰拉守住了
+	Honours: 三道防线 · 六位首领 · 九战全胜
+}
+
+HUD: {
+	Hive: 虫巢入侵
+	Rift: 亚空间风暴
+	Dynasty: 墓穴苏醒
+	Rally: 集结  {0} 秒
+	Enemies: 余 {0} 只   {1} 秒
+	Break: 整备  {0} 秒
+	Won: 防守成功
+	Lost: 信标失守
+	Here: 已在布防点附近
+	West: 向西 {0} 格
+	East: 向东 {0} 格
+	Above: 上方 {0} 格
+	Below: 下方 {0} 格
+	Appointment: 黄昏布防点
+	Return: "[泰拉沦陷] {0}。打开地图查看信标位置。"
+}
+
+Boss: {
+	Orb: 复活球正在供能，先击碎它！
+	Revive: 复活协议执行完毕，球体已耗尽。
+	Rage: 狂魔进入血怒，冲锋会更加迅速！
+	Buds: 金环闭合前击碎孢囊，阻止治疗。
+	Mirrors: 分身正在施法，攻击镜面！
+	Echo: 离开粉色音场，避开牵引！
+}
+
+Support: {
+	Refit: 机甲整备还需 {0} 秒
+	Recharging: 支援频道还需 {0} 秒
+	Range: 请标记 58 格内的地表。
+	Space: 请解除坐骑，在上方有足够空间的地表部署。
+	Marked: 已锁定。8 秒内再次使用确认，随后撤出红线。
+	Confirm: 再次使用确认轨道打击  {0} 秒
+	IncomingSupply: 空投舱即将着陆。
+	IncomingAirstrike: 雷翼已抵达，开始对地扫射！
+	IncomingOrbital: 轨道打击已确认！立即撤出红线！
+	Dreadnought: 无畏机甲
+	Knight: 帝国骑士
+	Missiles: 导弹就绪
+	Quake: 震地就绪
+	Operate: 左键开火   右键特技   {0} 离舱
+	DropReady: 空降震地
+	DropSlam: 空降震地
+	SalvoFiring: 齐射中
+}
+
+Range: {
+	Mount: 请在防守战之外下坐骑、松开抓钩，在地面上开始训练。
+	Clear: 请找右侧至少有 30 格视野的开阔地。
+	Space: 敌怪已到上限，稍后重试。
+	Straight: 对照训练 · 瞄准金色标记。这次过载弹保持直线穿透。
+	Split: 双目标训练 · 已接入训练核心。对准青色准星按右键。
+	Pink: 分裂训练 · 粉红惧妖满血。对准准星，先左键削弱，再右键过载。
+}
+
+Manual: {
+	Title: 泰拉沦陷  /  战地手册
+	Progress: 世界战绩   {0} / 9
+	Won: 已完成
+	Open: 待挑战
+	Prev: 上一页
+	Next: 下一页
+	Dusk: 黄昏防守已预约，留在布防点附近
+	Rest: 信标正在修复，还需 {0} 秒
+	Complete: 九战皆胜。泰拉守住了。
+	Tab0: 起步
+	Heading0: 在第一场夜战前造出你的武器
+	Tip0: 把材料交给向导，可以查看所有配方
+	Tab1: 装备
+	Heading1: 从陶钢到喷射背包
+	Tip1: 右键持续过载会炸膛，给枪管留出散热时间
+	Tab2: 防守
+	Heading2: 选一条战线，守住金色信标三波
+	Tip2: 先拦截贴近信标的敌人。信物可以重复使用
+	Tab3: 支援
+	Heading3: 选择机甲或在地表标记火力支援
+	Tip3: 坐骑键可离舱。空投、空袭和轨道打击共用冷却
+	Tab4: 突袭
+	Heading4: 击破护卫，阻止首领恢复优势
+	Tip4: 在开阔地表使用信物。战败后可再次挑战
+	Tab5: 决战
+	Heading5: 读懂预警，走出危险区域
+	Tip5: 四位大魔各需要两枚封印、一件战帮部件和三份精华
+	Tab6: 终局
+	Heading6: 把六位首领的战利品带回铸造台
+	Tip6: 每件终局装备都能通过重复战斗补齐材料
+	Tab7: 战绩
+	Heading7: 三条防线  /  六位首领
+	Tip7: 点击任一条目查看相应的战术说明
+	A0: 在工作台用 10 铁或铅锭、15 石块、4 火把制作。
+	B0: 放置后靠近它，手册中的其余装备都在这里锻造。
+	A1: 需要 8 铁或铅锭、6 玻璃和 2 坠落之星。
+	B1: 激光能穿透敌人，无需弹药。搜集丝绸与晶状体制作侦察兵套装。
+	A2: 需要 10 陶钢锭、6 铁或铅锭和 6 链条。
+	B2: 按住右键守门。再猎取泰伦甲壳升级为双手链锯巨剑。
+	A3: 3 块腐化陶钢碎片和 2 铁或铅锭可炼出 2 锭陶钢。
+	B3: 夜间离开城镇猎杀混沌战士。也可用魔矿或猩红矿锭加黑曜石替代碎片。
+	A4: 头盔、胸甲、护腿组成动力甲。胸甲提供两种路线，穿齐后自带喷射背包。
+	B4: 空中再跳升空，双击左右方向冲刺，空中按住下加跳跃发动俯冲落地冲击。
+	A5: 左键增热 14，右键过载增热 34。过载达到 100 会炸膛。
+	B5: 2 陶钢锭、3 精华、2 活体金属碎片锻造过载核心。随身携带可双目标追踪。
+	A6: 在丛林找甲壳。使用诱饵立即开战，或带着诱饵右键手册预约黄昏。
+	B6: 先打断青色突触连线。防守成功获得突触核，可打造无畏机甲。
+	A7: 在沙漠和地下找死灵。3 活体金属碎片、4 铁或铅锭、5 玻璃。
+	B7: 优先处理修理同伴的圣甲虫，赢取王朝密印。
+	A8: 4 亚空间精华、4 陶钢锭、2 坠落之星。夜间在城镇外猎杀恶魔。
+	B8: 末波有四名战帮军官。保留他们的部件和裂隙封印。
+	A9: 2 突触核、5 泰伦甲壳、10 陶钢锭、8 铁或铅锭。
+	B9: 持续 35 秒。左键旋转机炮每 4 发高爆，地面或空中右键发动震地与余震。
+	A10: 暴君镰爪、不朽王冠碎片、2 裂隙封印、16 陶钢锭。
+	B10: 持续 45 秒。左键穿甲重炮，右键肩部六联发射仓顺序锁定目标齐射。
+	A11: 在地表标记目标，8 秒内再次使用确认。立即离开两条红线之间。
+	B11: 先标定再确认，聚能后落下最强轨道光柱并触发地面扩散冲击波。也可呼叫空投与雷翼 8 弹道空袭。
+	A12: 2 王朝密印、6 活体金属碎片。优先击碎绿色复活球。
+	B12: 高斯射线会扫过战场，向扫射的起点移动。
+	A13: 2 突触核、6 泰伦甲壳。先解决暴君召来的突触守卫。
+	B13: 侧移躲开俯冲，毒刺落下时退入空隙。
+	A14: 用红字战士的符文甲片锻造。万变魔君用镜面分身夹击你。
+	B14: 打碎镜面阻止交叉火力，远离传送落点。
+	A15: 用狂战士的狂怒锯轮锻造。巨斧指向的直线就是冲锋路线。
+	B15: 等准线锁定后横移。首领越虚弱，冲锋间隔越短。
+	A16: 用瘟疫战士的腐蚀储罐锻造。大不净者会留下腐蚀毒池。
+	B16: 不要久站。金环闭合前摧毁孢囊，阻止治疗。
+	A17: 用噪音战士的谐振器锻造。守密者会在脚下布置音场。
+	B17: 提前离开粉色圆环，再从侧面反击。
+	A18: 将动力甲逐件升级。每件再加 6 陶钢锭、6 金属碎片和两件战利品。
+	B18: 穿齐后铁光环每 15 秒可格挡一次攻击。重甲降低移动速度。
+	A19: 将动力剑与六位首领的战利品各一件放到帝国铸造台。
+	B19: 投矛命中激起电弧。可反复投掷，无需弹药。
+	A20: 每位首领的战利品各一件。佩戴后提高伤害、法力与生命再生。
+	B20: 世界战绩保存在当前世界中。点击战绩页查看队伍还缺哪一战。
+	Welcome: "[泰拉沦陷] 使用战地手册或输入 /wh40k guide 查看锻造与战役进度。"
+	FrontABody:
+		'''
+		把巨眼的光柱引向幻镜，等红线锁定后闪开。
+		破镜清除首领弹幕，接下来 2.5 秒对首领增伤 75%。
+		'''
+	FrontAName: A · 亚空间降临
+	FrontAReward: 正式通关后，全队共享一件{0}。
+	FrontATrigger: 地表右键 {0}（左键仍为原首领战）
+	FrontBBody:
+		'''
+		[{0}] 格挡后接近战反击，方向键 + [{1}] 闪避，[{2}] 施放战技。
+		穿齐动力甲，完成所选军团的誓约，解锁专属特长。
+		'''
+	FrontBName: B · 帝皇之怒
+	FrontBReward: 完成任一誓约后，在{0}锻造{1}。
+	FrontBTrigger: 穿齐动力甲 · 按 [{0}] 查看各军团誓约
+	FrontCBody:
+		'''
+		靠近炮台维修。暴君破土时按 [{1}] 或右键{0}登机。
+		每人每场限借一台骑士，再按 [{1}] 离机。
+		'''
+	FrontCName: C · 虫巢降临
+	FrontCReward: 正式通关后，全队共享一件{0}。
+	FrontCTrigger: 地表右键 {0}（左键仍为原首领战）
+	FrontCleared: 已通关
+	FrontOathBadge: 誓约 {0}/{1}
+	FrontPending: 待通关
+	FrontTagRmb: 右键
+	Heading8: 三线战役  /  战术与进度
+	Tab8: 三章
+	Tip8: A、C 通关记录随世界保存，军团誓约随角色保存。
+}
+
+BossCues: {
+	Arrival: 进入战场
+	Transition: 阶段转换
+	Regroup: 调整阵位
+	NecronOverlord0: 高斯扫射
+	NecronOverlord1: 圣甲虫群
+	NecronOverlord2: 高斯连射
+	HiveTyrant0: 突触召集
+	HiveTyrant1: 镰刃冲锋
+	HiveTyrant2: 毒刺齐射
+	HiveTyrant3: 骨刺雨
+	Bloodthirster0: 跃空冲锋
+	Bloodthirster1: 回旋斧刃
+	Bloodthirster2: 低空冲锋
+	Bloodthirster3: 血雨
+	GreatUncleanOne0: 腐蚀喷吐
+	GreatUncleanOne1: 跃起重压
+	GreatUncleanOne2: 孢囊滋生
+	LordOfChange0: 幻象之镜
+	LordOfChange1: 闪现羽环
+	LordOfChange2: 飞羽连射
+	LordOfChange3: 棱光漩涡
+	KeeperOfSecrets0: 突刺
+	KeeperOfSecrets1: 折返斩
+	KeeperOfSecrets2: 音波齐射
+	KeeperOfSecrets3: 回音陷阱
+	KeeperOfSecrets4: 追身斩
+}
+
+Plasma: {
+	Core: 核心已连接 · 双目标分叉
+	Base: 直线穿透 · 携带过载核心可分叉
+}
+
+ArmorHud: {
+	DashReady: 冲刺就绪
+	DiveReady: 俯冲就绪
+	IronHaloCharging: 铁光环充能 {0}s
+	IronHaloReady: 铁光环就绪
+	Locked: 载具/受控中
+	Reactor: 反应堆能量
+	Thruster: 喷射燃料
+}
+
+Doctrines: {
+	Allegiance: {
+		Chapter: 精英战团与黑军团
+		Loyalist: 忠诚派初创军团
+		Traitor: 叛乱军团
+	}
+
+	Archetype: {
+		AreaDenial: 阵地封路
+		Bastion: 壁垒反制
+		Disruption: 恐吓扰乱
+		Ferocity: 狂战狩猎
+		Mobility: 空袭突进
+		Precision: 精准齐射
+		Psychic: 灵能幻刃
+		Vanguard: 诡计斩首
+	}
+
+	HUD: {
+		NoArmor: 需动力甲
+	}
+
+	Legions: {
+		AlphaLegion: {
+			Art: 九头蛇镜像诡计
+			Name: 阿尔法军团
+			Rank3: 全息干员增至 3 名且狙击频率加快。
+			Summary: 灵巧后撤闪避并在原位留下 2 名全息九头蛇干员，持续向视野内敌军协同狙击并在消散时触发震荡脉冲。
+		}
+
+		BlackLegion: {
+			Art: 掠夺者混沌裂天斩
+			Name: 黑色军团
+			Rank3: 汇聚魔爪刃增至 7 道，奇点坍缩半径与破坏力大增。
+			Summary: 在光标处撕开黑金亚空间裂隙，聚拢周围非首领敌人并向中心汇聚 5 道黑曜魔爪刃，最终坍缩引爆高穿甲深渊奇点。
+		}
+
+		BlackTemplars: {
+			Art: 绝不退缩圣誓
+			Name: 黑色圣堂
+			Rank3: 追加圣剑剑气充能增至 4 次，剑气范围扩大。
+			Summary: 立下 5 秒圣誓（全伤 +22%、移速 +15%、免击退与混乱），立刻横扫圣剑光弧，并令接下来 3 次攻击追加圣剑剑气。
+		}
+
+		BloodAngels: {
+			Art: 红渴圣翼俯冲
+			Name: 圣血天使
+			Rank3: 俯冲震波范围 +16%，生命汲取上限提升至 42。
+			Summary: 展开金红圣翼腾空，随即向光标方向高速俯冲砸地，引发大范围圣血震波、撕裂流血，按命中数回复生命并强化近战。
+		}
+
+		BloodRavens: {
+			Art: 灵能先知预判
+			Name: 鲜血鸦
+			Rank3: 精准圣遗光柱增至 4 道，先知扫描覆盖面更广。
+			Summary: 扫出智库先知波为范围内敌人挂上 6 秒「预判标记」（受击 +18% 伤害与 +20% 暴击率），并立即向 3 个最高血量目标降下精确圣遗光柱。
+		}
+
+		Carcharodons: {
+			Art: 虚空暗鲨突袭
+			Name: 鲨人战团
+			Rank3: 巨颚咬合范围 +16%，斩杀威能与穿甲再度提升。
+			Summary: 无声潜入虚空突袭至目标身前并合拢锯齿虚空巨颚撕咬，施加深度流血；对生命低于 45% 的目标触发必定暴击且伤害 +50%。
+		}
+
+		DarkAngels: {
+			Art: 死翼等离子湮灭
+			Name: 暗黑天使
+			Rank3: 延迟等离子球增至 4 枚，全段威能 +25%，冷却 -16%。
+			Summary: 立即排散 35 点等离子热量，向前发射高穿甲翠绿过载等离子巨矛，并在弹道沿线留下 3 枚延迟引爆的不稳定等离子球。
+		}
+
+		DeathGuard: {
+			Art: 疫病瘴雾阵线
+			Name: 死亡守卫
+			Rank3: 瘴云扩展至 4 片且单云半径扩大，持久控场更强。
+			Summary: 向前方地面铺设 3 片扩张疫病瘴云持续毒蚀敌军，同时赋予自身 5.5 秒「恶心坚韧」（减伤 +18% 与生命再生）。
+		}
+
+		Deathwatch: {
+			Art: 异形猎手特化弹药
+			Name: 死亡守望
+			Rank3: 特化连射增至 5 发，穿甲与威能显著提升。
+			Summary: 向光标速射 4 发特化弹药（地狱火剧毒、海妖高穿甲、龙息爆燃、复仇雷爆），对异形（虫巢/死灵）与首领增伤 +30%。
+		}
+
+		EmperorsChildren: {
+			Art: 完美音爆华彩
+			Name: 帝皇之子
+			Rank3: 三段音爆威能 +25%、穿甲 +8，冷却更短。
+			Summary: 进入完美节拍（攻速 +16%、移速 +15%），向光标连续扫出 3 道逐渐扩宽递增的谐波音浪，削甲并震晕非首领。
+		}
+
+		GreyKnights: {
+			Art: 泰坦净化圣焰
+			Name: 灰骑士
+			Rank3: 复仇力场矛增至 6 道，双环圣焰新星半径 +16%。
+			Summary: 净化自身燃烧/毒素/流血等减益并获得银光护体，同时爆出双环圣焰新星与 4 道复仇力场矛，对混沌/恶魔/首领增伤 +40%。
+		}
+
+		ImperialFists: {
+			Art: 铁拳金城壁垒
+			Name: 帝国之拳
+			Rank3: 拦截盾面更大、拦截上限提至 16 发，反震波范围扩大。
+			Summary: 立起随身金光壁垒 4.5 秒：防御 +24、免击退，主动拦截击碎来袭敌方弹幕，结束时将吸收能量化为震退冲击波引爆。
+		}
+
+		IronHands: {
+			Art: 美杜莎铁躯超载
+			Name: 钢铁之手
+			Rank3: 双伺服炮台射速加快，单发威能与穿甲增强。
+			Summary: 启动义体超载 4.5 秒（20% 减伤、+10 防御、免击退），并展开双侧伺服炮台自动索敌连射高穿甲脉冲。
+		}
+
+		IronWarriors: {
+			Art: 铁血攻城弹幕
+			Name: 钢铁勇士
+			Rank3: 炮击齐射提升至 8 枚重型炮弹，轰炸覆盖面更广。
+			Summary: 锁定光标走廊，高抛齐射 6 枚重型攻城迫击炮弹覆盖轰炸，落地引发阶梯爆破震波并施加灵液削甲。
+		}
+
+		NightLords: {
+			Art: 诺斯特拉莫恐惧伏击
+			Name: 午夜领主
+			Rank3: 连锁午夜雷电增至 4 段，恐惧尖啸波范围扩大。
+			Summary: 暗影突跃切入并释放恐惧尖啸与 3 段连锁午夜雷电，施加「恐惧标记」（受击增伤 25%、非首领接触伤害降低 15%）。
+		}
+
+		RavenGuard: {
+			Art: 影步闪击
+			Name: 暗鸦守卫
+			Rank3: 影步最大闪距扩至 420 像素，斩击穿甲与伤害大增。
+			Summary: 沿无阻挡直线瞬步穿影并降低仇恨，双闪电爪斩碎整条位移走廊（必定暴击、高穿甲并附带流血）。
+		}
+
+		Salamanders: {
+			Art: 夜曲熔火封路
+			Name: 火蜥蜴
+			Rank3: 火柱延伸至 6 道，持续威能与冷却全面优化。
+			Summary: 获得熔炉抗火护体并沿地面依次喷发 5 道持续火山火柱封锁通道，持续灼烧踏入敌军并施加涂油与烈焰。
+		}
+
+		SonsOfHorus: {
+			Art: 矛头斩首突击
+			Name: 荷鲁斯之子
+			Rank3: 矛头高穿甲 +8、威能 +25%，斩首突击冷却缩短。
+			Summary: 向前突刺并射出贯穿海绿金芒矛头冲击楔，对首领与高血量强敌造成 +35% 斩首额外伤害，并获战帅势能增益。
+		}
+
+		SpaceWolves: {
+			Art: 芬里斯霜狼猎杀
+			Name: 太空野狼
+			Rank3: 释放 4 道灵体霜狼牙，威能与穿甲同步提升。
+			Summary: 战吼突跃并获得移速与攻速加成，放出的 3 道灵体冰霜狼牙沿地形弹跳追猎敌人并造成深度霜火灼烧。
+		}
+
+		ThousandSons: {
+			Art: 千子万变幻刃阵
+			Name: 千子
+			Rank3: 灵能幻刃增至 8 柄，追踪爆发与穿甲显著增强。
+			Summary: 在周身凝成 6 柄悬浮灵能弯刀星阵，短暂蓄势后依次弧线追踪飞射穿刺目标并点燃暗影烈焰。
+		}
+
+		Ultramarines: {
+			Art: 马库拉格战术齐射
+			Name: 极限战士
+			Rank3: 侧翼汇聚火力增加至双排共 4 束，聚焦火力更猛。
+			Summary: 激活圣典姿态 5 秒（全伤害 +14%、暴击 +10%、移速提升），同时向光标点倾泻中央破甲光束与两侧交叉汇聚火力。
+		}
+
+		WhiteScars: {
+			Art: 雷霆疾风突骑
+			Name: 白色伤疤
+			Rank3: 突进更快且召唤 4 道落雷光柱，冷却大幅缩短。
+			Summary: 高速水平突进并获得短暂无敌与疾风加速，沿途连续召唤 3 道落雷光柱劈落路径并施加感电。
+		}
+
+		WordBearers: {
+			Art: 黑暗使徒焚咒阵
+			Name: 怀言者
+			Rank3: 法阵半径扩大，诅咒殉爆威能与穿甲同步增强。
+			Summary: 在光标处铭刻八芒混沌焚咒阵持续灼烧敌军；被咒印标记的敌人在阵亡时会引发一次黑暗契约殉爆。
+		}
+
+		WorldEaters: {
+			Art: 屠夫之钉狂怒连斩
+			Name: 吞世者
+			Rank3: 三段连斩范围扩大 16%，血怒击杀回血上限提高。
+			Summary: 激怒进入 5 秒血怒（残血时伤害最高 +35%、击杀回血），并向前突进连续挥出 3 段链锯旋风斩撕裂敌人。
+		}
+	}
+
+	Msg: {
+		Cooling: "[军团战技] 战技整备中，还需 {0:0.0} 秒。"
+		DebugResetCd: "[军团战技] 单人调试：战技冷却已重置。"
+		DebugUnlockOff: "[军团战技] 单人调试：已恢复正常进度解锁判定。"
+		DebugUnlockOn: "[军团战技] 已开始试用全部 24 支军团。试用期间不积累精通经验，在典籍中可随时结束。"
+		Locked: "[军团战技] 尚未解锁 {0}。"
+		NeedArmor: "[军团战技] 穿齐阿斯塔特动力甲或终结者套后方可激活战技。"
+		ProvingGround: "[军团战技] 靶场演练期间已屏蔽军团战技，避免干扰测试目标。"
+		RankUp: "[军团战技] {0} 精通晋升至阶位 {1}！"
+		SingleOnly: "[军团战技] 调试指令仅限单人模式使用。"
+		Switched: "[军团战技] 已切换至 {0} · {1}。"
+		Unlocked: "[军团战技] 已解锁新军团：{0}！"
+		WalkerBusy: "[军团战技] 机甲驾驶中无法施放步兵军团战技。"
+		Status: "[{0}] {1} · {2}  |  {3} 阶（{4} 经验）  |  已开放 {5}/24  |  {6}  |  冷却 {7:0.0} 秒"
+	}
+
+	UI: {
+		Active: 生效
+		ArmorAstartes: 动力甲已连接 · 战技就绪
+		ArmorTerminator: 终结者甲增幅 · 威能+22% 冷却-8%
+		CooldownStat: 冷却 {0:0.0}秒
+		DebugCast: 试放
+		DebugRankMax: 满阶
+		DebugResetCd: 清冷却
+		DebugUnlock: 试用全部
+		Equip: 启用该军团战技
+		Equipped: 当前已装备
+		FilterAll: 全部(24)
+		FilterChapter: 战团
+		FilterLoyalist: 忠诚
+		FilterTraitor: 叛乱
+		HintKeys: "[{0}] 释放战技  ·  [{1}] 军团选择"
+		Locked: 尚未解锁
+		NeedArmor: 需穿齐动力甲或终结者套激活
+		PowerStat: 威能 {0}
+		Rank: 战技阶位 {0}/3
+		Rank3Header: 三阶强化
+		RankMax: 战技阶位 III · 满阶精通
+		Ready: 就绪
+		Title: 阿斯塔特军团战技典籍
+		UnlockHeader: 解锁条件
+		EndTrial: 结束试用
+		SuitAstartes: 阿斯塔特
+		SuitNone: 未穿甲
+		SuitTerminator: 终结者
+		Trial: 试用中
+		Disabled: 战技暂不可用
+		Drill: 靶场演练中 · 战技暂停
+		Walker: 离开机甲后可施放战技
+		OathActive: 特长生效
+		OathCount: 誓约 {0}/{1}
+		OathHeader: 军团誓约
+		OathHonored: 已达成
+		OathInProgress: 进行中
+		OathLocked: 解锁后推进
+		OathRewardPrefix: 奖励：{0}
+		UnlockedBadge: 军团 {0}/{1}
+		OathPaused: 演练暂停
+		OathTimedPause: 调试暂停 {0}秒
+	}
+
+	Unlock: {
+		AnyDaemonBossOrHardmodeFronts: 击败任意混沌大魔首领，或困难模式守住 2 条防线
+		AnyFrontOrEarlyBoss: 赢得任意防线防守，或击败克苏鲁之眼/邪恶首领
+		AnyFrontOrHardmode: 赢得任意防线防守，或进入困难模式
+		AnyFrontOrSkeletron: 赢得任意防线防守，或击败骷髅王
+		BloodOrRift: 击败嗜血狂魔，或守住亚空间裂隙防线
+		ChangeOrRift: 击败万变魔君，或守住亚空间裂隙防线
+		DynastyOrMech: 守住死灵王朝防线，或击败骷髅王/任一机械首领
+		DynastyOrRiftOrMech: 守住死灵王朝或亚空间裂隙防线，或击败机械首领
+		FourBossesOrComplete: 击败 4 位泰拉沦陷首领，或完成全部 9 项战役战绩
+		HiveOrEvilBoss: 守住虫巢突袭防线，或击败邪恶首领
+		HiveOrQueenBee: 守住虫巢突袭防线，或击败蜂王/进入困难模式
+		PlagueOrRift: 击败大不净者，或守住亚空间裂隙防线
+		RiftOrSkeletron: 守住亚空间裂隙防线，或同时击败克眼与骷髅王
+		RiftOrTwoBosses: 守住亚空间裂隙防线，或击败 2 位泰拉沦陷首领
+		SecretsOrRift: 击败守密者，或守住亚空间裂隙防线
+		Starter: 初始可用 · 穿齐动力甲即可启用
+		ThreeBossesOrAllFronts: 击败 3 位泰拉沦陷首领，或守住全部 3 条防线
+		TwoFrontsOrTwoBosses: 守住 2 条防线，或击败 2 位泰拉沦陷首领
+		XenosBoss: 击败泰伦暴君或太空死灵霸主
+	}
+}
+
+TacticalHud: {
+	ChainRedline: 红温过载
+	ChainRev: 链锯转速
+	ChainRipper: 撕裂终结 [左键]
+	ChainWarm: 引擎升温
+	Dash: 冲刺
+	DashHint: 双击方向
+	Dive: 俯冲
+	DiveHint: 下+跳
+	Donning: 甲胄锁合
+	Halo: 光环
+	HammerReady: 就绪 [右键]
+	HammerSurge: 雷霆跃击
+	LowFuel: 低能
+	PlasmaOverheat: 过热熔毁 {0}s
+}
+
+Chapters: {
+	Align: 把光柱引到幻镜上
+	Arrival: 废墟正在升空。巨眼转向了你。
+	Barrage: 击杀虫群压制侵蚀   {0}%
+	Board: 地底传来嘶鸣。再次右键虫巢獠牙借调帝国骑士，演练可用 /wh40k ride。
+	Brood: 虫巢降临
+	Deploy: 帝国炮阵正在就位
+	Devourer: 虫巢暴君 · 破土之王
+	DrillWin: 演练完成，未计入战绩
+	EndTrial: 正式战役需先退出无敌、飞行、锁时或军团试用。也可用 /wh40k a 或 /wh40k c 演练。
+	Evade: 已锁定！立即闪开
+	Fall: 钟楼已倒。趁裂隙尚未完全张开，击退入侵者！
+	Hold: 靠近炮塔抢修   虫群 {0} / {1}
+	Hunt: 虫巢暴君现身！消灭突触守卫，别让侵蚀替它加固甲壳。
+	Line: 守住至少一座炮阵。靠近受损的炮塔即可抢修。
+	Lost: 撤离完毕 · 可重新集结
+	Mended: 钟声再度响起。守望棱镜落在了集结点。
+	MirrorLesson: 引光照镜，红线锁定后闪避
+	OathCondition: 完成任意一支军团的战场誓约
+	Pilot: 帝国骑士已出舱。左键发射主炮，右键锁定齐射。撤离时回收。
+	Practice: 战场演练不记录战绩，也不掉落物品。输入 /wh40k stop 可随时撤离。
+	Prepare: 混沌军团即将抵达
+	Punish: 已破镜   伤害 +75%   {0} 秒
+	Relief: 母舰退却。虫巢孢囊迫击炮落在了集结点。
+	Retreat: 部队撤离。战场即将复原，集结后可以重试。
+	Return: "{0} 返回战区   {1} 格   {2} 秒"
+	Ride: "[{0}] 或右键獠牙借调骑士"
+	Rout: 击退混沌先锋   {0} / {1}
+	Seer: 万变魔君 · 镜中的伪神
+	Shadow: 生物舰遮住了天空
+	Site: 请到开阔地表集结。左右各留约 20 格能落脚的地面，远离地图边缘。
+	Skip: 再次发出相同命令可跳过序幕。
+	Spent: 本场借调额度已用完。可在整备后使用自己的机甲核心。
+	Still: 最后一盏灯还亮着
+	Sunrise: 虫潮散去 · 集结点领取迫击炮
+	Teach: 站到幻镜正下方。双线变红后立刻离开，让巨眼替你破镜！
+	TestBadge: 演练
+	TestRide: "[{0}] 或 /wh40k ride 借调骑士"
+	Tower: 不要靠近钟楼
+	Town: 城镇复原 · 集结点领取棱镜
+	Vigil: 亚空间降临
+	Broken: 破镜 · 伤害 +75%
+	Rejoin: "{0} 战斗仍在继续   {1} 格"
+	Remote: 巨眼正追踪 {0}
+}
+
+Counterplay: {
+	EvadeActive: 闪避中
+	EvadeName: 闪避
+	GuardBroken: 破防受创
+	HudTitleAstartes: 动力甲反制
+	HudTitleTerminator: 终结者反制
+	Locked: 受限
+	ParryActive: 格挡中
+	ParryName: 格挡
+	ParryWhiff: 破防!
+	Ready: 就绪
+	RiposteShort: 近战反击!
+	RiposteWindow: 反击窗口 {0:0.0}s
+}
+
+Oaths: {
+	Msg: {
+		Activated: "[军团誓约] 已启用 {0} 专属特长：{1}"
+		Completed: "[军团誓约] 已达成 {0} 荣誉！解锁专属特长：{1}（穿甲选中该军团时生效）"
+		Popup: "{0} · 誓约达成"
+		StreakReset: "[军团誓约] 帝皇之子无伤连杀中断，当前进度已归零。"
+		Tracking: "[军团誓约] 正在追踪 {0}：{1}"
+	}
+
+	Objective: {
+		AlphaLegion: 在 22 格外远距狙杀或由九头蛇诱饵击杀敌人 ({0}/{1})
+		BlackLegion: 达成战帅凯旋：击杀正式首领或赢得正式防线战 ({0}/{1})
+		BlackTemplars: 用帝国近战武器或在远征誓言战技期间近战击杀 ({0}/{1})
+		BloodAngels: 空中滞空、俯冲震击或圣血俯冲期间击杀敌人 ({0}/{1})
+		BloodRavens: 击杀预视标记目标或以魔法/远程暴击斩杀 ({0}/{1})
+		Carcharodons: 用近战或虚空鲨袭处决流血或半血以下目标 ({0}/{1})
+		DarkAngels: 使用等离子枪或暗黑天使战技击杀敌人 ({0}/{1})
+		DeathGuard: 击杀中毒、酸毒、灵液或咒火缠身的敌人 ({0}/{1})
+		Deathwatch: 清除泰伦虫族、太空死灵或异形入侵者 ({0}/{1})
+		EmperorsChildren: 不受任何伤害连续击杀敌人（受伤重置） ({0}/{1})
+		GreyKnights: 驱逐混沌战士、战帮或恶魔敌人 ({0}/{1})
+		ImperialFists: 使用方阵壁垒护盾墙拦截敌方弹幕 ({0}/{1})
+		IronHands: 血量不低于50%或伺服护盾下击杀重甲/死灵/高血目标 ({0}/{1})
+		IronWarriors: 击杀破甲(灵液)目标或用攻城炮火/爆弹枪/雷霆战锤击杀 ({0}/{1})
+		NightLords: 在夜间或对受恐惧印记影响的敌人完成击杀 ({0}/{1})
+		RavenGuard: 暴击斩杀或在暗影闪袭战技期间击杀敌人 ({0}/{1})
+		Salamanders: 击杀处于燃烧或浸油状态的敌人 ({0}/{1})
+		SonsOfHorus: 斩首积分：300+血精英+1，正式首领+4 ({0}/{1})
+		SpaceWolves: 在 11 格内击杀受霜火、流血或本军团战技影响的敌人 ({0}/{1})
+		ThousandSons: 使用魔法武器或灵能幻刃战技击杀敌人 ({0}/{1})
+		Ultramarines: 穿甲坚守并赢得 1 场正式防线防御战 ({0}/{1})
+		WhiteScars: 高速移动、喷射冲刺或疾风战技期间击杀敌人 ({0}/{1})
+		WordBearers: 击杀受黑暗连祷、暗影焰或咒火影响的敌人 ({0}/{1})
+		WorldEaters: 低于75%生命或屠夫之钉狂暴下用近战/战技击杀 ({0}/{1})
+	}
+
+	Reward: {
+		AlphaLegion: 幽灵协议：仇恨-400、远程伤害+8%/暴击+8%，对20格外目标伤害+12%
+		BlackLegion: 掠夺者印记：全伤害+10%、穿甲+12、暴击+6%、减伤+5%
+		BlackTemplars: 迎战万难：近战伤害+12%/攻速+8%、免疫击退混乱，持近战武器时防御+8
+		BloodAngels: 圣血迅捷：近战伤害+12%、跃升增强，空中近战+8%暴击，近战击杀短暂回血
+		BloodRavens: 先知洞察：全暴击+10%、魔法与远程伤害+8%，对标记或减益目标伤害+10%
+		Carcharodons: 虚空掠食者：穿甲+10、近战施加链锯流血，对生命<=50%敌人伤害+15%
+		DarkAngels: 等离子圣化：等离子蓄热-20%、散热+35%，远程+8穿甲与+8%暴击
+		DeathGuard: 坚韧不腐：免疫中毒与酸毒、减伤+8%、生命恢复+3，对中毒/破甲敌伤害+10%
+		Deathwatch: 特种弹药精通：穿甲+10、远程暴击+8%，对泰伦/死灵等异形与首领伤害+14%
+		EmperorsChildren: 完美交响：攻速+12%、移速+8%，生命>=90%时伤害+12%与暴击+6%
+		GreyKnights: 泰坦灵能圣盾：减伤+8%、免疫混乱/咒火/暗影焰，对混沌恶魔与首领伤害+12%
+		ImperialFists: 泰拉禁卫壁垒：防御+10、减伤+6%、免疫击退，立足地面时伤害+10%
+		IronHands: 义体演算：防御+8、减伤+6%，生命>=60%时伤害+10%且穿甲+12
+		IronWarriors: 攻城消耗战：穿甲+14、远程伤害+10%、防御+6%，对首领与高防敌伤害+12%
+		NightLords: 披戴午夜：夜间或地下伤害+10%/暴击+8%，对恐惧/混乱/流血目标伤害+12%
+		RavenGuard: 幽影突袭：仇恨-350、暴击+10%、移速+10%，穿甲+12且暴击伤害+8%
+		Salamanders: 普罗米修斯淬火：防御+6、免疫灼烧，攻击点燃目标并对燃烧/浸油敌伤害+10%
+		SonsOfHorus: 矛尖斩首：穿甲+12、暴击+8%，对首领及300+血精英目标伤害+12%
+		SpaceWolves: 芬里斯狼心：近战攻速+12%、近战附带霜火，近距击杀回血4点
+		ThousandSons: 鸦灵奥术：魔法伤害+12%、魔力上限+40、魔耗-12%、魔力恢复提升
+		Ultramarines: 阿斯塔特圣典精通：全伤害+7%、暴击+6%、移速+8%，军团战技冷却-8%
+		WhiteScars: 巧高里斯疾风：移速+14%、加速更敏锐，高速移动时伤害+10%
+		WordBearers: 毁灭圣约：魔法伤害+10%、全伤害+5%，击杀减益敌人后3秒暴击+8%/移速+12%
+		WorldEaters: 猩红狂热：近战攻速+10%、近战伤害+10%且随失血最高再+14%，近战击杀回血3点
+	}
+
+	Trait: {
+		AlphaLegion: 幽灵协议
+		BlackLegion: 掠夺者印记
+		BlackTemplars: 迎战万难
+		BloodAngels: 圣血迅捷
+		BloodRavens: 先知洞察
+		Carcharodons: 虚空掠食者
+		DarkAngels: 等离子圣化
+		DeathGuard: 坚韧不腐
+		Deathwatch: 特种弹药精通
+		EmperorsChildren: 完美交响
+		GreyKnights: 泰坦灵能圣盾
+		ImperialFists: 泰拉禁卫壁垒
+		IronHands: 义体演算
+		IronWarriors: 攻城消耗战
+		NightLords: 披戴午夜
+		RavenGuard: 幽影突袭
+		Salamanders: 普罗米修斯淬火
+		SonsOfHorus: 矛尖斩首
+		SpaceWolves: 芬里斯狼心
+		ThousandSons: 鸦灵奥术
+		Ultramarines: 阿斯塔特圣典精通
+		WhiteScars: 巧高里斯疾风
+		WordBearers: 毁灭圣约
+		WorldEaters: 猩红狂热
+	}
+}
+
+Trophies: {
+	BroodStatus: 当前孢囊：{0}/{1}（已熟化 {2}）
+	OathIdle: 有效掷出或命敌后接住返手战刃可触发「誓约涌动」
+	OathReady: 誓约涌动已就绪：下次左键释放誓约断斩
+	VigilStatus: 当前悬浮棱镜：{0}/{1}
+}
+
+Ascension: {
+	Core: {
+		AllFour: 四重神域已经瓦解。所有防线收到同一条讯息——天亮了。
+		Command: 打开战区星图，查看战役、势力与装备
+		EndDrill: 结束演练并关闭无敌、调试飞行、锁时与全解锁，待辅助冷却后再出征。
+		F24: 帝国卫队
+		F25: 帝皇禁军
+		F26: 战斗修女
+		F27: 机械神教
+		F28: 骑士与泰坦军团
+		F29: 混沌与恶魔
+		F30: 泰伦虫族
+		F31: 太空死灵
+		F32: 兽人
+		F33: 钛帝国
+		Locked: 联机旧世界需由服主在战区施工许可中开启补建。
+		Missing: 未发现此地标。旧世界可从星图的地标页补建。
+		NoReturn: 本次出行没有返程点。
+		Refit0: 通过暗黑天使的势力试炼
+		Refit1: 通过白色疤痕的势力试炼
+		Refit10: 通过钢铁勇士的势力试炼
+		Refit11: 通过午夜领主的势力试炼
+		Refit12: 通过吞世者的势力试炼
+		Refit13: 通过死亡守卫的势力试炼
+		Refit14: 通过千子的势力试炼
+		Refit15: 通过荷鲁斯之子的势力试炼
+		Refit16: 通过怀言者的势力试炼
+		Refit17: 通过阿尔法军团的势力试炼
+		Refit18: 通过黑色圣堂的势力试炼
+		Refit19: 通过灰骑士的势力试炼
+		Refit2: 通过太空野狼的势力试炼
+		Refit20: 通过死亡守望的势力试炼
+		Refit21: 通过黑色军团的势力试炼
+		Refit22: 通过鲜血鸦的势力试炼
+		Refit23: 通过鲨人战团的势力试炼
+		Refit24: 通过帝国卫队的势力试炼
+		Refit25: 通过帝皇禁军的势力试炼
+		Refit26: 通过战斗修女的势力试炼
+		Refit27: 通过机械神教的势力试炼
+		Refit28: 通过骑士与泰坦军团的势力试炼
+		Refit29: 通过混沌与恶魔的势力试炼
+		Refit3: 通过帝国之拳的势力试炼
+		Refit30: 通过泰伦虫族的势力试炼
+		Refit31: 通过太空死灵的势力试炼
+		Refit32: 通过兽人的势力试炼
+		Refit33: 通过钛帝国的势力试炼
+		Refit4: 通过圣血天使的势力试炼
+		Refit5: 通过钢铁之手的势力试炼
+		Refit6: 通过极限战士的势力试炼
+		Refit7: 通过火蜥蜴的势力试炼
+		Refit8: 通过暗鸦守卫的势力试炼
+		Refit9: 通过帝皇之子的势力试炼
+		Seal: 试炼通过，已授予 {0} 和配套护甲。可在帝国铸造台补造。
+		Total: 已完成 {0}/34 个试炼、{1}/26 项战区目标
+		TravelBlocked: 请先结束战斗，关闭对话与箱子，收起坐骑和钩爪。传送后稍候即可再次出发。
+		Unsafe: 着陆区已被挡住，请从附近据点进入。
+		Welcome: "[{0}] 战区星图   /tf    ·    /wh40k guide 战地手册"
+		Practice: 本场已转为演练，不会解锁战绩或发放通关奖励。
+	}
+
+	Atlas: {
+		ActionDeploy: 执行操作并关闭星图
+		ActionLocked: 尚未满足前置条件
+		ActionReady: 点击立即执行
+		BattleActive: 战局进行中
+		CloseHint: "[Esc] / [{0}] 关闭"
+		DirectiveMet: 战果已录
+		DirectiveOpen: 当前目标
+		EmptyShort: 空卷
+		FactionLegend: ↑↓/滚轮翻页  ·  Tab 切页  ·  Enter 执令  ·  [{0}] 战技  ·  [{1}] 典籍
+		FilterAll: 全部 {0}
+		FilterDone: 已成 {0}
+		FilterPending: 未竟 {0}
+		GamepadLegend: LB/RB 切换分页  ·  十字键选择  ·  A 确认  ·  B 返回
+		InspectItem: 检视装备：{0}
+		KeyboardLegend: ↑↓ 选择  ·  PgUp/PgDn 或滚轮翻页  ·  Tab 切换分页  ·  →/Enter 执行命令
+		LockedHint: 条件未满：{0}
+		NoMatches: 当前筛选无条目
+		NoRecords: 此卷尚无记录
+		PageRange: "{0}/{1} · {2}-{3}"
+		Progress: 战绩 {0}/{1}
+		RankAccepted: 试炼阶位 I · 已接纳
+		RankCleared: 试炼阶位 III · 已授勋
+		RankNew: 试炼阶位 0 · 尚未授勋
+		RankTrial: 试炼阶位 II · 试炼就绪
+		RelicPreview: 预览装备
+		SelectPrompt: 在星图左侧选择一项。
+		StatAccessory: 饰品
+		StatDamage: "{0} 伤害"
+		StatDefense: "{0} 防御"
+		StatusActive: 进行中
+		StatusCleared: 已达成
+		Title: 泰拉沦陷 · 战区星图
+	}
+
+	Bastions: {
+		AlreadyPresent: "{0} 已存在于当前世界，不会重复生成。"
+		Busy: 当前有重大战役或首领战进行中，请结束后再补建地标。
+		Cooldown: 补建指令冷却中，请稍候再试。
+		GenPass: 正在构筑五大永固地标与三十四处势力驻所
+		InvalidSite: 无效的地标编号，请输入 0 至 4。
+		NoSafeSpace: 未找到完全空旷且不破坏现有建筑、液体、容器或机关的安全空间，未能补建【{0}】。
+		PlacedGround: 地标【{0}】已在安全空域落位，所有势力驻所已开放。
+		PlacedSky: 地标【{0}】已通过安全覆土空堡形式落位于空旷天域。
+		PlacedUnderground: 地下地标【{0}】已在未开发的深层岩体中安全落位。
+		Site0: 黑钟城区
+		Site1: 圣焰大教堂
+		Site2: 机械工厂
+		Site3: 地下虫巢
+		Site4: 折叠王陵
+		StatusAbsent: "{0}：未建立（可安全补建）"
+		StatusPresent: "{0}：已在本世界建立"
+		StatusPresentSky: "{0}：已通过覆土空堡建立"
+		StatusSummary: 地标已落位 {0}/{1}，势力驻所 {2}/{3}
+		Title: 永固据点
+	}
+
+	Brass: {
+		AnnihilationWipe: 弑日湮灭巨刃坠落！铜域吞没了整片战场……
+		Awaken: 天穹裂开，一轮淌血的弑日悬于头顶——黄铜熔炉化身正在铸成！
+		BroadsideFired: 友军炮线全线齐射！湮灭巨刃被击退 {0} 秒，首领护甲粉碎！
+		Busy: 当前已有大型战役或首领战进行中，或处于演练/调试状态。
+		CollapseCall: 黄铜熔炉化身核心崩碎，弑日正在闭合……
+		DeathAnnihilation: "{0} 陨落于弑日铜域的终末湮灭斩之下。"
+		DeathSlagTide: "{0} 被崩裂战场喷涌的血渣熔潮吞噬。"
+		FocusActive: 拼刀势!
+		FocusCooling: 铁锋拼刀势冷却中（剩余 {0} 秒）。
+		FocusOutOfBattle: 仅在黄铜熔炉战场范围内才能架起铁锋拼刀势。
+		FocusReady: 反制就绪
+		GunlineArrive: 帝国炮线强行突入两翼！弹反金光斩或靠近战旗充能，触发全线齐射击退湮灭！
+		GunlineCharging: 友军炮线齐射充能不足（当前 {0}%，需 50% 以上或弹反金光斩）。
+		GunlineDeploying: 友军炮线正在两侧抢占阵地，请稍候！
+		GunlineUnavailable: 友军炮线仅在第四阶段终局对决中部署支援。
+		HudGunlineCharge: 友军炮线充能 {0}%（弹反金刃 / 靠近战旗）
+		HudGunlineIncoming: 友军炮线正在强行突入两翼……
+		HudGunlineReady: 友军齐射就绪 {0}%（满充能自动或按战场交互键齐射）
+		IntroNoSkipFirst: 首次挑战无法跳过登场演出；凯旋后可使用星图「再战快进」跳过。
+		IntroSkipped: 已跳过熔炉降临演出，立即进入第一阶段拼刀！
+		NeedBlood: 需先通关「熔桥血战」，才能挑战黄铜熔炉化身。
+		NeedSurface: 请站在开阔的地表平地处开启黄铜熔炉决战。
+		Phase1Call: 【一阶段 · 烈刃拼杀】金光星芒袭来时挥斩、格挡或按战场交互键「反制」破招！
+		Phase1Tag: 1/4 · 烈刃拼杀
+		Phase2Call: 【二阶段 · 战场崩裂】铁砧撼地，熔渣潮涌——躲入钢铁庇护阵并击碎坠链！
+		Phase2Tag: 2/4 · 战场崩裂
+		Phase3Call: 【三阶段 · 天穹神机】巨炉神体笼罩天际！避开巨剑斩落并弹反震波反击！
+		Phase3Tag: 3/4 · 天穹神机
+		Phase4Call: 弑日斩刃垂落！在旗阵旁充能，指挥友军齐射破甲。
+		Phase4Tag: 4/4 · 炮线破灭
+		PhaseEndTag: 撤离复原
+		PhaseIntro: 降临
+		PhaseWinTag: 凯旋复原
+		RelicHeat: 当前熔炉热度：{0}%
+		ReturnArena: 返回战区 {0} {1} 格 · {2} 秒后撤离
+		SkipHint: 提示：已击败过本首领，可在战区星图点击「再战快进」跳过登场演出。
+		SkySwordWarn: 天穹神机举起巨剑！撤出斩落走廊并准备弹反震波！
+		SlagTideWarn: 地面裂隙沸腾！快进入两侧钢铁庇护阵躲避熔渣喷涌！
+		StatusCleared: 已通关 · 开场可用「再战快进」跳过
+		StatusIntro: 弑日垂落，熔炉化身正在塑形
+		StatusIntroSkip: 开场演出中 · 星图「再战快进」可跳过
+		StatusLocked: 需先通关「熔桥血战」
+		StatusP1: 金光星芒：挥斩、格挡或「反制」破招
+		StatusP2: 战场崩裂：击碎锚链，警戒熔渣潮
+		StatusP2Tide: 熔渣喷涌预警！进入两侧钢铁庇护阵
+		StatusP3: 天穹神机现身 · 弹反巨剑震波击伤神体
+		StatusP3Sword: 天穹巨剑斩落！迅速撤离红色斩区
+		StatusP4: 湮灭倒计时 {0} 秒 · 弹反或驻守友军旗阵充能
+		StatusP4Ready: 湮灭 {0} 秒 · 炮线就绪（满充能或「炮阵齐射」）
+		StatusReady: 在地表开阔处挑战黄铜熔炉
+		StatusRetreat: 铜域退散，已安全撤离
+		StatusWon: 弑日合拢，天地归宁
+		TipGoldenSign: ★ 金光兆象：挥斩 / 格挡 / 战场交互键「反制」破招！
+		TipSkySword: ▼ 天穹巨剑斩落：远离红金走廊，弹反震波！
+		TipSlagTide: ▲ 熔渣潮预警：进入两侧绿金庇护阵！
+		TipStagger: 破招硬直 {0:0.0}s — 护甲洞开，全力输出！
+		Title: 黄铜熔炉
+		VictoryCall: 弑日铜域已告平息！每位参战者获得了终局圣物【黄铜熔炉之心】！
+		VictoryNoReward: 黄铜熔炉化身已被击破（调试/演练状态下不发放正式奖励）。
+		WithdrawCall: 战场已无人留守，黄铜熔炉化身收回铜域并撤离。
+	}
+
+	Broodheart: {
+		BarExposed: 破甲暴露 +65%
+		BarHatchery: 孵化囊 {0}/{1}
+		BarInfection: 感染 {0}%
+		BarPhase: 阶段 {0}/3
+		BossAwakens: 孵化室岩层崩裂！巢心母体正从地底虫腔破壳升起！
+		BossEngage: 巢心母体进入交战！击破其链接的孵化囊，在虹吸引导时反制打断以暴露核心！
+		BossTitle: 巢心母体
+		Busy: 另一场大型战事正在进行，待当前战场清空后再进入巢心。
+		CauterizeCd: 灼烧 {0}s
+		CauterizeCooldown: 热灼脉冲冷却中：剩余 {0} 秒。
+		CauterizeNoBattle: 热灼脉冲仅在孵化室或母体交战阶段可用。
+		CauterizeReady: 灼烧就绪
+		GlandMastery: 巢心精通 {0}/3 阶：全伤害 +{1}% · 防御 +{2}
+		HatcheryPurged: 孵化囊已肃清 ({0}/{1})，虫巢感染回落。
+		MapIncubator: 虫巢孵化囊
+		MapSiphon: 虹吸孵化囊 (反制目标)
+		NeedClearFirst: 请先完成一次常规「巢心深潜」，再开启深度肃清。
+		NoActiveRetreat: 当前没有进行中的巢心突袭。
+		NotClean: 必须处于存活、正常战斗且非演练/调试状态下才能发起巢心突袭。
+		ObjBoss: 击败巢心母体 ({0}/3) · 抑制孵化囊 · 感染 {1}%
+		ObjDefeat: 巢心母体核心过载崩解中...
+		ObjExposed: 核心暴露！承受 +65% 伤害 · 剩余 {0:0.0} 秒
+		ObjHatchery: 肃清孵化囊 {0}/{1} · 感染 {2}%（按战场交互键灼烧）
+		ObjIntro: 巢心母体正在破岩而出，做好迎战准备
+		ObjLost: 已撤离 · 战区已清空，可随时重战
+		ObjSiphon: 灵能虹吸！击破或热灼金色标记孵化囊打断首领 · 感染 {0}%
+		ObjWon: 虫巢肃清 · 感染正在消退
+		Phase2: 巢心母体进入二阶段：双巢共鸣与灵能虹吸已启动，击碎标记孵化囊即可强行破甲！
+		Phase3: 巢心母体进入终局阶段：甲壳崩裂，高能孢囊与交叉毒鞭全面加速！
+		Retreated: 已执行战术撤离，虫巢战区实体与残留孢毒已清空。
+		ReturnChamber: "{0} 返回巢心战区 · {1} 格 · {2} 秒后撤离"
+		Start: 虫巢孵化室苏醒！摧毁孵化囊或发动热灼脉冲击穿感染循环，别让它们孵化成群。
+		StartEscalated: 巢心深度肃清启动！四座强化孵化囊同步脉动，虫巢感染正在急速抬升。
+		StatusCleared: 巢心已肃清 ({0} 次 · 精通 {1}/3 阶) · 可重复挑战或发起深度肃清
+		StatusLocate: 前往地下虫巢发起巢心深潜
+		StatusReady: 已抵达地下虫巢 · 可发起巢心深潜
+		StatusReport: "[巢心状态] {0}"
+		Title: 巢心深潜
+		TitleEscalated: 巢心深潜 · 深度肃清
+		TooFar: 距离地下虫巢过远，请靠近地下虫巢内部战区后再行动。
+		VictoryFirst: 巢心母体彻底崩解！虫巢核心已肃清，战利品「巢心共生腺」已送达参战守军。
+		VictoryRepeat: 巢心再次肃清！（累计 {0} 次 · 精通 {1} 阶）战利品补给与共生腺增幅已提升。
+		WaveHatched: 一座孵化囊完成孵化，放出虫群并推高感染至 {0}%！
+		Withdrawn: 战区无人留守，虫巢攻势已安全撤回，可随时重整再战。
+	}
+
+	Canticles: {
+		Anchored: 时锚已落
+		Cycling: 轮转
+		Locked: 锁定
+		ModeDirge: 挽歌重震
+		ModeFrenzy: 狂咏
+		ModeNarrow: 贯星窄锋
+		ModePaean: 凯歌速鸣
+		ModeReaper: 刈咏
+		ModeRepulse: 斥力推涌
+		ModeTriArc: 三弧星扇
+		ModeVortex: 涡流牵引
+		MoveRadiance: 第一乐章·辉光
+		MoveRequiem: 第三乐章·安魂
+		MoveTempest: 第二乐章·风暴
+		NoAnchor: 未落时锚
+		RuneChain: 枷锁印
+		RuneCrown: 冠冕印
+		RuneFang: 尖牙印
+		Status58: 调谐: {0} | 占兆印记: {1}/3 | 预见双翼: {2}
+		Status59: 活跃炽灰火盆: {0}/{1}
+		Status60: 当前念力极性: {0}
+		Status61: 生灵充能: {0}/{1} | 活跃圣泉: {2}/1
+		Status62: 钟铃和声: {0} | 滞留回响: {1}/{2}
+		Status63: 当前符印: {0} ({1}) | 悬浮咒页: {2}/{3}
+		Status64: 时间锚点: {0} | 冻结秒影: {1}/{2}
+		Status65: 破法穹盾: {0}
+		Status66: 部署雷霆电桩: {0}/{1}
+		Status67: 织入以太丝针: {0}/{1}
+		Status68: 圣咏架势: {0} | 环绕诗节: {1}/{2}
+		Status69: 当前乐章: {0} | 圣咏光环: {1}/{2}
+		Title: 灵能圣咏武器库
+		WardActive: 穹盾展开
+		WardNone: 未展开
+	}
+
+	Cohort: {
+		NeedSlots: 至少需要 {0} 个仆从上限栏位才能部署该重型单位。
+		StatusCooldown: 当前部署：{0} · 战术指令冷却：{1} 秒
+		StatusReady: 当前部署：{0} · 右键战术指令已就绪
+		Title: 武装集群
+	}
+
+	Colossus: {
+		AlreadyBuilt: 巨像泰坦总装已竣工，可随时部署出击。
+		AlreadyDocked: 巨像泰坦当前已停泊在机械工厂船坞。
+		AlreadyFull: 巨像泰坦装甲、燃料与整备均已满状态。
+		AlreadyHasRelay: 你已持有巨像控制信标。
+		Boarded: 已接管驻场巨像泰坦驾驶舱。
+		BtnBoard: 登机
+		BtnBoost: 加速压制
+		BtnFabricate: 启动加工
+		BtnInvest: 投入材料
+		BtnRefit: 陶钢快速整备 (x2)
+		BtnStation: 驻场
+		BtnWithdraw: 撤回
+		Built: 巨像泰坦正式竣工下线！船坞锁扣已释放，可部署投入首领战！
+		CycleBoost: 工业压机过载推进：当前生产进度 {0}%。
+		CycleStarted: 龙门吊机启动：阶段 {0}（{1}）加工与校准进行中。
+		Deploying: "{0} 正在空投部署巨像泰坦！"
+		DismountFirst: 请先离开当前坐骑再登机或部署巨像泰坦。
+		EmergencyWithdraw: 巨像泰坦能源或装甲告急，已执行紧急安全撤离！
+		FactoryHeader: 泰坦生产线 {0}/{1} · {2}
+		HudDrop: 空投中
+		HudFiring: 攻城齐射
+		HudFuel: 燃料 {0}%
+		HudHull: 装甲 {0}%
+		HudLock: 光矛蓄能
+		HudOverclock: 超频炙热
+		HudSiegeReady: 光矛就绪
+		HudVent: 强制散热
+		HudWeapons: 左键等离子炮 · 右键攻城光矛 · 坐骑键驻场
+		Invested: "{0} 向泰坦船坞投入了阶段 {1}（{2}）材料，工业总装线已启动！"
+		LowFuel: 警告：巨像反应炉燃料偏低，请适时撤回补给。
+		LowReserve: 驻场巨像装甲或燃料过低，请先撤回船坞整备。
+		MatCeramite: 陶钢锭
+		MatChitin: 异虫甲壳
+		MatChlorophyte: 叶绿锭
+		MatCog: 齿轮
+		MatCrown: 王冠碎片
+		MatFang: 暴君尖牙
+		MatHallowed: 神圣锭
+		MatIron: 铁/铅锭
+		MatNecro: 活体金属片
+		MatRiftSeal: 裂隙印记
+		MatSigil: 王朝印章
+		MatSynapse: 虫巢突触
+		MatWarp: 亚空间精华
+		MatWire: 电线
+		MissingMaterials: 材料不足，当前阶段需要：{0}。
+		NeedClean: 当前状态无法操作巨像泰坦生产线或机甲。
+		NeedDockedForRefit: 请先将巨像泰坦撤回机械工厂船坞后再执行快速整备。
+		NeedFactory: 请前往机械工厂的泰坦船坞附近再操作。
+		NeedInvestFirst: 请先投入本阶段材料：{0}。
+		NeedRefitBars: 快速整备需要 2 个陶钢锭。
+		NoSpace: 当前位置上方或周边空间不足，无法空投巨像泰坦。
+		NotBuiltYet: 巨像泰坦尚未完成总装，请先在机械工厂完成全部 4 阶段建造。
+		Occupied: 巨像泰坦正由 {0} 驾驶中。
+		OnlyPilotWithdraw: 只有当前驾驶员才能撤回正在驾驶的巨像泰坦。
+		Overheat: 热负荷过载！背部散热塔强制泄压中。
+		RefitDone: 船坞快速整备完成：装甲与燃料已恢复至 100%！
+		Refitting: 巨像泰坦正在船坞整备修复，还需 {0} 秒。
+		RelayGranted: 已领取巨像控制信标（左键部署/登机，右键撤回）。
+		StageAlreadyInvested: 当前阶段材料已投入完成，生产任务进度：{0}%。
+		StageDone: 泰坦生产线阶段 {0}（{1}）装配完成！
+		StageName0: 双足腿架与液压基座
+		StageName1: 等离子反应炉与装甲躯干
+		StageName2: 超重型等离子炮与攻城光矛阵列
+		StageName3: 指挥舰首与神经联接总装
+		Stationed: "{0} 已将巨像泰坦驻场警戒，自动火力网启动。"
+		StationedBar: 驻场巨像 · 装甲 {0}% · 燃料 {1}%
+		StatusLine: "[巨像生产线] {0}"
+		StatusNeedMat: 船坞阶段 {0}/{1}（{2}）：需投入材料
+		StatusPiloted: 巨像泰坦出击中（驾驶：{0} · 装甲 {1}% · 燃料 {2}%）
+		StatusReady: 巨像泰坦待命（装甲 {0}% · 燃料 {1}%）
+		StatusRefit: 巨像泰坦整备中（剩余 {0} 秒）
+		StatusStationed: 巨像泰坦驻场警戒中（装甲 {0}% · 燃料 {1}%）
+		StatusTask: 船坞阶段 {0}/{1}（{2}）：生产进度 {3}%
+		TaskProgressLine: 总装与校准任务：{0}%（可在船坞加工或击杀强敌推进）
+		Title: 巨像泰坦
+		WalkerConflict: 请先退出无畏或骑士机甲，不能同时驾驭两台重装步行机。
+		Withdrawn: 巨像泰坦已撤回机械工厂船坞进行修复与补给。
+	}
+
+	Convoy: {
+		AwayLost: 所有指挥官均撤离战区，纵队被迫撤回整备（先前检查点保留）。
+		BarrageCooling: 炮兵装填冷却中，还需 {0} 秒。
+		BarrageInbound: 炮兵齐射指令确认！三发撼地炮弹正在飞向标定坐标！
+		BatonCondition: 需先通关跨区行动「钢铁补给线」
+		BioNodeShattered: 虫巢生物孢囊塔已粉碎（{0}/{1}）！纵队向前压进！
+		BtnAdvance: 推进
+		BtnBarrage: 炮击
+		BtnFocus: 集火
+		BtnFortify: 稳健
+		BtnHold: 固守
+		BtnOverclock: 超载
+		BtnRepair: 抢修
+		Busy: 当前已有大型战役或首领战正在进行，请先结束当前战斗。
+		ChapterCDeployed: 帝国步兵小队、主战坦克与自行火炮已自主投入防线！可在顶部战术栏下达指令。
+		ChoiceFortify: 战术抉择【稳健加固】：补给车圣盾强化，防线压力稳定。
+		ChoiceOverclock: 战术抉择【超载炮火】：装填提速且火炮换装燃烧重弹，但将引来更猛烈反扑！
+		ClearedStage0: 阶段 I 胜利！检查点已保存。请使用星图前往「机械工厂」，并在星图点击「推进战线」继续。
+		ClearedStage1: 阶段 II 胜利！重炮弹药装填完毕，检查点已保存。请使用星图前往「地下虫巢」，点击「推进战线」展开总攻。
+		ClearedStage2: 钢铁补给线全线贯通！跨区联合作战胜利，已颁发【统帅通讯指挥杖】与战役军功补给！
+		CounterSwarm: 警报：虫群主力正从两翼掘地反扑！掩护炮阵并守住补给车！
+		DoctrineArmor: 纵队编组【重甲突击】：主战坦克护甲、炮击溅射与抗压大幅强化。
+		DoctrineArtillery: 纵队编组【炮火协同】：自行火炮装填与炮击齐射冷却缩短 20%。
+		DoctrineLocked: 总攻已经打响，无法在阶段 III 战斗中途更换纵队编组。
+		DoctrineSupply: 纵队编组【疾速补给】：补给车航速提高并持续为周围友军缓慢维修。
+		HudChapterC: 防线装甲协同营 · 自主作战中
+		HudForces: 步{0} 甲{1} 炮{2}
+		HudProgress: 推进 {0}% · 歼敌 {1}/{2}
+		HudRig: 补给车 {0}/{1}
+		HudRigShield: 补给车 {0} (+{1}盾)
+		HudStage0: 钢铁补给线 1/3 · 黑钟城区
+		HudStage1: 钢铁补给线 2/3 · 机械工厂
+		HudStage2: 钢铁补给线 3/3 · 地下虫巢
+		NeedClean: 调试/演习状态或阵亡期间无法执行正式纵队行动。
+		NeedSiteCity: 请先前往「黑钟城区」附近，再在星图点击「推进战线」启动阶段 I。
+		NeedSiteHive: 阶段 II 检查点已就绪：请前往「地下虫巢」附近，在星图点击「推进战线」展开总攻。
+		NeedSiteWorks: 阶段 I 检查点已就绪：请前往「机械工厂」附近，在星图点击「推进战线」继续阶段 II。
+		NoArtillery: 当前没有处于作战状态的自行火炮单位。
+		NoColumn: 当前没有已部署的装甲纵队。
+		NoOperation: 当前未处于跨区护送行动战斗阶段。
+		OrderAdvance: 战术指令【突击推进】：纵队展开锋线压进。
+		OrderFocus: 战术指令【集火打击】：步兵已标定高威胁目标，全军射速提升！
+		OrderHold: 战术指令【固守阵地】：装甲与步兵收紧防线，承伤降低 35%。
+		OrderRepair: 战术指令【战地抢修】：工程兵紧急修复受损载具并重整步兵班！
+		RepairCooling: 战地抢修正在整备中，还需 {0} 秒。
+		ResetDone: 跨区行动进度已重置至阶段 I（黑钟城区），既有通关战绩保留。
+		RigLost: 装甲补给车被摧毁！本次推进受挫，可于当前据点重新整备出击。
+		RiskUnavailable: 仅可在阶段 II（机械工厂）或阶段 III（地下虫巢）战斗中切换加固/超载抉择。
+		SiteUnavailable: 目标战略据点尚未在本世界生成或坐标不可用。
+		StageFailed: 本次行动阶段未能完成，先前检查点仍已保留。
+		StartStage0: 【钢铁补给线 I】黑钟城区补给纵队集结完毕，护送装甲补给车突出重围！
+		StartStage1: 【钢铁补给线 II】纵队抵达机械工厂装填重炮弹药！掩护补给车完成整备，可切换加固或超载策略。
+		StartStage2: 【钢铁补给线 III】全编制步坦炮集群抵达地下虫巢！协同摧毁三座生物孢囊塔并击溃反扑虫群！
+		StartStage2Echo: 【钢铁补给线 III】虫巢深处回响已动摇——全编制步坦炮集群投入总攻，摧毁外围孢囊塔彻底打通防线！
+		StatusChapterC: 装甲步炮纵队已增援虫巢防线 · 可下达战术指令
+		StatusCleared: 跨区行动已通关 · 可在黑钟城区重演
+		StatusOp0: 阶段 1/3 · 黑钟城区突围护送（{0}%）
+		StatusOp1: 阶段 2/3 · 机械工厂装填死守（{0}%）
+		StatusOp2: 阶段 3/3 · 地下虫巢步炮总攻（{0}%）
+		StatusReadyCity: 前往黑钟城区启动行动（阶段 1/3）
+		StatusReadyHive: 检查点已存：前往地下虫巢总攻（阶段 3/3）
+		StatusReadyWorks: 检查点已存：前往机械工厂继续（阶段 2/3）
+		TimeOut: 行动超时，纵队被迫后撤重整（先前检查点保留）。
+		Title: 钢铁补给线 · 装甲纵队
+		TooFar: 距离装甲纵队过远，请靠近战线再下达战术指令。
+		WaypointReached: 装甲补给车抵达路径点 {0}/{1}！
+		Withdrawn: 装甲纵队已按令有序撤离，先前完成的阶段检查点保持完好。
+		HudProgressHive: 推进 {0}% · 孢囊 {1}/{2} · 歼敌 {3}/{4}
+		MapBioNode: 虫巢生物孢囊塔（已毁 {0}/{1}）
+	}
+
+	Edge: {
+		AegisSupercharged: 圣盾超载：下一次突刺或盾击冲锋释放金色冲击锥
+		HookExecutionReady: 钩索锁定：下一次左键斩出屠夫处决重劈
+		KineticReady: 蓄能就绪：下一次左键瞬发满蓄破门重击
+		PikeMomentumMax: 枪势已满（3/3）：空中右键下刺范围与冲击最大化
+		RiposteReady: 反刺就绪：下一次左键发动突进必爆反击刺
+		SolarCounterReady: 旭日反震就绪：下一次左键直出强化铁砧劈裂
+		Title: 锋刃军械库
+		VoidVerdictReady: 冠冕裁决就绪：下一次左键斩出强化君王裂隙斩
+	}
+
+	Envoys: {
+		Accepted: 已接下{1}使者「{0}」的外勤委托。
+
+		Btn: {
+			Accept: 接受委托
+			Check: 汇报进度
+			Epilogue: 终章回响
+			Hint: 查看指引
+			Recap: 回顾往事
+			Story: 聆听渊源
+			Trial: 开启试炼
+			TrialInfo: 试炼须知
+			TurnIn: 交付外勤
+		}
+
+		Chat: {
+			Active:
+				'''
+				{0}
+
+				【当前进度】{1}
+				'''
+			DetailHint:
+				'''
+				【任务详情】{0}
+				【实时指引】{1}
+				'''
+			Intro:
+				'''
+				{0}
+
+				【外勤委托】{1}
+				'''
+			Ready:
+				'''
+				{0}
+
+				【可交付】{1}
+				'''
+			Recap:
+				'''
+				【往事】{0}
+
+				【外勤回响】{1}
+				'''
+			Trial:
+				'''
+				{0}
+
+				选「开启试炼」进入试炼场。
+				'''
+		}
+		DisplayTitle: "{0} · {1}"
+
+		Epilogue: {
+			00: 你的名字已被刻入石棺内壁，外人永不可见，但暗夜中的密室会一直为你留灯。
+			01: 草原与苍穹同样宽广。无论前方战云多厚，只要风起，第五军团的旌旗便与你同行。
+			02: 篝火旁永远留着你的位子。等这片泰拉重归安宁，我们要把这一战唱进长诗里。
+			03: 墙还在，城还在，你也还在。对于守望者而言，没有比这更庄严的勋章。
+			04: 在最黑暗的钟声里，你依然保持着优雅与慈悲。这份赤金辉光值得雕成浮雕。
+			05: 你的战斗曲线已被归档为核心范本。钢铁永恒，你已与工坊同频。
+			06: 理论与实战在你身上达成了罕见的统一。你的战例将被编入新兵教材。
+			07: 无论何时需要重锤或暖火，我的铸炉永远为你敞开。愿生民在你的盾后安眠。
+			08: 无名之功最难得。历史或许不会记下每一次潜行，但暗鸦记得你的名字。
+			09: 你奏出了我梦寐以求的终乐章。今后每一阵破空锋鸣，都是我对你的致敬。
+			10: 铁内铁外，你经受住了最冷酷的消耗计算。攻城名录里记下你的编号了。
+			11: 你没有被黑暗吞噬，反而让黑暗为你让路。以后午夜吹哨时，我们不会找你的麻烦。
+			12: 哈哈哈哈！你是我在这片世界见过最悍不畏死的疯子！下次开战，算我一把斧子！
+			13: 万物终将衰朽，唯独你的意志像铜锈下的精钢一样顽固。我会为你备好最烈的解毒剂。
+			14: 知识是沉重的冠冕，但你戴得毫不吃力。愿星图永远向你敞开捷径。
+			15: 利爪与长矛皆为你低头。若未来仍有坚城难破，我们便再组一次矛锋。
+			16: 你的誓言比羊皮纸更耐久。无论真理是光明还是炽暗，你已亲手写下了自己的篇章。
+			17: 你以为这是结局？不，这只是另一层棋局的开始——不过放心，这一次我们在同一边。
+			18: 黑与白的圣旗记住了你的英姿。愿你的剑永远指向最险恶的敌人。
+			19: 我们在黑暗中守望，只为世人不必知晓黑暗之名。多谢你，同袍。
+			20: 异形之潮永无休止，但有了你守住这段星区，长夜便短了一半。
+			21: 黑金战甲只在最强者肩上闪光。从今往后，这片战场的风向得看你脸色了。
+			22: 你的事迹已用金墨抄录进秘馆最深层——放心，这次你的装备我一件都不会“借走”。
+			23: ……你通过了。虚渊潮汐退去时，礁石上会刻着你的鲨齿印记。
+			24: 弟兄们都在传，说有位传奇英雄替他们扛过弹药箱。只要这座城还在，我们永远替你压阵！
+			25: 你的名号已被镌刻在金门内柱。若王座再临大劫，你我当共执长戟。
+			26: 修女们每晚都会为你多点一盏长明灯。你证明了微光聚在一起，足以焚尽长夜。
+			27: ++最高礼赞++ 你的神经波形与本厂核心机魂高度谐振。所有铸造台永远向你敞开权限。
+			28: 当泰坦迈出第一步时，地平线都会让路。很荣幸与你共享同一段神经频谱，机长。
+			29: 凡人竟能从裂隙浪潮里安然抽身而去……这可比一千场旧戏有趣得多。
+			30: ……群智已将你标记为不可消化之敌。在这片星域，你的轮廓令虫群退避。
+			31: 王朝铭刻万年，而你在这短暂一瞬里刻下了连死灵都会点头认可的名字。
+			32: 你打架比老大还带劲！以后谁敢抢你的亮晶晶，报我技霸克鲁帕的名号——顺便叫我一起砸！
+			33: 清晰的视野胜过盲目的蛮力。苍蓝远征队的无人机将永远为你照亮最远处的地平线。
+		}
+
+		Hint: {
+			00: 携带 帝国等离子枪 {0}/1 与 等离子过载核心 {1}/1 接受检阅（不消耗）
+			01: 飞升至高空/太空层勘测风道，再返回复命
+			02: 在雪原生态击败敌怪 {0}/{1}，再返回复命
+			03: 穿戴整套重型动力甲（阿斯塔特/终结者/誓印护甲）前来报到（不消耗）
+			04: 巡查两处据点：黑钟城区[{0}]、地下虫巢[{1}]，完成后返回
+			05: 交付 陶钢锭 {0}/5 与 电线 {1}/10（消耗）
+			06: 携带 链锯剑 {0}/1、爆弹枪 {1}/1 与 .75爆弹 {2}/50 接受点验（不消耗）
+			07: 深入地狱层测试耐热极限，记录后返回
+			08: 穿戴整套侦察兵护甲（头盔/胸甲/护腿）前来报到（不消耗）
+			09: 完成「圣焰大教堂」探索或战胜「共鸣圣殿」，再返回复命
+			10: 交付 .75爆弹 {0}/100 与 铁锭/铅锭 {1}/8（消耗）
+			11: 在夜间击败敌怪 {0}/{1}，再返回复命
+			12: 近距离（约16格内）格杀敌怪 {0}/{1}，再返回复命
+			13: 战胜「腐败熔井」、完成「地下虫巢」探索或净化「丛林感染」之一，再返回复命
+			14: 夜间前往圣焰大教堂附近发信（停留 2 秒或在星图点「发送信号」）
+			15: 完成「黑钟城区」探索或赢得「灯火疏散/守住街垒」，再返回复命
+			16: 深入洞穴层广播暗祷（停留 2 秒或在星图点「发送信号」）
+			17: 前往黑钟城区触发暗桩中继（停留 2 秒或在星图点「发送信号」）
+			18: 携带 动力剑、剔骨者 或 誓约战刃 之一接受检阅（不消耗）
+			19: 保持防御≥20（当前{2}）于地狱/地牢/夜间净化敌怪 {0}/{1}
+			20: 在丛林或地下虫巢附近清剿敌怪 {0}/{1}，再返回复命
+			21: 通关任意 2 支势力试炼（当前{0}/2）或战胜任意强化首领战区
+			22: 核验两处档案据点：圣焰大教堂[{0}]、机械工厂[{1}]，完成后返回
+			23: 前往海洋生态并潜入水中完成静默试潜，再返回复命
+			24: 交付 .75爆弹 {0}/50 与 治疗药水 {1}/5（消耗）
+			25: 穿戴完整重甲[{0}]，并满足 守住街垒/觉醒仪式/通关3势力({2}/3)[{1}]
+			26: 交付 陶钢锭 {0}/4 与 火把 {1}/20（消耗）
+			27: 前往折叠王陵附近校准导频（停留 2 秒或在星图点「发送信号」）
+			28: 携带 无畏机甲核心 或 帝国骑士核心 之一接受接驳查验（不消耗）
+			29: 在腐化/猩红/地狱或夜间地下虫巢收割敌怪 {0}/{1}，再返回复命
+			30: 完成「地下虫巢」探索或攻破「巢心深潜」，再返回复命
+			31: 于沙漠或机械工厂校准相位节点（停留 2 秒或在星图点「发送信号」）
+			32: 交付 陶钢锭/陶钢碎片 {0}/4 与 铁锭/铅锭 {1}/10（消耗）
+			33: 锁定两处信标（停留 2 秒或在星图点「发送信号」）：远离王陵的地表[{0}]、地下虫巢[{1}]
+			Ready: 目标已达成！返回{1}向「{0}」交付。
+			Unfavorite: 所需补给已被设为收藏，请先取消收藏再交付，避免误消耗。
+		}
+		HuntDone: 猎杀计数已达标！返回{1}向「{0}」交付战果。
+		HuntProgress: 「{0}」外勤猎杀进度：{1}/{2}。
+		InvalidFaction: 无效势力编号，范围应为 0 至 {0}。
+
+		Mark: {
+			No: ×
+			Ok: ✓
+		}
+
+		Mission: {
+			00: 锻造并随身携来一把「帝国等离子枪」与一枚「等离子过载核心」供我检验，我不取你分毫装备。
+			01: 冲上高空与太空层，亲眼勘测上层风道与云线，随后乘风返回向我报信。
+			02: 前往雪原生态，在寒风中击倒 5 名敌怪，带着霜雪与血气回到我面前。
+			03: 穿戴任意一套完整的重型动力甲（阿斯塔特、终结者或任意誓印护甲）站到我面前，让我校验你的防线根基。
+			04: 展开双翼巡查「黑钟城区」与「地下虫巢」两处战场外缘，记下战况后返回圣焰大教堂。
+			05: 送来 5 块「陶钢锭」与 10 根「电线」（交付时消耗），让我重铸工坊的自律防卫枢轴。
+			06: 随身携带「阿斯塔特链锯剑」、「阿斯塔特爆弹枪」与至少 50 发「.75 爆弹」供我点验（均不消耗）。
+			07: 深入世界最底部的「地狱层」，亲身经受地底熔火的洗礼，再平安返回机械工厂见我。
+			08: 穿戴整套「侦察兵护甲」（头盔、胸甲、护腿）轻步走到我面前，证明你懂得隐匿之道（不消耗）。
+			09: 彻底清扫「圣焰大教堂」探索据点，或在「共鸣圣殿」中凯旋，带着回响回到我面前。
+			10: 为炮兵阵地运来 100 发「.75 爆弹」与 8 块「铁锭或铅锭」（交付时消耗），补足本轮轰击配额。
+			11: 趁着夜幕降临，在夜间猎杀 8 名敌怪，让午夜记住你的脚步声后再来见我。
+			12: 贴近敌人至约 16 格以内，以近身死斗击杀 8 名敌怪，带着满身战意回来咆哮！
+			13: 在「腐败熔井」、「地下虫巢」探索或「丛林感染」中任意取得一场胜利，证明你的体魄足以吞下剧毒。
+			14: 趁着夜间前往「圣焰大教堂」附近，停留 2 秒或在星图点击「发送信号」发射星轨共振信号，随后返回复命。
+			15: 完成「黑钟城区」据点探索，或赢得「灯火疏散 / 守住街垒」战役，再回来接受矛锋册封。
+			16: 深入地下「洞穴层」，停留 2 秒或在星图点击「发送信号」广播暗祷，待地脉回响后返回圣焰大教堂。
+			17: 前往「黑钟城区」范围，停留 2 秒或在星图点击「发送信号」触发暗桩中继校准，然后若无其事地回到折叠王陵。
+			18: 携带「动力剑」、「双手链锯巨剑·剔骨者」或「誓约战刃」任意一把接受检阅（不消耗）。
+			19: 在防御力不低于 20 的状态下，于「地狱层」、「地牢」或「夜间」净化 6 名敌怪，随后返回圣焰大教堂。
+			20: 前往「丛林」或「地下虫巢」执行一次外围清剿，击杀 8 名敌怪后返回交接情报。
+			21: 通关任意 2 支其他势力的试炼，或战胜任意一座强化首领战区（熔桥血战 / 腐败熔井 / 共鸣圣殿 / 复苏王座），再来与我平起平坐。
+			22: 分别造访「圣焰大教堂」与「机械工厂」两处据点以完成符印交叉比对，随后返回折叠王陵找我。
+			23: 前往世界任意一端的「海洋生态」并潜入水中完成静默试潜，再默默回到地下虫巢见我。
+			24: 送来 50 发「.75 爆弹」与 5 瓶「治疗药水」（交付时消耗），让城市防线的步兵班撑过下一轮突袭。
+			25: 穿戴完整重型动力甲前来，并已取得「守住街垒」、「觉醒仪式」或「通关 3 支势力试炼」其中之一功勋。
+			26: 送来 4 块「陶钢锭」与 20 根「火把」（交付时消耗），助我重燃圣焰大教堂的火盆。
+			27: 前往「折叠王陵」附近，停留 2 秒或在星图点击「发送信号」完成神经网导频校准，随后返回机械工厂汇报。
+			28: 随身携带「无畏机甲核心」或「帝国骑士核心」任意一枚供我查验神经接口（不消耗）。
+			29: 在「腐化/猩红之地」、「地狱层」或「夜间地下虫巢」击杀 8 名敌怪，待裂隙回响充盈后返回见我。
+			30: 清剿「地下虫巢」探索据点，或彻底攻破「巢心深潜」，带着高阶突触印记返回地下虫巢。
+			31: 前往「沙漠」或「机械工厂」附近，停留 2 秒或在星图点击「发送信号」完成相位节点校准，再返回折叠王陵。
+			32: 搬来 4 块「陶钢锭或陶钢碎片」外加 10 块「铁锭或铅锭」（交付时消耗），让我把这门大炮敲成型！
+			33: 分别在「远离折叠王陵的地表」与「地下虫巢」停留 2 秒或在星图点击「发送信号」锁定两处信标，随后返回折叠王陵。
+		}
+
+		Name: {
+			00: 堡主瓦伦
+			01: 疾骑哲别
+			02: 猎群芬里克
+			03: 壁垒守望托维克
+			04: 赤翼卡西尔
+			05: 铁父科尔
+			06: 战术官卢西安
+			07: 铸语者沃尔卡
+			08: 影哨凯利斯
+			09: 和声大师希尔瓦拉
+			10: 攻城大师佩托尔
+			11: 夜魇塞夫罗斯
+			12: 血掠者沃拉克
+			13: 腐疫药剂师戈拉斯
+			14: 秘书记门考拉
+			15: 矛锋队长玛拉克
+			16: 宣道者玛尔里克
+			17: 九号特工赛弗
+			18: 元帅哈德里安
+			19: 裁决官奥雷利乌斯
+			20: 守望军士科尔乌斯
+			21: 破誓者德雷文
+			22: 典藏官索伦
+			23: 虚渊猎手坦加罗亚
+			24: 政委连长布雷克
+			25: 盾卫护民官瓦莱里昂
+			26: 圣女院长塞拉菲娜
+			27: 铸机贤者维里迪亚
+			28: 机长莫尔文
+			29: 先驱语者赛拉尔
+			30: 突触先知维克西斯
+			31: 时序守望涅赫贝特
+			32: 技霸克鲁帕
+			33: 寻路者沙斯·维拉
+		}
+		NeedAcceptFirst: 请先前往{1}面见「{0}」接取该委托。
+		NotReady: 外勤尚未达成：{0}
+		NotSignalMission: 此委托无需手动发射信号。当前进度：{0}
+		ReconDone: 外勤勘测记录完成！返回{1}向「{0}」复命。
+		ReconPartial: 已记录一处巡查坐标，请继续：{0}
+
+		Return: {
+			00: 线圈冷冽而规整，散热纹路毫无焦痕。你已配得上第一军团的密室考验。
+			01: 哈哈！你肩上还带着稀薄高空的寒风。这才是逐风猎手该有的步伐！
+			02: 好一股凛冽的血味！你没让寒冰冻住手腕，酒角与试炼都已为你斟满。
+			03: 接缝严密，重心稳如磐石。你站在这里，本身就是一道可移动的城垛。
+			04: 两处火线皆在你眼底。悲悯与怒火平衡于一刃，你的羽翼已然成型。
+			05: 纯度合格，导电损耗低于千分之三。逻辑证明你是一名可靠的战友。
+			06: 刃齿锋利，弹匣满仓，完全符合战术圣典第十二条整备标准。
+			07: 你甲片上的灰烬还在发烫，眼神却比炉心更稳。好孩子，熔炉认可你了。
+			08: 直到你站定在三步之内，石壁才映出你的影子。很好，暗影接纳了你。
+			09: 妙不可言！你身上的余震与穹顶音高分毫不差，这场演出终于有了合格的主角。
+			10: 箱数吻合，钢锭无气孔。终于来了一个懂后勤、不光会挥刀的实在人。
+			11: 听见没有？连风里的惨叫都替你报了信。你身上有纯正的午夜寒意。
+			12: 痛快！你甲胄上的抓痕比任何勋章都好看！来吧，把热血洒进试炼场！
+			13: 脉搏沉缓，呼吸稳重……你连一丝颤抖都没有。真是副难得的铁胃肠。
+			14: 晶球中的九道环纹终于重合了！你的灵能读数比古卷记载的还要清澈。
+			15: 干脆利落！城市街道还在传颂你的突击路线。你生来就该站在最尖端。
+			16: 圣台上的灰烬刚刚震颤了一下——地底听见了你的声音。火盆为你重燃。
+			17: 滴答——密文刚刚跳进我的目镜，守卫甚至没回头看你一眼。堪称教科书。
+			18: 剑锋清朗，誓锁牢固！无需多言，你的战刃已经替你宣誓完毕。
+			19: 银甲未染半点污秽，灵能光晕纯粹如初。你具备成为银盾的资质。
+			20: 弹道记录干净，目标切换零迟滞。你的银臂肩甲已经备好位置了。
+			21: 不错——你身上的战绩足以压住喧哗。你有资格直面黑金裂隙的威压。
+			22: 太妙了！三处铭文拼成了完整的星区索引——这份珍贵“借阅”功不可没！
+			23: ……咸潮未干，眼神如深海。很好。暗流之中，猎杀开始了。
+			24: 全体敬礼！这批药水和弹匣救了半个连队的命！今天我们为你清出试炼场！
+			25: 金辉映甲，威仪天成。你已越过凡俗门槛，有资格与禁军长戟切磋。
+			26: 圣焰重明！温暖的光已经漫过整座中殿。愿信仰与烈火庇佑你的前路。
+			27: ++采样完美++ 产线杂波下降 94.7%！欧姆尼赛亚赞美你的高效协作。
+			28: 接驳阻抗极低，机魂回应沉稳如山！泰坦号角已为你预热。
+			29: 啊……帷幕荡起了紫红的涟漪。深渊里的眼睛都转向你了。
+			30: ……突触网络记下了你的基因威胁等级：极高。准许进入适应性试炼。
+			31: 翡翠相位已归零误差。以你们血肉之躯的效率而言，这已堪称惊人。
+			32: 哇啊——！焊上去直冒火星！这铁皮硬得连锤子都弹手，咱俩现在是够劲的铁哥们啦！
+			33: 双信标三角定位完成，误差小于半米。你的机动效率令人赞叹，为了至高福祉！
+		}
+		SignalLocked: 外勤信号已锁定回传！返回{1}向「{0}」交付委托。
+		SignalNotInRange: 尚未处于信号有效区域或条件内：{0}
+		SignalPartial: 已锁定一处中继点，请继续完成剩余目标：{0}
+
+		Site: {
+			0: 黑钟城区
+			1: 圣焰大教堂
+			2: 机械工厂
+			3: 地下虫巢
+			4: 折叠王陵
+		}
+
+		Status: {
+			Cleared: 试炼已通关 · 可与「{0}」重温终章
+			New: 前往{1}拜访「{0}」接受委托
+			Trial: 与{0}对话，或在据点的星图中开启试炼
+		}
+		StatusEcho: "[{0} · {1}] {2}"
+
+		Story: {
+			00: 我守着大教堂最冷的一座密室。第一军团从不将禁秘武器交予鲁莽之人，等离子线圈的每一声低鸣都在检验持枪者的定力。
+			01: 困守在城市石墙里会让马鞍生锈。我听见云端之上正掠过风暴的尾迹，却没人敢把视线抬到最高处。
+			02: 地下虫巢湿热腐臭，令我无比怀念冰原的烈风。想跟狼群并肩，先得在霜雪里留下自己的爪印。
+			03: 城市防线垮掉过一次，我绝不允许它再垮第二次。筑墙靠石料，守墙靠绝不后退半步的重甲躯干。
+			04: 大教堂的彩窗映着战火余烬。唯有亲眼俯瞰过守城与虫灾两片炼狱的战士，才懂得羽翼为何要向下俯冲。
+			05: 血肉会颤抖，唯有冷钢与精准的电流不会背叛。机械工厂的伺服臂正缺一批稳定合金与导线。
+			06: 任何伟大胜利都始于完备的军械点验。在黑钟城区的指挥点，我不看空谈，只看你手里是否备齐标准单兵火力。
+			07: 铁砧之火能锻造好剑，也能照亮平民的归途。想执掌火蜥蜴的炉焰，先得亲自走一趟这世界最炽热的熔岩深渊。
+			08: 折叠王陵的回声能把十步外的重甲脚步放大十倍。真正的暗鸦懂得什么时候脱下沉重的礼装，换上无声的轻甲。
+			09: 大教堂的穹顶拥有举世无双的共鸣，可惜庸俗的喧嚣玷污了它。唯有经历过真正的华彩死斗，才能听懂我的乐谱。
+			10: 荣耀救不了弹坑里的士兵，只有足够的炮弹、钢梁和算准的弹道才能撕开城墙。别跟我谈诗意，把弹药搬来。
+			11: 日光只属于天真之徒。折叠王陵外漆黑的夜色才是最诚实的猎场——在看不清阴影的地方，恐惧会替你削掉敌人一半骨气。
+			12: 躲在半个屏幕外放冷枪算什么战士？在地下虫巢，唯有链斧贴着骨头嘶吼的距离，才配叫真正的战斗！
+			13: 虫巢的瘴气让常人咳血，对我而言却不过是陈酿的药汤。能熬过毒雾与腐朽不倒者，方有资格接过我们的重盾与香炉。
+			14: 我在折叠王陵的沙尘中推演星轨，却发现圣焰大教堂的尖塔在午夜会折射出诡异的灵能谐波。我需要一束来自现场的校准波。
+			15: 城市巷战的胜负从来不靠慢慢磨，而是靠一记直插中枢的矛锋斩首。我想亲眼确认你已经打穿了这座城的防线。
+			16: 地表的祈祷总被风吹散，唯有压在岩层深处的暗祷才能在泰拉的地脉里久久回荡。去替我把铭文念给地底听。
+			17: 别问我是不是真名，也别猜我效忠哪一边。我在黑钟城区里埋了一处暗桩，需要一位面生的人替我轻敲两下。
+			18: 大教堂的烛火从未熄灭，正如我们的远征永无止境。立誓之前，先让我亲眼看看你手中那柄绝不蒙尘的圣刃。
+			19: 亚空间低语总爱趁人防备松懈时钻入脑海。灰骑士的净化者必须在最凶险的秽地仍保持重甲与明澈心智。
+			20: 每个战团都有自己的打法，但到了虫巢与丛林的异形前线，唯有学会见招拆招的猎杀小队才能活下来。
+			21: 我在机械工厂的废铁烟尘里见过太多自称冠军的弱者。黑色军团只承认踩着多方强敌走出来的真正霸主。
+			22: 折叠王陵的碑文与圣焰大教堂、机械工厂的旧封泥似乎同出一源。知识即力量，但总得有人跑断腿去把三处线索拼起来。
+			23: ……话太多会惊走猎物。我们来自星海最冷的暗流，想听懂虚渊的沉默，就去这颗星球最深的海水里憋一口气。
+			24: 星际战士像闪电，而我们帝国卫队是顶住整片夜空的土墙。城头的弟兄们弹药见底、绷带告急，你肯搭把手吗？
+			25: 金色禁军万年来只为一件事而战：令王座前永无阴影。欲与长戟同列者，须兼具无瑕重甲与经天纬地的战绩。
+			26: 教堂廊柱上的圣焰火盆快被寒风吹熄了。唯有重铸火盆铁架并点亮新焰，修女会的祷歌才能驱散压城的阴霾。
+			27: ++逻辑查询++ 折叠王陵散发的未知相位波正干扰机械工厂的产线频段。我需要你在陵寝外围建立一次实时导频采样。
+			28: 驾驭移动堡垒与神之引擎会撕碎普通人的心智。在机械工厂的船台旁，我只接见已经握有重型机甲接驳核心的驾驶员。
+			29: 帷幕已经薄得像蝉翼，凡人的悲喜与战火都在另一侧回响。若想窥探四方裂隙深处的秘密，先向深渊献上一场纯粹的收割。
+			30: （低沉的甲壳共振直抵你的脑海）……个体渺小，群智永恒。唯独斩断过母巢节点的猎物，才值得被写入我们的进化序列。
+			31: 沉睡六千万年醒来，这颗星球的地脉坐标已偏移了零点四度。短寿的旅人，去替我校准一枚外置相位锚吧。
+			32: 嘿嘿！机械工厂里叮叮当当吵得真带劲！我正敲一门响声震天的大铁炮，就差几块硬邦邦的亮铁皮焊上去了！
+			33: 折叠王陵周围的强电磁干扰遮蔽了我们的轨道标记灯。为了实现精准远程协同，我需要你在两处开阔阵地架设临时信标。
+		}
+		Title: 三十四势力使者与外勤委托
+		TooFar: 距离过远：请先前往{2}据点面见{1}使者「{0}」。
+		TrialBusy: 当前战役或首领战结束后，再选择「开启试炼」。
+		TrialInstruct: "{0}（{1}）已立好试炼印记。在对话或星图中点「开启试炼」。"
+
+		TrialLead: {
+			00: 兜帽之下不留虚言。踏入第一军团的试炼，证明你能压住失控的星火。
+			01: 风道已明，长刃出鞘！来吧，让试炼场听见雷霆破空的声音。
+			02: 狼嚎起于今夜！踏上试炼场，让我看看你的獠牙够不够利。
+			03: 盾墙已立，炮火将至。在试炼中守住脚下每一寸焦土！
+			04: 让赤色流星划破穹顶吧！开启试炼，见证天降之刃的荣光。
+			05: 伺服炮台已校准完毕。进入试炼，用铁与火验证你的算力与耐力。
+			06: 协同火力网已经展开。启动试炼，在实战中展现精准与纪律！
+			07: 风箱已拉满，赤铁正红。踏入试炼场，在烈焰之中护住生机！
+			08: 灯火将灭，利爪无声。开启试炼，在敌人察觉前终结战局。
+			09: 弦音绷紧，高潮将启！踏上试炼舞台，让完美音波震撼四方。
+			10: 诸元已锁定，齐射准备就绪。进试炼场，让我看看你在炮火里能站多久。
+			11: 夜翼张开，闪电划破长空。踏入试炼，看看谁才是阴影里真正的猎手。
+			12: 别退一步，别喘一口气！启动试炼，用链齿和怒火碾碎一切！
+			13: 香炉已燃起翠绿浓烟。走进试炼，比一比谁更能撑到最后。
+			14: 幻刃已悬于空中，命运之页正在翻动。开启试炼，直面千变的奥秘吧。
+			15: 楔形阵已成，只待斩首一击。踏入试炼，夺下属于先锋的桂冠！
+			16: 法阵已成，钟声已起。步入试炼，用信念扛住亚空间的反噬！
+			17: 九头蛇有三张面孔，但试炼只认赢家。开启试炼，拆穿我的镜像布局吧。
+			18: 不悯、不悔、不惧！开启试炼，以利刃向万敌宣告远征的意志！
+			19: 圣银长戟已出，庇护新星将临。启动试炼，斩断一切恶魔妄念！
+			20: 特种弹药装填完毕。踏入试炼场，验证猎杀小队的极限效率！
+			21: 裂隙张开，利爪低鸣。开启试炼，证明谁才是这片焦土的主宰！
+			22: 智库秘卷已启封，预知光束即将聚焦。开启试炼，展现学者与战士的双重锋芒！
+			23: 无声潜伏，一击咬碎。开启试炼，别留活口。
+			24: 刺刀上膛，炮兵待命！开启试炼，与凡人钢铁防线并肩冲锋！
+			25: 长戟如电，寸步不让。踏入禁军试炼，让我见证你的极速与锋芒。
+			26: 祈祷已毕，圣焰出膛！开启试炼，在纯净火光中涤荡邪祟！
+			27: 机魂已苏醒，义体过载协议就绪。启动试炼，接受神机之试！
+			28: 号角长鸣，大地将震！开启试炼，证明你配得上超重型引擎的轰鸣！
+			29: 裂隙为你裂开一线！开启试炼，看看你是驯服混沌，还是被它吞没。
+			30: ……孢囊张开，镰刃齐鸣。踏入试炼，展示最强掠食者的姿态。
+			31: 方尖碑亮起幽绿光芒。进入王朝试炼，看看你的时序能否撑过高斯洪流。
+			32: 铁家伙开火啦！冲进试炼场，谁拳头硬谁响声大，谁就赢！
+			33: 护盾无人机已展开，脉冲步枪锁敌就绪。开启试炼，体验机动与远程火力的协奏！
+		}
+		TrialReadyNotice: 「{0}」委托已完成。回到据点，与联络人对话开启试炼。
+	}
+
+	Epitaph: {
+		Busy: 当前已有大型事件或首领战进行中。
+		GateDynasty: 需先守住墓朝防线
+		GateRift: 需先守住裂隙防线
+		HudBreach: 破防僵直 {0:0.0}秒 · 伤害提升 70%！
+		HudIntroSkip: 序幕中 · 星图「再战快进」可跳过
+		HudLost: 战区投影消散中
+		HudRejoin: 返回战区 {0}（距 {1} 格）
+		HudReturn: 请返回战区 {0}（{1} 格 · {2}秒后撤离）
+		HudSonicBeat: 共鸣第 {0}/{1} 拍（已反制 {2}）· 靠近亮起阵环
+		HudSonicCollapse: 圣殿坍塌中 · 音柱断裂！
+		HudSonicDuel: 阶段 {0}/3 · 压低首领生命，准备共鸣反制
+		HudSonicIntro: 玫瑰穹顶展开 · 守密魔君即将降临
+		HudSonicSnap: 就是现在！第 {0}/{1} 拍 · 踩环或击打圣钟！（{2}）
+		HudSonicWon: 共鸣圣殿已净化 · 玫瑰穹顶正在复原
+		HudTombCollapse: 王座裂解中 · 方尖碑悬空！
+		HudTombDuel: 阶段 {0}/3 · 摧毁复苏球，截断空间门
+		HudTombGates: 空间门反制（{0}/{1}）· 击毁门塔或贴近过载！
+		HudTombIntro: 巨碑相位锁定 · 死灵领主即将步出
+		HudTombWon: 复苏王座已封印 · 巨碑正在闭合
+		IntroFirstTime: 首次挑战需完整观看开场序幕；通关后可使用星图「再战快进」跳过。
+		IntroSkipped: 序幕已跳过，首领直接降临！
+		NeedDynasty: 需先守住墓朝防线，方可开启「复苏王座」。
+		NeedOpenSite: 请站在开阔的地表平地（两侧留出立柱空间）再开启战区。
+		NeedRift: 需先守住裂隙防线，方可开启「共鸣圣殿」。
+		NotEligible: 请关闭演练或测试保护后再开启正式战区。
+		Retreat: 战区内已无参战者，战区投影正在撤离消散。
+		SkipHint: 提示：已通关本战区，序幕期间可在战区星图点击「再战快进」直入决战。
+		SonicBreach: 失谐反震！守密魔君陷入破防僵直！
+		SonicCollapse: 第二阶段：圣殿崩塌！双翼音柱断裂，共鸣律动提速至三拍！
+		SonicCrescendo: 渐强冲击爆发！注意跃闪扩张音浪！
+		SonicDuelStart: 守密魔君降临共鸣圣殿！留意地面共鸣节拍环与浮空圣钟。
+		SonicFinale: 第三阶段：终末渐强！玫瑰穹顶彻底撕裂，把握破防窗口！
+		SonicIntro: 共鸣圣殿的玫瑰窗在暮空展开，失真圣咏正撕裂穹顶……
+		SonicTitle: 共鸣圣殿
+		SonicUltWarn: 共鸣律动起奏！在金青窗口踩入亮起圆阵或击打浮空圣钟！
+		SonicVictory: 共鸣圣殿肃清！守密魔君化为寂静金尘，获赠回响圣竖琴。
+		StatusBreach: 破防僵直 · 集火输出！
+		StatusCleared: 已通关 · 开场可用「再战快进」跳过
+		StatusDuel: 交战中 · 阶段 {0}/3
+		StatusIntro: 序幕演出中
+		StatusIntroSkip: 序幕中 · 星图「再战快进」可跳过
+		StatusOtherActive: 另一座战区进行中
+		StatusReady: 可开启 · 需地表开阔处
+		StatusRetreat: 战区撤离中
+		StatusSonicUlt: 共鸣律动 · 踩阵或击钟反制！
+		StatusTombUlt: 空间门开启 · 摧毁或贴近过载！
+		StatusVictory: 战区肃清 · 场景复原中
+		Title: 共鸣圣殿 · 复苏王座
+		TombBreach: 相位坍缩！复苏协议被逆转，领主陷入破防僵直！
+		TombCollapse: 第二阶段：王座裂解！方尖碑悬空分裂，双空间门协议上线！
+		TombDuelStart: 太空死灵领主踏出相位门！留意空间门塔与复苏协议。
+		TombFinale: 第三阶段：永恒协议！天空巨碑核心解封，截断全部空间门！
+		TombIntro: 翡翠极光垂落大地，复苏王座的方尖碑与巨碑在相位扫描中苏醒……
+		TombReanimate: 复苏协议生效！空间门倾泻高斯弹幕并修复领主躯体！
+		TombTitle: 复苏王座
+		TombUltWarn: 空间门已展开！在复苏完成前击毁门塔或贴近过载！
+		TombVictory: 复苏王座肃清！领主被巨碑召回封存，获赠墓界相位镰。
+	}
+
+	Fusillade: {
+		Status: {
+			AnchorIdle: 右键部署奇点锚点，牵引敌人并增幅引力波
+			AnchorLive: 奇点锚点运行中：穿过它的引力波将超载增幅
+			Cooldown: 副射击冷却：{0} 秒
+			Heat: 枪管热量：{0}%（达到 20% 可右键泄热穿甲炮）
+			Pylons: 已部署接地桩：{0}/{1}
+			Rail: 导轨电容充能：{0}/{1}（右键消耗释放攻城光矛）
+			Ready: 副射击已就绪
+			Sight: 压制瞄准层数：{0}/{1}（右键榴弹消耗强化）
+		}
+		Title: 齐射军械库
+	}
+
+	Insignia: {
+		AmmoDragonfire: 龙焰贯穿弹
+		AmmoHellfire: 狱火燃烧弹
+		AmmoKraken: 海怪穿甲弹
+		AmmoVengeance: 复仇爆裂弹
+		Braced: 攻城支架已就绪：炮弹伤害 +18%、初速提升
+		ModeLine: 当前特种弹药：{0}
+		SealTag: 势力试炼专属徽记武装（父系统授勋与重整）
+		Title: 徽记军械
+	}
+
+	Orchard: {
+		AbandonWarn: 战区内已无存活守卫，枯园将于数秒后撤离。
+		AlreadyActive: 枯园决战已经在进行中。
+		Annihilated: 腐朽温室彻底合拢，吞噬了整片战区！
+		Begin: 苍白根须刺破地脉——腐朽的玻璃温室正在天际展开！
+		Busy: 当前已有大型战役或首领战进行中，请先结束当前战事。
+		Collapsing: 圣焰贯穿枯园核心！铁骨玻璃穹顶在晨光中寸寸崩塌！
+		DeathAnnihilation: "{0} 被合拢的腐穹温室吞没了。"
+		DeathRoots: "{0} 被破土而出的腐园棘根贯穿了。"
+		FlamerOverload: 喷火先锋齐射过载！焚焦花骸核心并击退腐穹合拢计时！
+		HudCleansed: 圣洁庇护（腐蚀 {0}%）
+		HudRot: 腐蚀 {0}%
+		HudTimer: 腐穹合拢  {0}:{1:00}
+		IntroSkipped: 开场演化已跳过——花骸巨兽直接破茧而出！
+		NeedClean: 请关闭调试/练习状态并以存活状态发起正式挑战。
+		NeedGate: 尚未通关「腐败熔井」，腐朽花园仍未开启。
+		NeedSurface: 请在开阔地表稳固地面上发起枯园决战。
+		Phase1: 【阶段 I】枯园花骸舒展尾刺！避开琥珀突刺线，击碎心囊净化腐蚀。
+		Phase2: 【阶段 II】蔓生根刺破土而出！前往燃明净炉或摧毁心囊以清腐并解封火盆。
+		Phase3: 【阶段 III】腐穹吐息！躲避天降玻璃碎雨，击碎心囊可打断巨穹呼吸并重创核心！
+		Phase4: 【阶段 IV】借助医疗兵蓝光清腐，击碎心囊引导喷火兵过载延缓合拢计时！
+		PodCleansed: 心囊碎裂！净化汁液驱散腐蚀，花骸核心暴露！
+		PodRuptureSky: 心囊崩断！天穹温室呼吸受挫，玻璃碎雨中断，核心大幅暴露！
+		PurgeCooling: 净炉脉冲充能中（剩余 {0} 秒）。
+		PurgeFired: 净炉圣焰轰然扩散——腐蚀退散，蔓生根刺被焚毁！
+		PurgeNeedAnchor: 靠近燃明的圣焰净炉或医疗兵洁净光束即可触发净炉脉冲。
+		PurgeNotCombat: 仅在枯园正式交战期间可激发净炉脉冲。
+		RelicCondition: 通关「腐朽花园」后解锁
+		Shift2: 巨兽胸廓裂开，根网撕裂花圃地貌——净炉正被根须绞扼！
+		Shift3: 整片苍穹化作呼吸的腐朽温室，向战场张开玻璃巨颚！
+		Shift4: 腐穹进入终末合拢！空降轨迹划破毒雾——喷火先锋与药剂医疗兵突入战场！
+		SkipHint: 提示：你已击败过此首领，开场期间可在战区星图点击「再战快进」直入一阶段。
+		StatusGate: 需先通关「腐败熔井」
+		StatusIntro: 腐根蔓生：温室穹顶正在苏醒
+		StatusIntroSkip: 温室苏醒中 · 星图「再战快进」可跳过
+		StatusP1: 阶段 I：高速尾刺对决，击碎心囊可净化腐蚀
+		StatusP2: 阶段 II：躲避破土根刺，借燃明净炉与心囊清腐
+		StatusP3: 阶段 III：呼吸温室降临！避开玻璃碎雨并破心囊断息
+		StatusP4: 阶段 IV：喷火兵与医疗兵增援！距腐穹合拢还剩 {0} 秒
+		StatusReady: 在地表开阔处挑战腐朽花园
+		StatusReplay: 已通关 · 开场可用「再战快进」跳过
+		StatusShift: 阶段蜕变中（进入第 {0} 阶段）
+		StatusVictory: 腐穹崩解，晨光重临
+		StatusWithdraw: 枯园雾霭正在退散
+		TagIntro: 苏醒中
+		TagPhase: 阶段 {0}/4
+		TagWin: 净化完成
+		TagWithdraw: 撤离中
+		TimerWarn: 警告：腐朽温室将在 {0} 秒后彻底合拢！击碎心囊或速杀花骸！
+		TipCleanseBrazier: 腐蚀过高！前往燃明净炉或击碎心囊
+		TipCleanseMedic: 腐蚀过高！步入医疗兵青光区域迅速净化
+		TipExposed: 核心暴露！猛攻花骸（剩余 {0} 秒）
+		TipIntro: 腐根蔓延，温室花骸即将破茧
+		TipIntroSkip: 开场中 · 星图「再战快进」可跳过
+		TipP1: 避开琥珀突刺线与三连尾刺扇射
+		TipP2: 躲避地面棘根裂隙，留意燃明净炉位置
+		TipP3: 避开天穹玻璃碎雨柱，破心囊打断吸气
+		TipP4: 依托医疗兵清腐，与喷火兵协同速决花骸！
+		TipPods: 击碎搏动心囊以清腐、解封净炉并暴露核心
+		TipPodsP4: 击碎心囊引导喷火兵过载，延缓合拢计时！
+		TipReturn: 请返回枯园战区（{0} 秒后撤离）
+		TipVictory: 枯园崩解，正在发放圣遗物与战利品
+		Title: 腐朽花园
+		TooFar: 你离枯园战区太远了。
+		Victory: 枯园终局已破！获赐圣遗物「枯园净炉」，解锁专属铸造配方。
+		Withdrawn: 枯园雾霭合拢退去，战场完好如初。
+	}
+
+	Ordnance: {
+		Cond: {
+			FinalAvatar: 需要通关四重神域中的任意一座
+			Finale: 需要通关「钢铁补给线」
+			HiveInterior: 需要通关「巢心深潜」
+			Overlord: 需要通关「复苏王座」
+			Titan: 需要完成「泰坦生产线」建造
+			Works: 需要完成「机械工厂」圣匣探索
+		}
+
+		Status: {
+			BraceActive: 状态：装甲支架已展开（抗击退、防御提升）
+			CooldownSec: 副模式冷却中：{0} 秒
+			CyclonicArmed: 旋风信标倒计时中：右键立即执行紧急过载引爆（无耗魔）
+			GravWells: 活跃引力井：{0} / {1}（右键立刻连锁坍缩）
+			OrbitalReady: 轨道链路状态：就绪
+			OrbitalWait: 轨道装填中：{0} 秒
+			Sentries: 已部署炮台：{0} / {1}（右键下达集火齐射）
+			SiegeHeat: 攻城线圈热量：{0}%（右键热能排泄可清热并获增益）
+			SuperReady: 旋风信标状态：武装就绪
+		}
+		Title: 重型军械库
+	}
+
+	Outriders: {
+		AbilityCooling: 战术模组冷却中，还需 {0} 秒。
+		Aborted: 边疆机械战线已主动撤离，所有敌方单位与弹幕已清理。
+		ArtilleryComplete: 重炮组装完成 100%！全力齐射已开启，击毁机械重型攻城统领！
+		BeginAssembly: 第一阶段基座展开！靠近炮台焊接或拾取机械掉落的弹药电池推进组装。
+		Busy: 当前已有大型战事或首领战进行中，请先结束当前战斗。
+		CellLoaded: 装填弹药电池！重炮组装进度升至 {0}%。
+		Cooling: 战场整备中，请在 {0} 秒后重新开战。
+		EventAzureTitle: 蓝色合围 · 无人机与喷射战甲
+		EventMachineTitle: 炮阵装配 · 机械军团与重炮组装
+		EventOrcTitle: 废铁狂潮 · 车队冲锋
+		HudAzureObj: 第 {0}/3 波 · 击毁 {1}/{2} · 联动无人机 {3}
+		HudDashCool: 突进冷却：{0}秒
+		HudDashReady: 右键：矢量突进导弹就绪
+		HudJetSuit: 蔚蓝喷射战甲
+		HudLost: 战线已中止，战场安全清理中。
+		HudMachineFinale: 重炮就绪！消灭重型攻城统领 · 完整度 {0}%
+		HudMachineObj: 组装 {0}% · 完整度 {1}%（靠近焊接/拾取电池）
+		HudOrcObj: 第 {0}/3 波 · 击毁 {1}/{2}
+		HudRally: 敌方编队即将切入，准备迎战...
+		HudReturn: 返回战区 {0} {1}格 ({2}秒后撤离)
+		HudSalvoReady: 组装 {0}% · 完整度 {1}% · 炮击就绪（按战场交互键）
+		HudScrapRig: 废铁冲撞战车
+		HudTurboCool: 涡轮冷却：{0}秒
+		HudTurboReady: 右键：涡轮冲撞就绪
+		HudWon: 战役胜利！战利品已回收。
+		ManualWeld: 紧急校准焊接生效！组装进度 {0}%。
+		NeedBattery: 请先左键部署重型攻城炮台，再右键呼叫覆盖炮击。
+		NeedOpenGround: 当前位置地形过于狭窄或缺少立足点，请移步开阔平坦地表。
+		NeedStageOne: 组装进度 {0}%，需达到 34% 后方可呼叫炮击引导（靠近炮台可加速焊接）。
+		NeedSurface: 请在地表开阔区域发起机械化战线。
+		NoActiveEvent: 当前没有进行中的边疆机械战线。
+		NoMountSpace: 当前空间不足以展开载具或战甲，请移至开阔地面。
+		NotEligible: 当前角色状态无法开启正式战役（请退出练习/调试模式并保持存活）。
+		RewardGranted: 已回收势力战利品与机甲/载具核心，可在铁砧或帝国铸造台制造可操控机械！
+		RigDestroyed: 重炮组装台被机械军团摧毁，战线失守！
+		SalvoCooling: 重炮炮膛装填中，还需 {0} 秒。
+		SalvoFired: 重炮已按标定坐标实施覆盖齐射！
+		StageOneDone: 重炮一阶段完工！二阶段炮膛与电容就绪，已启动自动防卫并解锁引导齐射（按战场交互键或星图「战场交互」）。
+		StageTwoDone: 重炮二阶段完工！三阶段双轨炮管抬升，冲刺至 100% 启动最终决战！
+		StartAzure: 空域告警！蔚蓝无人机群建立联动火网，喷射战甲切入战区！
+		StartMachine: 铸炮台已部署！驻守焊接区并收集弹药电池，在机械军团围攻下完成重炮组装！
+		StartOrc: 引擎轰鸣！废铁车队与狂暴冲锋步兵正从两翼扑来！
+		StatusAzureActive: 第 {0}/3 波：瓦解蔚蓝突击编队 ({1}/{2})
+		StatusAzureCleared: 已攻克（可重复刷取蔚蓝光学核心与喷射矩阵）。
+		StatusAzureReady: 未通关：击破无人机联动网与蔚蓝喷射战甲。
+		StatusMachineActive: 组装进度 {0}% · 炮台完整度 {1}%
+		StatusMachineCleared: 已攻克（可重复刷取齿轮装甲板与火炮核心）。
+		StatusMachineFinale: 重炮就绪！击毁机械重型统领 · 完整度 {0}%
+		StatusMachineReady: 未通关：抵御机械军团并完成三阶段重炮组装。
+		StatusOrcActive: 第 {0}/3 波：消灭废铁集群 ({1}/{2})
+		StatusOrcCleared: 已攻克（可重复刷取废铁合金与战车核心）。
+		StatusOrcReady: 未通关：击退废铁战车与冲锋集群，夺取载具残骸。
+		StatusReady: 边疆战线待命：可发起废铁狂潮、蓝色合围或炮阵装配。
+		StatusReport: 当前战况：{0}
+		TimeExpired: 战线超时，敌军撤离战场。
+		Title: 边疆机械战线
+		TooFar: 距离战场核心过远，请返回交战区域。
+		WaveAzure: 蓝色合围第 {0}/3 波切入！优先击毁联动无人机，目标：{1}。
+		WaveOrc: 废铁狂潮第 {0}/3 波逼近！目标消灭：{1} 单位。
+		WinAzure: 蓝色合围已被击溃！喷射战甲矩阵与光学组件已回收。
+		WinMachine: 炮阵装配胜利完成！机械攻城统领被重炮轰碎，火炮核心已交付！
+		WinOrc: 废铁狂潮被彻底粉碎！战车残骸与合金已分发给参战者。
+		Withdrawn: 参战人员全部撤离或倒下，边疆机械战线已重置。
+	}
+
+	Portents: {
+		AbandonWarn: 所有战士已离开异象战区，若不返回，异象将在数秒后撤离。
+		Abandoned: 战区无人坚守，异象 {0} 已自行消散。
+		AlreadyArmed: "{0} 已处于启用状态。当前条件：{1}"
+		AlreadyDisarmed: "{0} 当前未启用。"
+		ArmHint: 触发提示：{0}
+		Armed: 已启用世界异象：{0}。将按对应时间、地点与进度响应（不会破坏地形，随时可关闭或撤离）。
+		BloodDawn: 黎明将至，血月污染随夜色一同散去。
+		BossEchoStored: "{0} 的陨落已锁定第 {1} 级地表战火信号（当前充能 {2}）。返回地表后将显现征兆。"
+		BossEchoSurface: "{0} 的陨落引发了星区战火回响！第 {1} 级战争升级将于 18 秒后降临地表（可先拾取战利品，或用星图「撤离」/ /tf 10 2 取消）。"
+		Canceled: 已取消并撤离异象遭遇：{0}。所有临时威胁已清除，未发放战利品。
+		Cooling: 异象波动正在平息，请等待 {0} 秒。
+		CraftCond0: 在当前世界净化「血月污染」后可重铸
+		CraftCond1: 在当前世界稳定「地牢遗迹」后可重铸
+		CraftCond2: 在当前世界清除「丛林感染」后可重铸
+		CraftCond3: 在当前世界击溃「战争升级」后可重铸
+		DisabledByServer: 当前服务器配置已关闭世界异象联动。
+		Disarmed: 已关闭世界异象：{0}。
+		DisarmedAll: 已关闭本世界的全部世界异象联动。
+		HostOnly: 当前私人世界仅允许主机切换或取消世界异象。
+		HudBloodCore: 摧毁血月汲取尖塔
+		HudBloodNodes: 击碎血月汲取瓶（剩余 {0}）破除屏障
+		HudExposed: 屏障破损！全力集火核心（{0}秒）
+		HudHiveCore: 摧毁丛林虫巢菌核
+		HudHiveNodes: 清除孵化囊泡（剩余 {0}）触发反噬与治疗
+		HudOmen: 异象降临 {0}s（星图「撤离」或 /tf 10 2 取消）
+		HudReturn: 返回战区 {0} {1}格（{2}秒后撤离）
+		HudRuinCore: 击毁地牢空间遗迹方尖碑
+		HudRuinNodes: 击碎相位碑（剩余 {0}）生成翡翠稳定环
+		HudTierTitle: "{0} · 第{1}级"
+		HudWarCore: 摧毁升级战争中继塔
+		HudWarNodes: 击碎护盾信标（剩余 {0}）获取反击增益
+		HudWarWave: 击退第 {0}/{1} 波增援（{2}/{3}）
+		InvalidAction: 无效的异象操作（请使用战区星图按钮，或输入 0 启用 / 1 关闭 / 2 撤离 / 3 回应 / 4 切换）。
+		InvalidLocation: 当前位置地形过于狭窄或靠近世界边缘，请移至开阔处。
+		InvalidValue: 无效的异象项（0 血月污染 / 1 地牢遗迹 / 2 丛林感染 / 3 战争升级，关闭时 4 为全部）。
+		Lost: 异象遭遇 {0} 未能压制，威胁已清理退去。
+		Name0: 血月污染
+		Name1: 地牢遗迹
+		Name2: 丛林感染
+		Name3: 战争升级
+		NeedBloodMoon: 等待原版血月之夜降临。
+		NeedBossVictory: 启用后击败任意原版首领即可充能一次战火升级。
+		NeedDungeon: 需要进入地牢区域。
+		NeedJungle: 需要进入丛林或地下丛林区域。
+		NeedSurface: 需要身处地表层。
+		NoCredit: 异象已结束，但因当前处于练习或调试保护状态，未计入进度或奖励。
+		NoneArmed: 当前没有任何已启用的世界异象。
+		NotArmed: "{0} 尚未启用。请在战区星图点击「启用联动」（或输入 /tf 10 0 {1}）。"
+		NothingToCancel: 当前没有进行中的异象遭遇或征兆。
+		OmenAnnounce: 异象征兆：{0} 将在 {1} 秒后于附近显现！若尚未准备，可用星图「撤离」或 /tf 10 2 取消。
+		OmenDeferred: 检测到其他首领战或战役，异象征兆 {0} 已自动礼让退去。
+		OmenWaiting: "{0} 征兆将在 {1} 秒后降临（可按战场交互键提前接战，或使用星图「撤离」/ /tf 10 2 取消）。"
+		Overwhelmed0: 血月污染达到 100%！核心撤离并消散，不会破坏地表地形。
+		Overwhelmed1: 空间畸变达到 100%！遗迹塌缩退去，地牢结构完好无损。
+		Overwhelmed2: 虫巢感染达到 100%！孢子群退散，丛林地形保持原样。
+		Overwhelmed3: 升级战火压制失败，敌军中继塔撤回轨道。
+		Phase2_0: 血月污染进入猩红潮汐！更多汲取瓶升起，注意垂直血蚀光柱预警。
+		Phase2_1: 地牢空间开始剧烈折跃！保持关注翡翠稳定环的位置。
+		Phase2_2: 虫巢菌核进入狂躁孢子喷发阶段！加速清理孵化囊泡。
+		Phase2_3: 战争中继塔超载增援！注意轨道打击金红预警光柱。
+		PingActive: "{0} 正在交战中（方向 {1}，距离 {2} 格）：{3}"
+		ReadyBossCharged: 已捕获 {0} 层原版首领战火信号（当前第 {1} 级），身处地表即可开战。
+		ReadyHere: 所有条件已满足！停留片刻将自动显现，或在战区星图点击「回应预兆」立即交战。
+		RelicGranted: 获得异象遗物：{0}
+		ReqBloodMoon: 需先击败克苏鲁之眼、邪恶首领或史莱姆王（或进入困难模式）。
+		ReqBossEscalation: 需先击败任意原版首领以引动战火回响。
+		ReqDungeonRuin: 需先击败骷髅王以开启地牢。
+		ReqJungleHive: 需先击败蜂王或邪恶首领（或进入困难模式）。
+		Start0: "{0} 降临！击碎环绕的血月汲取瓶以削弱核心屏障并压制污染。"
+		Start1: "{0} 苏醒！击碎相位方尖碑生成翡翠稳定环，抵御空间折叠并重创遗迹核心。"
+		Start2: "{0} 蔓延！清除孵化囊泡触发突触反噬与净化治疗，再集火虫巢菌核。"
+		Start3: "{0}（第 {1} 级）全面开火！击退升级波次并摧毁护盾信标，随后击毁战争中继塔。"
+		StatusActive: "{0} 激战中：{1}（压力 {2}%）"
+		StatusArmed: "{0}：已启用 — {1}"
+		StatusClearedArmed: "{0}：已净化/已启用 — {1}"
+		StatusClearedOff: "{0}：已净化（当前关闭）"
+		StatusDisabled: 服务器已关闭世界异象
+		StatusOff: "{0}：未启用（可单独开启）"
+		StatusOmen: "{0} 征兆倒计时：{1} 秒"
+		StatusOtherActive: "{0} 待命中（当前进行：{1} — {2}）"
+		StatusSummary: 已净化 {0}/4 | 已启用 {1}/4 | 首领战火充能 {2}
+		Timeout: 压制时限已到，异象 {0} 退入亚空间。
+		Title: 世界异象（可选联动）
+		Victory0: 血月污染已被净化！所有在场战士获得血月净化星盘与远征战利品，往后血月将获得净月庇佑。
+		Victory1: 地牢空间遗迹已重归稳定！获得空间残响罗盘与战利品，往后探索地牢将获得空间稳态增益。
+		Victory2: 丛林虫巢感染已被根除！获得虫巢滤毒面甲与战利品，往后在丛林中获得滤毒再生庇佑。
+		Victory3: 第 {1} 级首领升级战线被彻底击溃！获得战火升级军旗徽章与高阶物资，后续首领战将附带战火护佑。
+		WarCoreOpen: 最终波次已瓦解！摧毁剩余信标并彻底击碎战争中继塔！
+		WarWaveAdvance: 升级战火推进至第 {0}/{1} 波！战争中继塔屏障短暂暴露！
+		WorldBusy: 当前已有战役、入侵或首领战进行中，异象不会与之竞争。
+	}
+
+	Refraction: {
+		AlreadyActive: 折光神域已展开。
+		AnnihilationDetonate: 星仪归零！棱镜湮灭冲击横扫战场！
+		AnnounceIntro: 天穹如镜面般裂开，折光神域正在具现！
+		BadSite: 请在开阔地表空地上发起折光神域挑战。
+
+		Banner: {
+			Intro: 折光神域 · 终相降临
+			Lost: 折光退散 · 战区复原
+			Phase2: 二阶 · 负空间分裂
+			Phase3: 三阶 · 碎裂星仪降临
+			Phase4: 四阶 · 盟军轨道棱镜中继
+			Won: 终相已碎 · 星穹复明
+		}
+		Busy: 当前已有重大战役或首领战在进行中，请结束后再开启折光神域。
+		CountdownRearmed: 碎裂星仪重新校准，新一轮湮灭倒计时开始！
+		DeathAnnihilation: "{0} 在碎裂星仪的棱镜湮灭中化作折射光尘。"
+		FocusBend: 折光聚焦提前将星仪光束牵引至棱镜锚点！
+		FocusCooldown: 折光聚焦冷却中（剩余 {0} 秒）。
+		FocusIdle: 折光聚焦仅可在折光神域交战期间使用。
+		FocusNoTarget: 附近没有可聚焦的棱镜节点、锚点或轨道中继塔。
+		FocusRelay: 向 {0} 号盟军棱镜塔注入聚焦能量（当前 {1}%）！
+		FocusShatter: 折光聚焦击碎了附近的晶核节点！
+
+		Hud: {
+			Breach: 折射破防窗口（{0:0.0} 秒）· 伤害大幅提升！
+			Intro: 晶体穹顶展开中——占据有利位置
+			Lost: 折光神域已收束消散
+			Phase1: 躲避镜影瞬移与折光弹道 · 击碎棱镜节点破防
+			Phase2: 进入青白负空间缺口避险 · 击碎反转枢石
+			Phase2Inverted: 空间已反转 · 晶格暂停，全力输出
+			Phase3: 躲避星仪天降星矛 · 留意棱镜锚点
+			Phase3Beam: 星仪光束锁定中！将光柱引入棱镜锚点折返！
+			Phase4: 靠近棱镜塔充能（{0}/3） · 清除干扰晶簇，齐射破盾
+			Phase4Burn: 轨道中继齐射压制！抓住窗口终结折光终相
+			Return: 返回折光战区 {0} {1} 格（{2} 秒后撤离）
+			Won: 折光神域已平息，星海恢复清明
+		}
+		IntroSkipped: 跳过开场折射，折光终相即刻降临！
+		LanceReflected: 星仪光束经棱镜锚点折返，直接命中折光终相并震停星仪！
+		NeedVigil: 需先完成正式章节「亚空间降临」，方可挑战折光星盘。
+		NodeBreach: 棱镜节点崩解！折射冲击重创折光终相！
+		NotClean: 请先关闭测试或演习辅助再挑战折光终相。
+		Phase1Start: 【一阶·镜影决斗】观察真身金标与折光弹道，击碎棱镜节点破防！
+		Phase2Start: 【二阶·负空间分裂】晶塔错位！躲入青白负空间缺口，击碎反转枢石！
+		Phase3Start: 【三阶·碎裂星仪】巨型星仪横越天穹！躲避星矛，将星仪锁定光束引入棱镜锚点折返！
+		Phase4Start: 护核已闭合！清除干扰晶簇，给三座棱镜塔充能，引导轨道齐射破盾。
+
+		PhaseTag: {
+			Idle: 待命
+			Intro: 降临
+			OutroLost: 撤离
+			OutroWon: 凯旋
+			Phase1: 1/4
+			Phase2: 2/4
+			Phase3: 3/4
+			Phase4: 4/4
+		}
+		RecipeCondition: 击败折光终相后解锁
+		RelayCounterFire: 3/3 棱镜塔充能完成！盟军轨道中继齐射，击溃湮灭倒计时！
+		SkipHint: 提示：你已通关此战，开场期间可在战区星图点击「再战快进」跳过演出。
+		SpaceInverted: 负空间反转成功！正空间晶格粉碎，折光终相暴露破绽！
+
+		Status: {
+			Cleared: 已通关 · 开场可用「再战快进」跳过
+			Intro: 折光天穹裂开——准备迎战
+			Locked: 需先完成正式章节「亚空间降临」
+			Lost: 折光神域正在撤离并复原
+			Phase1: 一阶·镜影决斗：预判折光弹道并击碎棱镜节点
+			Phase2: 二阶·负空间：躲入负空间缺口并击碎反转枢石
+			Phase2Inverted: 二阶·空间反转：棱镜晶格已破，集中输出
+			Phase3: 三阶·碎裂星仪：借棱镜锚点折返天降星矛
+			Phase4: 四阶 · 护核未破　靠近棱镜塔充能（{0}/3）　剩余 {1} 秒
+			Phase4Burn: 四阶·轨道反制已命中：全力终结折光终相
+			Ready: 就绪：于开阔地表挑战折光星盘
+			Won: 折光终相已碎，星仪正在消散
+		}
+		Title: 折光星盘
+		Victory: 折光终相彻底崩解，碎裂星仪归于静谧星海！战利品「折光星仪冠」已授予参战者。
+		WithdrawRequested: 已请求撤离折光神域。
+		Withdrawn: 参战者撤离战区，折光神域无损消散。
+	}
+
+	Regalia: {
+		SuitClassAstartes: 圣印动力战甲 · 整套激活阿斯塔特动力甲、喷射推进与冲刺/震地
+		SuitClassHeavy: 重型圣印战甲 · 整套激活终结者动力甲、铁光环与重装冲撞/震地
+		Title: 势力圣印战甲
+	}
+
+	Reliquary: {
+		AnchorLive: 折跃锚点已部署：剩余 {0} 秒（右键立即召回）
+		ClueCathedral: "[教堂线索] 从中央长明火盆引取圣火，带往各据点点燃3座冷炉；避开紫色亚空间余烬池以守住信仰与圣火。"
+		ClueCity: "[守望线索] 依次敲响三座古钟：I {0} → II {1} → III {2}。沿金色共鸣路线疾行可获提速，超时会重置钟序。"
+		ClueHive: "[虫巢线索] 攻击或近身爆破4处据点卵簇。抢在红环孵化倒计时归零前摧毁成熟卵簇可释放信息素削弱周边虫群。"
+		ClueTomb: "[王陵线索] 利用折跃空间门穿梭墓室，在首座门后拨动相位棱镜解锁第二组门；击倒守卫后立即攻击或右键反制绿色复苏光束，可将40%相位反噬轰回对应塔柱！"
+		ClueWorks: "[工厂线索] 依次合上3座变电站闸门使电网达到12 MW，再启动稳定器；同步期间及时排除红闪过载故障并躲开电弧。"
+		DeathArc: "{0} 被机械工厂失控的高压电网电弧贯穿。"
+		DirDown: 下方
+		DirEast: 东
+		DirUp: 上方
+		DirWest: 西
+		HudReturn: 已离开地标范围，{0}秒后自动撤出
+		HudTitle: 圣匣 · {0}
+		HudTitleReplay: 圣匣重演 · {0}
+		MapFlux: 复苏光束（速去反制！）
+		MapNodeCache: 圣匣宝匣 · {0}
+		MapNodeCathedralBrazier: 长明圣火盆 · {0}
+		MapNodeCathedralCenser: 圣火提炉 · {0}
+		MapNodeCityBell: 守望钟 · {0}
+		MapNodeClue: 探索线索 · {0}
+		MapNodeHiveClutch: 虫巢卵簇 · {0}
+		MapNodeTombGate: 折跃空间门 · {0}
+		MapNodeTombPhasePrism: 相位棱镜 · {0}
+		MapNodeTombPylon: 复苏塔柱 · {0}
+		MapNodeWorksBreaker: 变电站闸门 · {0}
+		MapNodeWorksDynamo: 中央发电机 · {0}
+		MapNodeWorksStabilizer: 电网稳定器 · {0}
+		MsgBadSite: 无效的地标编号（需为 0~4）。
+		MsgBearing: "[线索指向] 下一目标位于 {0}（{1} {2} 格）。"
+		MsgBellAlreadyRung: 这座守望钟已经鸣响。
+		MsgBellWrongOrder: 音阶失谐！需先敲响第 {0} 座钟（位于 {1}）。
+		MsgBreakerOff: "{0} 变电站已断开（当前电网 {1}/{2} MW）。"
+		MsgBreakerOn: "{0} 变电站已合闸（当前电网 {1}/{2} MW）。"
+		MsgBusy: 当前已有大型战役或首领战进行中，请结束后再开启圣匣探索。
+		MsgCacheReady: "{0}的圣匣宝匣已解除封印！前往开启领取专属探索遗物。"
+		MsgCenserLit: "{0} 处的圣火提炉已点燃 ({1}/{2})！现可作为新的续火点。"
+		MsgCityBellRung: 守望钟鸣响 ({0}/{1})！金色路线已显现，快赶往 {2}！
+		MsgCityFaded: 钟声共鸣消散，守望钟序列已重置，可重新敲响第 I 座钟。
+		MsgFirstClear: 地标探索达成：{0}圣匣已开启！
+		MsgFlameDrawn: 已引取圣火！快将圣火带往冷炉点燃。
+		MsgHiveHatched: "{0} 的虫巢卵簇孵化了增援虫群！仍需彻底清除残余卵囊！"
+		MsgHivePurged: 已清除 {0} 的虫巢卵簇 ({1}/{2})！
+		MsgHivePurgedEarly: 抢先清除了 {0} 的成熟卵簇 ({1}/{2})！信息素爆散削弱了周边虫群！
+		MsgNeedFlame: 身上没有圣火，请先从中央长明火盆或已点燃的圣炉取火。
+		MsgNoSite: 当前世界尚未找到该地标位置。
+		MsgNotActive: 当前没有进行中的圣匣探索。
+		MsgNotClean: 请先关闭练习/调试模式再进行圣匣探索。
+		MsgNothingNear: 附近没有可交互的圣匣机关或复苏光束。
+		MsgPylonCooling: 相位过载脉冲突触冷却中，可直接用武器持续轰击塔柱。
+		MsgReplayClear: 重演完成：{0}圣匣已重新开启！
+		MsgReplaySupply: 已持有该地标专属遗物，领取重演补给物资包！
+		MsgRewardGranted: 获得地标专属探索遗物：{0}！
+		MsgStart: 圣匣探索开始：{0}！检查线索并完成机关以开启圣匣。
+		MsgStartReplay: 重演圣匣探索：{0}！所有机关与线索已重新布置。
+		MsgTombCountered: 复苏已反制（累计 {0} 次）！40% 相位反噬直击源头塔柱！
+		MsgTombFolded: 空间折叠跃迁至：{0}！
+		MsgTombGateLocked: 该折跃空间门处于相位封锁状态，请先经由第一组门前往拨动相位棱镜。
+		MsgTombGatesUnlocked: 相位棱镜已对齐！第二组折跃空间门现已开启！
+		MsgTombPylonShattered: "{0} 的复苏塔柱已粉碎 ({1}/{2})！"
+		MsgTombRevived: 未被反制的复苏协议生效，一名墓穴守卫重新站起！
+		MsgTooFar: 距离{0}过远，请先通过星图前往该地标附近再启动探索。
+		MsgWithdraw: 已从{0}圣匣探索撤出，临时机关与守卫已清除。
+		MsgWorksFault: 警告：{0} 变电站发生过载故障！速去排泄或击破电涌火花！
+		MsgWorksFaultCleared: "{0} 过载故障已排除，同步进度大幅跃升！"
+		MsgWorksNeedPower: 电力不足（{0}/{1} MW），请先接通全部变电站。
+		MsgWorksReady: 电网已达 12/12 MW！前往稳定器启动主同步！
+		MsgWorksSpinUp: 稳定器已启动！守住同步进度并及时排除故障变电站！
+		MsgWorksStatus: 主发电机状态：电网 {0}/{1} MW，同步进度 {2}%。
+		ObjCathedral: 点燃圣火提炉 ({0}/{1}) · 信仰 {2}%
+		ObjCity: 依次敲响守望钟 ({0}/{1})
+		ObjCityTimed: 沿金色路线赶往下一座钟 ({0}/{1}) · {2}秒
+		ObjCleared: 探索完成！圣匣已开启
+		ObjHive: 清除虫巢卵簇 ({0}/{1})
+		ObjHiveMaturing: 清除卵簇 ({0}/{1}) · 孵化倒计时 {2}秒
+		ObjOpenCache: 圣匣已解锁！前往开启战利品宝匣
+		ObjTomb: 摧毁复苏塔柱 ({0}/{1}) · 已反制复苏 {2}
+		ObjTombCounter: 反制复苏光束！({2}处活跃) · 塔柱 {0}/{1} · 反制 {3}
+		ObjWorksFault: 电网故障！排泄过载变电站 ({0}/{1} MW · {2}%)
+		ObjWorksGrid: 接通工厂电网 ({0}/{1} MW)
+		ObjWorksSync: 启动并稳住主稳定器 · 同步 {0}%
+		PromptBell: "[右键 / 战场交互] 敲响第 {0} 座守望钟"
+		PromptBrazier: "[右键 / 战场交互] 引取圣火并恢复信仰"
+		PromptBreaker: "[右键 / 战场交互] 切换变电站供电闸门"
+		PromptCache: "[右键 / 战场交互] 开启圣匣宝匣领取奖励！"
+		PromptCenser: "[右键 / 携带圣火靠近] 点燃圣火提炉"
+		PromptClue: "[右键 / 战场交互] 查阅地标探索线索"
+		PromptClutch: "[攻击 / 右键装药] 清除虫巢卵簇"
+		PromptCounter: "[右键 / 攻击 / 战场交互] 反制复苏光束（反噬塔柱！）"
+		PromptDynamo: "[右键 / 战场交互] 检查中央发电机负载"
+		PromptFault: "[右键 / 攻击 / 战场交互] 排泄过载故障！"
+		PromptGate: "[右键 / 战场交互] 穿过折跃空间门"
+		PromptGateLocked: 折跃门已封锁（需先对齐相位棱镜）
+		PromptPrism: "[右键 / 战场交互] 对齐相位棱镜解锁第二组门"
+		PromptPylon: "[攻击 / 右键过载] 摧毁复苏塔柱"
+		PromptStabilizer: "[右键 / 战场交互] 启动电网主稳定器"
+		Site0: 黑钟城区
+		Site1: 圣焰大教堂
+		Site2: 机械工厂
+		Site3: 地下虫巢
+		Site4: 折叠王陵
+		StatusCleared: "{0}：已通关（可重玩）"
+		StatusOtherActive: 正在探索：{0}
+		StatusReady: "{0}：圣匣待探索"
+		StatusSummary: 圣匣探索：{0}/{1} 处地标已通关
+		StatusUnavailable: 地标尚未生成
+		Title: 圣匣探索
+	}
+
+	Scourge: {
+		AwayWarn: 所有守军离开战区！请尽快返回，否则战斗将自动撤离。
+		BloodBanner: 熔桥血战 · 嗜血狂魔
+		BloodBegin: 熔炉高架桥在头顶燃起烈焰！嗜血狂魔正撕裂铁桥降临！
+		BloodCountered: 高压蒸汽反冲熔炉！嗜血狂魔过热受挫，伤害提升 65%！
+		BloodDefeatHud: 熔炉熄灭 · 已获「熔炉断桥斧」
+		BloodDuel: 嗜血狂魔降临断桥之下！留意两侧冷却阀以反制熔炉过载！
+		BloodIntroCue: 铁桥崩裂，炉火倾泻 · 准备迎战
+		BloodStage2: 熔炉主桥中段崩塌！狂战士增援正涌入战区！
+		BloodStage3: 全桥熔毁！炉渣暴雨倾泻，嗜血狂魔进入最终狂怒！
+		BloodStageCue1: 一阶段 · 铁桥初燃 · 留意熔渣坠落
+		BloodStageCue2: 二阶段 · 中桥崩塌 · 击退狂战士并准备反制
+		BloodStageCue3: 三阶段 · 熔炉过载 · 善用冷却阀重创首领
+		BloodTitle: 熔桥血战 · 嗜血狂魔
+		BloodUltWarn: 熔炉过载蓄力中！击破或贴近发亮的青色冷却阀即可反制！
+		BloodWon: 熔桥血战告捷！嗜血狂魔伏诛，已授予「熔炉断桥斧」！
+		BreachHud: 已反制 · 易伤 +65% · {0:0.0} 秒
+		Busy: 当前已有大型战事或首领在场，请先结束现有战斗。
+		CanSkip: 本战区已首通，序幕期间可在战区星图点击「再战快进」跳过开场。
+		CenserClouds: 场上活跃孢子云：{0} / {1}
+		CleaverHeat: 当前炉渣热能：{0} / {1}
+		CounterLeftBlood: < 左侧冷却阀亮起！攻击或贴近反制
+		CounterLeftDecay: < 左侧净火盆亮起！攻击或贴近引爆
+		CounterRightBlood: 右侧冷却阀亮起！攻击或贴近反制 >
+		CounterRightDecay: 右侧净火盆亮起！攻击或贴近引爆 >
+		DebugAbort: 检测到调试或试用状态，战区已安全撤离且不计战绩。
+		DecayBanner: 腐败熔井 · 大不净者
+		DecayBegin: 疫钟长鸣，两座呼吸病塔破雾而起！大不净者正在苏醒！
+		DecayCountered: 净火倒灌病塔！所有疫蕾焚毁，大不净者受创易伤 65%！
+		DecayDefeatHud: 疫塔倾覆 · 已获「疫塔净火炉」
+		DecayDuel: 大不净者现身腐塔之间！点燃两侧净火盆可引发回燃反制！
+		DecayIntroCue: 双塔鼓息，疫雾弥漫 · 准备迎战
+		DecayStage2: 病塔肺囊剧烈膨胀，呼吸加速！瘟疫先锋正从塔基涌出！
+		DecayStage3: 双塔脓腔溃裂！瘴气笼罩天穹，大不净者进入最终阶段！
+		DecayStageCue1: 一阶段 · 浅息病塔 · 清理疫蕾防回血
+		DecayStageCue2: 二阶段 · 疾息双塔 · 净火回燃可破除疫甲
+		DecayStageCue3: 三阶段 · 脓塔溃裂 · 引燃净火盆终结大不净者
+		DecayTitle: 腐败熔井 · 大不净者
+		DecayUltWarn: 双塔吸气蓄积瘴气！击破或贴近发亮的金色净火盆即可回燃反制！
+		DecayWon: 腐败熔井已平！大不净者伏诛，已授予「疫塔净火炉」！
+		DodgeMiasma: 腐塔吐息席卷地面！高空闪避
+		DodgeSlag: 熔渣冲击横扫地面！跃起闪避
+		ManualWithdraw: 已主动撤离战区，场内敌军与弹幕已全部清理。
+		NeedRift: 需先在亚空间裂隙防线取胜，方可开启此战区。
+		NotClean: 正式战区需退出调试、无敌或试用状态。
+		Return: "{0} 返回战区 · {1} 格 · {2} 秒"
+		Site: 请到开阔地表集结，左右约 20 格留出平地，远离世界边缘。
+		Skipped: 已跳过战区序幕，首领即刻降临！
+		StageTag: 阶段 {0}/3
+		StatusBreach: 首领受挫 · 易伤 +65%
+		StatusCleared: 已通关 · 开场可用「再战快进」跳过
+		StatusCounterBlood: 反制窗口 · 击破冷却阀
+		StatusCounterDecay: 反制窗口 · 点燃净火盆
+		StatusDuel: 激战中 · 阶段 {0}/3
+		StatusIntro: 战区序幕展开中
+		StatusLocked: 需先击退亚空间裂隙防线
+		StatusReady: 可在开阔地表开战
+		StatusVictory: 胜利结算中
+		StatusWithdraw: 战区撤离中
+		Title: 熔桥血战 · 腐败熔井
+		Withdraw: 守军撤离战区，熔炉与疫雾随之散去，整备后可再次挑战。
+		WithdrawHud: 撤离完成 · 可随时重开
+	}
+
+	Trials: {
+		Hint: {
+			AlphaLegion: 识别反相符文真身，误杀替身将触发反击
+			Azure: 优先击落青色激光标记无人机以打断磁轨炮锁定
+			BlackLegion: 躲避斜向空间裂斩、摧毁锚点并决斗利爪冠军
+			BlackTemplars: 伴随圣旗推进三处据点并击退狂热近战截击
+			BloodAngels: 闪避高空烈日俯冲，趁落地僵直窗口反打
+			BloodRavens: 护送圣物伺服颅骨穿越三处档案航点
+			Carcharodons: 留心脚下波纹躲避破土巨颚，趁浮出硬直反杀
+			Chaos: 应对每9秒轮换的四神法则并击碎混沌方尖碑
+			DarkAngels: 在窗期内同步击碎配对导管并躲避旋转光矛
+			DeathGuard: 借平台高地与净化区躲避毒潭并及时刺破毒囊
+			Deathwatch: 顺应周期切相窗口高效猎杀三阶异形构体
+			EmperorsChildren: 在扩散音环间隙粉碎共鸣水晶并静默乐师
+			GreyKnights: 守护银色圣盾并封堵上下层的亚空间裂隙
+			Guard: 守住战壕核心并规避重坦构体的主炮直射走廊
+			Guardians: 读招闪避突刺走廊与旋风环，精准反击长戟守卫
+			Hive: 击毁发光突触节点震慑虫群，阻断源源不断的增援
+			ImperialFists: 守护黄金核心，靠近核心可缓慢修补护盾
+			IronHands: 维护双伺服中继并拆除环绕火炮无人机
+			IronWarriors: 躲避抛物炮击并摧毁加速轰炸的校射信标
+			Mechanists: 严格按 1→2→3 顺序击毁过载节点以解除护甲
+			NightLords: 维持警戒光环，击毁恐惧图腾驱散暗影伏兵
+			Orc: 躲避横冲直撞的废铁战车，趁其过热熄火猛击引擎
+			RavenGuard: 识别银光真身标记，避开自爆幻影伏击
+			Salamanders: 依托冷却安全区躲避地脉喷发并熄灭三座熔炉口
+			Sisters: 在高低层火盆圣环内作战完成三座火盆祝圣
+			SonsOfHorus: 抢在增援计时满前斩首标记指挥官瓦解敌阵
+			SpaceWolves: 摧毁嚎叫图腾遏制狼群狂暴并决斗狼王
+			ThousandSons: 击碎金色真符印解除护盾并躲避悬空灵刃
+			Titans: 击毁两侧电容塔击穿虚空盾，趁冷却窗口猛攻核心
+			Tomb: 在5秒内打碎倒地死灵留下的绿色复苏核心
+			Ultramarines: 据守火力阵位、优先斩首军官并破除交叉火力
+			WhiteScars: 穿越高速航点门并拦截雷霆先驱
+			WordBearers: 赶在仪式槽蓄满前摧毁引导方尖碑
+			WorldEaters: 留在收缩血环内持续命中敌人以撑开环界
+		}
+		HudReturn: 返回试炼区 {0} {1}格（{2}s）
+		HudStage: "{0} · {1}/3"
+		MsgAbandoned: 全体参战者撤离超时，{0} 试炼已中止。
+		MsgBusy: 当前已有重大战事或试炼正在进行，请稍后再试。
+		MsgCoreLost: "{0} 试炼失败：守护核心失守。"
+		MsgFearOverwhelmed: "{0} 试炼失败：恐惧暗影吞没了警戒火光。"
+		MsgGoToPost: 请先抵达 {0} 据点房间附近再开启试炼。
+		MsgIneligible: 当前状态不符合正式试炼条件（请确保存活且关闭调试保护/飞行）。
+		MsgInvalidFaction: 无效的势力试炼编号（0–33）。
+		MsgNeedRank: 尚未达到 {0} 试炼资格（需先完成该势力外勤委托）。
+		MsgNoneActive: 当前没有进行中的试炼。
+		MsgPracticeVictory: 【{0}】演练通关：{1}（已复原场地）。
+		MsgRingBroken: "{0} 试炼失败：脱离血环过久，誓约崩裂。"
+		MsgRitualComplete: "{0} 试炼失败：混沌仪式未被及时打断。"
+		MsgStart: 【{0}】试炼开启：{1}！
+		MsgStartPractice: 【{0}】演练开启：{1}（不重复掉落奖励）。
+		MsgTainted: 检测到调试辅助介入，本次试炼转为演练，不计入晋升。
+		MsgTimeout: "{0} 试炼超时，未能按期完成。"
+		MsgTooFar: 距离试炼场过远，无法执行撤离指令。
+		MsgVictory: 【{0}】试炼通过：{1} 已攻克！同进度合格参战者已晋升并获赐势力徽装。
+		MsgWithdrawn: 已主动撤离 {0} 试炼，场地已复原。
+
+		Name: {
+			AlphaLegion: 九头蛇密文识真试炼
+			Azure: 标记无人机交叉火力试炼
+			BlackLegion: 裂隙斜斩决斗试炼
+			BlackTemplars: 圣旗远征推进试炼
+			BloodAngels: 圣血空降熔炉试炼
+			BloodRavens: 圣物伺服颅骨护送试炼
+			Carcharodons: 深渊潜猎巨颚试炼
+			Chaos: 四神流转裂域试炼
+			DarkAngels: 等离子同步熔断试炼
+			DeathGuard: 毒瘴高地清脓试炼
+			Deathwatch: 猎杀小队切相试炼
+			EmperorsChildren: 谐振音环破音试炼
+			GreyKnights: 银盾放逐裂隙试炼
+			Guard: 战壕防线与重坦试炼
+			Guardians: 黄金长戟三势决斗试炼
+			Hive: 虫群突触截断试炼
+			ImperialFists: 黄金壁垒坚守试炼
+			IronHands: 双联伺服中继试炼
+			IronWarriors: 围城炮火校射试炼
+			Mechanists: 齿轮回路定序校准试炼
+			NightLords: 永夜警戒猎杀试炼
+			Orc: 废铁战车狂飙试炼
+			RavenGuard: 暗影闪步识破试炼
+			Salamanders: 熔岩避险淬火试炼
+			Sisters: 圣焰火盆祝圣试炼
+			SonsOfHorus: 矛尖斩首突袭试炼
+			SpaceWolves: 霜狼群猎图腾试炼
+			ThousandSons: 星界真印破镜试炼
+			Titans: 泰坦虚空盾压测试炼
+			Tomb: 墓穴复苏封锁试炼
+			Ultramarines: 圣典协同火力试炼
+			WhiteScars: 疾风追猎接力试炼
+			WordBearers: 黑暗仪式截断试炼
+			WorldEaters: 收缩血环狂战试炼
+		}
+
+		ObjAspect: {
+			0: 弱点切相：近战强效窗口
+			1: 弱点切相：远程强效窗口
+			2: 弱点切相：灵能/召唤强效窗口
+		}
+		ObjBurnCore: 虚空盾已破！趁散热窗口猛攻核心！
+		ObjCrackCapacitors: 先击毁电容塔以击穿虚空盾
+		ObjDefend: 守护核心 · 完整度 {0}%
+		ObjEscort: 护送目标 · 完整度 {0}% · 进度 {1}%
+		ObjHoldZone: 据守圣域阵位 · {0}%
+		ObjInterrupt: 打断仪式威胁 · 危急度 {0}%
+		ObjLinkedWindow: 快在 {0} 秒内击碎配对等离子导管！
+		ObjOrdered: 按序摧毁回路节点 #{0}
+		ObjRing: 在血环内激战维持誓约 · {0}%
+
+		ObjShift: {
+			0: 四神流转：黄铜狂潮（高速冲击）
+			1: 四神流转：腐朽毒沼（避开地面毒潭）
+			2: 四神流转：琉璃光矛（留意激光预警）
+			3: 四神流转：紫曜裂隙（躲避斜向裂斩）
+		}
+		PracticeTag: "[演练]"
+		ResultDefeat: 试炼失败
+		ResultPractice: 演练通关（不重复发放奖励）
+		ResultVictory: 试炼通过！已晋升势力阶位
+		ResultWithdrawn: 已撤离试炼
+		StagePrep: 第 {0}/3 阶段即将展开...
+		StatusActive: "{0} ({1}/3)：{2}"
+		StatusBusy: 当前试炼进行中：{0}
+		StatusCleared: 已通关 · 可复练：{0} — {1}
+		StatusLocked: "{0} — 需先完成势力任务达到试炼资格"
+		StatusReady: "{0} — {1}"
+		StatusSummary: 试炼完成：{0}/{1}
+		TaintedTag: "[无奖励]"
+		Title: 势力试炼
+	}
+
+	Velvet: {
+		AlreadyActive: 丝绒圣殿战役已在进行中。
+		AnnihilatedDeath: "{0} 被活体玫瑰窗的终末休止震碎了现实。"
+		BeaconDeployed: 静默信标已空投（封印 {0}/{1}）：站入金色力场或击碎环绕枷锁加速充能！
+		Busy: 当前已有其他大型战役或首领战进行中，请先结束它。
+		CountdownWarn: 警告：终末休止仅剩 {0} 秒！快为静默信标充能！
+		FailCountdown: 终末休止降临，丝绒圣殿吞没了战区。
+		FailWithdraw: 战区已无守卫者，丝绒圣殿幻影悄然退去。
+		FocusBeacon: 静默聚焦注入信标：充能大幅跃升！
+		FocusCooling: 静默聚焦冷却中（剩余 {0} 秒）。
+		FocusInactive: 当前未处于丝绒圣殿有效战区内。
+		FocusResonator: 聚焦震裂了共鸣管核！
+		FocusSight: 视觉律动增幅：脉冲缺口与处决轨迹高亮显示 3 秒。
+		GrandStrike: 终极静默贯天！活体玫瑰窗碎裂，湮灭倒计时终止，咏者护盾瓦解！
+		HostOnlyWithdraw: 发起者仍在战区时仅限其撤离；若发起者不在场，在场队友可直接撤离。
+		HudReturn: 返回圣殿 {0} {1}格（{2}s 后撤离）
+		HudSeals: 玫瑰封印破除：{0}/{1}（站入金色信标 / 击碎枷锁）
+		IntroSkipped: 跳过开场演出，直面丝绒无面咏者！
+		IntroTeach: 第一道无伤节拍波展开：青金亮弧即为安全缺口。
+		LanceArrive: 友军【静默长枪阵列】突破紫幕增援！占领金色信标或击碎枷锁以破除三道玫瑰封印！
+		NeedClean: 请先关闭测试或无敌保护状态后再开启正式挑战。
+		NeedGate: 需先通关「共鸣圣殿」，方可挑战紫庭终曲。
+		NeedOpenSky: 请在地表开阔且远离世界边缘的位置开启丝绒圣殿。
+		Phase2Start: 第二阶段：圣殿巨型管风琴裂解崩塌！留意两侧安全穹龛与共鸣管核。
+		Phase3Start: 第三阶段：天穹巨型活体玫瑰窗绽放，现实沿彩绘裂隙被斩开！
+		Phase4Start: 第四阶段：终末休止倒计时启动！活体玫瑰窗正在汇聚湮灭终章！
+		ResonatorBroken: 共鸣管核粉碎！合唱震波中止，无面咏者短暂失衡！
+		ResonatorSpawn: 共鸣管核降临侧翼——击碎它可打断合唱震波并使咏者失衡！
+		SealBroken: 静默长枪击碎第 {0}/{1} 道玫瑰封印！倒计时延缓，咏者受创失衡！
+		ShackleBroken: 谐振枷锁击碎，静默信标充能骤增！
+		SkipHint: 提示：你已通关此战，开场期间可在战区星图点击「再战快进」直入一阶段。
+		Start: 无声五线刻入暮空——丝绒圣殿在开阔天穹下展开！
+		StatusCleared: 已通关 · 开场可用「再战快进」跳过
+		StatusIntro: 序幕 · 观察脉冲光环与青金安全缺口
+		StatusIntroSkip: 序幕中 · 星图「再战快进」可跳过
+		StatusLocked: 需先通关「共鸣圣殿」
+		StatusLost: 撤离：弦律崩断，幻殿退散
+		StatusP1: 1/4 · 闪避处决轨迹，步入脉冲安全缺口
+		StatusP2: 2/4 · 躲入断管穹龛，击碎共鸣管核
+		StatusP3: 3/4 · 穿梭活体玫瑰窗裂隙与天穹光柱
+		StatusP4Finish: 4/4 · 玫瑰窗已碎，终结无面咏者！
+		StatusP4Seals: 4/4 · 充能静默信标破印 {0}/{1}（{2}s）
+		StatusReady: 就绪：在地表开阔处挑战紫庭终曲
+		StatusWon: 终曲：圣殿幻景消散，天穹复明
+		Title: 紫庭终曲
+		Victory: 丝绒无面咏者已归于寂静！友军静默长枪致意返航，战利品【静默丝绒音叉】已授予参战者。
+		VictoryTainted: 演练击破完成（当前含调试或练习保护，不计入通关记录与圣遗物奖励）。
+		Withdrawn: 已主动撤离丝绒圣殿。
+	}
+
+	Watch: {
+		AggroDrawn: 号角吸引周围混沌袭击者的仇恨，为市民争取撤离空隙！
+		BarricadeBoosted: 街垒迅速加固，守军同步倾泻压制火力！
+
+		Beat: {
+			BarricadeBreached: 守望中士：“一翼街垒失守！所有人向幸存防线收缩！”
+			BarricadeReinforced: 工兵下士：“铁钉铆死了！街垒撑得住！”
+			BombInbound: 警报：“亚空间震爆弹下坠！集中火力拦截，或进金色庇护区！”
+			BombIntercepted: 反制成功！震爆弹在空中瓦解并反噬敌群！（累计拦截 {1}）
+			BombSheltered: 庇护护穹硬抗震荡波！全员零伤反击！（累计庇护 {2}）
+			BombShockHit: 震荡波扫过街面！下次务必提前拦截或躲进金色庇护区！
+			ChampionBreach: 守望中士：“破口领队跨出来了！放倒它就能彻底封死街区！”
+			ChapterACallback: 守望中士：“是击碎穹顶巨眼的战士！今天这条街绝不会落入亚空间！”
+			DefenseOrder: 守望中士：“工兵守西垒，机枪压东道！靠近受损街垒就能一起抢修！”
+			OutcomeBloodyHold: 守望中士拭去灰烟：“虽然折了一面墙，但最后一步我们没退！”
+			OutcomeCostlyRescue: 灯卫低首：“活下来的人会替失散者守住炉火（获救 {0}/3）。”
+			OutcomePerfectRescue: 灯卫高举长明灯：“一个都没落下——钟区记住了今晚！”
+			OutcomeRetreat: 守望中士：“先撤回安全区，重整旗鼓再来！”
+			OutcomeUnbrokenLine: 守望中士插下战旗：“双垒未破！告诉穹顶上的怪物，这座城还没倒！”
+			RescueOrder: 灯卫：“铸钟学徒、炉火看守与档案员还在各层楼廊！快带他们回穹厅！”
+			ResidentDowned: 灯卫：“有市民倒地了！18秒内靠近扶起他们！”
+			ResidentLost: 灯卫：“……我们迟了一步。保住还活着的人！”
+			ResidentRallied: 受困市民：“谢谢你！我紧跟你回庇护穹厅！”
+			ResidentRevived: 受困市民：“我能走了——继续往穹厅冲！”
+			ResidentSheltered: 灯卫：“又一位市民安全进入穹厅！（已救 {0}/3）”
+			StormBreaks: 灯卫：“钟楼风声变了——紫雾正压向黑钟城区！”
+			SuitCallback: 灯卫：“重甲护卫到场，跟着提灯光走！”
+		}
+		BombIncoming: 高危预警：亚空间震爆弹正在坠落！趁引信归零前击毁拦截，或退入金色庇护区！
+		Busy: 另一场大型战役或首领战正在进行，请先完成或撤出。
+		CallbackChapterA: 灯卫与守军认出了你——曾在「亚空间降临」击碎巨眼之镜的守望者！提灯与军旗泛起棱镜微光。
+		CallbackRift: 守望中士喊道：“亚空间战线才刚稳住，如今裂隙直扑城区——别让它们踩碎这条街！”
+		CallbackSuited: 守望中士敬礼：“动力甲战士到位！弟兄们，街区不会陷落！”
+		Canceled: 黑钟守望已安全撤收，街区建筑完好无损。
+		CannotSkip: 仅可在入场风暴阶段跳过前奏。
+		ChronicleBoth: 【黑钟战史】双线圆满（灯火疏散与守住街垒皆已获胜！最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。两条路线均可随时重玩并跳过前奏。
+		ChronicleChapterADone: 亚空间降临联动：你已击退穹顶万变魔君，城中守军与灯卫均铭记此役。
+		ChronicleChapterAPending: 亚空间降临前瞻：城墙外的亚空间风暴正指向正式章节「亚空间降临」，此役信物可助你迎战。
+		ChronicleHoldOnly: 【黑钟战史】灯火疏散：待重玩 | 守住街垒：已获胜（最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。可开启「灯火疏散」营救城区市民。
+		ChronicleNone: 【黑钟战史】灯火疏散：未完成 | 守住街垒：未完成（最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。在黑钟城区附近从星图任选其一开战。
+		ChronicleRescueOnly: 【黑钟战史】灯火疏散：已获胜 | 守住街垒：待重玩（最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。可开启「守住街垒」补完双线结局。
+		GrantedLantern: 灯卫将「守望提灯挂饰」郑重交到你手中。
+		GrantedSignet: 守望中士将「街垒守军印戒」别在你的甲襟上。
+		HudCountersHold: 击退 {0}/{1}   |   拦截 {2}   |   庇护 {3}
+		HudCountersRescue: 获救 {0}/{1}   |   拦截 {2}   |   庇护 {3}
+		HudRetry: 建筑未损 · 整备后可随时重新开启守望
+		HudReturn: 返回城区 {0} {1}格（{2}秒后撤离）
+		HudTryHold: 下一步：可开启「守住街垒」体验守军防线
+		HudTryRescue: 下一步：可开启「灯火疏散」体验市民搜救
+		HudTwinDone: 双线皆已镌刻战史 · 可随时重玩并跳过入场风暴
+		InvalidBranch: 请指定路线：灯火疏散 (0) 或守住街垒 (1)。
+		InviteHoldReplay: 另一条支线尚未见证：可随时在战区星图开启「守住街垒」，改写十字街防线的命运！
+		InviteRescueReplay: 另一条支线尚未见证：可随时在战区星图开启「灯火疏散」，搜救黑钟城区各层受困市民！
+		KeepsakeAlreadyOwned: 当前角色已领取本世界对应的守望信物。
+		NeedCity: 请前往黑钟城区附近再拉响守望警报。
+		NotActive: 当前没有进行中的黑钟守望战役。
+		NotClean: 当前角色状态不可开启正式守望战役（需存活且关闭练习/调试保护）。
+
+		OutcomeLine: {
+			BloodyHold: 一翼街垒崩毁，但守军凭最后防线硬生生顶住了破口（拦截 {1} · 庇护 {2}）
+			CostlyRescue: 幸存市民已护入穹厅，灯卫为失散者留下一盏长明灯（获救 {0}/3 · 拦截 {1} · 庇护 {2}）
+			None: 战线已收束。
+			PerfectRescue: 三名市民全数抵返庇护穹厅（获救 {0}/3 · 拦截 {1} · 庇护 {2}）
+			Retreat: 守军与灯卫有序撤离，实景建筑丝毫无损（拦截 {1} · 庇护 {2}）
+			UnbrokenLine: 东西双垒巍然屹立，守望中士与全队在十字街高举军旗（拦截 {1} · 庇护 {2}）
+		}
+
+		OutcomeTitle: {
+			BloodyHold: 残垒血战 · 寸步未退
+			CostlyRescue: 惨胜疏散 · 孤灯守夜
+			None: 黑钟守望
+			PerfectRescue: 全员生还 · 提灯长明
+			Retreat: 防线撤收 · 暂避锋芒
+			UnbrokenLine: 街垒不破 · 钟声重鸣
+		}
+		RalliedCount: 已召集并鼓舞 {0} 名受困市民，顺着你的路线向庇护穹厅撤离！
+		ReplaySkipHint: 重玩提示：可在战区星图点击「再战快进」直接跳过入场风暴。
+		SignalCooling: 战场信号冷却中（还剩 {0} 秒）。
+		SkipReplayOnly: 首次游玩此路线无法跳过入场风暴；通关后重玩可用「再战快进」跳过。
+		StartLastStand: 裂隙在黑钟城区双翼破口！守望中士、工兵下士与重机枪手就位街垒——守住十字街防线！
+		StartRescue: 紫电撕裂黑钟城区上空！灯卫高举庇护提灯，三名市民困于各层街巷——冲入风暴，护送他们返回庇护穹厅！
+		StatusBombAlert: 震爆倒计时 {0}s！击毁拦截({1}) 或进金穹庇护({2})
+		StatusBranch0Ready: 灯火疏散：跟随灯卫跨楼层搜救 3 名市民至庇护穹厅
+		StatusBranch0Replay: 灯火疏散（重玩）：跨楼层护送市民 · 可用「再战快进」
+		StatusBranch1Ready: 守住街垒：与守望中士、工兵和重机枪手死守双翼街垒
+		StatusBranch1Replay: 守住街垒（重玩）：死守双翼街垒 · 可用「再战快进」
+		StatusChampion: 终局破口首领现身！击倒并封锁街道（拦截 {0} · 庇护 {1}）
+		StatusEntryHold: 风暴破口！就位准备协同守军守住街垒
+		StatusEntryRescue: 风暴破口！就位准备搜救各层受困市民
+		StatusGoCity: 前往黑钟城区开启守望行动
+		StatusHoldProgress: 肃清攻势 {0}/{1} · 西垒 {2}% / 东垒 {3}%
+		StatusIdleBoth: 黑钟城区待命：灯火疏散 / 守住街垒
+		StatusIdleTryHold: 灯火疏散已成！可开启「守住街垒」补完双线
+		StatusIdleTryRescue: 守住街垒已成！可开启「灯火疏散」营救市民
+		StatusIdleTwinDone: 双线守望圆满（两条路线均可重玩并使用「再战快进」）
+		StatusLost: 战线撤收，整备后可随时再战
+		StatusRescueProgress: 护送市民至穹厅 {0}/{1} · 击退破口 {2}/{3}
+		StatusShockCycle: 震爆波次 {0}/{1} · 拦截 {2} · 庇护 {3}
+		StatusWon: 黑钟守望告捷！街区完好如初
+		Title: 黑钟守望
+		TitleHold: 黑钟守望 · 守住街垒
+		TitleRescue: 黑钟守望 · 灯火疏散
+		TooFar: 距离黑钟城区战线过远，请返回街区范围。
+		TwinCompleteBeforeA: 【双线守望圆满】灯火疏散与守住街垒皆已铸成战史！抬头望去，亚空间巨眼仍在云端酝酿（可迎战正式章节「亚空间降临」）。
+		TwinCompleteWithA: 【双线守望圆满】穹顶巨眼已碎、城中市民获救、街垒未破——黑钟城区钟声再次回荡全境！
+		UnknownAction: 未知的守望指令。
+		VolleyOrdered: 守军全员响应信号，向突破口齐射！
+		WardAegisUp: 守望中士立起「圣盾街垒护墙」！进入金色护区即可格挡震爆。
+		WardLanternUp: 灯卫展开「提灯庇护穹顶」！冲入金色光穹即可抵御震爆。
+	}
+
+	Apothecary: {
+		AwakenedShort: 灵能已觉醒
+		AwakeningAborted: 已主动中止灵能觉醒仪典，残留异象已清除。
+		AwakeningFailed: 仪典稳定性崩溃，亚空间回响消散，可重整后再次发起。
+		AwakeningPhase2: 【觉醒阶段 II】亚空间风压骤升！躲避星界裂隙光柱并击破危厄导管！
+		AwakeningPhase3: 【觉醒阶段 III】帷幕星界守望者现身！击败它以彻底完成灵能觉醒！
+		AwakeningStart: 星界帷幕开启！站入青金共鸣环，或按主动技键/战场交互键校准节点，摧毁亚空间危厄导管！
+		AwakeningWithdrawn: 无人留守星界仪典范围，觉醒仪典已安全中止并清理。
+		AwakeningWon: 灵能觉醒完成！星界印记已铭刻，所有参与者已开启灵能修习（可自由切换三系法门）！
+
+		Btn: {
+			AbortRite: 中止并清理仪典
+			BindSkill: 绑定 [{0}] 技
+			BoundSkill: 已绑 [{0}]
+			Max: 已满阶
+			ReplayRite: 重演灵能觉醒仪典
+			StartRite: 发起灵能觉醒仪典
+			SwitchMode: 切换模式
+			Upgrade: 晋升 T{0}
+		}
+
+		Chat: {
+			Header: "[药剂师] {0}"
+			LabLine: "[药剂师] {0}"
+			ModeSwitched: "{0} 模式已切换为：{1}。"
+			SkillBound: 药剂师主动技快捷键已绑定：{0}。
+			Upgraded: "{0} 晋升至 {1} 阶！当前激活模式：{2}（可随时无损切换）。"
+		}
+		DormantShort: 待灵能觉醒
+
+		Error: {
+			AlreadyMax: "{0} 已达到最高阶。"
+			Cooling: 药剂师主动技冷却中，剩余 {0} 秒。
+			HostOnlyAbort: 多人仪典仅限发起者中止撤离。
+			NeedAwakening: 需先在圣焰大教堂完成「觉醒仪式」方可修习灵能。
+			NeedLab: 当前不在合格实验设施内：{0}。
+			NeedMana: 魔力不足，需要 {0} 点魔力。
+			NeedMaterials: 材料不足，所需：{0}。
+			RiteAlreadyActive: 灵能觉醒仪典正在进行中！
+			RiteNeedChapel: 必须在圣焰大教堂（或帝国铸造台 + 水晶球/炼药台旁）发起觉醒仪式。
+			TrackDormant: "{0} 当前处于休眠状态，请先切换为激活模式。"
+			TrackLocked: 尚未解锁 {0}，请先在对应实验设施完成1阶植入。
+		}
+
+		Hud: {
+			CueConduit: 危厄导管充能中！击毁导管或靠近按 [{0}] 打断
+			CueNode: 站入青金共鸣环或靠近按 [{0}] 加速校准节点
+			CueWarden: 击败帷幕星界守望者以完成觉醒！
+			LabPrompt: 按 [{0}] 打开药剂师型录 · {1}
+			Maxed: 已达 3 阶巅峰
+			NeedRiteShort: 需先完成下方觉醒仪典
+			Offering: 仪典祭品：{0}
+			RiteHeader: 灵能觉醒 · 阶段 {0}/3 · 校准 {1}% · 稳定 {2}%
+		}
+
+		Lab: {
+			AtChapel: 实验设施：已接入圣焰大教堂
+			AtFactory: 实验设施：已接入机械工厂
+			BothReady: 实验设施：工厂与教堂双线就绪
+			Chapel: 需：圣焰大教堂，或帝国铸造台 + 水晶球/炼药台
+			Either: 需：圣焰大教堂 / 机械工厂，或帝国铸造台 + 实验台
+			Factory: 需：机械工厂，或帝国铸造台 + 工匠作坊/砧
+			FieldChapel: 实验设施：战地药剂圣坛就绪
+			FieldFactory: 实验设施：战地工坊就绪
+			None: 未接入设施（请前往机械工厂 / 圣焰大教堂，或搭建帝国铸造台）
+		}
+
+		Mode: {
+			Gene1: 骨化壁垒
+			Gene2: 激昂腺体
+			Implant1: 鸟卜仪陀螺
+			Implant2: 反应堆超链
+			Melee1: 反射节律
+			Melee2: 处决撕裂
+			Off: 休眠（关闭）
+			Psy1: 念动力护幕
+			Psy2: 灵焰投枪
+			Psy3: 预知洞穿
+		}
+		PerilsSurge: 危厄导管失控引爆！仪典稳定性下降！
+
+		Short: {
+			Gene: 基因
+			Implant: 义体
+			Melee: 近战
+			Psy: 灵能
+		}
+
+		Status: {
+			Awakening: 觉醒仪式 · 阶段 {0}/3 · 校准 {1}% · 稳定 {2}%
+			AwakeningDone: 觉醒仪式（已完成 · 可重演）
+			AwakeningReady: 觉醒仪式 · 可于圣焰大教堂发起
+			PsyNeedRite: "{0} 尚未开启 · 需在圣焰大教堂完成觉醒仪式"
+			Summary: 药剂师 · 基因{0}/3 近战{1}/3 义体{2}/3 灵能{3}/3 · {4}
+			TrackMax: "{0} 已满阶（3/3）· 当前模式：{1}"
+			TrackNext: "{0} {1}/{2}（{3}）· 下一阶：{4}"
+		}
+		Title: 药剂师改造型录 · 自由混搭成长
+
+		Track: {
+			Gene: 重装基因疗法
+			Implant: 机甲驾驶义体
+			Melee: 近战动作改造
+			Psy: 灵能觉醒修习
+		}
+	}
+
+	Guide: {
+		Absent: 尚未建立
+		AbsentHint: 补建地标
+		Accept: 接受任务
+		Advance: 前进
+		Arm: 启用联动
+		Armory: 查看武库
+		Barrage: 标记炮击
+		Board: 部署或登机
+		Build: 在空地补建
+		Burn: 热能灼烧
+		Cast: 释放
+		Category34: 近战
+		Category46: 远程
+		Category58: 灵能
+		Category70: 召唤
+		Category82: 重型
+		Challenge: 发起挑战
+		Codex: 军团图鉴
+		Combined: 协同炮击
+		Contact: 查看联络人
+		Continue: 推进战线
+		Convoy: 护送车队
+		Coordinates: 坐标  {0} · {1}
+		Counter: 反制
+		Craft0: 通过据点试炼后可在帝国铸造台补造。
+		Craft1: 查看下方武器详情。向向导出示相关材料可查询配方与锻造条件。
+		Craft2: 在战地手册的军械页查看锻造路线。
+		Craft3: 完成任一誓约后在帝国铸造台合成。
+		Craft4: 完成巨眼降临的正式章节战。
+		Craft5: 击退虫巢降临的正式章节战。
+		Cycle: 切换模式
+		Debrief: 查看战报
+		End0: 熔桥血战
+		End1: 腐败熔井
+		End2: 共鸣圣殿
+		End3: 复苏王座
+		End4: 黄铜熔炉
+		End5: 腐朽花园
+		End6: 折光星盘
+		End7: 紫庭终曲
+		EndText0: 击碎两翼的冷却阀，打断熔桥斩击。抓住破防窗口追击统帅。
+		EndText1: 避开瘴气和毒池，利用场上的净化机会。击倒统帅，打开通往腐园的裂隙。
+		EndText2: 辨认声浪的空隙，利用节奏反制回声。胜利后可以挑战紫庭。
+		EndText3: 破坏空间门与复苏节点，阻止王座重组。每次蓄能都是反制机会。
+		EndText4: 格挡金光突击，把巨剑震波弹回。最后靠近旗阵蓄能，指引友军齐射击碎铁甲，再集中火力。
+		EndText5: 压制毒瘴，摧毁心荚，守住净化区。巨型花园开始呼吸时，跟随增援冲出包围。
+		EndText6: 正式通关亚空间降临后可挑战折光星盘。将星矛引向棱镜。最后给三座盟军棱镜塔充能，借轨道齐射击碎护核。
+		EndText7: 避开刃影与波纹，进入静默信标充能。击碎谐振枷锁，在倒计时结束前解除三道封印。
+		Envoys: 势力名录
+		Escalate: 强化攻势
+		Establish: 前往地标页
+		Explore: 开始探索
+		Fabricate: 锻造增压
+		Finals: 神域
+		Focus: 集火
+		Fortify: 加固
+		Fronts: 战区
+		Gunline: 炮阵齐射
+		Hive: 巢心突袭
+		Hold: 坚守
+		Inspect: 查看专武
+		Interact: 战场交互
+		Invest: 投入材料
+		Lab0: 基因强化
+		Lab1: 近战增幅
+		Lab2: 机械义体
+		Lab3: 灵能回路
+		Lab4: 觉醒仪式
+		Lab5: 泰坦生产线
+		Lab6: 泰坦驾驶
+		Lab7: 军团誓约
+		LabText0: 强化重装生存。可在大教堂或机械工厂进行。升级会消耗材料，四条路线可以同时培养。
+		LabText1: 在大教堂或机械工厂强化近战，切换模式并选定主动技能。
+		LabText2: 在机械工厂装配义体。为驾驶和机械作战调校核心，其他路线的强化仍然有效。
+		LabText3: 先在大教堂完成觉醒仪式。再向灵能回路投入材料，切换模式，瞄准释放。
+		LabText4: 在大教堂进入仪式。跟随提示释放脉冲并保持稳定，注意接近的敌人。
+		LabText5: 在工厂分四步制造泰坦。按当前工序投入材料，再进行锻造。完工后领取控制器。
+		LabText6: 在开阔地部署。左键发射主炮，右键蓄力攻城。驻守时泰坦自行开火，召回后可在工厂补给。
+		LabText7: 选择任意军团，查阅专属战技与誓约。装备完整动力甲，通过实战积累精通。
+		Labs: 成长路线
+		Leaders: 强化首领
+		Manual: 战地手册
+		Map0: 第一道命令
+		Map1: 点燃三条防线
+		Map2: 长夜与虫潮
+		Map3: 授印与晋升
+		Map4: 四重神域
+		MapText0: 先去机械工厂，找机械神教的联络人。星图可直达每座据点。第一次传送会留下返程点。旧世界可在地标页逐座补建。
+		MapText1: 先在工作台旁用 10 锭铁或铅、15 块石块和 4 支火把打造帝国铸造台。使用下方三件信物开启混沌、虫巢或王朝防线。击退入侵，收集军印，再挑战各线首领。
+		MapText2: 在开阔地表右键使用下方两件信物。注视之眼会追踪玩家，虫群会从炮阵脚下破土。战后前往城区救援，或进入地下巢穴。
+		MapText3: 在据点接受任务，带回战果，通过三阶段试炼。首胜获得专武与三件套，丢失后可在帝国铸造台补造。战技、基因、义体和灵能可组合。
+		MapText4: 熔桥血战、腐败熔井、亚空间降临和共鸣圣殿分别解锁黄铜、腐朽、折光和紫庭神域。赢下一场即可挑战对应神域，次序自由。
+		OathTip: 完成誓约获得特长，切换军团可改变当前特长。
+		Off: 关闭联动
+		Orders: 前线指令
+		Origin: 解锁路线
+		Pilot: 驾驶泰坦
+		Production: 泰坦生产
+		Pulse: 稳定脉冲
+		Recall: 召回
+		Refit: 修复补给
+		Relay: 领取控制器
+		Repair: 修理
+		Report: 查看报告
+		Retry: 再战
+		Return: 返回出发地
+		Risk: 超载
+		Ritual: 觉醒仪式
+		Select: 设为主动技
+		Shelter: 展开庇护罩
+		Signal: 发送信号
+		Site0: 黑钟城区
+		Site1: 圣焰大教堂
+		Site2: 机械工厂
+		Site3: 地下虫巢
+		Site4: 折叠王陵
+		SiteText0: 街巷里的钟需要按次序敲响。先熟悉上下层通道，风暴来时，这些路将通往避难所。
+		SiteText1: 沿尖拱下的回廊寻找冷却的香炉。灵能觉醒也在教堂举行，无须先完成点火。
+		SiteText2: 找到故障电路，依次恢复供电。探索结束后，可在此升级义体，向装配线投入材料。
+		SiteText3: 查找孵化中的卵囊，优先清理接近破壳的巢群。准备好后，在此向巢心进军。
+		SiteText4: 断开复苏节点，借折叠门缩短距离。绿色符号亮起时留意重组中的守卫。
+		Sites: 地标导航
+		Skip: 再战快进
+		Spear: 装甲先锋
+		Speed: 快速补给
+		Start: 开始行动
+		Station: 驻守
+		Streets: 街区救援
+		Tab0: 总览
+		Tab1: 地标
+		Tab2: 势力
+		Tab3: 战区
+		Tab4: 成长
+		Tab5: 决战
+		Tab6: 武库
+		Tactics: 车队战术
+		Talk: 交谈
+		ToPost: 前往据点
+		Travel: 传送至入口
+		Trial: 开启试炼
+		Trigger: 回应预兆
+		TurnIn: 报告进度
+		Upgrade: 投入升级
+		War0: 灯火疏散
+		War1: 守住街垒
+		War10: 废铁狂潮
+		War11: 蓝色合围
+		War12: 炮阵装配
+		War2: 巢心深潜
+		War3: 钢铁补给线
+		War4: 前线指令
+		War5: 车队战术
+		War6: 血月污染
+		War7: 地牢遗迹
+		War8: 丛林感染
+		War9: 战争升级
+		WarText0: 前往黑钟城区。接近受困居民，护送他们回到灯塔。倒地后尽快救援，冲击炸弹落下前打开庇护罩。
+		WarText1: 穿过避难所，守住左右街垒。用信号支援守军，优先拦截能击穿防线的冲击炸弹。
+		WarText10: 在空旷地带躲开战车冲锋，优先摧毁车顶武器。收集引擎和废铁，打造自己的冲撞载具。
+		WarText11: 先切断青色火力链。击落无人机使机动战甲失去精确引导，再收集光学零件和喷射核心。
+		WarText12: 站在装配架的标线内焊接，拾取军械电池加速。双联炮成形后可指挥阵地射击。
+		WarText2: 先击败虫巢暴君或正式通关虫巢降临。灼烧卵囊压制感染，切断母兽与标记孵化器的连接使其失衡。
+		WarText3: 从黑钟城区启程，穿过机械工厂，抵达虫巢。每段通关后可用星图转移到下一站，等待整队后再继续。
+		WarText4: 瞄准车队前方，用战场交互呼叫炮击。固守时可就地修理，也可命令坦克集中火力。
+		WarText5: 选择车队主力，再决定加强防护或冒险超载。各兵种会单独寻找目标，注意保护补给车。
+		WarText6: 启用后等待血月，在地表回应预兆。清除残留的污染，避免防线被淹没。
+		WarText7: 击败骷髅王后进入地牢，寻找古老信号。留意复苏的守卫与空间裂口。
+		WarText8: 在丛林响应感染。利用树冠和洞穴拉开距离，先处理会扩散感染的目标。
+		WarText9: 启用后击败原版首领，挑战升级后的入侵。关闭联动可以恢复日常探索。
+		Weapon: 武库 {0}  ·  基础伤害 {1}
+		Withdraw: 撤离
+		Alternative: 或
+		Anvil: 铁砧或铅砧
+		Held: 随身携带
+		Recorded: 已收录
+		ResetConvoy: 重开车队战役
+		Unseen: 未收录
+		OrdersBuild: 打开「地标」，在空地补建{0}。这是永久施工，请先备份存档。
+		OrdersBuildSite: 查看地标
+		OrdersCalibrate: 前往折叠王陵，在入口附近停留 2 秒，直到收到校准完成的提示。
+		OrdersChapters:
+			'''
+			亚空间降临 · {0}　　 虫巢降临 · {1}
+			使用对应信物的右键模式。演练不记录战果。
+			'''
+		OrdersDefense: 已守住 {0}/3 条防线，击败 {1}/6 位战役首领。信物配方和条件见战地手册。
+		OrdersDone: 已通关
+		OrdersField: 已提交委托。先击败一位常规战役首领或进入困难模式，再回来开启试炼。
+		OrdersFinal: 已通关 {0}/4 场强化战和 {1}/4 座神域。
+		OrdersMark: 前往王陵
+		OrdersOpen: 待通关
+		OrdersReport: 导频已校准。回到机械神教据点，靠近{0}，点「报告进度」。
+		OrdersSeal: 机械神教的专武和战甲已解锁。可在帝国铸造台补造，或选择下一支势力。
+		OrdersTrial: 委托已完成。回到机械神教据点，点击「开启试炼」。首胜可领取战甲和电弧步枪。
+		OrdersVeterans: 已通过 {0}/34 场势力试炼，完成 {1}/24 项军团誓约。
+		OrdersVisit: 查看联络人 → 前往据点。在机械工厂找到{0}，再次打开势力页接受任务。
+		ToDefense: 前往防线
+	}
+
+	Kinetics: {
+		Summary: 为 17 种常规敌人与 6 位统帅补全像素对齐装甲部件、起手预警、受击破甲与分族死亡动画。
+		Title: 战场动态与轮廓表现
+	}
+
+	Veterans: {
+		Hint: {
+			Chainaxe: 右键：处决突进裂斩（3.5秒冷却，蓄力咆哮后向前突进重劈，继承残血处决并施加2.5秒鲁莽势头 -8 防御/+10% 攻速；斩杀实敌返还 60% 冷却并加速）
+			GaussFlayer: 右键：分子剥离链弧（4秒冷却，命中后向周围最多3名敌人跳电并施加剥离裂解；对已受灵液目标触发 +35% 原子碎裂）
+			Lasgun: 右键：高能过载点射（3秒冷却，发射穿透灼痕激光，后坐并伴随电池散热硬直；实敌连穿3目标或击杀缩短冷却）
+			Meltagun: 右键：熔渣破甲热矛（4.5秒冷却，聚焦长程高穿甲热矛并在落点留下2.5秒炽热熔渣池，伴随强烈后冲反推）
+			PowerSword: 右键：动力场格挡与反刺（3.5秒冷却，举剑维持0.45秒 45% 减伤格挡；成功格挡敌击立即反刺突进并放出双电弧且冷却减半，否则结束时向前突刺）
+			SonicBlaster: 右键：共振碎音脉冲（3.5秒冷却，消耗2.25倍魔力，投放三拍扩散共振冲击并施加碎音裂纹；末拍对混乱或裂纹目标多造成 40% 伤害）
+			StormLance: 右键：风暴跃击与引雷标枪（4.5秒冷却，沿瞄准突刺并插下持续3.5秒的风暴引雷塔；左键风暴新星在其附近爆发时会召下连锁天雷）
+			WarpStaff: 右键：亚空间裂隙涡旋（5秒冷却，消耗2.5倍魔力并短暂降低防御；在光标处撕开持续3秒的牵引裂隙，左键亚空间火球穿过可充能至多3层，坍缩放出追踪碎片）
+		}
+
+		Status: {
+			Cooldown: 右键战技冷却中：{0:0.0} 秒
+			MeltaSlagActive: 熔渣热池激活中（再次右键将替换旧热池）
+			Ready: 右键战技：已就绪
+			StormSpireActive: 风暴引雷塔已就位（左键投矛在附近引爆风暴即可触发天雷）
+			WarpRiftActive: 亚空间裂隙已展开 · 充能 {0}/3（用左键火球穿过强化坍缩）
+		}
+	}
+
+	Vistas: {
+		Arrived: 抵达地标
+		AtPost: 已抵据点
+		Discovered: 已发现
+		Distance: "{0}格"
+		Rank0: 未接洽
+		Rank1: 已接契
+		Rank2: 可试炼
+		Rank3: 已肃清
+		Seals: 印记 {0}/{1}
+		Site0: 黑钟城区
+		Site1: 圣焰大教堂
+		Site2: 机械工厂
+		Site3: 地下虫巢
+		Site4: 折叠王陵
+		SiteCleared: 区域全清
+		SiteTag0: 雨幕尖塔与余烬长街
+		SiteTag1: 彩窗圣光与拱廊香尘
+		SiteTag2: 天车蒸汽与熔炉铁梁
+		SiteTag3: 几丁肋拱与荧光孢雾
+		SiteTag4: 黑曜方尖碑与翡翠符文
+	}
+
+	Input: {
+		Attune: 发出灵能脉冲
+		Battery: 下令炮阵齐射
+		Burn: 灼烧孵化器
+		Cleanse: 净化腐蚀
+		Disrupt: 打断共振
+		Focus: 集中招架
+		Help: 战斗中按 {0} 触发当前反制。
+		Idle: 没有可用的交互。按 {0} 打开战区星图。
+		Interact: 执行战术动作
+		Mute: 聚焦静默
+		Refract: 瞄准棱镜聚焦
+		Signal: 集结信号
+		Touch: 激活附近机关
+		Trace: 追踪异象
+		Volley: 指示炮击目标
+		Duel0: 先在地表用信物左键召唤并击败嗜血狂魔，再发起强化挑战。
+		Duel1: 先在地表用信物左键召唤并击败大不净者，再发起强化挑战。
+		Duel2: 先在地表用信物左键召唤并击败守密者，再发起强化挑战。
+		Duel3: 先在地表用信物左键召唤并击败太空死灵霸主，再发起强化挑战。
+		Engage: 提前接战
+		Field: 试炼条件 · 击败任一常规战役首领，或进入困难模式。
+		Heavy: 重装试炼 · 击败 3 位不同的常规战役首领或首个机械首领。
+		Relics: 遗珍试炼 · 击败 6 位常规战役首领，或击败世纪之花。
+		BroodGate: 先击败地表的虫巢暴君，或在正式章节「虫巢降临」中获胜。
+	}
+
+	Cartography: {
+		BastionHover:
+			'''
+			{0}
+			势力试炼 {1}/{2} · {3}
+			'''
+		BastionHoverSky:
+			'''
+			{0}（空堡）
+			势力试炼 {1}/{2} · {3}
+			'''
+		DomainBossHover: "{0} · {1}"
+		LandmarkCleared: 地标已通关
+		LandmarkUncleared: 地标未通关
+	}
+}

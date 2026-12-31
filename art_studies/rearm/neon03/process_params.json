@@ -1,0 +1,107 @@
+{
+  "batch": "neon03",
+  "arm_range": [34, 45],
+  "status": "done",
+  "attribution": "原画创意、造型规划与英文提示词由 Neon 编写；原始 3 张纯品红位图由父线程内置 image_gen 生成；去底分帧（generate2dsprite.py process）、2×2 逻辑像素网格校准、锚点标定与目视质检由 Neon 完成。",
+  "style_reference": "/Users/linghe/project/terraria/art_studies/plasma-01/raw.png",
+  "style_reference_final": "/Users/linghe/project/terraria/art_studies/plasma-01/PlasmaGun.png",
+  "layout_guide": "/Users/linghe/project/terraria/art_studies/rearm/neon03/references/2x2-wide-layout-guide.png",
+  "calibration_script": "/Users/linghe/project/terraria/art_studies/rearm/neon03/calibrate_sprites.py",
+  "packs": [
+    {
+      "id": "pack1",
+      "raw_path": "raw/pack1_034_035_036_038.png",
+      "prompt_file": "raw/pack1_034_035_036_038.prompt.txt",
+      "output_dir": "processed/pack1",
+      "slots_row_major": [34, 35, 36, 38],
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 2,
+        "cols": 2,
+        "cell_size": 512,
+        "label_prefix": "pack1",
+        "fit_scale": 0.9,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 90,
+        "edge_threshold": 135,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "min_component_area": 16,
+        "edge_touch_margin": 2,
+        "reject_edge_touch": true
+      },
+      "result": {
+        "edge_touch_frames": [],
+        "components_per_frame": [1, 1, 1, 1]
+      }
+    },
+    {
+      "id": "pack2",
+      "raw_path": "raw/pack2_037_039_040_043.png",
+      "prompt_file": "raw/pack2_037_039_040_043.prompt.txt",
+      "output_dir": "processed/pack2",
+      "slots_row_major": [37, 39, 40, 43],
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 2,
+        "cols": 2,
+        "cell_size": 512,
+        "label_prefix": "pack2",
+        "fit_scale": 0.9,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 80,
+        "edge_threshold": 115,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "min_component_area": 16,
+        "edge_touch_margin": 2,
+        "reject_edge_touch": true
+      },
+      "result": {
+        "edge_touch_frames": [],
+        "components_per_frame": [1, 1, 1, 1]
+      }
+    },
+    {
+      "id": "pack3",
+      "raw_path": "raw/pack3_041_042_044_045.png",
+      "prompt_file": "raw/pack3_041_042_044_045.prompt.txt",
+      "output_dir": "processed/pack3",
+      "slots_row_major": [41, 42, 44, 45],
+      "generate2dsprite_args": {
+        "target": "asset",
+        "mode": "sheet",
+        "rows": 2,
+        "cols": 2,
+        "cell_size": 512,
+        "label_prefix": "pack3",
+        "fit_scale": 0.9,
+        "align": "center",
+        "component_mode": "largest",
+        "threshold": 75,
+        "edge_threshold": 110,
+        "trim_border": 0,
+        "edge_clean_depth": 3,
+        "min_component_area": 16,
+        "edge_touch_margin": 2,
+        "reject_edge_touch": true
+      },
+      "result": {
+        "edge_touch_frames": [],
+        "components_per_frame": [1, 1, 1, 1]
+      }
+    }
+  ],
+  "calibration_verification": {
+    "logical_pitch": 2,
+    "alpha_values": [0, 255],
+    "safety_margin_logical_cells": 1,
+    "outline_hex": "#12101C",
+    "strict_inspect_passed": "12/12",
+    "magenta_fringe_colors": 0
+  }
+}

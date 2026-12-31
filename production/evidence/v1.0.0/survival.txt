@@ -1,0 +1,569 @@
+Emberfall | Classic | 1.1.1.42761 | Terra Falls 1.0.0
+Package sha256 2891744b30d4449116a3f022e1200ae57e289b0b8e3949f65b59ce9a188cf995
+Selected tModLoader gameplay logs. Lab controls and save points, original natural drops, no supplied chest. Tick numbers restart on each load. xy in tiles relative to spawn. First fresh char entry in each segment logs the character at world entry.
+Definitions: lead=ore/bars, pot=recall potions, mat=chitin, stars=fallen stars, marks=defended mask. Timers in game ticks. The camera and NPC positions can vary.
+
+[Session 02]
+10 fresh char Emberfall max=100 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+543 walk phase=0 x=-83.31 y=4.00 life=100 anim=0 vx=-0.10 vy=0.00 cursor=-124/-20 aim=0/0 stone=0 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1
+3564 cave phase=1 x=-83.31 y=46.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/22 aim=-82/26 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31
+3589 Chest open phase=2 x=-83.31 y=46.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/22 aim=-82/26 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31
+3619 Loot phase=3 x=-83.31 y=46.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/22 aim=-82/26 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*3,木材*58,火把*15,雷达*1,银币*25
+3645 Recall phase=4 x=0.50 y=0.00 life=100 anim=20 vx=0.00 vy=0.00 cursor=-124/22 aim=-83/44 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,木材*58,火把*15,雷达*1,银币*25
+3690 CRAFT 工作台 held=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,工作台*1,木材*48,火把*15,雷达*1,银币*25
+3690 Workshop phase=5 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-83/44 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,工作台*1,木材*48,火把*15,雷达*1,银币*25
+3706 Placed phase=6 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=2/-1 stone=31 inv=铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*15,雷达*1,银币*25
+3731 CRAFT 帝国铸造台 held=帝国铸造台*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*11,雷达*1,银币*25
+3731 Forge phase=7 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=2/-1 stone=16 inv=帝国铸造台*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*11,雷达*1,银币*25
+3748 Placed phase=8 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-2/-1 stone=16 inv=铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*11,雷达*1,银币*25
+3774 CRAFT 泰拉战地手册 held=泰拉战地手册*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*43,火把*10,雷达*1,银币*25
+3774 stock 泰拉战地手册*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*43,火把*10,雷达*1,银币*25
+3943 After crafting: tiles=6 adj=True furnaces=True anvils=True books=2 count=1/2
+3943 complete phase=9 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-2/-1 stone=16 hp=100 forge=True
+3943 SAVE Foundry phase=9 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-2/-1 stone=16 泰拉战地手册*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*43,火把*10,雷达*1,银币*25
+3943 saved
+
+[Session 03]
+10 fresh char Emberfall max=100 inv=泰拉战地手册*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*43,火把*10,雷达*1,银币*25 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=100/100 day17454 lead=0/0 sand=0 star=0 gel=0 pot=2
+13 INPUT walk -42;pit -42 37;area -45 37 -39 40;survey
+3855 PAUSE idle at -42.38,41.00 hp=92/100 day21296 lead=20/0 sand=0 star=0 gel=2 pot=2
+3855 INPUT walk -39.2;use torch -41 40;snap lead;home Silver
+3919 DONE use torch -41 40 -39.23,41.00 hp=93/100 day21360 lead=21/0 sand=0 star=0 gel=2 pot=2
+3931 DONE snap lead -39.23,41.00 hp=93/100 day21372 lead=21/0 sand=0 star=0 gel=2 pot=2
+3939 SAVE Silver phase=10 x=-39.23 y=41.00 life=93 anim=0 vx=0.00 vy=0.00 cursor=-80/17 aim=-41/40 stone=44 火把*9,铜镐*1,铜斧*1,泰拉战地手册*1,土块*74,粘土块*25,石块*44,铅矿*21,弱效治疗药水*5,回忆药水*2,凝胶*2,铜短剑*1,木材*43,泰拉战地手册*1,雷达*1,铜币*5,银币*25
+3939 saved
+
+[Session 04]
+10 fresh char Emberfall max=100 inv=火把*9,铜镐*1,铜斧*1,泰拉战地手册*1,土块*74,粘土块*25,石块*44,铅矿*21,弱效治疗药水*5,回忆药水*2,凝胶*2,铜短剑*1,木材*43,泰拉战地手册*1,雷达*1,铜币*5,银币*25 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=93/100 day21392 lead=21/0 sand=0 star=0 gel=2 pot=2
+13 INPUT craft lead 7;walk -39.9;plant -42 3 dirt;plant -43 3 dirt;walk -80;plant -82 3 dirt;plant -83 3 dirt;plant -84 3 dirt;walk -82.2;plant -85 3 dirt;walk -165;pit -165 7;area -166 7 -163 10;pit -165 16;area -166 16 -163 18;survey
+14 DONE craft lead 7 0.50,0.00 hp=93/100 day21393 lead=0/7 sand=0 star=0 gel=2 pot=2
+814 PAUSE placement at -79.97,3.34 hp=94/100 day22193 lead=0/7 sand=0 star=0 gel=2 pot=2
+814 INPUT walk -81.35;plant -83 4 dirt;plant -84 4 dirt;plant -85 4 dirt;walk -165;pit -165 7;area -166 7 -163 10;pit -165 16;area -166 16 -163 18;survey
+4235 PAUSE idle at -165.23,19.00 hp=100/100 day25614 lead=18/7 sand=0 star=0 gel=2 pot=2
+4235 INPUT pit -165 41;tunnel -191 41;chest -194 39;use torch -190 40;snap stash;survey
+8856 TAKE 火把*9,铜镐*1,铜斧*1,泰拉战地手册*1,土块*202,粘土块*25,石块*101,铅矿*18,弱效治疗药水*5,回忆药水*6,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*7,凝胶*2,铜短剑*1,木材*43,泰拉战地手册*1,雷达*1,铜币*5,银币*41,木箭*31
+8856 DONE chest -194 39 -190.20,41.00 hp=100/100 day30235 lead=18/7 sand=0 star=0 gel=2 pot=6
+8886 DONE use torch -190 40 -190.20,41.00 hp=100/100 day30265 lead=18/7 sand=0 star=0 gel=2 pot=6
+8898 DONE snap stash -190.20,41.00 hp=100/100 day30277 lead=18/7 sand=0 star=0 gel=2 pot=6
+8908 PAUSE idle at -190.20,41.00 hp=100/100 day30287 lead=18/7 sand=0 star=0 gel=2 pot=6
+8908 INPUT walk -197;tunnel -206 41;pit -205 46;area -209 43 -202 46;use torch -203 46;snap mine;survey
+11339 DONE use torch -203 46 -205.18,47.00 hp=100/100 day32718 lead=18/7 sand=9 star=0 gel=2 pot=6
+11351 DONE snap mine -205.18,47.00 hp=100/100 day32730 lead=18/7 sand=9 star=0 gel=2 pot=6
+11361 PAUSE idle at -205.18,47.00 hp=100/100 day32740 lead=18/7 sand=9 star=0 gel=2 pot=6
+11361 INPUT walk -207;pit -207 55;use torch -208 54;snap sand;wait 30;recall;wait 52;craft lead 6;craft glass 6;survey
+11942 DONE use torch -208 54 -206.98,55.00 hp=100/100 day33321 lead=18/7 sand=19 star=0 gel=2 pot=6
+11954 DONE snap sand -206.98,55.00 hp=100/100 day33333 lead=18/7 sand=19 star=0 gel=2 pot=6
+12023 DONE recall 0.50,0.00 hp=100/100 day33402 lead=18/7 sand=19 star=0 gel=2 pot=5
+12087 DONE craft lead 6 0.50,0.00 hp=100/100 day33466 lead=0/13 sand=19 star=0 gel=2 pot=5
+12091 DONE craft glass 6 0.50,0.00 hp=100/100 day33470 lead=0/13 sand=7 star=0 gel=2 pot=5
+12097 PAUSE idle at 0.50,0.00 hp=100/100 day33476 lead=0/13 sand=7 star=0 gel=2 pot=5
+12097 INPUT walk -5.9;axe -5 -1;walk -10;axe -10 -1;walk -14;axe -14 -1;walk -17;axe -17 -1;walk 11;axe 11 -2;walk 15;axe 15 -2;walk 28;axe 28 0;walk 41;axe 41 0;walk 45;axe 45 0;walk 0.5;survey
+14345 PAUSE reach at 20.34,-0.29 hp=69/100 day35724 lead=0/13 sand=7 star=0 gel=4 pot=5
+14345 INPUT walk 14.5;axe 15 -2;walk 0.5;craft bow;craft arrow 6;craft armor;craft hat;craft pants;equip hat 0;equip armor 1;equip pants 2;craft step 18;hold bow;snap camp;survey
+14540 CRAFT 木弓 held=火把*6,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*136,玻璃*6,弱效治疗药水*5,回忆药水*5,木弓*1,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*4,铜短剑*1,木材*115,泰拉战地手册*1,雷达*1,铜币*28,银币*41,木箭*31
+14540 DONE craft bow 0.44,0.00 hp=69/100 day35919 lead=0/13 sand=7 star=0 gel=4 pot=5
+14544 DONE craft arrow 6 0.44,0.00 hp=69/100 day35923 lead=0/13 sand=7 star=0 gel=4 pot=5
+14548 CRAFT 木胸甲 held=火把*6,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,木胸甲*1,木弓*1,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*4,铜短剑*1,木材*79,泰拉战地手册*1,雷达*1,铜币*28,银币*41,木箭*181
+14548 DONE craft armor 0.44,0.00 hp=69/100 day35927 lead=0/13 sand=7 star=0 gel=4 pot=5
+14552 CRAFT 木头盔 held=火把*6,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,木头盔*1,木胸甲*1,木弓*1,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*4,铜短剑*1,木材*59,泰拉战地手册*1,雷达*1,铜币*28,银币*41,木箭*181
+14552 DONE craft hat 0.44,0.00 hp=69/100 day35931 lead=0/13 sand=7 star=0 gel=4 pot=5
+14556 CRAFT 木护胫 held=火把*6,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,木护胫*1,木头盔*1,木胸甲*1,木弓*1,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*4,铜短剑*1,木材*34,泰拉战地手册*1,雷达*1,铜币*28,银币*41,木箭*181
+14556 DONE craft pants 0.44,0.00 hp=69/100 day35935 lead=0/13 sand=7 star=0 gel=4 pot=5
+14560 DONE equip hat 0 0.44,0.00 hp=69/100 day35939 lead=0/13 sand=7 star=0 gel=4 pot=5
+14567 DONE equip armor 1 0.44,0.00 hp=69/100 day35946 lead=0/13 sand=7 star=0 gel=4 pot=5
+14574 DONE equip pants 2 0.44,0.00 hp=69/100 day35953 lead=0/13 sand=7 star=0 gel=4 pot=5
+14581 DONE craft step 18 0.44,0.00 hp=69/100 day35960 lead=0/13 sand=7 star=0 gel=4 pot=5
+14592 DONE snap camp 0.44,0.00 hp=69/100 day35971 lead=0/13 sand=7 star=0 gel=4 pot=5
+14602 PAUSE idle at 0.44,0.00 hp=69/100 day35981 lead=0/13 sand=7 star=0 gel=4 pot=5
+14602 INPUT home Timber
+14603 SAVE Timber phase=10 x=0.44 y=0.00 life=69 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=15/-2 stone=130 木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,木平台*36,火把*6,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*4,铜短剑*1,木材*16,泰拉战地手册*1,雷达*1,铜币*28,银币*41,木箭*181
+14603 saved
+
+[Session 05]
+10 fresh char Emberfall max=100 inv=木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,木平台*36,火把*6,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*4,铜短剑*1,木材*16,泰拉战地手册*1,雷达*1,铜币*28,银币*41,木箭*181 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=69/100 day35994 lead=0/13 sand=7 star=0 gel=4 pot=5
+13 INPUT tower 5 -11 -1;deck 14 -11 5;deck -7 -11 5;walk 4.5;hold bow;snap rampart;survey
+231 DONE tower 5 -11 -1 5.73,-11.00 hp=69/100 day36212 lead=0/13 sand=7 star=0 gel=4 pot=5
+319 DONE deck 14 -11 5 12.35,-11.00 hp=69/100 day36300 lead=0/13 sand=7 star=0 gel=4 pot=5
+476 DONE deck -7 -11 5 -4.27,-11.00 hp=69/100 day36457 lead=0/13 sand=7 star=0 gel=4 pot=5
+572 DONE snap rampart 4.46,-11.00 hp=69/100 day36553 lead=0/13 sand=7 star=0 gel=4 pot=5
+582 PAUSE idle at 4.46,-11.00 hp=69/100 day36563 lead=0/13 sand=7 star=0 gel=4 pot=5
+582 INPUT walk 0.5;plant 0 -12 torch;down 0 0;patrol 4200 bow -75 100 0;survey
+682 SURVIVE 69 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=4 xy=0.4/0.0 time=36663 held=火把
+3112 SURVIVE 81 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=4 xy=-22.1/0.8 time=39093 held=木弓
+3175 SURVIVE 81 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=5 xy=-22.9/1.0 time=39156 held=木弓
+4888 PAUSE idle at 0.89,0.00 hp=89/100 day40869 lead=0/13 sand=7 star=0 gel=5 pot=5
+4888 INPUT patrol 9600 bow -99 210 28;survey
+5610 SURVIVE 95 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=6 xy=-66.0/4.0 time=41591 held=木弓
+6590 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=8 xy=-26.6/1.5 time=42571 held=木弓
+7442 SURVIVE 94 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=8 xy=-41.0/2.8 time=43423 held=木弓
+7460 SURVIVE 94 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=9 xy=-44.6/3.1 time=43441 held=木弓
+9276 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=11 xy=-77.0/3.0 time=45257 held=木弓
+9750 PAUSE cancel at -57.37,4.00 hp=100/100 day45731 lead=0/13 sand=7 star=0 gel=11 pot=5
+9750 INPUT march 1120 bow -118 100 -9;walk -9;craft torch 2;craft 966;use 966 -7 -1;walk -19;use torch -18 -1;walk -31;use torch -30 0;walk -43;use torch -42 2;walk 11;use torch 12 -2;walk 30;use torch 31 0;walk 0.5;snap fire;survey
+10025 CRAFT 火把 held=木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,太阳花*1,太阳花种子*1,木平台*4,火把*8,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*10,铜短剑*1,木材*15,泰拉战地手册*1,雷达*1,铜币*49,银币*42,木箭*152
+10025 CRAFT 火把 held=木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,太阳花*1,太阳花种子*1,木平台*4,火把*11,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*9,铜短剑*1,木材*14,泰拉战地手册*1,雷达*1,铜币*49,银币*42,木箭*152
+10025 DONE craft torch 2 -8.99,0.00 hp=100/100 day46006 lead=0/13 sand=7 star=0 gel=9 pot=5
+10029 CRAFT 篝火 held=木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,篝火*1,太阳花*1,太阳花种子*1,木平台*4,火把*6,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*9,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*49,银币*42,木箭*152
+10029 DONE craft 966 -8.99,0.00 hp=100/100 day46010 lead=0/13 sand=7 star=0 gel=9 pot=5
+10048 DONE use 966 -7 -1 -8.99,0.00 hp=100/100 day46029 lead=0/13 sand=7 star=0 gel=9 pot=5
+10161 DONE use torch -18 -1 -18.96,0.50 hp=100/100 day46142 lead=0/13 sand=7 star=0 gel=9 pot=5
+10285 DONE use torch -30 0 -31.00,1.00 hp=100/100 day46266 lead=0/13 sand=7 star=0 gel=9 pot=5
+10409 DONE use torch -42 2 -43.03,3.00 hp=100/100 day46390 lead=0/13 sand=7 star=0 gel=9 pot=5
+10761 DONE use torch 12 -2 11.06,-1.00 hp=100/100 day46742 lead=0/13 sand=7 star=0 gel=9 pot=5
+10922 DONE use torch 31 0 30.02,1.00 hp=100/100 day46903 lead=0/13 sand=7 star=0 gel=9 pot=5
+11126 DONE snap fire 0.47,0.00 hp=100/100 day47107 lead=0/13 sand=7 star=0 gel=9 pot=5
+11136 PAUSE idle at 0.47,0.00 hp=100/100 day47117 lead=0/13 sand=7 star=0 gel=9 pot=5
+11136 INPUT hold bow;patrol 5100 bow -92 155 22;march 1200 bow -120 170 0;walk 0.5;hold bow;snap preflight;survey;home Sundown
+11144 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=9 xy=0.5/0.0 time=47125 held=木弓
+11588 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=11 xy=-61.9/4.0 time=47569 held=木弓
+13385 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=-65.0/4.0 time=49366 held=木弓
+16443 DONE snap preflight 0.46,0.00 hp=100/100 day52424 lead=0/13 sand=7 star=0 gel=12 pot=5
+16453 SAVE Sundown phase=10 x=0.46 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=31/0 stone=130 木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,火把*2,太阳花*1,太阳花种子*1,木平台*4,蘑菇*1,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*12,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*13,银币*43,木箭*145
+16453 saved
+
+[Session 06]
+10 fresh char Emberfall max=100 inv=木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*207,粘土块*40,石块*130,玻璃*6,弱效治疗药水*5,回忆药水*5,火把*2,太阳花*1,太阳花种子*1,木平台*4,蘑菇*1,橡实*6,沙块*7,光芒药水*2,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*13,凝胶*12,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*13,银币*43,木箭*145 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=100/100 day52446 lead=0/13 sand=7 star=0 gel=12 pot=5
+13 INPUT placecheck -7 -1;use 298;hold bow;stars 10500 bow -156 245 1;survey
+14 TILE 215
+39 DONE use 298 0.50,0.00 hp=100/100 day52472 lead=0/13 sand=7 star=0 gel=12 pot=5
+58 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=0.5/0.0 time=52491 held=木弓
+2400 Sky -325,-173
+2880 Sky -325,-173 -1008,-91
+3240 Sky -325,-173 -1008,-91 1338,-76
+3360 Sky -325,-173 -1008,-91 1339,-75
+4920 Sky -364,-37 -325,-173 -1008,-91 1339,-75
+5040 Sky -364,-34 -325,-173 -1008,-91 1339,-75 -1838,-86
+6720 Sky -364,-34 -325,-173 -355,-184 -1008,-91 1339,-75
+6840 Sky -364,-34 -325,-173 -355,-183 -1008,-91 1339,-75
+8640 Sky -111,-1 -364,-34 -325,-173 -355,-183 -1008,-91
+9216 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=1 gel=12 xy=-109.2/0.0 time=7648 held=木弓
+9240 Sky -364,-34 -325,-173 -355,-183 -1008,-91 1339,-75
+10557 DONE stars 10500 bow -156 245 1 0.97,0.00 hp=100/100 night8989 lead=0/13 sand=7 star=1 gel=12 pot=5
+10564 PAUSE idle at 0.97,0.00 hp=100/100 night8996 lead=0/13 sand=7 star=1 gel=12 pot=5
+10564 INPUT stars 10400 bow -158 263 31;survey
+10680 Sky -364,-34 -325,-173 -355,-183 -1008,-91 -1021,-99
+10800 Sky -325,-173 -364,-34 -355,-183 -1008,-91 -1021,-99
+12480 Sky -298,-168 -325,-173 -364,-34 -355,-183 -1008,-91
+13200 Sky -298,-168 -364,-34 -325,-173 -355,-183 -1008,-91
+13320 Sky -298,-168 -325,-173 -364,-34 -355,-183 -1008,-91
+14340 PAUSE cancel at 30.95,1.00 hp=100/100 night12772 lead=0/13 sand=7 star=1 gel=12 pot=5
+14340 INPUT march 2300 bow -163 68 -162;walk -162;plant -165 -18 dirt;plant -166 -18 dirt;hold bow;snap crossing;stars 7200 bow -173 265 -94;survey
+14400 Sky 135,-1 -298,-168 -364,-34 -325,-173 -355,-183
+14520 Sky 135,0 -298,-168 -364,-34 -325,-173 -355,-183
+14640 Sky 135,0 -298,-168 -364,-34 -325,-173 -353,-185
+14760 Sky 135,0 -298,-168 -364,-34 -325,-173 -354,-183
+15240 Sky -298,-168 -364,-34 -325,-173 135,0 -354,-183
+15360 Sky -298,-168 -364,-34 -325,-173 -354,-183 -355,-183
+15458 DONE snap crossing -162.11,-18.00 hp=100/100 night13890 lead=0/13 sand=7 star=1 gel=12 pot=5
+15600 Sky -298,-168 -364,-34 -325,-173 135,0 -354,-183
+15720 Sky -298,-168 135,0 -364,-34 -325,-173 -354,-183
+15840 Sky 135,0 -298,-168 -364,-34 -325,-173 -354,-183
+16200 Sky 135,0 287,-36 -298,-168 -364,-34 -325,-173
+16320 Sky 135,0 287,-33 -298,-168 -364,-34 -325,-173
+16560 Sky 135,0 287,-33 -298,-168 -325,-173 -364,-34
+17040 Sky 135,0 287,-33 -298,-168 -325,-173 -333,-174
+17089 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=2 gel=12 xy=134.1/2.0 time=15521 held=木弓
+17089 DONE stars 7200 bow -173 265 -94 134.07,2.00 hp=100/100 night15521 lead=0/13 sand=7 star=2 gel=12 pot=5
+17096 PAUSE idle at 134.82,2.00 hp=100/100 night15528 lead=0/13 sand=7 star=2 gel=12 pot=5
+17096 INPUT snap two;recall;wait 36;craft Lasgun;hold Lasgun;snap laser;guard 465 Lasgun -18 19 1;survey
+17097 DONE snap two 134.88,2.00 hp=100/100 night15529 lead=0/13 sand=7 star=2 gel=12 pot=5
+17136 DONE recall 0.50,0.00 hp=100/100 night15568 lead=0/13 sand=7 star=2 gel=12 pot=4
+17184 CRAFT 帝国激光枪 held=木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*4,礼物*1,火把*10,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*5,凝胶*12,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*60,银币*48,木箭*100
+17184 DONE craft Lasgun 0.50,0.00 hp=100/100 night15616 lead=0/5 sand=7 star=0 gel=12 pot=4
+17195 DONE snap laser 0.50,0.00 hp=100/100 night15627 lead=0/5 sand=7 star=0 gel=12 pot=4
+17203 SURVIVE 100 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=0.5/0.0 time=15635 held=帝国激光枪
+17280 Sky 287,-33 -298,-168 -364,-34 -325,-173 -333,-174
+17674 PAUSE idle at 0.95,0.00 hp=100/100 night16106 lead=0/5 sand=7 star=0 gel=12 pot=4
+17674 INPUT chitin 5300 Lasgun -73 108 23;survey
+17778 SURVIVE 71 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=12.0/-1.2 time=16210 held=帝国激光枪
+17794 SURVIVE 70 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=8.4/-5.8 time=16226 held=帝国激光枪
+17803 SURVIVE 69 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=6.7/-7.0 time=16235 held=帝国激光枪
+17813 SURVIVE 68 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=4.8/-8.4 time=16245 held=帝国激光枪
+17822 SURVIVE 67 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=3.2/-11.0 time=16254 held=帝国激光枪
+17831 SURVIVE 66 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=1.6/-12.9 time=16263 held=帝国激光枪
+17840 SURVIVE 65 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=1.3/-12.8 time=16272 held=帝国激光枪
+17849 SURVIVE 64 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=1.7/-11.0 time=16281 held=帝国激光枪
+17859 SURVIVE 63 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=2.5/-11.0 time=16291 held=帝国激光枪
+17868 SURVIVE 62 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=3.7/-11.0 time=16300 held=帝国激光枪
+17877 SURVIVE 61 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=5.3/-11.0 time=16309 held=帝国激光枪
+17880 Sky 287,-33 -298,-168 -325,-173 -364,-34 -333,-174
+17886 SURVIVE 60 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=7.0/-11.0 time=16318 held=帝国激光枪
+17896 SURVIVE 59 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=12 xy=8.7/-11.0 time=16328 held=帝国激光枪
+17899 SURVIVE 59 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=9.0/-11.0 time=16331 held=帝国激光枪
+18000 Sky 287,-33 -298,-168 -364,-34 -325,-173 -333,-174
+22974 DONE chitin 5300 Lasgun -73 108 23 23.03,1.00 hp=100/100 night21406 lead=0/5 sand=7 star=0 gel=12 pot=4
+22981 PAUSE idle at 23.03,1.00 hp=100/100 night21413 lead=0/5 sand=7 star=0 gel=12 pot=4
+22981 INPUT march 2190 Lasgun -75 271 241;chitin 6500 Lasgun 185 266 243;survey
+23040 Sky 287,-33 -298,-168 -325,-173 -364,-34 -333,-174
+23520 Sky 287,-33 -298,-168 -325,-173 -333,-174 -364,-34
+24000 Sky 287,-33 -298,-168 739,-105 -325,-173 -333,-174
+24120 Sky 287,-33 739,-105 -298,-168 -325,-173 -333,-174
+24501 SURVIVE 83 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=243.0/8.9 time=22933 held=帝国激光枪
+24549 SURVIVE 82 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=235.5/12.9 time=22981 held=帝国激光枪
+24579 SURVIVE 81 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=235.8/12.6 time=23011 held=帝国激光枪
+24609 SURVIVE 80 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=240.0/13.5 time=23041 held=帝国激光枪
+24639 SURVIVE 79 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=243.2/6.9 time=23071 held=帝国激光枪
+24669 SURVIVE 78 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=243.2/9.2 time=23101 held=帝国激光枪
+25920 Sky 287,-33 -298,-168 739,-105 -325,-173 -333,-174
+26040 Sky 287,-33 739,-105 -298,-168 -325,-173 -333,-174
+26710 SURVIVE 84 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=242.9/9.0 time=25142 held=帝国激光枪
+27195 SURVIVE 75 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=242.8/9.0 time=25627 held=帝国激光枪
+27419 SURVIVE 64 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=243.0/8.9 time=25851 held=帝国激光枪
+28106 SURVIVE 57 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=12 xy=242.9/9.0 time=26538 held=帝国激光枪
+28110 PAUSE cancel at 241.80,8.38 hp=57/100 night26542 lead=0/5 sand=7 star=0 gel=12 pot=4
+28110 INPUT march 850 Lasgun 215 276 272;chitin 3720 Lasgun 249 276 266;survey
+28171 SURVIVE 57 Idle 0 left=0 int=0 marks=0 mat=1 stars=0 gel=13 xy=242.6/9.5 time=26603 held=帝国激光枪
+29310 PAUSE cancel at 265.96,-11.00 hp=62/100 night27742 lead=0/5 sand=7 star=0 gel=13 pot=4
+29310 INPUT march 435 Lasgun 170 275 235;chitin 1280 Lasgun 182 271 226;survey
+29558 SURVIVE 64 Idle 0 left=0 int=0 marks=0 mat=3 stars=0 gel=13 xy=224.6/13.0 time=27990 held=帝国激光枪
+29558 DONE chitin 1280 Lasgun 182 271 226 224.61,13.00 hp=64/100 night27990 lead=0/5 sand=7 star=0 gel=13 pot=4
+29565 PAUSE idle at 223.76,13.00 hp=64/100 night27997 lead=0/5 sand=7 star=0 gel=13 pot=4
+29565 INPUT snap carapace;recall;wait 36;craft HiveLure;hold HiveLure;snap lure;guard 1050 Lasgun -15 15 0;walk 0.5;home Chitin
+29566 DONE snap carapace 223.69,13.00 hp=64/100 night27998 lead=0/5 sand=7 star=0 gel=13 pot=4
+29605 DONE recall 0.50,0.00 hp=65/100 night28037 lead=0/5 sand=7 star=0 gel=13 pot=3
+29653 CRAFT 虫巢诱饵 held=木弓*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*3,虫巢诱饵*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*43,银币*85,木箭*100
+29653 DONE craft HiveLure 0.50,0.00 hp=66/100 night28085 lead=0/1 sand=7 star=0 gel=5 pot=3
+29664 DONE snap lure 0.50,0.00 hp=66/100 night28096 lead=0/1 sand=7 star=0 gel=5 pot=3
+29672 SURVIVE 67 Idle 0 left=0 int=0 marks=0 mat=0 stars=0 gel=5 xy=0.5/0.0 time=28104 held=虫巢诱饵
+29760 Sky 287,-33 -298,-168 -364,-34 -325,-173 -333,-174
+30747 SAVE Chitin phase=10 x=0.47 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=226/12 stone=130 虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*3,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*43,银币*85,木箭*100
+30747 saved
+
+[Session 07]
+10 fresh char Emberfall max=100 inv=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*3,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*43,银币*85,木箭*100 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=100/100 night29191 lead=0/1 sand=7 star=0 gel=5 pot=3
+13 INPUT brief;walk -20.5;use HiveLure;brief;hold Lasgun;walk 5.5;up 5 -11;stand 14500 Lasgun -6 13 3;brief;snap settled;survey
+14 WORLD sky=False time=29192 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*3,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*43,银币*85,木箭*100
+194 DONE use HiveLure -20.58,1.00 hp=100/100 night29372 lead=0/1 sand=7 star=0 gel=5 pot=3
+206 WORLD sky=False time=29384 mode=0 stat=0 stage=Rally practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*3,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*43,银币*85,木箭*100
+540 DONE up 5 -11 5.72,-11.00 hp=62/100 night29718 lead=0/1 sand=7 star=0 gel=5 pot=3
+547 WAR stage=Fighting wave=1 left=5 int=100 stat=0 test=False hp=62 timer=5259 beacon=-21,1
+547 SURVIVE 62 Fighting 1 left=5 int=100 marks=0 mat=0 stars=0 gel=5 xy=5.7/-11.0 time=29725 held=帝国激光枪
+608 SURVIVE 62 Fighting 1 left=4 int=100 marks=0 mat=0 stars=0 gel=5 xy=8.0/-17.1 time=29786 held=帝国激光枪
+648 SURVIVE 62 Fighting 1 left=4 int=100 marks=0 mat=1 stars=0 gel=5 xy=3.3/-11.0 time=29826 held=帝国激光枪
+677 SURVIVE 62 Fighting 1 left=4 int=97 marks=0 mat=1 stars=0 gel=5 xy=5.1/-11.0 time=29855 held=帝国激光枪
+752 SURVIVE 63 Fighting 1 left=3 int=97 marks=0 mat=1 stars=0 gel=5 xy=2.6/-11.0 time=29930 held=帝国激光枪
+767 SURVIVE 63 Fighting 1 left=3 int=94 marks=0 mat=1 stars=0 gel=5 xy=2.9/-11.0 time=29945 held=帝国激光枪
+782 SURVIVE 63 Fighting 1 left=3 int=94 marks=0 mat=3 stars=0 gel=5 xy=2.9/-11.0 time=29960 held=帝国激光枪
+800 SURVIVE 63 Fighting 1 left=2 int=94 marks=0 mat=3 stars=0 gel=5 xy=2.9/-11.0 time=29978 held=帝国激光枪
+884 SURVIVE 64 Fighting 1 left=1 int=94 marks=0 mat=3 stars=0 gel=5 xy=2.9/-11.0 time=30062 held=帝国激光枪
+1016 WAR stage=Break wave=2 left=6 int=100 stat=0 test=False hp=65 timer=220 beacon=-21,1
+1016 SURVIVE 65 Break 2 left=6 int=100 marks=0 mat=3 stars=0 gel=5 xy=2.9/-11.0 time=30194 held=帝国激光枪
+1236 WAR stage=Fighting wave=2 left=6 int=100 stat=0 test=False hp=68 timer=5400 beacon=-21,1
+1236 SURVIVE 68 Fighting 2 left=6 int=100 marks=0 mat=3 stars=0 gel=5 xy=2.9/-11.0 time=30414 held=帝国激光枪
+1397 SURVIVE 33 Fighting 2 left=6 int=100 marks=0 mat=3 stars=0 gel=5 xy=-1.9/-12.4 time=30575 held=帝国激光枪
+1407 SURVIVE 32 Fighting 2 left=6 int=100 marks=0 mat=3 stars=0 gel=5 xy=-3.7/-15.3 time=30585 held=帝国激光枪
+1416 SURVIVE 31 Fighting 2 left=6 int=100 marks=0 mat=3 stars=0 gel=5 xy=-4.0/-16.9 time=30594 held=帝国激光枪
+1417 SURVIVE 31 Fighting 2 left=6 int=97 marks=0 mat=3 stars=0 gel=5 xy=-4.0/-17.0 time=30595 held=帝国激光枪
+1426 SURVIVE 30 Fighting 2 left=6 int=97 marks=0 mat=3 stars=0 gel=5 xy=-3.6/-16.5 time=30604 held=帝国激光枪
+1435 SURVIVE 29 Fighting 2 left=6 int=97 marks=0 mat=3 stars=0 gel=5 xy=-2.8/-13.9 time=30613 held=帝国激光枪
+1440 DIED -2.83,-13.24 hp=0/100 night30618 lead=0/1 sand=7 star=0 gel=5 pot=3
+1680 DIED -2.83,-13.24 hp=0/100 night30858 lead=0/1 sand=7 star=0 gel=5 pot=3
+1920 DIED -2.83,-13.24 hp=0/100 night31098 lead=0/1 sand=7 star=0 gel=5 pot=3
+2083 PAUSE idle at 0.50,0.00 hp=100/100 night31261 lead=0/1 sand=7 star=0 gel=5 pot=3
+2083 INPUT brief;guard 1320 Lasgun -22 22 1;brief;snap firstlight;home Dawn
+2084 WORLD sky=False time=31262 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,泰伦甲壳*3,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*3,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*21,银币*42,木箭*100
+2091 WAR stage=Idle wave=2 left=6 int=76 stat=0 test=False hp=100 timer=0 beacon=-21,1
+2091 SURVIVE 100 Idle 2 left=6 int=76 marks=0 mat=3 stars=0 gel=5 xy=0.5/0.0 time=31269 held=帝国激光枪
+2136 SURVIVE 100 Idle 2 left=6 int=76 marks=0 mat=5 stars=0 gel=5 xy=-4.5/0.0 time=31314 held=帝国激光枪
+2160 Sky 1303,-190
+2170 SURVIVE 100 Idle 2 left=6 int=76 marks=0 mat=11 stars=0 gel=5 xy=-10.8/0.0 time=31348 held=帝国激光枪
+2280 Sky 1303,-190 -1384,-71
+3415 WORLD sky=True time=192 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,泰伦甲壳*11,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*22,银币*61,木箭*100
+3422 DONE snap firstlight 1.04,0.00 hp=100/100 day199 lead=0/1 sand=7 star=0 gel=5 pot=3
+3430 SAVE Dawn phase=10 x=1.04 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-39/-24 aim=-18/0 stone=130 虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,泰伦甲壳*11,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*22,银币*61,木箭*100
+3430 saved
+
+[Session 08]
+10 fresh char Emberfall max=100 inv=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,泰伦甲壳*11,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*22,银币*61,木箭*100 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=100/100 day219 lead=0/1 sand=7 star=0 gel=5 pot=3
+13 INPUT brief;walk 28;axe 28 0;walk 41;axe 41 0;walk 45;axe 45 0;walk 5.5;craft step 17;up 5 -11;walk 10.5;tower 10 -22 -12;deck 16 -22 10;deck -7 -22 10;walk 4;hold Lasgun;snap watch;brief;survey
+14 WORLD sky=True time=220 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,泰伦甲壳*11,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*2,橡实*6,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*4,泰拉战地手册*1,雷达*1,铜币*22,银币*61,木箭*100
+1364 DONE craft step 17 5.54,0.00 hp=100/100 day1570 lead=0/1 sand=7 star=0 gel=5 pot=3
+1438 DONE up 5 -11 5.54,-11.00 hp=100/100 day1644 lead=0/1 sand=7 star=0 gel=5 pot=3
+1787 DONE tower 10 -22 -12 10.57,-22.00 hp=100/100 day1993 lead=0/1 sand=7 star=0 gel=5 pot=3
+1845 DONE deck 16 -22 10 14.22,-22.00 hp=100/100 day2051 lead=0/1 sand=7 star=0 gel=5 pot=3
+2030 DONE deck -7 -22 10 -4.34,-22.00 hp=100/100 day2236 lead=0/1 sand=7 star=0 gel=5 pot=3
+2122 DONE snap watch 4.03,-22.00 hp=100/100 day2328 lead=0/1 sand=7 star=0 gel=5 pot=3
+2130 WORLD sky=True time=2336 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=木平台*4,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,泰伦甲壳*11,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,虫巢诱饵*1,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*22,银币*61,木箭*100
+2139 PAUSE idle at 4.03,-22.00 hp=100/100 day2345 lead=0/1 sand=7 star=0 gel=5 pot=3
+2139 INPUT walk 0.5;down 0 0;walk 5.5;up 5 -11;walk -3;use HiveLure;brief;hold Lasgun;walk 10.5;up 10 -22;stand 14300 Lasgun -6 15 3;brief;snap settled;survey
+2388 DONE up 5 -11 5.51,-11.00 hp=100/100 day2594 lead=0/1 sand=7 star=0 gel=5 pot=3
+2502 DONE use HiveLure -2.99,-11.00 hp=100/100 day2708 lead=0/1 sand=7 star=0 gel=5 pot=3
+2514 WORLD sky=True time=2720 mode=0 stat=0 stage=Rally practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*5,回忆药水*3,泰伦甲壳*11,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*22,银币*61,木箭*100
+2703 DONE up 10 -22 10.56,-22.00 hp=100/100 day2909 lead=0/1 sand=7 star=0 gel=5 pot=3
+2710 WAR stage=Rally wave=1 left=5 int=100 stat=0 test=False hp=100 timer=4 beacon=-3,-11
+2710 SURVIVE 100 Rally 1 left=5 int=100 marks=0 mat=11 stars=0 gel=5 xy=10.6/-22.0 time=2916 held=帝国激光枪
+2714 WAR stage=Fighting wave=1 left=5 int=100 stat=0 test=False hp=100 timer=5400 beacon=-3,-11
+2714 SURVIVE 100 Fighting 1 left=5 int=100 marks=0 mat=11 stars=0 gel=5 xy=10.5/-22.0 time=2920 held=帝国激光枪
+2800 SURVIVE 100 Fighting 1 left=4 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-22.0 time=3006 held=帝国激光枪
+2896 SURVIVE 100 Fighting 1 left=3 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-22.0 time=3102 held=帝国激光枪
+2956 SURVIVE 100 Fighting 1 left=2 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-24.6 time=3162 held=帝国激光枪
+3064 SURVIVE 100 Fighting 1 left=1 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-22.0 time=3270 held=帝国激光枪
+3148 WAR stage=Break wave=2 left=6 int=100 stat=0 test=False hp=100 timer=220 beacon=-3,-11
+3148 SURVIVE 100 Break 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-22.0 time=3354 held=帝国激光枪
+3368 WAR stage=Fighting wave=2 left=6 int=100 stat=0 test=False hp=100 timer=5400 beacon=-3,-11
+3368 SURVIVE 100 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-22.0 time=3574 held=帝国激光枪
+3611 SURVIVE 74 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-28.0 time=3817 held=帝国激光枪
+3619 SURVIVE 73 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.6/-28.9 time=3825 held=帝国激光枪
+3623 SURVIVE 72 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=5.1/-28.7 time=3829 held=帝国激光枪
+3627 SURVIVE 71 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=5.2/-28.1 time=3833 held=帝国激光枪
+3631 SURVIVE 70 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=5.2/-27.1 time=3837 held=帝国激光枪
+3635 SURVIVE 69 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=5.1/-25.8 time=3841 held=帝国激光枪
+3639 SURVIVE 68 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.8/-24.0 time=3845 held=帝国激光枪
+3643 SURVIVE 67 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.6/-22.0 time=3849 held=帝国激光枪
+3648 SURVIVE 66 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.1/-23.2 time=3854 held=帝国激光枪
+3652 SURVIVE 65 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.6/-24.3 time=3858 held=帝国激光枪
+3656 SURVIVE 64 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.2/-25.5 time=3862 held=帝国激光枪
+3658 HEAL 64->100 cd=3600
+3660 SURVIVE 99 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.9/-26.6 time=3866 held=帝国激光枪
+3664 SURVIVE 98 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.8/-27.5 time=3870 held=帝国激光枪
+3665 SURVIVE 74 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=2.8/-27.7 time=3871 held=帝国激光枪
+3668 SURVIVE 73 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.6/-28.2 time=3874 held=帝国激光枪
+3672 SURVIVE 72 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.4/-28.5 time=3878 held=帝国激光枪
+3676 SURVIVE 71 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.9/-28.4 time=3882 held=帝国激光枪
+3681 SURVIVE 70 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=5.1/-27.8 time=3887 held=帝国激光枪
+3685 SURVIVE 69 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=5.1/-26.8 time=3891 held=帝国激光枪
+3689 SURVIVE 68 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.9/-25.4 time=3895 held=帝国激光枪
+3693 SURVIVE 67 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.7/-23.7 time=3899 held=帝国激光枪
+3697 SURVIVE 66 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.4/-22.0 time=3903 held=帝国激光枪
+3701 SURVIVE 65 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.1/-22.0 time=3907 held=帝国激光枪
+3705 SURVIVE 64 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.6/-22.0 time=3911 held=帝国激光枪
+3710 SURVIVE 63 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.4/-22.0 time=3916 held=帝国激光枪
+3714 SURVIVE 62 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.4/-22.0 time=3920 held=帝国激光枪
+3718 SURVIVE 61 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.5/-22.0 time=3924 held=帝国激光枪
+3722 SURVIVE 60 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.7/-22.0 time=3928 held=帝国激光枪
+3726 SURVIVE 59 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=3.9/-22.6 time=3932 held=帝国激光枪
+3730 SURVIVE 58 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=4.3/-23.7 time=3936 held=帝国激光枪
+3758 SURVIVE 36 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=8.2/-27.5 time=3964 held=帝国激光枪
+3762 SURVIVE 35 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=9.1/-28.1 time=3968 held=帝国激光枪
+3766 SURVIVE 34 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=9.8/-28.4 time=3972 held=帝国激光枪
+3771 SURVIVE 33 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=10.2/-28.1 time=3977 held=帝国激光枪
+3775 SURVIVE 32 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=10.3/-27.4 time=3981 held=帝国激光枪
+3779 SURVIVE 31 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=10.2/-26.3 time=3985 held=帝国激光枪
+3783 SURVIVE 30 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=10.1/-24.9 time=3989 held=帝国激光枪
+3787 SURVIVE 29 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=9.8/-23.0 time=3993 held=帝国激光枪
+3791 SURVIVE 28 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=9.5/-22.3 time=3997 held=帝国激光枪
+3795 SURVIVE 27 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=9.2/-23.4 time=4001 held=帝国激光枪
+3800 SURVIVE 26 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=8.6/-24.9 time=4006 held=帝国激光枪
+3804 SURVIVE 25 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=8.1/-26.0 time=4010 held=帝国激光枪
+3808 SURVIVE 24 Fighting 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=7.6/-27.1 time=4014 held=帝国激光枪
+3840 DIED 7.15,-27.68 hp=0/100 day4046 lead=0/1 sand=7 star=0 gel=5 pot=3
+4080 DIED 7.15,-27.68 hp=0/100 day4286 lead=0/1 sand=7 star=0 gel=5 pot=3
+4320 DIED 7.15,-27.68 hp=0/100 day4526 lead=0/1 sand=7 star=0 gel=5 pot=3
+4456 PAUSE idle at 0.50,0.00 hp=100/100 day4662 lead=0/1 sand=7 star=0 gel=5 pot=3
+4456 INPUT brief;walk 3.5;unbind 5 -1;unbind 5 -2;unbind 5 -3;unbind 5 -4;unbind 5 -5;unbind 5 -6;survey
+4457 WORLD sky=True time=4663 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*4,回忆药水*3,泰伦甲壳*11,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*4,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*97,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*5,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*11,银币*30,木箭*100
+4864 PAUSE no reach at 9.16,0.00 hp=97/100 day5070 lead=0/1 sand=7 star=0 gel=5 pot=3
+4864 INPUT guard 360 Lasgun -15 20 5;walk 5.5;up 5 -11;walk 3.5;unbind 5 -10;unbind 5 -9;unbind 5 -8;unbind 5 -7;unbind 5 -6;survey
+4865 WAR stage=Idle wave=2 left=6 int=100 stat=0 test=False hp=97 timer=0 beacon=-3,-11
+4865 SURVIVE 97 Idle 2 left=6 int=100 marks=0 mat=11 stars=0 gel=5 xy=9.2/0.0 time=5071 held=铜镐
+4911 SURVIVE 98 Idle 2 left=6 int=100 marks=0 mat=11 stars=0 gel=6 xy=8.1/0.0 time=5117 held=帝国激光枪
+4976 SURVIVE 98 Idle 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=16.9/-1.0 time=5182 held=帝国激光枪
+5320 DONE up 5 -11 5.45,-11.00 hp=100/100 day5526 lead=0/1 sand=7 star=0 gel=6 pot=3
+5540 PAUSE no reach at 3.50,-11.00 hp=100/100 day5746 lead=0/1 sand=7 star=0 gel=6 pot=3
+5540 INPUT walk 5.53;unbind 5 -9;unbind 5 -8;unbind 5 -7;unbind 5 -6;survey
+5721 PAUSE no reach at 5.52,-11.00 hp=100/100 day5927 lead=0/1 sand=7 star=0 gel=6 pot=3
+5721 INPUT walk 3.5;unbind 5 -11;unbind 5 -9;unbind 5 -8;unbind 5 -7;survey
+5935 PAUSE no reach at 3.50,-11.00 hp=100/100 day6141 lead=0/1 sand=7 star=0 gel=6 pot=3
+5935 INPUT walk 2.5;unbind 4 -11;walk 5;unbind 5 -9;unbind 5 -8;unbind 5 -7;unbind 5 -6;hold Lasgun;survey
+6239 PAUSE idle at 5.16,0.00 hp=100/100 day6445 lead=0/1 sand=7 star=0 gel=6 pot=3
+6239 INPUT walk 4;plant 5 -1 rope;plant 5 -2 rope;plant 5 -3 rope;plant 5 -4 rope;guard 1010 Lasgun -15 15 0;brief;home Retreat
+7318 WORLD sky=True time=7524 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=绳*93,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*4,回忆药水*3,泰伦甲壳*13,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,虫巢诱饵*1,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*6,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*65,银币*34,木箭*100
+7325 SAVE Retreat phase=10 x=0.02 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=5/-4 stone=130 绳*93,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*4,回忆药水*3,泰伦甲壳*13,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,虫巢诱饵*1,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*6,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*65,银币*34,木箭*100
+7325 saved
+
+[Session 09]
+10 fresh char Emberfall max=100 inv=绳*93,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*4,回忆药水*3,泰伦甲壳*13,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,虫巢诱饵*1,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*6,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*65,银币*34,木箭*100 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=100/100 day7543 lead=0/1 sand=7 star=0 gel=6 pot=3
+13 INPUT brief;walk 5.5;climb 5 -14 -1;nudge 1 24 jump;walk 8.5;hold Lasgun;snap rope;survey
+14 WORLD sky=True time=7544 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=绳*93,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*4,回忆药水*3,泰伦甲壳*13,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,虫巢诱饵*1,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*6,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*65,银币*34,木箭*100
+154 ROPE next -14 y=-9.386353 x=5.5 pulley=True cords=83 target=-35/-34
+229 ROPE next -14 y=-10.552643 x=5.5 pulley=True cords=83 target=-35/-35
+304 ROPE next -14 y=-10.552643 x=5.5 pulley=True cords=83 target=-35/-35
+379 ROPE next -14 y=-10.552643 x=5.5 pulley=True cords=83 target=-35/-35
+454 ROPE next -14 y=-10.552643 x=5.5 pulley=True cords=83 target=-35/-35
+529 ROPE next -14 y=-10.552643 x=5.5 pulley=True cords=83 target=-35/-35
+570 PAUSE cancel at 5.50,-10.55 hp=100/100 day8100 lead=0/1 sand=7 star=0 gel=6 pot=3
+570 INPUT nudge 1 24 jump;walk 8.5;hold Lasgun;snap rope;survey
+633 DONE snap rope 8.64,-11.00 hp=100/100 day8163 lead=0/1 sand=7 star=0 gel=6 pot=3
+643 PAUSE idle at 8.64,-11.00 hp=100/100 day8173 lead=0/1 sand=7 star=0 gel=6 pot=3
+643 INPUT use HiveLure;brief;hold Lasgun;walk 10.5;up 10 -22;walk 4.5;stand 14500 Lasgun -6 14 2;brief;snap settled;survey
+672 DONE use HiveLure 8.64,-11.00 hp=100/100 day8202 lead=0/1 sand=7 star=0 gel=6 pot=3
+684 WORLD sky=True time=8214 mode=0 stat=0 stage=Rally practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*4,回忆药水*3,泰伦甲壳*13,腐化陶钢碎片*3,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*6,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*65,银币*34,木箭*100
+810 DONE up 10 -22 10.49,-22.00 hp=100/100 day8340 lead=0/1 sand=7 star=0 gel=6 pot=3
+881 WAR stage=Rally wave=1 left=5 int=100 stat=0 test=False hp=100 timer=3 beacon=8,-11
+881 SURVIVE 100 Rally 1 left=5 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.4/-22.0 time=8411 held=帝国激光枪
+884 WAR stage=Fighting wave=1 left=5 int=100 stat=0 test=False hp=100 timer=5400 beacon=8,-11
+884 SURVIVE 100 Fighting 1 left=5 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.4/-22.0 time=8414 held=帝国激光枪
+1014 SURVIVE 100 Fighting 1 left=4 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=8544 held=帝国激光枪
+1122 SURVIVE 100 Fighting 1 left=3 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-23.7 time=8652 held=帝国激光枪
+1194 SURVIVE 100 Fighting 1 left=2 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=8724 held=帝国激光枪
+1254 SURVIVE 100 Fighting 1 left=1 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=8784 held=帝国激光枪
+1278 WAR stage=Break wave=2 left=6 int=100 stat=0 test=False hp=100 timer=220 beacon=8,-11
+1278 SURVIVE 100 Break 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=8808 held=帝国激光枪
+1498 WAR stage=Fighting wave=2 left=6 int=100 stat=0 test=False hp=100 timer=5400 beacon=8,-11
+1498 SURVIVE 100 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=9028 held=帝国激光枪
+1781 SURVIVE 78 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.9/-26.3 time=9311 held=帝国激光枪
+1789 SURVIVE 77 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=8.5/-27.9 time=9319 held=帝国激光枪
+1793 SURVIVE 76 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=8.9/-28.1 time=9323 held=帝国激光枪
+1797 SURVIVE 75 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=9.0/-27.9 time=9327 held=帝国激光枪
+1801 SURVIVE 74 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=9.0/-27.3 time=9331 held=帝国激光枪
+1806 SURVIVE 73 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=8.8/-26.0 time=9336 held=帝国激光枪
+1810 SURVIVE 72 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=8.6/-24.5 time=9340 held=帝国激光枪
+1814 SURVIVE 71 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=8.3/-22.6 time=9344 held=帝国激光枪
+1818 SURVIVE 70 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=7.9/-22.0 time=9348 held=帝国激光枪
+1822 SURVIVE 69 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=7.4/-22.9 time=9352 held=帝国激光枪
+1826 SURVIVE 68 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.9/-24.0 time=9356 held=帝国激光枪
+1830 SURVIVE 67 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.3/-25.2 time=9360 held=帝国激光枪
+1835 SURVIVE 66 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=5.4/-26.6 time=9365 held=帝国激光枪
+1836 HEAL 66->100 cd=3600
+1839 SURVIVE 99 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.6/-27.5 time=9369 held=帝国激光枪
+1843 SURVIVE 98 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.9/-28.0 time=9373 held=帝国激光枪
+1847 SURVIVE 97 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.1/-28.1 time=9377 held=帝国激光枪
+1848 SURVIVE 71 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.9/-28.1 time=9378 held=帝国激光枪
+1852 SURVIVE 70 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.9/-28.7 time=9382 held=帝国激光枪
+1856 SURVIVE 69 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.6/-28.9 time=9386 held=帝国激光枪
+1860 SURVIVE 68 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.9/-28.8 time=9390 held=帝国激光枪
+1865 SURVIVE 67 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=5.2/-28.0 time=9395 held=帝国激光枪
+1869 SURVIVE 66 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=5.4/-26.9 time=9399 held=帝国激光枪
+1873 SURVIVE 65 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=5.8/-25.4 time=9403 held=帝国激光枪
+1877 SURVIVE 64 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.2/-23.5 time=9407 held=帝国激光枪
+1881 SURVIVE 63 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.6/-22.0 time=9411 held=帝国激光枪
+1885 SURVIVE 62 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=7.0/-22.0 time=9415 held=帝国激光枪
+1889 SURVIVE 61 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=7.0/-22.0 time=9419 held=帝国激光枪
+1894 SURVIVE 60 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=7.0/-22.0 time=9424 held=帝国激光枪
+1898 SURVIVE 59 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=7.0/-22.0 time=9428 held=帝国激光枪
+1902 SURVIVE 58 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.8/-22.0 time=9432 held=帝国激光枪
+1906 SURVIVE 57 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.6/-22.0 time=9436 held=帝国激光枪
+1910 SURVIVE 56 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.3/-22.0 time=9440 held=帝国激光枪
+1914 SURVIVE 55 Fighting 2 left=6 int=100 marks=0 mat=13 stars=0 gel=6 xy=6.0/-22.0 time=9444 held=帝国激光枪
+1945 SURVIVE 55 Fighting 2 left=5 int=100 marks=0 mat=13 stars=0 gel=6 xy=1.3/-22.0 time=9475 held=帝国激光枪
+2017 SURVIVE 55 Fighting 2 left=4 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=9547 held=帝国激光枪
+2029 SURVIVE 55 Fighting 2 left=3 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=9559 held=帝国激光枪
+2113 SURVIVE 56 Fighting 2 left=2 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=9643 held=帝国激光枪
+2209 SURVIVE 57 Fighting 2 left=1 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=9739 held=帝国激光枪
+2233 WAR stage=Break wave=3 left=8 int=100 stat=0 test=False hp=57 timer=220 beacon=8,-11
+2233 SURVIVE 57 Break 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=9763 held=帝国激光枪
+2453 WAR stage=Fighting wave=3 left=8 int=100 stat=0 test=False hp=59 timer=5400 beacon=8,-11
+2453 SURVIVE 59 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-22.0 time=9983 held=帝国激光枪
+2791 SURVIVE 36 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.1/-28.1 time=10321 held=帝国激光枪
+2798 SURVIVE 35 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.6/-28.9 time=10328 held=帝国激光枪
+2802 SURVIVE 34 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.1/-28.8 time=10332 held=帝国激光枪
+2806 SURVIVE 33 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.2/-28.4 time=10336 held=帝国激光枪
+2810 SURVIVE 32 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.3/-27.5 time=10340 held=帝国激光枪
+2815 SURVIVE 31 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.2/-25.8 time=10345 held=帝国激光枪
+2819 SURVIVE 30 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=4.1/-24.1 time=10349 held=帝国激光枪
+2823 SURVIVE 29 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.9/-22.0 time=10353 held=帝国激光枪
+2827 SURVIVE 28 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.6/-22.0 time=10357 held=帝国激光枪
+2831 SURVIVE 27 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.3/-22.0 time=10361 held=帝国激光枪
+2835 SURVIVE 26 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=3.0/-22.0 time=10365 held=帝国激光枪
+2839 SURVIVE 25 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=2.5/-22.3 time=10369 held=帝国激光枪
+2844 SURVIVE 24 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=1.9/-23.7 time=10374 held=帝国激光枪
+2848 SURVIVE 23 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=1.3/-24.9 time=10378 held=帝国激光枪
+2852 SURVIVE 22 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=0.6/-26.0 time=10382 held=帝国激光枪
+2856 SURVIVE 21 Fighting 3 left=8 int=100 marks=0 mat=13 stars=0 gel=6 xy=-0.2/-27.1 time=10386 held=帝国激光枪
+2875 SURVIVE 21 Fighting 3 left=7 int=100 marks=0 mat=13 stars=0 gel=6 xy=-2.6/-26.9 time=10405 held=帝国激光枪
+3120 DIED -3.01,-26.32 hp=0/100 day10650 lead=0/1 sand=7 star=0 gel=6 pot=3
+3360 DIED -3.01,-26.32 hp=0/100 day10890 lead=0/1 sand=7 star=0 gel=6 pot=3
+3549 PAUSE idle at 0.50,0.00 hp=100/100 day11079 lead=0/1 sand=7 star=0 gel=6 pot=3
+3549 INPUT brief;salvage 720 Lasgun -40 48 2;guard 940 Lasgun -19 21 1;walk 0.5;brief;home Vault
+3550 WORLD sky=True time=11080 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*3,回忆药水*3,泰伦甲壳*22,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*6,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*43,银币*36,木箭*100
+3557 WAR stage=Idle wave=3 left=7 int=100 stat=0 test=False hp=100 timer=0 beacon=8,-11
+3557 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=22 stars=0 gel=6 xy=0.5/0.0 time=11087 held=帝国激光枪
+3597 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=23 stars=0 gel=6 xy=4.5/0.0 time=11127 held=帝国激光枪
+3653 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=25 stars=0 gel=6 xy=13.9/-1.0 time=11183 held=帝国激光枪
+3702 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=25 stars=0 gel=7 xy=22.9/0.9 time=11232 held=帝国激光枪
+3703 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=28 stars=0 gel=7 xy=23.1/1.0 time=11233 held=帝国激光枪
+3726 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=31 stars=0 gel=7 xy=27.3/1.0 time=11256 held=帝国激光枪
+3929 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=36 stars=0 gel=7 xy=-3.9/0.0 time=11459 held=帝国激光枪
+3993 SURVIVE 100 Idle 3 left=7 int=100 marks=0 mat=39 stars=0 gel=7 xy=-15.7/0.0 time=11523 held=帝国激光枪
+5248 WORLD sky=True time=12778 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*3,回忆药水*3,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+5255 SAVE Vault phase=10 x=0.53 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=11/-12 stone=130 虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*3,回忆药水*3,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+5255 saved
+
+[Session 10]
+10 fresh char Emberfall max=100 inv=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*3,回忆药水*3,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=100/100 day12797 lead=0/1 sand=7 star=0 gel=7 pot=3
+13 INPUT brief;craft step 8;walk 5.5;climb 5 -14 -1;nudge 1 24 jump;walk 10.5;up 10 -22;deck 22 -22 16;deck -15 -22 -7;walk 7.3;hold Lasgun;snap longdeck;survey
+14 WORLD sky=True time=12798 mode=0 stat=0 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*3,回忆药水*3,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*16,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*78,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+21 DONE craft step 8 0.50,0.00 hp=100/100 day12805 lead=0/1 sand=7 star=0 gel=7 pot=3
+284 DONE up 10 -22 10.53,-22.00 hp=100/100 day13068 lead=0/1 sand=7 star=0 gel=7 pot=3
+374 DONE deck 22 -22 16 20.31,-22.00 hp=100/100 day13158 lead=0/1 sand=7 star=0 gel=7 pot=3
+598 DONE deck -15 -22 -7 -12.30,-22.00 hp=100/100 day13382 lead=0/1 sand=7 star=0 gel=7 pot=3
+751 DONE snap longdeck 7.24,-22.00 hp=100/100 day13535 lead=0/1 sand=7 star=0 gel=7 pot=3
+761 PAUSE idle at 7.24,-22.00 hp=100/100 day13545 lead=0/1 sand=7 star=0 gel=7 pot=3
+761 INPUT down 0 -11;survey
+802 PAUSE idle at 7.24,-11.00 hp=100/100 day13586 lead=0/1 sand=7 star=0 gel=7 pot=3
+802 INPUT use HiveLure;brief;hold Lasgun;walk 10.5;up 10 -22;walk 4.5;stand 14500 Lasgun -13 21 3;brief;snap settled;survey
+831 DONE use HiveLure 7.24,-11.00 hp=100/100 day13615 lead=0/1 sand=7 star=0 gel=7 pot=3
+843 WORLD sky=True time=13627 mode=0 stat=0 stage=Rally practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*3,回忆药水*3,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*18,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*70,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+976 DONE up 10 -22 10.52,-22.00 hp=100/100 day13760 lead=0/1 sand=7 star=0 gel=7 pot=3
+1047 WAR stage=Fighting wave=1 left=5 int=100 stat=0 test=False hp=100 timer=5396 beacon=7,-11
+1047 SURVIVE 100 Fighting 1 left=5 int=100 marks=0 mat=39 stars=0 gel=7 xy=4.5/-22.0 time=13831 held=帝国激光枪
+1132 SURVIVE 100 Fighting 1 left=4 int=100 marks=0 mat=39 stars=0 gel=7 xy=16.9/-22.0 time=13916 held=帝国激光枪
+1240 SURVIVE 100 Fighting 1 left=3 int=100 marks=0 mat=39 stars=0 gel=7 xy=9.0/-22.0 time=14024 held=帝国激光枪
+1324 SURVIVE 100 Fighting 1 left=2 int=100 marks=0 mat=39 stars=0 gel=7 xy=-6.5/-22.0 time=14108 held=帝国激光枪
+1408 SURVIVE 100 Fighting 1 left=1 int=100 marks=0 mat=39 stars=0 gel=7 xy=-7.4/-22.0 time=14192 held=帝国激光枪
+1420 WAR stage=Break wave=2 left=6 int=100 stat=0 test=False hp=100 timer=220 beacon=7,-11
+1420 SURVIVE 100 Break 2 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=-5.2/-22.0 time=14204 held=帝国激光枪
+1640 WAR stage=Fighting wave=2 left=6 int=100 stat=0 test=False hp=100 timer=5400 beacon=7,-11
+1640 SURVIVE 100 Fighting 2 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=3.0/-22.0 time=14424 held=帝国激光枪
+1966 SURVIVE 100 Fighting 2 left=5 int=100 marks=0 mat=39 stars=0 gel=7 xy=-12.3/-22.0 time=14750 held=帝国激光枪
+2002 SURVIVE 100 Fighting 2 left=4 int=100 marks=0 mat=39 stars=0 gel=7 xy=-8.4/-22.0 time=14786 held=帝国激光枪
+2278 SURVIVE 100 Fighting 2 left=3 int=100 marks=0 mat=39 stars=0 gel=7 xy=3.4/-22.0 time=15062 held=帝国激光枪
+2350 SURVIVE 100 Fighting 2 left=2 int=100 marks=0 mat=39 stars=0 gel=7 xy=-9.9/-22.0 time=15134 held=帝国激光枪
+2410 WAR stage=Break wave=3 left=8 int=100 stat=0 test=False hp=100 timer=220 beacon=7,-11
+2410 SURVIVE 100 Break 3 left=8 int=100 marks=0 mat=39 stars=0 gel=7 xy=-8.2/-22.0 time=15194 held=帝国激光枪
+2630 WAR stage=Fighting wave=3 left=8 int=100 stat=0 test=False hp=100 timer=5400 beacon=7,-11
+2630 SURVIVE 100 Fighting 3 left=8 int=100 marks=0 mat=39 stars=0 gel=7 xy=3.0/-22.0 time=15414 held=帝国激光枪
+3136 SURVIVE 100 Fighting 3 left=7 int=100 marks=0 mat=39 stars=0 gel=7 xy=17.9/-22.0 time=15920 held=帝国激光枪
+3172 SURVIVE 100 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=19.9/-22.0 time=15956 held=帝国激光枪
+3203 SURVIVE 74 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=15.2/-27.4 time=15987 held=帝国激光枪
+3210 SURVIVE 73 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=16.7/-28.3 time=15994 held=帝国激光枪
+3214 SURVIVE 72 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=17.2/-28.2 time=15998 held=帝国激光枪
+3218 SURVIVE 71 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=17.3/-27.7 time=16002 held=帝国激光枪
+3222 SURVIVE 70 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=17.3/-26.8 time=16006 held=帝国激光枪
+3226 SURVIVE 69 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=17.2/-25.6 time=16010 held=帝国激光枪
+3230 SURVIVE 68 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=17.0/-23.9 time=16014 held=帝国激光枪
+3234 SURVIVE 67 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=16.8/-22.0 time=16018 held=帝国激光枪
+3239 SURVIVE 66 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=16.3/-22.0 time=16023 held=帝国激光枪
+3243 SURVIVE 65 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=15.9/-22.0 time=16027 held=帝国激光枪
+3244 HEAL 65->100 cd=3600
+3247 SURVIVE 99 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=15.3/-22.0 time=16031 held=帝国激光枪
+3251 SURVIVE 98 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=14.7/-22.0 time=16035 held=帝国激光枪
+3255 SURVIVE 97 Fighting 3 left=6 int=100 marks=0 mat=39 stars=0 gel=7 xy=14.1/-22.0 time=16039 held=帝国激光枪
+3257 SURVIVE 97 Fighting 3 left=5 int=100 marks=0 mat=39 stars=0 gel=7 xy=13.7/-22.0 time=16041 held=帝国激光枪
+3259 SURVIVE 96 Fighting 3 left=5 int=100 marks=0 mat=39 stars=0 gel=7 xy=13.3/-22.0 time=16043 held=帝国激光枪
+3263 SURVIVE 95 Fighting 3 left=5 int=100 marks=0 mat=39 stars=0 gel=7 xy=12.6/-22.0 time=16047 held=帝国激光枪
+3268 SURVIVE 94 Fighting 3 left=5 int=100 marks=0 mat=39 stars=0 gel=7 xy=11.7/-22.0 time=16052 held=帝国激光枪
+3413 SURVIVE 94 Fighting 3 left=4 int=100 marks=0 mat=39 stars=0 gel=7 xy=-12.3/-22.0 time=16197 held=帝国激光枪
+3605 SURVIVE 96 Fighting 3 left=3 int=100 marks=0 mat=39 stars=0 gel=7 xy=20.4/-22.0 time=16389 held=帝国激光枪
+3677 SURVIVE 96 Fighting 3 left=2 int=100 marks=0 mat=39 stars=0 gel=7 xy=11.3/-22.0 time=16461 held=帝国激光枪
+3761 SURVIVE 97 Fighting 3 left=1 int=100 marks=0 mat=39 stars=0 gel=7 xy=-4.2/-22.0 time=16545 held=帝国激光枪
+3833 WAR stage=Won wave=3 left=0 int=100 stat=2 test=False hp=98 timer=180 beacon=7,-11
+3833 SURVIVE 98 Won 3 left=0 int=100 marks=2 mat=39 stars=0 gel=7 xy=-11.5/-22.0 time=16617 held=帝国激光枪
+3833 DONE stand 14500 Lasgun -13 21 3 -11.46,-22.00 hp=98/100 day16617 lead=0/1 sand=7 star=0 gel=7 pot=3
+3838 WORLD sky=True time=16622 mode=0 stat=2 stage=Won practice=False bosses=0 hp=98 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*2,回忆药水*3,陶钢锭*4,虫巢突触核*5,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*18,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*70,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+3845 DONE snap settled -11.10,-22.00 hp=98/100 day16629 lead=0/1 sand=7 star=0 gel=7 pot=3
+3855 PAUSE idle at -11.10,-22.00 hp=98/100 day16639 lead=0/1 sand=7 star=0 gel=7 pot=3
+3855 INPUT guard 284 Lasgun -13 21 4;brief;snap earned;home Victory
+4013 WAR stage=Idle wave=3 left=0 int=100 stat=2 test=False hp=100 timer=0 beacon=7,-11
+4013 SURVIVE 100 Idle 3 left=0 int=100 marks=2 mat=39 stars=0 gel=7 xy=4.0/-22.0 time=16797 held=帝国激光枪
+4144 WORLD sky=True time=16928 mode=0 stat=2 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*2,回忆药水*3,陶钢锭*4,虫巢突触核*5,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*18,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*70,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+4151 DONE snap earned 4.03,-22.00 hp=100/100 day16935 lead=0/1 sand=7 star=0 gel=7 pot=3
+4159 SAVE Victory phase=10 x=4.03 y=-22.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-36/-46 aim=10/-12 stone=130 虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*2,回忆药水*3,陶钢锭*4,虫巢突触核*5,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*18,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*70,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+4159 saved
+
+[Session 11]
+10 fresh char Emberfall max=100 inv=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*2,回忆药水*3,陶钢锭*4,虫巢突触核*5,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*18,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*70,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+13 PAUSE idle at 0.50,0.00 hp=100/100 day16955 lead=0/1 sand=7 star=0 gel=7 pot=3
+13 INPUT wait 40;brief;hold Lasgun;snap rejoined;home Passed
+54 WORLD sky=True time=16996 mode=0 stat=2 stage=Idle practice=False bosses=0 hp=100 max=100 defense=3 kit=木头盔,木胸甲,木护胫 bag=虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*2,回忆药水*3,陶钢锭*4,虫巢突触核*5,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*18,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*70,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+68 DONE snap rejoined 0.50,0.00 hp=100/100 day17010 lead=0/1 sand=7 star=0 gel=7 pot=3
+76 SAVE Passed phase=10 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=0/0 stone=130 虫巢诱饵*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*205,粘土块*40,石块*130,帝国激光枪*1,弱效治疗药水*2,回忆药水*3,陶钢锭*4,虫巢突触核*5,泰伦甲壳*39,腐化陶钢碎片*4,亚空间精华*2,晶状体*1,礼物*4,木弓*1,火把*16,太阳花*1,太阳花种子*1,木平台*18,蘑菇*3,橡实*13,沙块*7,光芒药水*1,绳*83,手榴弹*4,草药袋*1,伞*1,铅锭*1,凝胶*7,铜短剑*1,木材*70,泰拉战地手册*1,雷达*1,铜币*31,银币*97,木箭*100
+76 saved

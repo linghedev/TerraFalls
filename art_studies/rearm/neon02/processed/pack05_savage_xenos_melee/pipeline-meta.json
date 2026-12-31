@@ -1,0 +1,138 @@
+{
+  "target": "asset",
+  "mode": "sheet",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/linghe/project/terraria/art_studies/rearm/neon02/processed/pack05_savage_xenos_melee/aligned-input.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 3,
+  "cols": 1,
+  "cell_size": 512,
+  "fit_scale": 0.92,
+  "trim_border": 0,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "weapon-1",
+    "weapon-2",
+    "weapon-3"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1152,
+        300
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 77445,
+      "selected_component_bbox": [
+        207,
+        36,
+        945,
+        297
+      ],
+      "crop_bbox": [
+        207,
+        36,
+        945,
+        297
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        166
+      ],
+      "paste_position": [
+        20,
+        173
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        300,
+        1152,
+        600
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 88175,
+      "selected_component_bbox": [
+        54,
+        33,
+        1098,
+        258
+      ],
+      "crop_bbox": [
+        54,
+        33,
+        1098,
+        258
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        101
+      ],
+      "paste_position": [
+        20,
+        205
+      ]
+    },
+    {
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        600,
+        1152,
+        900
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 65749,
+      "selected_component_bbox": [
+        54,
+        21,
+        1098,
+        210
+      ],
+      "crop_bbox": [
+        54,
+        21,
+        1098,
+        210
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        85
+      ],
+      "paste_position": [
+        20,
+        213
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

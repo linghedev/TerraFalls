@@ -1,0 +1,20 @@
+A 2x2 pixel art boss sprite animation sheet (4 equal square cells in 2 rows and 2 columns) of the EXACT SAME dark-fantasy boss character shown in the reference image (/Users/linghe/project/terraria/art_studies/rearm/boss-velvet/raw/sheet1_raw.png), on a 100% solid flat pure magenta (#FF00FF) background.
+
+IDENTITY & STYLE LOCK (USE THE REFERENCE IMAGE STRICTLY):
+- Preserve the EXACT same character identity, proportions, pixel scale, chunky dark-outlined pixel-art style, shading density, and color palette as the attached reference image.
+- Keep EVERY invariant visual detail identical: the tall sweeping curved twin bone-obsidian horns, the elongated cracked bone-porcelain faceless oval mask (strictly faceless: no eyes, no mouth) with a single vertical blazing rose-magenta vocal slit (a clean thin vertical crack of glowing rose-crimson light, NOT a star or emblem), the sculpted bone-and-gold layered shoulder pauldrons, the exposed curved gold-trimmed organ-pipe ribcage over a dark hollow spine, the long gaunt dark-violet-and-bone arms with curved scythe-like talon fingers, the heavy tattered deep-purple and dark-crimson floating liturgical robes, and the two long frayed crimson-and-gold ribbons draping downward.
+- Keep ALL 4 poses in 3/4 view FACING RIGHT, matching the exact character height, body mass, and pixel chunkiness of the reference sheet.
+- ONLY change the body posture, head tilt, arm/claw gesture, robe flow, and ribbon movement for these 4 new boss states.
+
+4-FRAME 2x2 ACTION POSES (ALL FACING 3/4 RIGHT, SAME CHARACTER, SAME SCALE):
+- Top-left cell (Frame 04 — Chant Unfurl): Imperious singing/tolling posture facing 3/4 right, mask tilted slightly upward with the thin vertical rose-crimson vocal slit glowing brightly, gold organ-ribs expanded open, both long scythe-clawed arms raised wide and arched out in a commanding choir gesture, tattered purple-crimson robes and both crimson-gold ribbons flaring outward.
+- Top-right cell (Frame 05 — Phase Ascension): Majestic ascending empowerment posture facing 3/4 right, torso arched gracefully upright as if rising in power, horned porcelain mask lifted high with blazing vertical rose vocal light, bone shoulders lifted high, both long clawed arms elevated diagonally upward with scythe fingers splayed, tattered robes stretched long below and ribbons billowing dramatically.
+- Bottom-left cell (Frame 06 — Staggered Hurt Curl): Recoiling in pain facing 3/4 right, torso curled inward and hunched backward, horned porcelain mask ducked low between hunched bone shoulders, vocal slit dimmed, both long scythe-clawed arms pulled tightly inward guarding the ribcage, tattered robes and ribbons bunched and swept back.
+- Bottom-right cell (Frame 07 — Death Head Bowed): Defeated collapsing posture facing 3/4 right, torso slumped downward, horned porcelain mask hung heavy and bowed deeply downward toward the chest with the vocal slit dark and extinguished, bone shoulders drooping forward, both long gaunt clawed arms hanging limp downward, tattered robes and both ribbons hanging vertically slack.
+
+STRICT CONTAINMENT & CLEANLINESS RULES:
+- Background is 100% solid flat pure magenta (#FF00FF), zero gradients, zero ground, zero cast shadows, zero scenery.
+- EXACTLY 4 equal invisible quadrants (2x2). NO grid lines, NO borders, NO dividing lines, NO frames, NO boxes.
+- NO text, NO labels, NO numbers, NO symbols, NO emblems, NO logos.
+- NO detached spell effects, NO aura rings, NO floating particles, NO energy blasts, NO fog, NO nudity.
+- Center the boss's chest/torso near the middle of each quadrant, occupying about 65-72% of each cell with generous solid magenta margin on all 4 sides. No horn tip, claw, robe hem, or ribbon may touch or cross any cell edge. Identical character scale and pixel size as the reference image across all 4 cells.

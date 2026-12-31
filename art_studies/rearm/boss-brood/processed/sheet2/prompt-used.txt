@@ -1,0 +1,25 @@
+A 2x2 chunky 2D pixel art boss sprite animation sheet of the EXACT SAME hovering alien hive matriarch creature ("Broodheart Matriarch") from Sheet 1, in 3/4 side view facing RIGHT in all 4 cells.
+
+PRIMARY IDENTITY & CONSISTENCY REFERENCE:
+Use /Users/linghe/project/terraria/art_studies/rearm/boss-brood/raw/sheet1.png as the strict visual identity reference. Keep the EXACT SAME creature anatomy, pixel scale, palette, and proportions as Sheet 1:
+- Same layered spiny obsidian-purple and indigo-violet dorsal chitin carapace plates curving from the crown down the back.
+- Same low-set ribbed purple cranial crest over a bone-ivory skull jaw with sharp teeth and small bright yellow-green eye.
+- Same ivory-bone ribbed thorax/ribcage with dark crimson-brown fleshy neck/under-tissue.
+- Same pair of massive curved ivory-white bone scythe talons on muscular arms with purple shoulder joints.
+- Same pair of smaller slender ivory ventral clasping limbs and purple-armored bent hind legs with bone claws, plus dark crimson-maroon trailing fleshy tendrils behind the legs.
+- Same bumpy crimson-red to rose-pink pulsing organic Broodheart sac tucked under the ribcage.
+ONLY the pose changes in each of the 4 cells.
+
+LAYOUT GUIDE REFERENCE:
+Use /Users/linghe/project/terraria/art_studies/rearm/boss-brood/guides/2x2-layout-guide.png ONLY as an invisible layout guide for the 2x2 equal cell grid, centering, and safe padding. Do NOT draw any grid lines, borders, boxes, dashed lines, labels, or grey background.
+
+EXACT 2x2 POSES (ALL FACING RIGHT, SAME BOSS, SAME PIXEL SCALE, SAME THORAX-ABDOMEN CENTER AS SHEET 1):
+- Top-left cell (04 - Spore Spit): Aggressive spitting pose—neck extended and head tilted forward-up with fanged bone jaws gaping wide open (only a small crisp glowing glint deep inside the open throat, NO detached spit/projectiles/smoke/fog outside the mouth), dorsal carapace spines bristled, both ivory bone scythe talons braced back/outward for recoil, crimson brood sac tightened.
+- Top-right cell (05 - Exposed Broodheart): Dramatic vulnerable reveal—the small ventral clasping arms and hind legs spread wide open, pushing the massive bumpy crimson-red to bright rose-pink Broodheart sac fully forward and exposed at maximum size and vivid coral-pink brightness beneath the ribcage; both big ivory scythe talons flung wide open to the sides; head pitched slightly back roaring.
+- Bottom-left cell (06 - Sideways Hit Recoil): Heavy pain stagger—body torqued and jolted backward to the left from a hard hit, low armored head wrenched back with fangs bared, near ivory bone scythe talon flung upward defensively while far talon drops lower, dorsal carapace tilted backward, hind legs and fleshy tendrils flung awkwardly in mid-air recoil.
+- Bottom-right cell (07 - Collapse Curl): Defeat collapse folding inward—the heavy arched purple carapace curls tightly downward into a hunched fetal curve, low head droops heavily down toward the chest, both ivory bone scythe talons fold inward and droop closely in front of the body, hind legs and crimson tendrils tuck tight beneath the shrunken, darkened crimson broodheart sac.
+
+STRICT TECHNICAL & CONTAINMENT RULES:
+- Background is 100% solid flat pure magenta (#FF00FF), completely uniform everywhere with zero gradients, zero shadows, zero ground, zero scenery.
+- Identical chunky crisp pixel-art style as Sheet 1: bold unbroken dark ink outlines, clean 3-to-4-value shaded clusters, NO blur, NO glowing fog/smoke/particles/aura, NO detached floating effects, NO cast shadow, NO text, NO labels, NO borders or dividing lines between the 4 cells.
+- CRITICAL CONTAINMENT & SCALE: Identical boss size and pixel scale as Sheet 1 in all 4 cells. Entire boss (every spine, claw tip, and tendril) must stay comfortably inside the central 75% safe area of each cell with generous flat #FF00FF magenta margin on all 4 sides—nothing touches or crosses any cell boundary.

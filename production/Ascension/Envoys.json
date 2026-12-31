@@ -1,0 +1,1142 @@
+{
+  "NPCs.EnvoysEmissary.DisplayName": {
+    "zh": "远征使者",
+    "en": "Expedition Envoy"
+  },
+  "Ascension.Envoys.Title": {
+    "zh": "三十四势力使者与外勤委托",
+    "en": "34 Faction Envoys & Field Missions"
+  },
+  "Ascension.Envoys.DisplayTitle": {
+    "zh": "{0} · {1}",
+    "en": "{0} — {1}"
+  },
+  "Ascension.Envoys.Site.0": {
+    "zh": "黑钟城区",
+    "en": "Blackbell Ward"
+  },
+  "Ascension.Envoys.Site.1": {
+    "zh": "圣焰大教堂",
+    "en": "Ember Cathedral"
+  },
+  "Ascension.Envoys.Site.2": {
+    "zh": "机械工厂",
+    "en": "The Works"
+  },
+  "Ascension.Envoys.Site.3": {
+    "zh": "地下虫巢",
+    "en": "Underhive"
+  },
+  "Ascension.Envoys.Site.4": {
+    "zh": "折叠王陵",
+    "en": "Folded Sepulchre"
+  },
+  "Ascension.Envoys.Mark.Ok": {
+    "zh": "✓",
+    "en": "✓"
+  },
+  "Ascension.Envoys.Mark.No": {
+    "zh": "×",
+    "en": "×"
+  },
+  "Ascension.Envoys.InvalidFaction": {
+    "zh": "无效势力编号，范围应为 0 至 {0}。",
+    "en": "Invalid faction ID; valid range is 0 to {0}."
+  },
+  "Ascension.Envoys.TooFar": {
+    "zh": "距离过远：请先前往{2}据点面见{1}使者「{0}」。",
+    "en": "Too far: travel to the {2} post to meet {0} of {1}."
+  },
+  "Ascension.Envoys.Accepted": {
+    "zh": "已接下{1}使者「{0}」的外勤委托。",
+    "en": "Accepted field mission from {0} ({1})."
+  },
+  "Ascension.Envoys.NotReady": {
+    "zh": "外勤尚未达成：{0}",
+    "en": "Mission not yet complete: {0}"
+  },
+  "Ascension.Envoys.TrialReadyNotice": {
+    "zh": "「{0}」委托已完成。回到据点，与联络人对话开启试炼。",
+    "en": "{0} contract complete. Return to the envoy at the post to start the trial."
+  },
+  "Ascension.Envoys.TrialInstruct": {
+    "zh": "{0}（{1}）已立好试炼印记。在对话或星图中点「开启试炼」。",
+    "en": "{0} ({1}) has prepared the trial seal. Select Start trial in the War Atlas or speak to the envoy."
+  },
+  "Ascension.Envoys.TrialBusy": {
+    "zh": "当前战役或首领战结束后，再选择「开启试炼」。",
+    "en": "Choose Start trial after the current battle or boss fight ends."
+  },
+  "Ascension.Envoys.NeedAcceptFirst": {
+    "zh": "请先前往{1}面见「{0}」接取该委托。",
+    "en": "Visit {0} at {1} to accept this mission first."
+  },
+  "Ascension.Envoys.NotSignalMission": {
+    "zh": "此委托无需手动发射信号。当前进度：{0}",
+    "en": "This mission does not require a field signal. Progress: {0}"
+  },
+  "Ascension.Envoys.SignalNotInRange": {
+    "zh": "尚未处于信号有效区域或条件内：{0}",
+    "en": "Not yet in the required signal zone/condition: {0}"
+  },
+  "Ascension.Envoys.SignalLocked": {
+    "zh": "外勤信号已锁定回传！返回{1}向「{0}」交付委托。",
+    "en": "Field signal locked and transmitted! Return to {0} at {1} to turn in."
+  },
+  "Ascension.Envoys.SignalPartial": {
+    "zh": "已锁定一处中继点，请继续完成剩余目标：{0}",
+    "en": "Relay point locked. Remaining target: {0}"
+  },
+  "Ascension.Envoys.ReconDone": {
+    "zh": "外勤勘测记录完成！返回{1}向「{0}」复命。",
+    "en": "Field recon logged! Return to {0} at {1} to report."
+  },
+  "Ascension.Envoys.ReconPartial": {
+    "zh": "已记录一处巡查坐标，请继续：{0}",
+    "en": "Patrol coordinate logged. Remaining: {0}"
+  },
+  "Ascension.Envoys.HuntDone": {
+    "zh": "猎杀计数已达标！返回{1}向「{0}」交付战果。",
+    "en": "Field hunt quota complete! Return to {0} at {1} to report."
+  },
+  "Ascension.Envoys.HuntProgress": {
+    "zh": "「{0}」外勤猎杀进度：{1}/{2}。",
+    "en": "{0} field hunt progress: {1}/{2}."
+  },
+  "Ascension.Envoys.StatusEcho": {
+    "zh": "[{0} · {1}] {2}",
+    "en": "[{0} — {1}] {2}"
+  },
+  "Ascension.Envoys.Status.New": {
+    "zh": "前往{1}拜访「{0}」接受委托",
+    "en": "Visit {0} at {1} to accept mission"
+  },
+  "Ascension.Envoys.Status.Trial": {
+    "zh": "与{0}对话，或在据点的星图中开启试炼",
+    "en": "Talk to {0} or start the trial from the War Atlas at the post."
+  },
+  "Ascension.Envoys.Status.Cleared": {
+    "zh": "试炼已通关 · 可与「{0}」重温终章",
+    "en": "Trial cleared · Visit {0} for epilogue"
+  },
+  "Ascension.Envoys.Chat.Intro": {
+    "zh": "{0}\n\n【外勤委托】{1}",
+    "en": "{0}\n\n[Field Mission] {1}"
+  },
+  "Ascension.Envoys.Chat.Active": {
+    "zh": "{0}\n\n【当前进度】{1}",
+    "en": "{0}\n\n[Progress] {1}"
+  },
+  "Ascension.Envoys.Chat.Ready": {
+    "zh": "{0}\n\n【可交付】{1}",
+    "en": "{0}\n\n[Ready] {1}"
+  },
+  "Ascension.Envoys.Chat.Trial": {
+    "zh": "{0}\n\n选「开启试炼」进入试炼场。",
+    "en": "{0}\n\nChoose the trial option to enter the arena."
+  },
+  "Ascension.Envoys.Chat.DetailHint": {
+    "zh": "【任务详情】{0}\n【实时指引】{1}",
+    "en": "[Mission Brief] {0}\n[Live Hint] {1}"
+  },
+  "Ascension.Envoys.Chat.Recap": {
+    "zh": "【往事】{0}\n\n【外勤回响】{1}",
+    "en": "[Story] {0}\n\n[Mission Return] {1}"
+  },
+  "Ascension.Envoys.Btn.Accept": {
+    "zh": "接受委托",
+    "en": "Accept Mission"
+  },
+  "Ascension.Envoys.Btn.Story": {
+    "zh": "聆听渊源",
+    "en": "Hear Story"
+  },
+  "Ascension.Envoys.Btn.TurnIn": {
+    "zh": "交付外勤",
+    "en": "Turn In"
+  },
+  "Ascension.Envoys.Btn.Check": {
+    "zh": "汇报进度",
+    "en": "Report"
+  },
+  "Ascension.Envoys.Btn.Hint": {
+    "zh": "查看指引",
+    "en": "Smart Hint"
+  },
+  "Ascension.Envoys.Btn.Trial": {
+    "zh": "开启试炼",
+    "en": "Begin Trial"
+  },
+  "Ascension.Envoys.Btn.TrialInfo": {
+    "zh": "试炼须知",
+    "en": "Trial Guide"
+  },
+  "Ascension.Envoys.Btn.Epilogue": {
+    "zh": "终章回响",
+    "en": "Epilogue"
+  },
+  "Ascension.Envoys.Btn.Recap": {
+    "zh": "回顾往事",
+    "en": "Recap"
+  },
+  "Ascension.Envoys.Hint.Ready": {
+    "zh": "目标已达成！返回{1}向「{0}」交付。",
+    "en": "Objective met! Return to {0} at {1} to turn in."
+  },
+  "Ascension.Envoys.Hint.Unfavorite": {
+    "zh": "所需补给已被设为收藏，请先取消收藏再交付，避免误消耗。",
+    "en": "Required supplies are favorited. Unfavorite them before turning in to prevent accidental loss."
+  },
+  "Ascension.Envoys.Hint.00": {
+    "zh": "携带 帝国等离子枪 {0}/1 与 等离子过载核心 {1}/1 接受检阅（不消耗）",
+    "en": "Carry Imperial Plasma Gun {0}/1 & Overcharge Core {1}/1 for inspection (not spent)"
+  },
+  "Ascension.Envoys.Hint.01": {
+    "zh": "飞升至高空/太空层勘测风道，再返回复命",
+    "en": "Ascend to the Sky/Space layer to chart wind-lanes, then return"
+  },
+  "Ascension.Envoys.Hint.02": {
+    "zh": "在雪原生态击败敌怪 {0}/{1}，再返回复命",
+    "en": "Defeat foes in the Snow biome {0}/{1}, then return"
+  },
+  "Ascension.Envoys.Hint.03": {
+    "zh": "穿戴整套重型动力甲（阿斯塔特/终结者/誓印护甲）前来报到（不消耗）",
+    "en": "Wear any complete Heavy Power Armor (Astartes/Terminator/Seal set) and report (not spent)"
+  },
+  "Ascension.Envoys.Hint.04": {
+    "zh": "巡查两处据点：黑钟城区[{0}]、地下虫巢[{1}]，完成后返回",
+    "en": "Patrol both sites: Blackbell Ward[{0}], Underhive[{1}], then return"
+  },
+  "Ascension.Envoys.Hint.05": {
+    "zh": "交付 陶钢锭 {0}/5 与 电线 {1}/10（消耗）",
+    "en": "Deliver Ceramite Bar {0}/5 & Wire {1}/10 (spent)"
+  },
+  "Ascension.Envoys.Hint.06": {
+    "zh": "携带 链锯剑 {0}/1、爆弹枪 {1}/1 与 .75爆弹 {2}/50 接受点验（不消耗）",
+    "en": "Show Chainsword {0}/1, Bolter {1}/1 & .75 Bolt Rounds {2}/50 (not spent)"
+  },
+  "Ascension.Envoys.Hint.07": {
+    "zh": "深入地狱层测试耐热极限，记录后返回",
+    "en": "Descend to the Underworld to test thermal endurance, then return"
+  },
+  "Ascension.Envoys.Hint.08": {
+    "zh": "穿戴整套侦察兵护甲（头盔/胸甲/护腿）前来报到（不消耗）",
+    "en": "Wear the full Scout Armor set (Helm/Body/Legs) and report (not spent)"
+  },
+  "Ascension.Envoys.Hint.09": {
+    "zh": "完成「圣焰大教堂」探索或战胜「共鸣圣殿」，再返回复命",
+    "en": "Clear Ember Cathedral exploration or win Echo Sanctuary, then return"
+  },
+  "Ascension.Envoys.Hint.10": {
+    "zh": "交付 .75爆弹 {0}/100 与 铁锭/铅锭 {1}/8（消耗）",
+    "en": "Deliver .75 Bolt Rounds {0}/100 & Iron/Lead Bars {1}/8 (spent)"
+  },
+  "Ascension.Envoys.Hint.11": {
+    "zh": "在夜间击败敌怪 {0}/{1}，再返回复命",
+    "en": "Defeat foes at Night {0}/{1}, then return"
+  },
+  "Ascension.Envoys.Hint.12": {
+    "zh": "近距离（约16格内）格杀敌怪 {0}/{1}，再返回复命",
+    "en": "Slay foes at close quarters (within 16 tiles) {0}/{1}, then return"
+  },
+  "Ascension.Envoys.Hint.13": {
+    "zh": "战胜「腐败熔井」、完成「地下虫巢」探索或净化「丛林感染」之一，再返回复命",
+    "en": "Win Wells of Rot, clear Underhive exploration, or clear Jungle Blight, then return"
+  },
+  "Ascension.Envoys.Hint.14": {
+    "zh": "夜间前往圣焰大教堂附近发信（停留 2 秒或在星图点「发送信号」）",
+    "en": "At Night near Ember Cathedral, send signal (wait 2s or use Signal in War Atlas)"
+  },
+  "Ascension.Envoys.Hint.15": {
+    "zh": "完成「黑钟城区」探索或赢得「灯火疏散/守住街垒」，再返回复命",
+    "en": "Clear Blackbell Ward exploration or win Carry the Light / Hold the Barricade, then return"
+  },
+  "Ascension.Envoys.Hint.16": {
+    "zh": "深入洞穴层广播暗祷（停留 2 秒或在星图点「发送信号」）",
+    "en": "In the Cavern layer, send signal (wait 2s or use Signal in War Atlas)"
+  },
+  "Ascension.Envoys.Hint.17": {
+    "zh": "前往黑钟城区触发暗桩中继（停留 2 秒或在星图点「发送信号」）",
+    "en": "Near Blackbell Ward, ping relay (wait 2s or use Signal in War Atlas)"
+  },
+  "Ascension.Envoys.Hint.18": {
+    "zh": "携带 动力剑、剔骨者 或 誓约战刃 之一接受检阅（不消耗）",
+    "en": "Present a Power Sword, Eviscerator, or Oath Glaive (not spent)"
+  },
+  "Ascension.Envoys.Hint.19": {
+    "zh": "保持防御≥20（当前{2}）于地狱/地牢/夜间净化敌怪 {0}/{1}",
+    "en": "With Defense ≥20 (now {2}), purge foes in Underworld/Dungeon/Night {0}/{1}"
+  },
+  "Ascension.Envoys.Hint.20": {
+    "zh": "在丛林或地下虫巢附近清剿敌怪 {0}/{1}，再返回复命",
+    "en": "Clear foes in Jungle or near Underhive {0}/{1}, then return"
+  },
+  "Ascension.Envoys.Hint.21": {
+    "zh": "通关任意 2 支势力试炼（当前{0}/2）或战胜任意强化首领战区",
+    "en": "Clear any 2 faction trials ({0}/2) or win any enhanced Commander arena"
+  },
+  "Ascension.Envoys.Hint.22": {
+    "zh": "核验两处档案据点：圣焰大教堂[{0}]、机械工厂[{1}]，完成后返回",
+    "en": "Cross-index two archive sites: Ember Cathedral[{0}], The Works[{1}], then return"
+  },
+  "Ascension.Envoys.Hint.23": {
+    "zh": "前往海洋生态并潜入水中完成静默试潜，再返回复命",
+    "en": "Travel to either Ocean coast and submerge in water, then return"
+  },
+  "Ascension.Envoys.Hint.24": {
+    "zh": "交付 .75爆弹 {0}/50 与 治疗药水 {1}/5（消耗）",
+    "en": "Deliver .75 Bolt Rounds {0}/50 & Healing Potions {1}/5 (spent)"
+  },
+  "Ascension.Envoys.Hint.25": {
+    "zh": "穿戴完整重甲[{0}]，并满足 守住街垒/觉醒仪式/通关3势力({2}/3)[{1}]",
+    "en": "Wear full Heavy Armor[{0}] + (Hold the Barricade / Awakening / 3 Trials {2}/3)[{1}]"
+  },
+  "Ascension.Envoys.Hint.26": {
+    "zh": "交付 陶钢锭 {0}/4 与 火把 {1}/20（消耗）",
+    "en": "Deliver Ceramite Bar {0}/4 & Torches {1}/20 (spent)"
+  },
+  "Ascension.Envoys.Hint.27": {
+    "zh": "前往折叠王陵附近校准导频（停留 2 秒或在星图点「发送信号」）",
+    "en": "Near Folded Sepulchre, calibrate conduit (wait 2s or use Signal in War Atlas)"
+  },
+  "Ascension.Envoys.Hint.28": {
+    "zh": "携带 无畏机甲核心 或 帝国骑士核心 之一接受接驳查验（不消耗）",
+    "en": "Present a Dreadnought Core or Knight Core for interface check (not spent)"
+  },
+  "Ascension.Envoys.Hint.29": {
+    "zh": "在腐化/猩红/地狱或夜间地下虫巢收割敌怪 {0}/{1}，再返回复命",
+    "en": "Harvest foes in Evil biome, Underworld, or Underhive at night {0}/{1}, then return"
+  },
+  "Ascension.Envoys.Hint.30": {
+    "zh": "完成「地下虫巢」探索或攻破「巢心深潜」，再返回复命",
+    "en": "Clear Underhive exploration or conquer Broodheart, then return"
+  },
+  "Ascension.Envoys.Hint.31": {
+    "zh": "于沙漠或机械工厂校准相位节点（停留 2 秒或在星图点「发送信号」）",
+    "en": "In Desert or near The Works, align phase-node (wait 2s or use Signal in War Atlas)"
+  },
+  "Ascension.Envoys.Hint.32": {
+    "zh": "交付 陶钢锭/陶钢碎片 {0}/4 与 铁锭/铅锭 {1}/10（消耗）",
+    "en": "Deliver Ceramite Bar/Scrap {0}/4 & Iron/Lead Bars {1}/10 (spent)"
+  },
+  "Ascension.Envoys.Hint.33": {
+    "zh": "锁定两处信标（停留 2 秒或在星图点「发送信号」）：远离王陵的地表[{0}]、地下虫巢[{1}]",
+    "en": "Lock both uplinks (wait 2s or use Signal): Surface away from Sepulchre[{0}], Underhive[{1}]"
+  },
+  "Ascension.Envoys.Name.00": {
+    "zh": "堡主瓦伦",
+    "en": "Castellan Vaelen"
+  },
+  "Ascension.Envoys.Story.00": {
+    "zh": "我守着大教堂最冷的一座密室。第一军团从不将禁秘武器交予鲁莽之人，等离子线圈的每一声低鸣都在检验持枪者的定力。",
+    "en": "I keep the coldest vault beneath the Cathedral. The First never entrusts plasma secrets to unsteady hands—every hum of a containment coil tests the bearer's discipline."
+  },
+  "Ascension.Envoys.Mission.00": {
+    "zh": "锻造并随身携来一把「帝国等离子枪」与一枚「等离子过载核心」供我检验，我不取你分毫装备。",
+    "en": "Bring an Imperial Plasma Gun and an Overcharge Core for my inspection. Nothing will be taken from you."
+  },
+  "Ascension.Envoys.Return.00": {
+    "zh": "线圈冷冽而规整，散热纹路毫无焦痕。你已配得上第一军团的密室考验。",
+    "en": "Cold coils, clean vents, not a single scorch mark. You have earned admission to the inner test."
+  },
+  "Ascension.Envoys.TrialLead.00": {
+    "zh": "兜帽之下不留虚言。踏入第一军团的试炼，证明你能压住失控的星火。",
+    "en": "No boasts beneath the hood. Step into the First's trial and prove you can command unstable fire."
+  },
+  "Ascension.Envoys.Epilogue.00": {
+    "zh": "你的名字已被刻入石棺内壁，外人永不可见，但暗夜中的密室会一直为你留灯。",
+    "en": "Your name is etched inside the vault lid—hidden from outsiders, yet remembered whenever the dark watch gathers."
+  },
+  "Ascension.Envoys.Name.01": {
+    "zh": "疾骑哲别",
+    "en": "Outrider Jebe"
+  },
+  "Ascension.Envoys.Story.01": {
+    "zh": "困守在城市石墙里会让马鞍生锈。我听见云端之上正掠过风暴的尾迹，却没人敢把视线抬到最高处。",
+    "en": "Lingering inside city masonry rusts the saddle. Storm-tracks are cutting across the high clouds, yet no one here looks far enough upward."
+  },
+  "Ascension.Envoys.Mission.01": {
+    "zh": "冲上高空与太空层，亲眼勘测上层风道与云线，随后乘风返回向我报信。",
+    "en": "Ascend to the Sky and Space layer to chart the upper wind-lanes, then ride back to me."
+  },
+  "Ascension.Envoys.Return.01": {
+    "zh": "哈哈！你肩上还带着稀薄高空的寒风。这才是逐风猎手该有的步伐！",
+    "en": "Ha! The thin wind of the high sky still clings to your cloak. That is a hunter's pace!"
+  },
+  "Ascension.Envoys.TrialLead.01": {
+    "zh": "风道已明，长刃出鞘！来吧，让试炼场听见雷霆破空的声音。",
+    "en": "The wind-lanes are open and the glaive is loose! Come—let the trial ring with thunder."
+  },
+  "Ascension.Envoys.Epilogue.01": {
+    "zh": "草原与苍穹同样宽广。无论前方战云多厚，只要风起，第五军团的旌旗便与你同行。",
+    "en": "Steppe and sky share the same horizon. Wherever storm clouds gather, our banner rides alongside you."
+  },
+  "Ascension.Envoys.Name.02": {
+    "zh": "猎群芬里克",
+    "en": "Pack-Hunter Fenrik"
+  },
+  "Ascension.Envoys.Story.02": {
+    "zh": "地下虫巢湿热腐臭，令我无比怀念冰原的烈风。想跟狼群并肩，先得在霜雪里留下自己的爪印。",
+    "en": "The Underhive reeks of wet heat and makes me miss glacial gales. Before running with the pack, cut your trail in the frost."
+  },
+  "Ascension.Envoys.Mission.02": {
+    "zh": "前往雪原生态，在寒风中击倒 5 名敌怪，带着霜雪与血气回到我面前。",
+    "en": "Venture into the Snow biome and bring down 5 hostile foes in the frost, then return to me."
+  },
+  "Ascension.Envoys.Return.02": {
+    "zh": "好一股凛冽的血味！你没让寒冰冻住手腕，酒角与试炼都已为你斟满。",
+    "en": "A crisp scent of frost and blood! The cold never slowed your swing—the horn and the trial await."
+  },
+  "Ascension.Envoys.TrialLead.02": {
+    "zh": "狼嚎起于今夜！踏上试炼场，让我看看你的獠牙够不够利。",
+    "en": "The howl rises! Step into the trial and show the pack how sharp your fangs truly are."
+  },
+  "Ascension.Envoys.Epilogue.02": {
+    "zh": "篝火旁永远留着你的位子。等这片泰拉重归安宁，我们要把这一战唱进长诗里。",
+    "en": "There will always be a seat for you by the hearth. When Terra rests, we will sing your saga loud."
+  },
+  "Ascension.Envoys.Name.03": {
+    "zh": "壁垒守望托维克",
+    "en": "Warden Torvik"
+  },
+  "Ascension.Envoys.Story.03": {
+    "zh": "城市防线垮掉过一次，我绝不允许它再垮第二次。筑墙靠石料，守墙靠绝不后退半步的重甲躯干。",
+    "en": "This city line broke once; I will not watch it yield twice. Stone builds a rampart, but unyielding plate holds it."
+  },
+  "Ascension.Envoys.Mission.03": {
+    "zh": "穿戴任意一套完整的重型动力甲（阿斯塔特、终结者或任意誓印护甲）站到我面前，让我校验你的防线根基。",
+    "en": "Stand before me wearing any complete heavy power armor set (Astartes, Terminator, or Seal armor) to verify your bastion readiness."
+  },
+  "Ascension.Envoys.Return.03": {
+    "zh": "接缝严密，重心稳如磐石。你站在这里，本身就是一道可移动的城垛。",
+    "en": "Tight seals, unshakable stance. Standing here, you are a walking battlement."
+  },
+  "Ascension.Envoys.TrialLead.03": {
+    "zh": "盾墙已立，炮火将至。在试炼中守住脚下每一寸焦土！",
+    "en": "Shield-wall locked. Hold every inch of ground in the trial ahead!"
+  },
+  "Ascension.Envoys.Epilogue.03": {
+    "zh": "墙还在，城还在，你也还在。对于守望者而言，没有比这更庄严的勋章。",
+    "en": "The wall stands, the city stands, and so do you. No higher honor exists for a warden."
+  },
+  "Ascension.Envoys.Name.04": {
+    "zh": "赤翼卡西尔",
+    "en": "Sanguine-Blade Cassiel"
+  },
+  "Ascension.Envoys.Story.04": {
+    "zh": "大教堂的彩窗映着战火余烬。唯有亲眼俯瞰过守城与虫灾两片炼狱的战士，才懂得羽翼为何要向下俯冲。",
+    "en": "Stained glass above the Cathedral mirrors distant embers. Only a warrior who has looked upon both the city ramparts and the hive mire knows why wings dive."
+  },
+  "Ascension.Envoys.Mission.04": {
+    "zh": "展开双翼巡查「黑钟城区」与「地下虫巢」两处战场外缘，记下战况后返回圣焰大教堂。",
+    "en": "Patrol both Blackbell Ward and the Underhive, take measure of both fronts, and return to Ember Cathedral."
+  },
+  "Ascension.Envoys.Return.04": {
+    "zh": "两处火线皆在你眼底。悲悯与怒火平衡于一刃，你的羽翼已然成型。",
+    "en": "Both battlelines now burn in your memory. Grace and fury balanced on one edge—your wings are ready."
+  },
+  "Ascension.Envoys.TrialLead.04": {
+    "zh": "让赤色流星划破穹顶吧！开启试炼，见证天降之刃的荣光。",
+    "en": "Let a crimson comet split the vault! Begin the trial and claim the glory of the descent."
+  },
+  "Ascension.Envoys.Epilogue.04": {
+    "zh": "在最黑暗的钟声里，你依然保持着优雅与慈悲。这份赤金辉光值得雕成浮雕。",
+    "en": "Even under the darkest bells, you kept both poise and mercy. That crimson-gold grace deserves to be carved in marble."
+  },
+  "Ascension.Envoys.Name.05": {
+    "zh": "铁父科尔",
+    "en": "Iron-Father Korr"
+  },
+  "Ascension.Envoys.Story.05": {
+    "zh": "血肉会颤抖，唯有冷钢与精准的电流不会背叛。机械工厂的伺服臂正缺一批稳定合金与导线。",
+    "en": "Flesh flinches; only cold alloy and calibrated current endure. The Works servo-rig needs fresh plating and conduits."
+  },
+  "Ascension.Envoys.Mission.05": {
+    "zh": "送来 5 块「陶钢锭」与 10 根「电线」（交付时消耗），让我重铸工坊的自律防卫枢轴。",
+    "en": "Deliver 5 Ceramite Bars and 10 Wire (consumed on turn-in) to rebuild our autonomous servo-axis."
+  },
+  "Ascension.Envoys.Return.05": {
+    "zh": "纯度合格，导电损耗低于千分之三。逻辑证明你是一名可靠的战友。",
+    "en": "Purity verified, conductivity loss under three-tenths of a percent. Logic confirms your reliability."
+  },
+  "Ascension.Envoys.TrialLead.05": {
+    "zh": "伺服炮台已校准完毕。进入试炼，用铁与火验证你的算力与耐力。",
+    "en": "Servo-turrets calibrated. Enter the trial and prove your endurance in iron and fire."
+  },
+  "Ascension.Envoys.Epilogue.05": {
+    "zh": "你的战斗曲线已被归档为核心范本。钢铁永恒，你已与工坊同频。",
+    "en": "Your combat telemetry is archived as our benchmark. Iron endures—and now so does our pact."
+  },
+  "Ascension.Envoys.Name.06": {
+    "zh": "战术官卢西安",
+    "en": "Tactician Lucian"
+  },
+  "Ascension.Envoys.Story.06": {
+    "zh": "任何伟大胜利都始于完备的军械点验。在黑钟城区的指挥点，我不看空谈，只看你手里是否备齐标准单兵火力。",
+    "en": "Every decisive victory starts with clean logistics. At this city command post, I trust inspected iron over speeches."
+  },
+  "Ascension.Envoys.Mission.06": {
+    "zh": "随身携带「阿斯塔特链锯剑」、「阿斯塔特爆弹枪」与至少 50 发「.75 爆弹」供我点验（均不消耗）。",
+    "en": "Present an Astartes Chainsword, an Astartes Bolter, and at least 50 .75 Bolt Rounds for inspection (none are consumed)."
+  },
+  "Ascension.Envoys.Return.06": {
+    "zh": "刃齿锋利，弹匣满仓，完全符合战术圣典第十二条整备标准。",
+    "en": "Teeth honed, magazines full—textbook compliance with Codex Readiness Article Twelve."
+  },
+  "Ascension.Envoys.TrialLead.06": {
+    "zh": "协同火力网已经展开。启动试炼，在实战中展现精准与纪律！",
+    "en": "Crossfire lanes are plotted. Begin the trial and demonstrate precision under pressure!"
+  },
+  "Ascension.Envoys.Epilogue.06": {
+    "zh": "理论与实战在你身上达成了罕见的统一。你的战例将被编入新兵教材。",
+    "en": "Doctrine and execution met seamlessly in your hands. Your engagement will be taught to every new squad."
+  },
+  "Ascension.Envoys.Name.07": {
+    "zh": "铸语者沃尔卡",
+    "en": "Forge-Speaker Vulkar"
+  },
+  "Ascension.Envoys.Story.07": {
+    "zh": "铁砧之火能锻造好剑，也能照亮平民的归途。想执掌火蜥蜴的炉焰，先得亲自走一趟这世界最炽热的熔岩深渊。",
+    "en": "Anvil fire shapes both blades and lanterns for the shelterless. To bear the Salamanders' flame, walk the hottest depths of this world first."
+  },
+  "Ascension.Envoys.Mission.07": {
+    "zh": "深入世界最底部的「地狱层」，亲身经受地底熔火的洗礼，再平安返回机械工厂见我。",
+    "en": "Descend to the Underworld at the bottom of the realm to endure its molten heat, then return safely to The Works."
+  },
+  "Ascension.Envoys.Return.07": {
+    "zh": "你甲片上的灰烬还在发烫，眼神却比炉心更稳。好孩子，熔炉认可你了。",
+    "en": "Ash still glows on your pauldrons, yet your eyes are steadier than the hearth. The forge knows you now."
+  },
+  "Ascension.Envoys.TrialLead.07": {
+    "zh": "风箱已拉满，赤铁正红。踏入试炼场，在烈焰之中护住生机！",
+    "en": "The bellows roar and the steel is bright. Enter the trial and stand unbroken in the flame!"
+  },
+  "Ascension.Envoys.Epilogue.07": {
+    "zh": "无论何时需要重锤或暖火，我的铸炉永远为你敞开。愿生民在你的盾后安眠。",
+    "en": "Whenever you need a hammer or a warm hearth, my forge is yours. May the innocent rest behind your shield."
+  },
+  "Ascension.Envoys.Name.08": {
+    "zh": "影哨凯利斯",
+    "en": "Shadow-Scout Kaelis"
+  },
+  "Ascension.Envoys.Story.08": {
+    "zh": "折叠王陵的回声能把十步外的重甲脚步放大十倍。真正的暗鸦懂得什么时候脱下沉重的礼装，换上无声的轻甲。",
+    "en": "Tomb corridors amplify heavy power-boots tenfold. A true Raven knows when to set aside heavy parade plate for silent carapace."
+  },
+  "Ascension.Envoys.Mission.08": {
+    "zh": "穿戴整套「侦察兵护甲」（头盔、胸甲、护腿）轻步走到我面前，证明你懂得隐匿之道（不消耗）。",
+    "en": "Report to me wearing the complete Scout Armor set (Helmet, Breastplate, Greaves) to prove stealth discipline (not consumed)."
+  },
+  "Ascension.Envoys.Return.08": {
+    "zh": "直到你站定在三步之内，石壁才映出你的影子。很好，暗影接纳了你。",
+    "en": "Not even the stone wall caught your silhouette until three paces out. Well done—the shadows accept you."
+  },
+  "Ascension.Envoys.TrialLead.08": {
+    "zh": "灯火将灭，利爪无声。开启试炼，在敌人察觉前终结战局。",
+    "en": "Lamps dim, claws silent. Start the trial and finish the fight before they hear you."
+  },
+  "Ascension.Envoys.Epilogue.08": {
+    "zh": "无名之功最难得。历史或许不会记下每一次潜行，但暗鸦记得你的名字。",
+    "en": "Unseen victories are the hardest won. Chronicles miss silent blades, but the Raven Guard remembers."
+  },
+  "Ascension.Envoys.Name.09": {
+    "zh": "和声大师希尔瓦拉",
+    "en": "Chord-Master Sylvara"
+  },
+  "Ascension.Envoys.Story.09": {
+    "zh": "大教堂的穹顶拥有举世无双的共鸣，可惜庸俗的喧嚣玷污了它。唯有经历过真正的华彩死斗，才能听懂我的乐谱。",
+    "en": "This Cathedral vault carries peerless acoustics, ruined only by clumsy noise. Only one who has survived a true crescendo can read my score."
+  },
+  "Ascension.Envoys.Mission.09": {
+    "zh": "彻底清扫「圣焰大教堂」探索据点，或在「共鸣圣殿」中凯旋，带着回响回到我面前。",
+    "en": "Clear the Ember Cathedral exploration site or triumph in Echo Sanctuary, then return with the resonance."
+  },
+  "Ascension.Envoys.Return.09": {
+    "zh": "妙不可言！你身上的余震与穹顶音高分毫不差，这场演出终于有了合格的主角。",
+    "en": "Exquisite! The tremor in your stride matches the vault's pitch to the note. At last, a worthy soloist."
+  },
+  "Ascension.Envoys.TrialLead.09": {
+    "zh": "弦音绷紧，高潮将启！踏上试炼舞台，让完美音波震撼四方。",
+    "en": "Strings taut, curtain rising! Take the trial stage and let perfection ring out."
+  },
+  "Ascension.Envoys.Epilogue.09": {
+    "zh": "你奏出了我梦寐以求的终乐章。今后每一阵破空锋鸣，都是我对你的致敬。",
+    "en": "You played the finale I dreamed of hearing. Every note that splits the air hereafter is an encore in your honor."
+  },
+  "Ascension.Envoys.Name.10": {
+    "zh": "攻城大师佩托尔",
+    "en": "Siege-Master Pertor"
+  },
+  "Ascension.Envoys.Story.10": {
+    "zh": "荣耀救不了弹坑里的士兵，只有足够的炮弹、钢梁和算准的弹道才能撕开城墙。别跟我谈诗意，把弹药搬来。",
+    "en": "Glory saves no one in a trench—shells, girders, and clean firing tables crack walls. Spare me speeches and haul the ordnance."
+  },
+  "Ascension.Envoys.Mission.10": {
+    "zh": "为炮兵阵地运来 100 发「.75 爆弹」与 8 块「铁锭或铅锭」（交付时消耗），补足本轮轰击配额。",
+    "en": "Deliver 100 .75 Bolt Rounds and 8 Iron or Lead Bars (consumed on turn-in) to top off our siege battery."
+  },
+  "Ascension.Envoys.Return.10": {
+    "zh": "箱数吻合，钢锭无气孔。终于来了一个懂后勤、不光会挥刀的实在人。",
+    "en": "Crate count matches and the bars are solid. Finally someone who understands logistics instead of empty swagger."
+  },
+  "Ascension.Envoys.TrialLead.10": {
+    "zh": "诸元已锁定，齐射准备就绪。进试炼场，让我看看你在炮火里能站多久。",
+    "en": "Firing solution locked. Enter the trial and show me how you stand under heavy barrage."
+  },
+  "Ascension.Envoys.Epilogue.10": {
+    "zh": "铁内铁外，你经受住了最冷酷的消耗计算。攻城名录里记下你的编号了。",
+    "en": "Iron within, iron without—you survived the coldest attrition ledger we have. Your tally stands."
+  },
+  "Ascension.Envoys.Name.11": {
+    "zh": "夜魇塞夫罗斯",
+    "en": "Terror-Stalker Sevros"
+  },
+  "Ascension.Envoys.Story.11": {
+    "zh": "日光只属于天真之徒。折叠王陵外漆黑的夜色才是最诚实的猎场——在看不清阴影的地方，恐惧会替你削掉敌人一半骨气。",
+    "en": "Daylight belongs to the naive. The pitch black outside the Folded Sepulchre is the only honest hunting ground—where dread strips half the fight from prey."
+  },
+  "Ascension.Envoys.Mission.11": {
+    "zh": "趁着夜幕降临，在夜间猎杀 8 名敌怪，让午夜记住你的脚步声后再来见我。",
+    "en": "Hunt under cover of darkness and slay 8 hostile foes during Night, then return to me."
+  },
+  "Ascension.Envoys.Return.11": {
+    "zh": "听见没有？连风里的惨叫都替你报了信。你身上有纯正的午夜寒意。",
+    "en": "Hear that? Even the wind carries their panic ahead of you. Pure midnight chill."
+  },
+  "Ascension.Envoys.TrialLead.11": {
+    "zh": "夜翼张开，闪电划破长空。踏入试炼，看看谁才是阴影里真正的猎手。",
+    "en": "Night-wings spread and lightning cracks. Enter the trial and see who owns the dark."
+  },
+  "Ascension.Envoys.Epilogue.11": {
+    "zh": "你没有被黑暗吞噬，反而让黑暗为你让路。以后午夜吹哨时，我们不会找你的麻烦。",
+    "en": "The dark did not swallow you—it stepped aside. When midnight shrieks, you walk untouched."
+  },
+  "Ascension.Envoys.Name.12": {
+    "zh": "血掠者沃拉克",
+    "en": "Reaver-Champion Vorak"
+  },
+  "Ascension.Envoys.Story.12": {
+    "zh": "躲在半个屏幕外放冷枪算什么战士？在地下虫巢，唯有链斧贴着骨头嘶吼的距离，才配叫真正的战斗！",
+    "en": "Sniping from half a screen away? Call that a fight? Out here by the Underhive, only the distance where chain-teeth bite bone counts!"
+  },
+  "Ascension.Envoys.Mission.12": {
+    "zh": "贴近敌人至约 16 格以内，以近身死斗击杀 8 名敌怪，带着满身战意回来咆哮！",
+    "en": "Close within 16 tiles and slay 8 hostile foes at point-blank range, then return roaring!"
+  },
+  "Ascension.Envoys.Return.12": {
+    "zh": "痛快！你甲胄上的抓痕比任何勋章都好看！来吧，把热血洒进试炼场！",
+    "en": "Glorious! Those gouges on your plate beat any medal! Now bring that fury to the trial!"
+  },
+  "Ascension.Envoys.TrialLead.12": {
+    "zh": "别退一步，别喘一口气！启动试炼，用链齿和怒火碾碎一切！",
+    "en": "Not one step back! Launch the trial and shred everything in your path!"
+  },
+  "Ascension.Envoys.Epilogue.12": {
+    "zh": "哈哈哈哈！你是我在这片世界见过最悍不畏死的疯子！下次开战，算我一把斧子！",
+    "en": "Hahaha! The fiercest fighter on this whole world! Next time blood spills, my axe swings beside yours!"
+  },
+  "Ascension.Envoys.Name.13": {
+    "zh": "腐疫药剂师戈拉斯",
+    "en": "Apothecary Gorath"
+  },
+  "Ascension.Envoys.Story.13": {
+    "zh": "虫巢的瘴气让常人咳血，对我而言却不过是陈酿的药汤。能熬过毒雾与腐朽不倒者，方有资格接过我们的重盾与香炉。",
+    "en": "Hive miasma makes lesser lungs bleed; to me it is merely steeped broth. Only one who outlasts rot and venom earns our censer."
+  },
+  "Ascension.Envoys.Mission.13": {
+    "zh": "在「腐败熔井」、「地下虫巢」探索或「丛林感染」中任意取得一场胜利，证明你的体魄足以吞下剧毒。",
+    "en": "Claim victory in Wells of Rot, Underhive exploration, or Jungle Blight to prove your body outlasts every toxin."
+  },
+  "Ascension.Envoys.Return.13": {
+    "zh": "脉搏沉缓，呼吸稳重……你连一丝颤抖都没有。真是副难得的铁胃肠。",
+    "en": "Slow pulse, steady breath—not a single tremor. A remarkably resilient constitution."
+  },
+  "Ascension.Envoys.TrialLead.13": {
+    "zh": "香炉已燃起翠绿浓烟。走进试炼，比一比谁更能撑到最后。",
+    "en": "Green smoke curls from the censer. Step into the trial and see who outlasts whom."
+  },
+  "Ascension.Envoys.Epilogue.13": {
+    "zh": "万物终将衰朽，唯独你的意志像铜锈下的精钢一样顽固。我会为你备好最烈的解毒剂。",
+    "en": "All things decay, yet your will stays harder than bronze beneath patina. I will always keep a clean tonic for you."
+  },
+  "Ascension.Envoys.Name.14": {
+    "zh": "秘书记门考拉",
+    "en": "Scribe-Adept Menkaure"
+  },
+  "Ascension.Envoys.Story.14": {
+    "zh": "我在折叠王陵的沙尘中推演星轨，却发现圣焰大教堂的尖塔在午夜会折射出诡异的灵能谐波。我需要一束来自现场的校准波。",
+    "en": "I chart astral alignments in the Sepulchre dust, yet Ember Cathedral's spires refract a strange psychic harmonic at midnight. I need a live calibration ping."
+  },
+  "Ascension.Envoys.Mission.14": {
+    "zh": "趁着夜间前往「圣焰大教堂」附近，停留 2 秒或在星图点击「发送信号」发射星轨共振信号，随后返回复命。",
+    "en": "Visit Ember Cathedral at night and send an astral resonance ping (wait 2s or use Signal in War Atlas), then return."
+  },
+  "Ascension.Envoys.Return.14": {
+    "zh": "晶球中的九道环纹终于重合了！你的灵能读数比古卷记载的还要清澈。",
+    "en": "All nine rings in the astrolabe aligned! Your psychic reading is clearer than any ancient scroll."
+  },
+  "Ascension.Envoys.TrialLead.14": {
+    "zh": "幻刃已悬于空中，命运之页正在翻动。开启试炼，直面千变的奥秘吧。",
+    "en": "Phantom blades hover and fate turns a page. Begin the trial and confront shifting arcana."
+  },
+  "Ascension.Envoys.Epilogue.14": {
+    "zh": "知识是沉重的冠冕，但你戴得毫不吃力。愿星图永远向你敞开捷径。",
+    "en": "Knowledge is a heavy crown, yet you bear it lightly. May the star-charts always reveal your cleanest path."
+  },
+  "Ascension.Envoys.Name.15": {
+    "zh": "矛锋队长玛拉克",
+    "en": "Spear-Captain Marrak"
+  },
+  "Ascension.Envoys.Story.15": {
+    "zh": "城市巷战的胜负从来不靠慢慢磨，而是靠一记直插中枢的矛锋斩首。我想亲眼确认你已经打穿了这座城的防线。",
+    "en": "Urban warfare is never won by hesitation—it is decided by a speartip driven straight through the command core. Show me you broke this city's line."
+  },
+  "Ascension.Envoys.Mission.15": {
+    "zh": "完成「黑钟城区」据点探索，或赢得「灯火疏散 / 守住街垒」战役，再回来接受矛锋册封。",
+    "en": "Clear Blackbell Ward exploration or win Carry the Light / Hold the Barricade, then return to claim the speartip."
+  },
+  "Ascension.Envoys.Return.15": {
+    "zh": "干脆利落！城市街道还在传颂你的突击路线。你生来就该站在最尖端。",
+    "en": "Decisive and clean! The city streets still echo with your assault path. You belong at the point of the spear."
+  },
+  "Ascension.Envoys.TrialLead.15": {
+    "zh": "楔形阵已成，只待斩首一击。踏入试炼，夺下属于先锋的桂冠！",
+    "en": "Wedge formed, target marked. Step into the trial and seize the vanguard's laurels!"
+  },
+  "Ascension.Envoys.Epilogue.15": {
+    "zh": "利爪与长矛皆为你低头。若未来仍有坚城难破，我们便再组一次矛锋。",
+    "en": "Claw and spear salute you. Whenever another fortress refuses to fall, we will form the speartip again."
+  },
+  "Ascension.Envoys.Name.16": {
+    "zh": "宣道者玛尔里克",
+    "en": "Crier-Apostle Malrik"
+  },
+  "Ascension.Envoys.Story.16": {
+    "zh": "地表的祈祷总被风吹散，唯有压在岩层深处的暗祷才能在泰拉的地脉里久久回荡。去替我把铭文念给地底听。",
+    "en": "Surface prayers scatter in the wind; only litanies spoken deep beneath bedrock echo through Terra's veins. Carry my chant down below."
+  },
+  "Ascension.Envoys.Mission.16": {
+    "zh": "深入地下「洞穴层」，停留 2 秒或在星图点击「发送信号」广播暗祷，待地脉回响后返回圣焰大教堂。",
+    "en": "Descend to the Cavern layer and broadcast the litany signal (wait 2s or use Signal in War Atlas), then return to Ember Cathedral."
+  },
+  "Ascension.Envoys.Return.16": {
+    "zh": "圣台上的灰烬刚刚震颤了一下——地底听见了你的声音。火盆为你重燃。",
+    "en": "The altar ash trembled just now—the deep earth heard your voice. The braziers kindle for you."
+  },
+  "Ascension.Envoys.TrialLead.16": {
+    "zh": "法阵已成，钟声已起。步入试炼，用信念扛住亚空间的反噬！",
+    "en": "The circle is drawn and the bell tolls. Enter the trial and endure the warp's answer!"
+  },
+  "Ascension.Envoys.Epilogue.16": {
+    "zh": "你的誓言比羊皮纸更耐久。无论真理是光明还是炽暗，你已亲手写下了自己的篇章。",
+    "en": "Your vow outlasts parchment. Whether truth burns bright or dark, you wrote your own chapter."
+  },
+  "Ascension.Envoys.Name.17": {
+    "zh": "九号特工赛弗",
+    "en": "Operative Cypher-Nine"
+  },
+  "Ascension.Envoys.Story.17": {
+    "zh": "别问我是不是真名，也别猜我效忠哪一边。我在黑钟城区里埋了一处暗桩，需要一位面生的人替我轻敲两下。",
+    "en": "Don't ask if that's my real name or whose pay I draw. I buried a dead-drop relay in Blackbell Ward and need an unflagged courier to tap it."
+  },
+  "Ascension.Envoys.Mission.17": {
+    "zh": "前往「黑钟城区」范围，停留 2 秒或在星图点击「发送信号」触发暗桩中继校准，然后若无其事地回到折叠王陵。",
+    "en": "Travel to Blackbell Ward and ping the dead-drop relay (wait 2s or use Signal in War Atlas), then stroll back to Folded Sepulchre."
+  },
+  "Ascension.Envoys.Return.17": {
+    "zh": "滴答——密文刚刚跳进我的目镜，守卫甚至没回头看你一眼。堪称教科书。",
+    "en": "Click—the cipher just hit my lens, and the guards never even turned. Textbook execution."
+  },
+  "Ascension.Envoys.TrialLead.17": {
+    "zh": "九头蛇有三张面孔，但试炼只认赢家。开启试炼，拆穿我的镜像布局吧。",
+    "en": "The Hydra wears many faces, yet the trial honors only victors. Begin and untangle the gambit."
+  },
+  "Ascension.Envoys.Epilogue.17": {
+    "zh": "你以为这是结局？不，这只是另一层棋局的开始——不过放心，这一次我们在同一边。",
+    "en": "Think that was the last move? Only the start of the next board—rest easy, this time we share the same side."
+  },
+  "Ascension.Envoys.Name.18": {
+    "zh": "元帅哈德里安",
+    "en": "Marshal Hadrian"
+  },
+  "Ascension.Envoys.Story.18": {
+    "zh": "大教堂的烛火从未熄灭，正如我们的远征永无止境。立誓之前，先让我亲眼看看你手中那柄绝不蒙尘的圣刃。",
+    "en": "The Cathedral candles never die, and neither does our crusade. Before you take the vow, show me the unstained blade at your hip."
+  },
+  "Ascension.Envoys.Mission.18": {
+    "zh": "携带「动力剑」、「双手链锯巨剑·剔骨者」或「誓约战刃」任意一把接受检阅（不消耗）。",
+    "en": "Present a Power Sword, an Eviscerator, or an Oath Glaive for consecrated inspection (not consumed)."
+  },
+  "Ascension.Envoys.Return.18": {
+    "zh": "剑锋清朗，誓锁牢固！无需多言，你的战刃已经替你宣誓完毕。",
+    "en": "Clean edge, firm chains! No extra words needed—your blade has already spoken your oath."
+  },
+  "Ascension.Envoys.TrialLead.18": {
+    "zh": "不悯、不悔、不惧！开启试炼，以利刃向万敌宣告远征的意志！",
+    "en": "No pity, no remorse, no fear! Launch the trial and proclaim the crusade in steel!"
+  },
+  "Ascension.Envoys.Epilogue.18": {
+    "zh": "黑与白的圣旗记住了你的英姿。愿你的剑永远指向最险恶的敌人。",
+    "en": "The black-and-white banner remembers your charge. May your blade always point toward the gravest foe."
+  },
+  "Ascension.Envoys.Name.19": {
+    "zh": "裁决官奥雷利乌斯",
+    "en": "Justicar Aurelius"
+  },
+  "Ascension.Envoys.Story.19": {
+    "zh": "亚空间低语总爱趁人防备松懈时钻入脑海。灰骑士的净化者必须在最凶险的秽地仍保持重甲与明澈心智。",
+    "en": "Warp whispers slip in whenever armor or resolve falters. A Grey Knight purifier holds heavy ward and clear mind inside the darkest depths."
+  },
+  "Ascension.Envoys.Mission.19": {
+    "zh": "在防御力不低于 20 的状态下，于「地狱层」、「地牢」或「夜间」净化 6 名敌怪，随后返回圣焰大教堂。",
+    "en": "While maintaining at least 20 Defense, purge 6 hostile foes in the Underworld, Dungeon, or at Night, then return to Ember Cathedral."
+  },
+  "Ascension.Envoys.Return.19": {
+    "zh": "银甲未染半点污秽，灵能光晕纯粹如初。你具备成为银盾的资质。",
+    "en": "Silver plate unstained, psychic ward spotless. You possess the mettle of the Silver Aegis."
+  },
+  "Ascension.Envoys.TrialLead.19": {
+    "zh": "圣银长戟已出，庇护新星将临。启动试炼，斩断一切恶魔妄念！",
+    "en": "Nemesis halberd raised, sanctic nova primed. Start the trial and sever every daemonic shadow!"
+  },
+  "Ascension.Envoys.Epilogue.19": {
+    "zh": "我们在黑暗中守望，只为世人不必知晓黑暗之名。多谢你，同袍。",
+    "en": "We stand vigil in the dark so others never learn its name. Thank you, battle-brother."
+  },
+  "Ascension.Envoys.Name.20": {
+    "zh": "守望军士科尔乌斯",
+    "en": "Watch-Sergeant Corvus"
+  },
+  "Ascension.Envoys.Story.20": {
+    "zh": "每个战团都有自己的打法，但到了虫巢与丛林的异形前线，唯有学会见招拆招的猎杀小队才能活下来。",
+    "en": "Every chapter fights its own way, yet on the xenos perimeter around the Jungle and Hive, only adaptable kill-teams survive."
+  },
+  "Ascension.Envoys.Mission.20": {
+    "zh": "前往「丛林」或「地下虫巢」执行一次外围清剿，击杀 8 名敌怪后返回交接情报。",
+    "en": "Run a perimeter sweep in the Jungle or near the Underhive, eliminating 8 hostile foes before reporting back."
+  },
+  "Ascension.Envoys.Return.20": {
+    "zh": "弹道记录干净，目标切换零迟滞。你的银臂肩甲已经备好位置了。",
+    "en": "Clean shot telemetry and zero hesitation between targets. Your silver pauldron is ready."
+  },
+  "Ascension.Envoys.TrialLead.20": {
+    "zh": "特种弹药装填完毕。踏入试炼场，验证猎杀小队的极限效率！",
+    "en": "Special-issue ammunition loaded. Enter the trial and prove kill-team precision!"
+  },
+  "Ascension.Envoys.Epilogue.20": {
+    "zh": "异形之潮永无休止，但有了你守住这段星区，长夜便短了一半。",
+    "en": "The alien tide never truly ends, yet with you guarding this sector, the long watch feels half as dark."
+  },
+  "Ascension.Envoys.Name.21": {
+    "zh": "破誓者德雷文",
+    "en": "Oath-Breaker Draven"
+  },
+  "Ascension.Envoys.Story.21": {
+    "zh": "我在机械工厂的废铁烟尘里见过太多自称冠军的弱者。黑色军团只承认踩着多方强敌走出来的真正霸主。",
+    "en": "I have watched too many self-styled champions crumble in the soot of The Works. The Black Legion respects only proven conquerors."
+  },
+  "Ascension.Envoys.Mission.21": {
+    "zh": "通关任意 2 支其他势力的试炼，或战胜任意一座强化首领战区（熔桥血战 / 腐败熔井 / 共鸣圣殿 / 复苏王座），再来与我平起平坐。",
+    "en": "Clear any 2 faction trials or conquer any enhanced Commander arena (Blood on the Bridge / Wells of Rot / Echo Sanctuary / Throne of Return), then stand before me."
+  },
+  "Ascension.Envoys.Return.21": {
+    "zh": "不错——你身上的战绩足以压住喧哗。你有资格直面黑金裂隙的威压。",
+    "en": "Impressive—your record silences the room. You have earned the right to face the black-and-gold rift."
+  },
+  "Ascension.Envoys.TrialLead.21": {
+    "zh": "裂隙张开，利爪低鸣。开启试炼，证明谁才是这片焦土的主宰！",
+    "en": "The rift opens and talons hum. Launch the trial and prove who rules this scorched earth!"
+  },
+  "Ascension.Envoys.Epilogue.21": {
+    "zh": "黑金战甲只在最强者肩上闪光。从今往后，这片战场的风向得看你脸色了。",
+    "en": "Black and gold shines only on the strongest shoulders. From here on, the wind of war bends to you."
+  },
+  "Ascension.Envoys.Name.22": {
+    "zh": "典藏官索伦",
+    "en": "Archivist Solon"
+  },
+  "Ascension.Envoys.Story.22": {
+    "zh": "折叠王陵的碑文与圣焰大教堂、机械工厂的旧封泥似乎同出一源。知识即力量，但总得有人跑断腿去把三处线索拼起来。",
+    "en": "Sepulchre glyphs share a cipher with old seals in Ember Cathedral and The Works. Knowledge is power, yet someone must cross-index the sites."
+  },
+  "Ascension.Envoys.Mission.22": {
+    "zh": "分别造访「圣焰大教堂」与「机械工厂」两处据点以完成符印交叉比对，随后返回折叠王陵找我。",
+    "en": "Visit both Ember Cathedral and The Works to cross-index their archive seals, then return to Folded Sepulchre."
+  },
+  "Ascension.Envoys.Return.22": {
+    "zh": "太妙了！三处铭文拼成了完整的星区索引——这份珍贵“借阅”功不可没！",
+    "en": "Brilliant! All three inscriptions interlock into a complete sector index—a priceless archival triumph!"
+  },
+  "Ascension.Envoys.TrialLead.22": {
+    "zh": "智库秘卷已启封，预知光束即将聚焦。开启试炼，展现学者与战士的双重锋芒！",
+    "en": "The Librarius codex opens and forewarning focuses. Start the trial with both mind and blade!"
+  },
+  "Ascension.Envoys.Epilogue.22": {
+    "zh": "你的事迹已用金墨抄录进秘馆最深层——放心，这次你的装备我一件都不会“借走”。",
+    "en": "Your deeds are inked in gold in our deepest vault—and rest assured, your gear stays strictly yours."
+  },
+  "Ascension.Envoys.Name.23": {
+    "zh": "虚渊猎手坦加罗亚",
+    "en": "Void-Reaver Tangaroa"
+  },
+  "Ascension.Envoys.Story.23": {
+    "zh": "……话太多会惊走猎物。我们来自星海最冷的暗流，想听懂虚渊的沉默，就去这颗星球最深的海水里憋一口气。",
+    "en": "...Too many words spook prey. We hunt the coldest currents of the outer void; to understand silence, sink beneath this world's ocean."
+  },
+  "Ascension.Envoys.Mission.23": {
+    "zh": "前往世界任意一端的「海洋生态」并潜入水中完成静默试潜，再默默回到地下虫巢见我。",
+    "en": "Travel to either Ocean coast and submerge in the sea for a silent dive check, then return quietly to the Underhive."
+  },
+  "Ascension.Envoys.Return.23": {
+    "zh": "……咸潮未干，眼神如深海。很好。暗流之中，猎杀开始了。",
+    "en": "...Saltwater still beads your plate, eyes like deep water. Good. Now the hunt begins."
+  },
+  "Ascension.Envoys.TrialLead.23": {
+    "zh": "无声潜伏，一击咬碎。开启试炼，别留活口。",
+    "en": "Strike silent, crush clean. Begin the trial—leave nothing swimming."
+  },
+  "Ascension.Envoys.Epilogue.23": {
+    "zh": "……你通过了。虚渊潮汐退去时，礁石上会刻着你的鲨齿印记。",
+    "en": "...You passed. When the void-tide ebbs, the reef keeps your shark-tooth mark."
+  },
+  "Ascension.Envoys.Name.24": {
+    "zh": "政委连长布雷克",
+    "en": "Commissar-Captain Brek"
+  },
+  "Ascension.Envoys.Story.24": {
+    "zh": "星际战士像闪电，而我们帝国卫队是顶住整片夜空的土墙。城头的弟兄们弹药见底、绷带告急，你肯搭把手吗？",
+    "en": "Astartes strike like lightning, while we of the Guard are the mud wall holding up the sky. My platoon is low on ammo and med-vials—care to help?"
+  },
+  "Ascension.Envoys.Mission.24": {
+    "zh": "送来 50 发「.75 爆弹」与 5 瓶「治疗药水」（交付时消耗），让城市防线的步兵班撑过下一轮突袭。",
+    "en": "Deliver 50 .75 Bolt Rounds and 5 Healing Potions (consumed on turn-in) to keep the city platoon standing."
+  },
+  "Ascension.Envoys.Return.24": {
+    "zh": "全体敬礼！这批药水和弹匣救了半个连队的命！今天我们为你清出试炼场！",
+    "en": "Platoon, salute! Those vials and magazines just saved half the company! We'll clear the range for your trial!"
+  },
+  "Ascension.Envoys.TrialLead.24": {
+    "zh": "刺刀上膛，炮兵待命！开启试炼，与凡人钢铁防线并肩冲锋！",
+    "en": "Fix bayonets, artillery on standby! Launch the trial and charge beside the Hammer of the Imperium!"
+  },
+  "Ascension.Envoys.Epilogue.24": {
+    "zh": "弟兄们都在传，说有位传奇英雄替他们扛过弹药箱。只要这座城还在，我们永远替你压阵！",
+    "en": "The troops still talk about the hero who hauled their ammo crates. As long as this city breathes, we hold your flank!"
+  },
+  "Ascension.Envoys.Name.25": {
+    "zh": "盾卫护民官瓦莱里昂",
+    "en": "Shield-Tribune Valerion"
+  },
+  "Ascension.Envoys.Story.25": {
+    "zh": "金色禁军万年来只为一件事而战：令王座前永无阴影。欲与长戟同列者，须兼具无瑕重甲与经天纬地的战绩。",
+    "en": "The Golden Guardians have served one vow for ten millennia: no shadow reaches the Throne. To stand beside our glaives requires flawless plate and proven deeds."
+  },
+  "Ascension.Envoys.Mission.25": {
+    "zh": "穿戴完整重型动力甲前来，并已取得「守住街垒」、「觉醒仪式」或「通关 3 支势力试炼」其中之一功勋。",
+    "en": "Appear in complete Heavy Power Armor after earning Hold the Barricade, Awakening, or 3 cleared Faction Trials."
+  },
+  "Ascension.Envoys.Return.25": {
+    "zh": "金辉映甲，威仪天成。你已越过凡俗门槛，有资格与禁军长戟切磋。",
+    "en": "Gold answers your armor in full splendor. You have stepped past mortal limits and earned a bout with our glaives."
+  },
+  "Ascension.Envoys.TrialLead.25": {
+    "zh": "长戟如电，寸步不让。踏入禁军试炼，让我见证你的极速与锋芒。",
+    "en": "Glaives like lightning, zero wasted motion. Enter the Golden Trial and show your mastery."
+  },
+  "Ascension.Envoys.Epilogue.25": {
+    "zh": "你的名号已被镌刻在金门内柱。若王座再临大劫，你我当共执长戟。",
+    "en": "Your name is engraved on the inner golden pillar. Should peril strike the Throne again, our glaives rise together."
+  },
+  "Ascension.Envoys.Name.26": {
+    "zh": "圣女院长塞拉菲娜",
+    "en": "Canoness Seraphina"
+  },
+  "Ascension.Envoys.Story.26": {
+    "zh": "教堂廊柱上的圣焰火盆快被寒风吹熄了。唯有重铸火盆铁架并点亮新焰，修女会的祷歌才能驱散压城的阴霾。",
+    "en": "Cold drafts threaten the sacred braziers along the Cathedral nave. Reforge their frames and bring fresh flame so our hymns push back the gloom."
+  },
+  "Ascension.Envoys.Mission.26": {
+    "zh": "送来 4 块「陶钢锭」与 20 根「火把」（交付时消耗），助我重燃圣焰大教堂的火盆。",
+    "en": "Deliver 4 Ceramite Bars and 20 Torches (consumed on turn-in) to rekindle Ember Cathedral's sacred braziers."
+  },
+  "Ascension.Envoys.Return.26": {
+    "zh": "圣焰重明！温暖的光已经漫过整座中殿。愿信仰与烈火庇佑你的前路。",
+    "en": "The sacred flame roars anew, warming the entire nave! May faith and fire shelter every step ahead."
+  },
+  "Ascension.Envoys.TrialLead.26": {
+    "zh": "祈祷已毕，圣焰出膛！开启试炼，在纯净火光中涤荡邪祟！",
+    "en": "Hymns sung, flamers primed! Begin the trial and cleanse the dark in pure light!"
+  },
+  "Ascension.Envoys.Epilogue.26": {
+    "zh": "修女们每晚都会为你多点一盏长明灯。你证明了微光聚在一起，足以焚尽长夜。",
+    "en": "Every night the Sisters light an extra vigil candle in your name. You proved united sparks can burn away the longest night."
+  },
+  "Ascension.Envoys.Name.27": {
+    "zh": "铸机贤者维里迪亚",
+    "en": "Magos-Tech Veridia"
+  },
+  "Ascension.Envoys.Story.27": {
+    "zh": "++逻辑查询++ 折叠王陵散发的未知相位波正干扰机械工厂的产线频段。我需要你在陵寝外围建立一次实时导频采样。",
+    "en": "++Query++ Unknown phase emissions from the Folded Sepulchre are interfering with The Works assembly frequencies. Establish a live conduit ping at the Sepulchre."
+  },
+  "Ascension.Envoys.Mission.27": {
+    "zh": "前往「折叠王陵」附近，停留 2 秒或在星图点击「发送信号」完成神经网导频校准，随后返回机械工厂汇报。",
+    "en": "Travel near the Folded Sepulchre and calibrate the noosphere conduit (wait 2s or use Signal in War Atlas), then return to The Works."
+  },
+  "Ascension.Envoys.Return.27": {
+    "zh": "++采样完美++ 产线杂波下降 94.7%！欧姆尼赛亚赞美你的高效协作。",
+    "en": "++Telemetry Optimal++ Assembly noise dropped 94.7%! The Omnissiah commends your precision."
+  },
+  "Ascension.Envoys.TrialLead.27": {
+    "zh": "机魂已苏醒，义体过载协议就绪。启动试炼，接受神机之试！",
+    "en": "Machine-spirits awake, augmetic overdrive ready. Launch the trial and face the forge's test!"
+  },
+  "Ascension.Envoys.Epilogue.27": {
+    "zh": "++最高礼赞++ 你的神经波形与本厂核心机魂高度谐振。所有铸造台永远向你敞开权限。",
+    "en": "++Highest Praise++ Your waveform harmonizes with our core machine-spirit. Every forge bay grants you permanent clearance."
+  },
+  "Ascension.Envoys.Name.28": {
+    "zh": "机长莫尔文",
+    "en": "Princeps Morvane"
+  },
+  "Ascension.Envoys.Story.28": {
+    "zh": "驾驭移动堡垒与神之引擎会撕碎普通人的心智。在机械工厂的船台旁，我只接见已经握有重型机甲接驳核心的驾驶员。",
+    "en": "Piloting a walking fortress shreds ordinary minds. Beside The Works gantry, I speak only with pilots who already hold a walker interface core."
+  },
+  "Ascension.Envoys.Mission.28": {
+    "zh": "随身携带「无畏机甲核心」或「帝国骑士核心」任意一枚供我查验神经接口（不消耗）。",
+    "en": "Present either a Dreadnought Core or a Knight Core so I may verify your manifold link (not consumed)."
+  },
+  "Ascension.Envoys.Return.28": {
+    "zh": "接驳阻抗极低，机魂回应沉稳如山！泰坦号角已为你预热。",
+    "en": "Minimal link impedance, machine-spirit steady as bedrock! The war-horn warms up for you."
+  },
+  "Ascension.Envoys.TrialLead.28": {
+    "zh": "号角长鸣，大地将震！开启试炼，证明你配得上超重型引擎的轰鸣！",
+    "en": "War-horns sound and earth trembles! Begin the trial and prove worthy of super-heavy thunder!"
+  },
+  "Ascension.Envoys.Epilogue.28": {
+    "zh": "当泰坦迈出第一步时，地平线都会让路。很荣幸与你共享同一段神经频谱，机长。",
+    "en": "When a Titan takes its first stride, the horizon yields. An honor to share the manifold with you, Princeps."
+  },
+  "Ascension.Envoys.Name.29": {
+    "zh": "先驱语者赛拉尔",
+    "en": "Herald-Speaker Xylar"
+  },
+  "Ascension.Envoys.Story.29": {
+    "zh": "帷幕已经薄得像蝉翼，凡人的悲喜与战火都在另一侧回响。若想窥探四方裂隙深处的秘密，先向深渊献上一场纯粹的收割。",
+    "en": "The veil has worn thin as a wing, echoing every mortal clash on the far side. To gaze into the Rift's heart, offer a true harvest in tainted ground."
+  },
+  "Ascension.Envoys.Mission.29": {
+    "zh": "在「腐化/猩红之地」、「地狱层」或「夜间地下虫巢」击杀 8 名敌怪，待裂隙回响充盈后返回见我。",
+    "en": "Slay 8 hostile foes in the Evil biome (Corruption/Crimson), Underworld, or Underhive at night, then return."
+  },
+  "Ascension.Envoys.Return.29": {
+    "zh": "啊……帷幕荡起了紫红的涟漪。深渊里的眼睛都转向你了。",
+    "en": "Ah... violet ripples spread across the veil. Every eye in the abyss has turned toward you."
+  },
+  "Ascension.Envoys.TrialLead.29": {
+    "zh": "裂隙为你裂开一线！开启试炼，看看你是驯服混沌，还是被它吞没。",
+    "en": "The rift parts a sliver for you! Start the trial—tame the tempest or be unmade."
+  },
+  "Ascension.Envoys.Epilogue.29": {
+    "zh": "凡人竟能从裂隙浪潮里安然抽身而去……这可比一千场旧戏有趣得多。",
+    "en": "A mortal walking out of the rift-tide intact... far more entertaining than a thousand old dramas."
+  },
+  "Ascension.Envoys.Name.30": {
+    "zh": "突触先知维克西斯",
+    "en": "Synapse-Seer Vexith"
+  },
+  "Ascension.Envoys.Story.30": {
+    "zh": "（低沉的甲壳共振直抵你的脑海）……个体渺小，群智永恒。唯独斩断过母巢节点的猎物，才值得被写入我们的进化序列。",
+    "en": "(Chitinous resonance hums straight into your mind) ...Single forms fade; the synapse endures. Only prey that broke a brood-node earns a place in our evolution."
+  },
+  "Ascension.Envoys.Mission.30": {
+    "zh": "清剿「地下虫巢」探索据点，或彻底攻破「巢心深潜」，带着高阶突触印记返回地下虫巢。",
+    "en": "Clear Underhive exploration or conquer Broodheart, then return to the Underhive carrying the resonance."
+  },
+  "Ascension.Envoys.Return.30": {
+    "zh": "……突触网络记下了你的基因威胁等级：极高。准许进入适应性试炼。",
+    "en": "...The synapse logs your threat index: Apex. Adaptive trial authorized."
+  },
+  "Ascension.Envoys.TrialLead.30": {
+    "zh": "……孢囊张开，镰刃齐鸣。踏入试炼，展示最强掠食者的姿态。",
+    "en": "...Pods burst and scythes sing. Enter the trial and prove the apex form."
+  },
+  "Ascension.Envoys.Epilogue.30": {
+    "zh": "……群智已将你标记为不可消化之敌。在这片星域，你的轮廓令虫群退避。",
+    "en": "...The collective marks you unconsumable. Across this sector, the swarm parts before your silhouette."
+  },
+  "Ascension.Envoys.Name.31": {
+    "zh": "时序守望涅赫贝特",
+    "en": "Chrono-Warden Nekhbet"
+  },
+  "Ascension.Envoys.Story.31": {
+    "zh": "沉睡六千万年醒来，这颗星球的地脉坐标已偏移了零点四度。短寿的旅人，去替我校准一枚外置相位锚吧。",
+    "en": "After sixty million years of stasis, this world's ley-coordinates have drifted four-tenths of a degree. Ephemeral traveler, align an external phase-node for me."
+  },
+  "Ascension.Envoys.Mission.31": {
+    "zh": "前往「沙漠」或「机械工厂」附近，停留 2 秒或在星图点击「发送信号」完成相位节点校准，再返回折叠王陵。",
+    "en": "Visit the Desert or The Works and align the phase-node (wait 2s or use Signal in War Atlas), then return to Folded Sepulchre."
+  },
+  "Ascension.Envoys.Return.31": {
+    "zh": "翡翠相位已归零误差。以你们血肉之躯的效率而言，这已堪称惊人。",
+    "en": "Emerald phase drift reduced to zero. For a creature of brief flesh, remarkably punctual."
+  },
+  "Ascension.Envoys.TrialLead.31": {
+    "zh": "方尖碑亮起幽绿光芒。进入王朝试炼，看看你的时序能否撑过高斯洪流。",
+    "en": "Obelisks flare emerald. Step into the Dynasty trial and test your timeline against gauss fire."
+  },
+  "Ascension.Envoys.Epilogue.31": {
+    "zh": "王朝铭刻万年，而你在这短暂一瞬里刻下了连死灵都会点头认可的名字。",
+    "en": "Dynasties span millennia, yet in one brief flash you carved a name even the undying respect."
+  },
+  "Ascension.Envoys.Name.32": {
+    "zh": "技霸克鲁帕",
+    "en": "Mek-Boss Krumpa"
+  },
+  "Ascension.Envoys.Story.32": {
+    "zh": "嘿嘿！机械工厂里叮叮当当吵得真带劲！我正敲一门响声震天的大铁炮，就差几块硬邦邦的亮铁皮焊上去了！",
+    "en": "Heh! Da Works clanks real good! I'm boltin' togeva da loudest scrap-kannon yet—just need some shiny hard plates to weld on!"
+  },
+  "Ascension.Envoys.Mission.32": {
+    "zh": "搬来 4 块「陶钢锭或陶钢碎片」外加 10 块「铁锭或铅锭」（交付时消耗），让我把这门大炮敲成型！",
+    "en": "Haul me 4 Ceramite Bars or Scrap plus 10 Iron or Lead Bars (consumed on turn-in) so I can hammer dis kannon ready!"
+  },
+  "Ascension.Envoys.Return.32": {
+    "zh": "哇啊——！焊上去直冒火星！这铁皮硬得连锤子都弹手，咱俩现在是够劲的铁哥们啦！",
+    "en": "WAAAGH—! Sparks flyin' everywhere! Dis plate bounced me own spanner—now we're proper fightin' pals!"
+  },
+  "Ascension.Envoys.TrialLead.32": {
+    "zh": "铁家伙开火啦！冲进试炼场，谁拳头硬谁响声大，谁就赢！",
+    "en": "Da scrap-rig's roarin'! Jump in da trial—biggest boom an' hardest krump wins!"
+  },
+  "Ascension.Envoys.Epilogue.32": {
+    "zh": "你打架比老大还带劲！以后谁敢抢你的亮晶晶，报我技霸克鲁帕的名号——顺便叫我一起砸！",
+    "en": "You scrap harder dan da Boss! Anyone tries nickin' yer shiny loot, holler fer Mek-Boss Krumpa—an' save me a bash!"
+  },
+  "Ascension.Envoys.Name.33": {
+    "zh": "寻路者沙斯·维拉",
+    "en": "Pathfinder Shas'Vela"
+  },
+  "Ascension.Envoys.Story.33": {
+    "zh": "折叠王陵周围的强电磁干扰遮蔽了我们的轨道标记灯。为了实现精准远程协同，我需要你在两处开阔阵地架设临时信标。",
+    "en": "Electromagnetic static around the Folded Sepulchre blinds our orbital markerlights. For clean long-range coordination, I need two unobstructed uplink locks."
+  },
+  "Ascension.Envoys.Mission.33": {
+    "zh": "分别在「远离折叠王陵的地表」与「地下虫巢」停留 2 秒或在星图点击「发送信号」锁定两处信标，随后返回折叠王陵。",
+    "en": "Lock two uplinks (wait 2s or use Signal in War Atlas): Surface away from the Folded Sepulchre, and the Underhive, then return."
+  },
+  "Ascension.Envoys.Return.33": {
+    "zh": "双信标三角定位完成，误差小于半米。你的机动效率令人赞叹，为了至高福祉！",
+    "en": "Dual-beacon triangulation complete within half a meter. Superb mobility—for the Greater Good!"
+  },
+  "Ascension.Envoys.TrialLead.33": {
+    "zh": "护盾无人机已展开，脉冲步枪锁敌就绪。开启试炼，体验机动与远程火力的协奏！",
+    "en": "Shield drones online, pulse telemetry synced. Start the trial and test mobile fire discipline!"
+  },
+  "Ascension.Envoys.Epilogue.33": {
+    "zh": "清晰的视野胜过盲目的蛮力。苍蓝远征队的无人机将永远为你照亮最远处的地平线。",
+    "en": "Clear sight outlives blind force. Our azure drones will always illuminate the farthest horizon for you."
+  }
+}

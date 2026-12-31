@@ -1,0 +1,614 @@
+[
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/017.png",
+    "frame": [
+      74,
+      32
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 812,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          30
+        ],
+        "bottom_y": 29,
+        "edges": [],
+        "occupied_blocks": 203,
+        "mixed_blocks": 0,
+        "solid_blocks": 203,
+        "uniform_solid_blocks": 203
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/018.png",
+    "frame": [
+      74,
+      28
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 920,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          26
+        ],
+        "bottom_y": 25,
+        "edges": [],
+        "occupied_blocks": 230,
+        "mixed_blocks": 0,
+        "solid_blocks": 230,
+        "uniform_solid_blocks": 230
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/019.png",
+    "frame": [
+      74,
+      26
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 700,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          24
+        ],
+        "bottom_y": 23,
+        "edges": [],
+        "occupied_blocks": 175,
+        "mixed_blocks": 0,
+        "solid_blocks": 175,
+        "uniform_solid_blocks": 175
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/020.png",
+    "frame": [
+      64,
+      38
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1112,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          62,
+          36
+        ],
+        "bottom_y": 35,
+        "edges": [],
+        "occupied_blocks": 278,
+        "mixed_blocks": 0,
+        "solid_blocks": 278,
+        "uniform_solid_blocks": 278
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/021.png",
+    "frame": [
+      74,
+      28
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 840,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          26
+        ],
+        "bottom_y": 25,
+        "edges": [],
+        "occupied_blocks": 210,
+        "mixed_blocks": 0,
+        "solid_blocks": 210,
+        "uniform_solid_blocks": 210
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/022.png",
+    "frame": [
+      74,
+      26
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 680,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          24
+        ],
+        "bottom_y": 23,
+        "edges": [],
+        "occupied_blocks": 170,
+        "mixed_blocks": 0,
+        "solid_blocks": 170,
+        "uniform_solid_blocks": 170
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/023.png",
+    "frame": [
+      74,
+      34
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 948,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          32
+        ],
+        "bottom_y": 31,
+        "edges": [],
+        "occupied_blocks": 237,
+        "mixed_blocks": 0,
+        "solid_blocks": 237,
+        "uniform_solid_blocks": 237
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/024.png",
+    "frame": [
+      72,
+      32
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1068,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          30
+        ],
+        "bottom_y": 29,
+        "edges": [],
+        "occupied_blocks": 267,
+        "mixed_blocks": 0,
+        "solid_blocks": 267,
+        "uniform_solid_blocks": 267
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/025.png",
+    "frame": [
+      74,
+      24
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 740,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          22
+        ],
+        "bottom_y": 21,
+        "edges": [],
+        "occupied_blocks": 185,
+        "mixed_blocks": 0,
+        "solid_blocks": 185,
+        "uniform_solid_blocks": 185
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/026.png",
+    "frame": [
+      68,
+      44
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1288,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          66,
+          42
+        ],
+        "bottom_y": 41,
+        "edges": [],
+        "occupied_blocks": 322,
+        "mixed_blocks": 0,
+        "solid_blocks": 322,
+        "uniform_solid_blocks": 322
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/027.png",
+    "frame": [
+      74,
+      26
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 928,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          24
+        ],
+        "bottom_y": 23,
+        "edges": [],
+        "occupied_blocks": 232,
+        "mixed_blocks": 0,
+        "solid_blocks": 232,
+        "uniform_solid_blocks": 232
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/028.png",
+    "frame": [
+      70,
+      36
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1604,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          68,
+          34
+        ],
+        "bottom_y": 33,
+        "edges": [],
+        "occupied_blocks": 401,
+        "mixed_blocks": 0,
+        "solid_blocks": 401,
+        "uniform_solid_blocks": 401
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/029.png",
+    "frame": [
+      70,
+      28
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 784,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          68,
+          26
+        ],
+        "bottom_y": 25,
+        "edges": [],
+        "occupied_blocks": 196,
+        "mixed_blocks": 0,
+        "solid_blocks": 196,
+        "uniform_solid_blocks": 196
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/030.png",
+    "frame": [
+      74,
+      24
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 768,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          22
+        ],
+        "bottom_y": 21,
+        "edges": [],
+        "occupied_blocks": 192,
+        "mixed_blocks": 0,
+        "solid_blocks": 192,
+        "uniform_solid_blocks": 192
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/031.png",
+    "frame": [
+      74,
+      24
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 696,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          22
+        ],
+        "bottom_y": 21,
+        "edges": [],
+        "occupied_blocks": 174,
+        "mixed_blocks": 0,
+        "solid_blocks": 174,
+        "uniform_solid_blocks": 174
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/032.png",
+    "frame": [
+      72,
+      40
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1484,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          38
+        ],
+        "bottom_y": 37,
+        "edges": [],
+        "occupied_blocks": 371,
+        "mixed_blocks": 0,
+        "solid_blocks": 371,
+        "uniform_solid_blocks": 371
+      }
+    ]
+  },
+  {
+    "file": "/Users/linghe/project/terraria/art_studies/rearm/neon02/final/033.png",
+    "frame": [
+      72,
+      36
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1316,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          34
+        ],
+        "bottom_y": 33,
+        "edges": [],
+        "occupied_blocks": 329,
+        "mixed_blocks": 0,
+        "solid_blocks": 329,
+        "uniform_solid_blocks": 329
+      }
+    ]
+  }
+]

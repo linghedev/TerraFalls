@@ -1,0 +1,44 @@
+Produce one 2x2 wide-cell pixel-art weapon prop pack containing 4 completely distinct, original sci-fi military firearms for a 2D side-scrolling action game, arranged in EXACTLY 2 rows by 2 columns of equal wide horizontal cells (16:9 landscape aspect ratio).
+
+Use the two reference images:
+1) Use art_studies/plasma-01/raw.png as the STYLE AND MATERIAL REFERENCE ONLY: match its exact chunky low-resolution 2D arcade pixel-art density (as if each weapon is ~30 to 36 logical pixels wide, upscaled with large uniform crisp square pixels), thick 1-logical-pixel dark blackish-indigo outer and structural keyline, deep blue-black shadows, 3-step top-lit metallic bevel highlights (dark steel / mid gunmetal / bright pearl-silver top rim), selective warm gold/copper/bone clasps, and crisp glowing energy/indicator accents, using ~12 to 16 flat colors per weapon. Do NOT copy the plasma gun silhouette or any existing IP logos or insignia.
+2) Use art_studies/rearm/neon04/guides/2x2-wide-guide.png as a LAYOUT-ONLY REFERENCE to understand the 2 rows x 2 columns of wide horizontal invisible slots, generous centering, spacing, and safe padding. Do NOT draw any boxes, rectangles, dashed lines, crosshairs, labels, numbers, borders, or grey guide background.
+
+ABSOLUTE GLOBAL RULES:
+- Background is 100% uniform SOLID flat bright magenta (#FF00FF) chroma key everywhere, zero gradients, zero drop shadows, zero magenta inside any weapon.
+- Every weapon is a STATIC, standalone, strictly horizontal orthographic pure side-view profile facing DIRECTLY RIGHT (+X muzzle on the right, butt/grip on the left). Never angled, never diagonal, never isometric, never pointing up.
+- NO muzzle flash, NO sparks, NO lightning arcs, NO smoke, NO glow halos, NO floating detached particles, NO hands, NO text, NO numbers, NO UI, NO cell borders or divider lines.
+- Each of the 4 weapons must sit comfortably centered inside the central 70% safe zone of its own invisible cell with generous solid magenta margin on all four sides. Nothing may touch or cross cell boundaries.
+- CRITICAL: Each weapon must have a COMPLETELY DIFFERENT silhouette, grip/trigger negative space, receiver body, magazine/vial/coil/drum feature, and barrel/muzzle contour. NO palette swaps or shared base body.
+- Crisp flat pixel blocks only: NO gradients, NO anti-aliasing, NO dithering, NO painterly brushwork, NO blurry edges, NO tiny noisy microdetail.
+
+CELL ASSIGNMENTS (read left-to-right, top-to-bottom):
+
+TOP-LEFT CELL (Weapon 1 - Twin-Linked Storm Carbine):
+A compact, ultra-chunky, tall double-wide armored assault carbine (stockless boxy silhouette). Proportions ~1.8:1 wide (tallest, brick-like profile).
+- Left: flat-backed heavy armored rear block with NO long shoulder stock; thick vertical charcoal armored pistol grip at the rear underside with a tight square trigger-guard cutout.
+- Center: tall, thick, double-height armored steel-blue boxy receiver topped by a bright iron carry rail, with a raised gilded-gold geometric shield/chevron plate on its flank and a small warm amber breech indicator. Underneath hangs a MASSIVE, wide, chunky vertical dark-iron twin-feed box magazine strapped with a horizontal gold band (much wider and blockier than an ordinary rifle mag).
+- Right: TWO distinct thick, short, parallel over-under heavy steel barrels protruding from the flat front face (upper barrel protruding slightly farther right than the lower barrel, with a crisp dark horizontal gap separating the two barrels).
+- Palette: deep indigo keyline, cold slate-navy & steel-blue armor, bright silver-blue top bevels, gleaming imperial gold trim plate & mag band, charcoal grip, warm amber breech pip.
+
+TOP-RIGHT CELL (Weapon 2 - Spire Needle Carbine):
+A sleek, wicked, organic-alien bio-obsidian needle rifle with predatory curved silhouette. Proportions ~2.4:1 wide.
+- Left: slender downward-curving skeletal obsidian crescent buttstock tapering to a sharp rear point; narrow raked grip with a sweeping organic teardrop trigger-guard negative space.
+- Center: sinuous dark violet-obsidian carapace receiver crowned on top by TWO swept-back pale ivory-bone dorsal crest fins angled toward the rear; cradled directly underneath the receiver ahead of the grip is a bright glowing neon-emerald bulbous glass toxin vial held by pale bone ribs.
+- Right: long, razor-thin silver-violet needle rail barrel with a thin glowing emerald venom conduit line running along its side, terminating at far right in asymmetric curved pale ivory-bone fang prongs (a longer sweeping upper fang and a shorter barbed lower jaw prong framing the needle exit).
+- Palette: deep indigo-violet keyline, dark aubergine/slate-purple obsidian carapace, pale lavender-grey bevels, warm ivory-bone fins & muzzle fangs, vivid luminous toxic emerald-green vial & conduit with lime-white highlight.
+
+BOTTOM-LEFT CELL (Weapon 3 - Galvanic Arc Carbine):
+A retro-industrial mahogany-and-copper Tesla/galvanic induction carbine. Proportions ~2.3:1 wide.
+- Left: curved lacquered dark-mahogany wooden rifle buttstock with a brass buttplate and antique angled wooden grip; distinct rounded brass trigger-guard loop with clear open negative space.
+- Center: riveted dark gunmetal iron dynamo housing featuring an exposed glowing bright electric-cyan glass capacitor core window in the center of the receiver and a curved copper power conduit below.
+- Right: unmistakable Tesla-coil barrel silhouette — a straight central bright-silver conductor rod threaded through THREE prominent tall vertical burnished-copper insulator rings/discs (spaced evenly with crisp dark gaps between the rings, slightly tapering smaller toward the muzzle), ending at far right in a forked upper-and-lower twin bright-cyan metal prong emitter (static prongs only, NO loose lightning bolts or arcs).
+- Palette: deep indigo keyline, rich mahogany brown wood, dark-to-silver forged gunmetal iron, burnished copper-orange induction rings, bright electric sky-cyan & ice-white core & emitter tips.
+
+BOTTOM-RIGHT CELL (Weapon 4 - Rotary Assault Cannon):
+A heavy underslung industrial 6-barrel gatling assault cannon carried low by a top chainsaw carry-handle. Proportions ~2.1:1 wide.
+- Top-Left: MASSIVE elevated dark-steel rectangular top bridge "chainsaw" carry handle spanning above the rear motor housing, leaving a huge unmistakable open horizontal magenta negative-space window beneath the handle bar!
+- Rear-Left: bulky chamfered gunmetal cylindrical motor drum with a rear vertical spade trigger grip behind it (NO shoulder rifle stock!) and THREE crisp vertical glowing molten-orange heat-gauge slits along the drum side.
+- Center-Bottom: chunky angled industrial hazard-yellow armored ammo chute / feed box slung underneath the breech.
+- Right: long underslung horizontal cluster of THREE clearly visible stacked parallel dark-and-bright steel rotary barrels (separated by crisp dark horizontal gaps) clamped together by TWO thick vertical slotted steel-and-yellow collar rings (one near the breech, one near the front), with exposed rotary barrel tips extending slightly past the front collar.
+- Palette: deep indigo keyline, industrial blue-black & gunmetal motor casing, pale steel barrel highlights, bold industrial hazard-yellow ammo box & collar accents, bright molten-orange heat slits.

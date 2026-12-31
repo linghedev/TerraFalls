@@ -1,0 +1,155 @@
+{
+  "target": "asset",
+  "mode": "single",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/linghe/project/terraria/art_studies/rearm/neon06/raw/pack_spires_c.png",
+  "threshold": 105,
+  "edge_threshold": 155,
+  "duration": 200,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 512,
+  "fit_scale": 0.88,
+  "trim_border": 0,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "all",
+  "component_padding": 0,
+  "min_component_area": 25,
+  "edge_touch_margin": 2,
+  "frame_labels": [
+    "spire-1",
+    "spire-2",
+    "spire-3",
+    "spire-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        432,
+        576
+      ],
+      "component_mode": "all",
+      "component_count": 3,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        81,
+        36,
+        351,
+        540
+      ],
+      "edge_touch": false,
+      "output_size": [
+        241,
+        450
+      ],
+      "paste_position": [
+        135,
+        31
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        432,
+        0,
+        864,
+        576
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        72,
+        63,
+        360,
+        540
+      ],
+      "edge_touch": false,
+      "output_size": [
+        272,
+        450
+      ],
+      "paste_position": [
+        120,
+        31
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        576,
+        432,
+        1152
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        32,
+        45,
+        400,
+        540
+      ],
+      "edge_touch": false,
+      "output_size": [
+        334,
+        450
+      ],
+      "paste_position": [
+        89,
+        31
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        432,
+        576,
+        864,
+        1152
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        108,
+        40,
+        324,
+        540
+      ],
+      "edge_touch": false,
+      "output_size": [
+        194,
+        450
+      ],
+      "paste_position": [
+        159,
+        31
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

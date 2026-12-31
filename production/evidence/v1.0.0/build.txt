@@ -1,0 +1,5 @@
+Reading properties: Warhammer40kMod
+Building: Warhammer40kMod
+Compiling Warhammer40kMod.dll
+Compilation finished with 0 errors and 0 warnings
+Packaging: Warhammer40kMod

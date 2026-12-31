@@ -1,0 +1,175 @@
+{
+  "target": "creature",
+  "mode": "actions",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/raw/sheet1.png",
+  "threshold": 65,
+  "edge_threshold": 115,
+  "duration": 260,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 512,
+  "fit_scale": 0.9,
+  "trim_border": 0,
+  "edge_clean_depth": 2,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 20,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "brood-1",
+    "brood-2",
+    "brood-3",
+    "brood-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 89781,
+      "selected_component_bbox": [
+        72,
+        60,
+        436,
+        464
+      ],
+      "crop_bbox": [
+        72,
+        60,
+        436,
+        464
+      ],
+      "edge_touch": false,
+      "output_size": [
+        364,
+        404
+      ],
+      "paste_position": [
+        74,
+        54
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 93280,
+      "selected_component_bbox": [
+        68,
+        52,
+        452,
+        464
+      ],
+      "crop_bbox": [
+        68,
+        52,
+        452,
+        464
+      ],
+      "edge_touch": false,
+      "output_size": [
+        384,
+        412
+      ],
+      "paste_position": [
+        64,
+        50
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 83366,
+      "selected_component_bbox": [
+        72,
+        60,
+        460,
+        464
+      ],
+      "crop_bbox": [
+        72,
+        60,
+        460,
+        464
+      ],
+      "edge_touch": false,
+      "output_size": [
+        388,
+        404
+      ],
+      "paste_position": [
+        62,
+        54
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 85871,
+      "selected_component_bbox": [
+        28,
+        64,
+        488,
+        468
+      ],
+      "crop_bbox": [
+        28,
+        64,
+        488,
+        468
+      ],
+      "edge_touch": false,
+      "output_size": [
+        460,
+        404
+      ],
+      "paste_position": [
+        26,
+        54
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

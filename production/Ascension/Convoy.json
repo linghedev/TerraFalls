@@ -1,0 +1,298 @@
+{
+  "Ascension.Convoy.Title": {
+    "zh": "钢铁补给线 · 装甲纵队",
+    "en": "Iron Lifeline · Armored Convoy"
+  },
+  "Ascension.Convoy.StatusReadyCity": {
+    "zh": "前往黑钟城区启动行动（阶段 1/3）",
+    "en": "Report to Blackbell Ward to launch (Stage 1/3)"
+  },
+  "Ascension.Convoy.StatusReadyWorks": {
+    "zh": "检查点已存：前往机械工厂继续（阶段 2/3）",
+    "en": "Checkpoint saved: Continue at The Works (Stage 2/3)"
+  },
+  "Ascension.Convoy.StatusReadyHive": {
+    "zh": "检查点已存：前往地下虫巢总攻（阶段 3/3）",
+    "en": "Checkpoint saved: Assault the Underhive (Stage 3/3)"
+  },
+  "Ascension.Convoy.StatusCleared": {
+    "zh": "跨区行动已通关 · 可在黑钟城区重演",
+    "en": "Convoy Campaign Cleared · Replay from Blackbell Ward"
+  },
+  "Ascension.Convoy.StatusChapterC": {
+    "zh": "装甲步炮纵队已增援虫巢防线 · 可下达战术指令",
+    "en": "Armored Column deployed on Hive Line · Orders ready"
+  },
+  "Ascension.Convoy.StatusOp0": {
+    "zh": "阶段 1/3 · 黑钟城区突围护送（{0}%）",
+    "en": "Stage 1/3 · Blackbell Breakout ({0}%)"
+  },
+  "Ascension.Convoy.StatusOp1": {
+    "zh": "阶段 2/3 · 机械工厂装填死守（{0}%）",
+    "en": "Stage 2/3 · The Works Rearmament ({0}%)"
+  },
+  "Ascension.Convoy.StatusOp2": {
+    "zh": "阶段 3/3 · 地下虫巢步炮总攻（{0}%）",
+    "en": "Stage 3/3 · Underhive Assault ({0}%)"
+  },
+  "Ascension.Convoy.HudStage0": {
+    "zh": "钢铁补给线 1/3 · 黑钟城区",
+    "en": "Iron Lifeline 1/3 · Blackbell Ward"
+  },
+  "Ascension.Convoy.HudStage1": {
+    "zh": "钢铁补给线 2/3 · 机械工厂",
+    "en": "Iron Lifeline 2/3 · The Works"
+  },
+  "Ascension.Convoy.HudStage2": {
+    "zh": "钢铁补给线 3/3 · 地下虫巢",
+    "en": "Iron Lifeline 3/3 · Underhive"
+  },
+  "Ascension.Convoy.HudChapterC": {
+    "zh": "防线装甲协同营 · 自主作战中",
+    "en": "Line Armored Column · Autonomous"
+  },
+  "Ascension.Convoy.HudForces": {
+    "zh": "步{0} 甲{1} 炮{2}",
+    "en": "Inf {0} Arm {1} Art {2}"
+  },
+  "Ascension.Convoy.HudProgress": {
+    "zh": "推进 {0}% · 歼敌 {1}/{2}",
+    "en": "Progress {0}% · Kills {1}/{2}"
+  },
+  "Ascension.Convoy.HudProgressHive": {
+    "zh": "推进 {0}% · 孢囊 {1}/{2} · 歼敌 {3}/{4}",
+    "en": "Progress {0}% · Nodes {1}/{2} · Kills {3}/{4}"
+  },
+  "Ascension.Convoy.MapBioNode": {
+    "zh": "虫巢生物孢囊塔（已毁 {0}/{1}）",
+    "en": "Hive Bio-Node ({0}/{1} Shattered)"
+  },
+  "Ascension.Convoy.HudRig": {
+    "zh": "补给车 {0}/{1}",
+    "en": "Supply Rig {0}/{1}"
+  },
+  "Ascension.Convoy.HudRigShield": {
+    "zh": "补给车 {0} (+{1}盾)",
+    "en": "Rig {0} (+{1} Shd)"
+  },
+  "Ascension.Convoy.BtnAdvance": {
+    "zh": "推进",
+    "en": "Advance"
+  },
+  "Ascension.Convoy.BtnHold": {
+    "zh": "固守",
+    "en": "Hold"
+  },
+  "Ascension.Convoy.BtnFocus": {
+    "zh": "集火",
+    "en": "Focus"
+  },
+  "Ascension.Convoy.BtnRepair": {
+    "zh": "抢修",
+    "en": "Repair"
+  },
+  "Ascension.Convoy.BtnBarrage": {
+    "zh": "炮击",
+    "en": "Barrage"
+  },
+  "Ascension.Convoy.BtnFortify": {
+    "zh": "稳健",
+    "en": "Fortify"
+  },
+  "Ascension.Convoy.BtnOverclock": {
+    "zh": "超载",
+    "en": "Overclock"
+  },
+  "Ascension.Convoy.ChapterCDeployed": {
+    "zh": "帝国步兵小队、主战坦克与自行火炮已自主投入防线！可在顶部战术栏下达指令。",
+    "en": "Imperial infantry, battle tank, and mobile artillery have deployed autonomously! Issue orders from the tactical bar."
+  },
+  "Ascension.Convoy.StartStage0": {
+    "zh": "【钢铁补给线 I】黑钟城区补给纵队集结完毕，护送装甲补给车突出重围！",
+    "en": "[Iron Lifeline I] Armored supply column assembled in Blackbell Ward. Escort the Supply Rig through the ambush!"
+  },
+  "Ascension.Convoy.StartStage1": {
+    "zh": "【钢铁补给线 II】纵队抵达机械工厂装填重炮弹药！掩护补给车完成整备，可切换加固或超载策略。",
+    "en": "[Iron Lifeline II] Column docked at The Works! Protect the Supply Rig during ordnance loading; toggle Fortify or Overclock."
+  },
+  "Ascension.Convoy.StartStage2": {
+    "zh": "【钢铁补给线 III】全编制步坦炮集群抵达地下虫巢！协同摧毁三座生物孢囊塔并击溃反扑虫群！",
+    "en": "[Iron Lifeline III] Full combined-arms battlegroup deployed at the Underhive! Shatter all three Bio-Nodes and break the counter-swarm!"
+  },
+  "Ascension.Convoy.StartStage2Echo": {
+    "zh": "【钢铁补给线 III】虫巢深处回响已动摇——全编制步坦炮集群投入总攻，摧毁外围孢囊塔彻底打通防线！",
+    "en": "[Iron Lifeline III] The Underhive core trembles—full combined-arms battlegroup deployed to shatter the outer Bio-Nodes!"
+  },
+  "Ascension.Convoy.ClearedStage0": {
+    "zh": "阶段 I 胜利！检查点已保存。请使用星图前往「机械工厂」，并在星图点击「推进战线」继续。",
+    "en": "Stage I complete! Checkpoint saved. Travel to The Works via War Atlas and use Advance to continue."
+  },
+  "Ascension.Convoy.ClearedStage1": {
+    "zh": "阶段 II 胜利！重炮弹药装填完毕，检查点已保存。请使用星图前往「地下虫巢」，点击「推进战线」展开总攻。",
+    "en": "Stage II complete! Heavy shells loaded and checkpoint saved. Travel to the Underhive via War Atlas and use Advance for the finale."
+  },
+  "Ascension.Convoy.ClearedStage2": {
+    "zh": "钢铁补给线全线贯通！跨区联合作战胜利，已颁发【统帅通讯指挥杖】与战役军功补给！",
+    "en": "Iron Lifeline victorious across all regions! Awarded the Lord-Castellan's Vox Baton and campaign spoils!"
+  },
+  "Ascension.Convoy.WaypointReached": {
+    "zh": "装甲补给车抵达路径点 {0}/{1}！",
+    "en": "Armored Supply Rig reached waypoint {0}/{1}!"
+  },
+  "Ascension.Convoy.BioNodeShattered": {
+    "zh": "虫巢生物孢囊塔已粉碎（{0}/{1}）！纵队向前压进！",
+    "en": "Hive Bio-Node shattered ({0}/{1})! Column advancing!"
+  },
+  "Ascension.Convoy.CounterSwarm": {
+    "zh": "警报：虫群主力正从两翼掘地反扑！掩护炮阵并守住补给车！",
+    "en": "Warning: Counter-swarm erupting from both flanks! Protect the artillery and hold the Supply Rig!"
+  },
+  "Ascension.Convoy.OrderAdvance": {
+    "zh": "战术指令【突击推进】：纵队展开锋线压进。",
+    "en": "Order [Advance]: Column pushing forward along the route."
+  },
+  "Ascension.Convoy.OrderHold": {
+    "zh": "战术指令【固守阵地】：装甲与步兵收紧防线，承伤降低 35%。",
+    "en": "Order [Hold]: Tightening defensive perimeter (-35% incoming damage)."
+  },
+  "Ascension.Convoy.OrderFocus": {
+    "zh": "战术指令【集火打击】：步兵已标定高威胁目标，全军射速提升！",
+    "en": "Order [Focus Fire]: Auspex target painted—all units increasing fire rate!"
+  },
+  "Ascension.Convoy.OrderRepair": {
+    "zh": "战术指令【战地抢修】：工程兵紧急修复受损载具并重整步兵班！",
+    "en": "Order [Field Repair]: Field engineers restoring vehicle armor, shields, and squad strength!"
+  },
+  "Ascension.Convoy.BarrageInbound": {
+    "zh": "炮兵齐射指令确认！三发撼地炮弹正在飞向标定坐标！",
+    "en": "Fire mission confirmed! Three Earthshaker shells inbound on designated coordinates!"
+  },
+  "Ascension.Convoy.ChoiceFortify": {
+    "zh": "战术抉择【稳健加固】：补给车圣盾强化，防线压力稳定。",
+    "en": "Tactical Choice [Fortify]: Supply Rig Aegis shield boosted; steady enemy pressure."
+  },
+  "Ascension.Convoy.ChoiceOverclock": {
+    "zh": "战术抉择【超载炮火】：装填提速且火炮换装燃烧重弹，但将引来更猛烈反扑！",
+    "en": "Tactical Choice [Overclock]: Faster loading and incendiary artillery shells, drawing heavier assaults!"
+  },
+  "Ascension.Convoy.DoctrineArmor": {
+    "zh": "纵队编组【重甲突击】：主战坦克护甲、炮击溅射与抗压大幅强化。",
+    "en": "Column Doctrine [Armor Spearhead]: Heavier tank armor and wider cannon blast radius."
+  },
+  "Ascension.Convoy.DoctrineArtillery": {
+    "zh": "纵队编组【炮火协同】：自行火炮装填与炮击齐射冷却缩短 20%。",
+    "en": "Column Doctrine [Combined Artillery]: 20% faster artillery reload and barrage cooldown."
+  },
+  "Ascension.Convoy.DoctrineSupply": {
+    "zh": "纵队编组【疾速补给】：补给车航速提高并持续为周围友军缓慢维修。",
+    "en": "Column Doctrine [Rapid Supply]: Faster Supply Rig movement with passive repair aura."
+  },
+  "Ascension.Convoy.NeedClean": {
+    "zh": "调试/演习状态或阵亡期间无法执行正式纵队行动。",
+    "en": "Cannot run official convoy operations while dead or using practice/debug aids."
+  },
+  "Ascension.Convoy.Busy": {
+    "zh": "当前已有大型战役或首领战正在进行，请先结束当前战斗。",
+    "en": "Another major battle or boss encounter is currently active."
+  },
+  "Ascension.Convoy.SiteUnavailable": {
+    "zh": "目标战略据点尚未在本世界生成或坐标不可用。",
+    "en": "Target strategic site is not available in this world yet."
+  },
+  "Ascension.Convoy.NeedSiteCity": {
+    "zh": "请先前往「黑钟城区」附近，再在星图点击「推进战线」启动阶段 I。",
+    "en": "Travel near Blackbell Ward, then use Advance in the War Atlas to start Stage I."
+  },
+  "Ascension.Convoy.NeedSiteWorks": {
+    "zh": "阶段 I 检查点已就绪：请前往「机械工厂」附近，在星图点击「推进战线」继续阶段 II。",
+    "en": "Stage I checkpoint ready: travel near The Works and use Advance in the War Atlas to continue Stage II."
+  },
+  "Ascension.Convoy.NeedSiteHive": {
+    "zh": "阶段 II 检查点已就绪：请前往「地下虫巢」附近，在星图点击「推进战线」展开总攻。",
+    "en": "Stage II checkpoint ready: travel near the Underhive and use Advance in the War Atlas for Stage III."
+  },
+  "Ascension.Convoy.NoColumn": {
+    "zh": "当前没有已部署的装甲纵队。",
+    "en": "No armored column is currently deployed."
+  },
+  "Ascension.Convoy.NoOperation": {
+    "zh": "当前未处于跨区护送行动战斗阶段。",
+    "en": "No cross-region convoy stage is currently active."
+  },
+  "Ascension.Convoy.NoArtillery": {
+    "zh": "当前没有处于作战状态的自行火炮单位。",
+    "en": "No operational artillery battery is currently available."
+  },
+  "Ascension.Convoy.TooFar": {
+    "zh": "距离装甲纵队过远，请靠近战线再下达战术指令。",
+    "en": "Too far from the armored column to relay tactical orders."
+  },
+  "Ascension.Convoy.RepairCooling": {
+    "zh": "战地抢修正在整备中，还需 {0} 秒。",
+    "en": "Field repair teams recharging ({0}s remaining)."
+  },
+  "Ascension.Convoy.BarrageCooling": {
+    "zh": "炮兵装填冷却中，还需 {0} 秒。",
+    "en": "Artillery barrage reloading ({0}s remaining)."
+  },
+  "Ascension.Convoy.DoctrineLocked": {
+    "zh": "总攻已经打响，无法在阶段 III 战斗中途更换纵队编组。",
+    "en": "Cannot switch column doctrine mid-combat during Stage III."
+  },
+  "Ascension.Convoy.RiskUnavailable": {
+    "zh": "仅可在阶段 II（机械工厂）或阶段 III（地下虫巢）战斗中切换加固/超载抉择。",
+    "en": "Fortify/Overclock choice is available during Stage II (The Works) and Stage III (Underhive) combat."
+  },
+  "Ascension.Convoy.Withdrawn": {
+    "zh": "装甲纵队已按令有序撤离，先前完成的阶段检查点保持完好。",
+    "en": "Armored column has withdrawn cleanly. Previously saved stage checkpoints remain intact."
+  },
+  "Ascension.Convoy.ResetDone": {
+    "zh": "跨区行动进度已重置至阶段 I（黑钟城区），既有通关战绩保留。",
+    "en": "Convoy checkpoint reset to Stage I (Blackbell Ward). Your prior victory record is preserved."
+  },
+  "Ascension.Convoy.AwayLost": {
+    "zh": "所有指挥官均撤离战区，纵队被迫撤回整备（先前检查点保留）。",
+    "en": "All commanders left the sector; column forced to withdraw (prior checkpoints preserved)."
+  },
+  "Ascension.Convoy.TimeOut": {
+    "zh": "行动超时，纵队被迫后撤重整（先前检查点保留）。",
+    "en": "Operation timer expired; column forced to regroup (prior checkpoints preserved)."
+  },
+  "Ascension.Convoy.RigLost": {
+    "zh": "装甲补给车被摧毁！本次推进受挫，可于当前据点重新整备出击。",
+    "en": "The Armored Supply Rig was destroyed! Stage failed—regroup at this site to retry."
+  },
+  "Ascension.Convoy.StageFailed": {
+    "zh": "本次行动阶段未能完成，先前检查点仍已保留。",
+    "en": "Operation stage failed. Previous checkpoints remain saved."
+  },
+  "Ascension.Convoy.BatonCondition": {
+    "zh": "需先通关跨区行动「钢铁补给线」",
+    "en": "Requires clearing Iron Lifeline"
+  },
+  "Items.ConvoyVoxBaton.DisplayName": {
+    "zh": "统帅通讯指挥杖",
+    "en": "Lord-Castellan's Vox Baton"
+  },
+  "Items.ConvoyVoxBaton.Tooltip": {
+    "zh": "左键：向光标呼叫一发可越过室内屋顶的高抛撼地炮弹\n右键：发出战术通讯脉冲，发射三连压制激光并获得 10 秒【纵队鼓舞】\n当装甲纵队在场时，右键同时调度实机炮阵实施三发齐射",
+    "en": "Left Click: Designate a room-safe arching Earthshaker artillery shell at cursor\nRight Click: Emit a Tactical Vox Pulse—fires 3 suppression bolts and grants 10s of Column Rally\nWhen an Armored Column is deployed nearby, Right Click also calls a live 3-shell Artillery Barrage"
+  },
+  "Projectiles.ConvoyBatonShell.DisplayName": {
+    "zh": "撼地标定炮弹",
+    "en": "Earthshaker Designated Shell"
+  },
+  "Projectiles.ConvoyVoxBolt.DisplayName": {
+    "zh": "压制激光弹",
+    "en": "Vox Suppression Bolt"
+  },
+  "Buffs.ConvoyRallyBuff.DisplayName": {
+    "zh": "纵队鼓舞",
+    "en": "Column Rally"
+  },
+  "Buffs.ConvoyRallyBuff.Description": {
+    "zh": "全伤害 +8%，防御 +6，移动速度 +10%",
+    "en": "+8% damage, +6 defense, and +10% movement speed"
+  }
+}

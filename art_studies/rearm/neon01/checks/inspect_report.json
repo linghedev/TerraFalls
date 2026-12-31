@@ -1,0 +1,614 @@
+[
+  {
+    "file": "art_studies/rearm/neon01/final/000.png",
+    "frame": [
+      72,
+      30
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1032,
+        "colors": 16,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          28
+        ],
+        "bottom_y": 27,
+        "edges": [],
+        "occupied_blocks": 258,
+        "mixed_blocks": 0,
+        "solid_blocks": 258,
+        "uniform_solid_blocks": 258
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/001.png",
+    "frame": [
+      70,
+      22
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 528,
+        "colors": 12,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          68,
+          20
+        ],
+        "bottom_y": 19,
+        "edges": [],
+        "occupied_blocks": 132,
+        "mixed_blocks": 0,
+        "solid_blocks": 132,
+        "uniform_solid_blocks": 132
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/002.png",
+    "frame": [
+      72,
+      42
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 964,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          40
+        ],
+        "bottom_y": 39,
+        "edges": [],
+        "occupied_blocks": 241,
+        "mixed_blocks": 0,
+        "solid_blocks": 241,
+        "uniform_solid_blocks": 241
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/003.png",
+    "frame": [
+      72,
+      40
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1276,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          38
+        ],
+        "bottom_y": 37,
+        "edges": [],
+        "occupied_blocks": 319,
+        "mixed_blocks": 0,
+        "solid_blocks": 319,
+        "uniform_solid_blocks": 319
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/004.png",
+    "frame": [
+      70,
+      30
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 636,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          68,
+          28
+        ],
+        "bottom_y": 27,
+        "edges": [],
+        "occupied_blocks": 159,
+        "mixed_blocks": 0,
+        "solid_blocks": 159,
+        "uniform_solid_blocks": 159
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/005.png",
+    "frame": [
+      74,
+      36
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1400,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          34
+        ],
+        "bottom_y": 33,
+        "edges": [],
+        "occupied_blocks": 350,
+        "mixed_blocks": 0,
+        "solid_blocks": 350,
+        "uniform_solid_blocks": 350
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/006.png",
+    "frame": [
+      68,
+      38
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1108,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          66,
+          36
+        ],
+        "bottom_y": 35,
+        "edges": [],
+        "occupied_blocks": 277,
+        "mixed_blocks": 0,
+        "solid_blocks": 277,
+        "uniform_solid_blocks": 277
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/007.png",
+    "frame": [
+      72,
+      40
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 864,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          38
+        ],
+        "bottom_y": 37,
+        "edges": [],
+        "occupied_blocks": 216,
+        "mixed_blocks": 0,
+        "solid_blocks": 216,
+        "uniform_solid_blocks": 216
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/008.png",
+    "frame": [
+      72,
+      30
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1140,
+        "colors": 12,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          28
+        ],
+        "bottom_y": 27,
+        "edges": [],
+        "occupied_blocks": 285,
+        "mixed_blocks": 0,
+        "solid_blocks": 285,
+        "uniform_solid_blocks": 285
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/009.png",
+    "frame": [
+      74,
+      36
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1328,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          34
+        ],
+        "bottom_y": 33,
+        "edges": [],
+        "occupied_blocks": 332,
+        "mixed_blocks": 0,
+        "solid_blocks": 332,
+        "uniform_solid_blocks": 332
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/010.png",
+    "frame": [
+      72,
+      34
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1468,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          32
+        ],
+        "bottom_y": 31,
+        "edges": [],
+        "occupied_blocks": 367,
+        "mixed_blocks": 0,
+        "solid_blocks": 367,
+        "uniform_solid_blocks": 367
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/011.png",
+    "frame": [
+      70,
+      26
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 520,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          68,
+          24
+        ],
+        "bottom_y": 23,
+        "edges": [],
+        "occupied_blocks": 130,
+        "mixed_blocks": 0,
+        "solid_blocks": 130,
+        "uniform_solid_blocks": 130
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/012.png",
+    "frame": [
+      74,
+      40
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1192,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          38
+        ],
+        "bottom_y": 37,
+        "edges": [],
+        "occupied_blocks": 298,
+        "mixed_blocks": 0,
+        "solid_blocks": 298,
+        "uniform_solid_blocks": 298
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/013.png",
+    "frame": [
+      72,
+      44
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 940,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          42
+        ],
+        "bottom_y": 41,
+        "edges": [],
+        "occupied_blocks": 235,
+        "mixed_blocks": 0,
+        "solid_blocks": 235,
+        "uniform_solid_blocks": 235
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/014.png",
+    "frame": [
+      72,
+      32
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 796,
+        "colors": 13,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          70,
+          30
+        ],
+        "bottom_y": 29,
+        "edges": [],
+        "occupied_blocks": 199,
+        "mixed_blocks": 0,
+        "solid_blocks": 199,
+        "uniform_solid_blocks": 199
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/015.png",
+    "frame": [
+      74,
+      34
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 1576,
+        "colors": 14,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          72,
+          32
+        ],
+        "bottom_y": 31,
+        "edges": [],
+        "occupied_blocks": 394,
+        "mixed_blocks": 0,
+        "solid_blocks": 394,
+        "uniform_solid_blocks": 394
+      }
+    ]
+  },
+  {
+    "file": "art_studies/rearm/neon01/final/016.png",
+    "frame": [
+      70,
+      38
+    ],
+    "grid": [
+      1,
+      1
+    ],
+    "pitch": 2,
+    "empty": [],
+    "off_grid": [],
+    "frames": [
+      {
+        "index": 0,
+        "col": 0,
+        "row": 0,
+        "visible": 820,
+        "colors": 15,
+        "partial_alpha": 0,
+        "bbox": [
+          2,
+          2,
+          68,
+          36
+        ],
+        "bottom_y": 35,
+        "edges": [],
+        "occupied_blocks": 205,
+        "mixed_blocks": 0,
+        "solid_blocks": 205,
+        "uniform_solid_blocks": 205
+      }
+    ]
+  }
+]

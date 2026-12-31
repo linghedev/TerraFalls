@@ -1,0 +1,158 @@
+{
+  "Configs.VistasConfig.DisplayName": {
+    "zh": "地标风貌与氛围",
+    "en": "Landmark Vistas & Atmospherics"
+  },
+  "Configs.VistasConfig.EnableAtmospherics.Label": {
+    "zh": "启用地标氛围效果",
+    "en": "Enable landmark atmospherics"
+  },
+  "Configs.VistasConfig.EnableAtmospherics.Tooltip": {
+    "zh": "在五处真实地标附近启用柔和过渡的哥特雨烬、教堂窗光、工坊蒸汽、异星孢子与翡翠墓穴符文。",
+    "en": "Enable softly transitioning gothic city rain and embers, cathedral window rays, crane steam, alien spores, and emerald tomb glyphs near the five real landmarks."
+  },
+  "Configs.VistasConfig.ShowLandmarkSky.Label": {
+    "zh": "显示地标远景天空与光色",
+    "en": "Show landmark sky silhouettes & tint"
+  },
+  "Configs.VistasConfig.ShowLandmarkSky.Tooltip": {
+    "zh": "在地标附近绘制像素建筑远景天际线并微调环境光色。开启战斗天空或关闭战区天空时会自动让位。",
+    "en": "Render pixel architectural skylines and subtle ambient tint near landmarks. Automatically yields to battle skies and respects the Battle Sky toggle."
+  },
+  "Configs.VistasConfig.LowEffectsMode.Label": {
+    "zh": "低特效模式",
+    "en": "Low effects mode"
+  },
+  "Configs.VistasConfig.LowEffectsMode.Tooltip": {
+    "zh": "大幅降低氛围粒子上限并关闭叠加辉光，保留清晰的地标建筑轮廓、入口路标与势力徽章。同时遵循减闪选项。",
+    "en": "Reduces atmospheric particle caps and disables additive bloom while keeping crisp architectural silhouettes, signposts, and faction crests. Also honors Reduce Flashes."
+  },
+  "Configs.VistasConfig.ShowWorldMarkers.Label": {
+    "zh": "显示世界入口路标与势力徽章",
+    "en": "Show world entrance signposts & faction crests"
+  },
+  "Configs.VistasConfig.ShowWorldMarkers.Tooltip": {
+    "zh": "在地标入口绘制动态建筑路标，并在附近势力据点旁展示带阶位进度的像素纹章。",
+    "en": "Draw animated landmark entrance signposts near site anchors and pixel heraldry crests with rank pips near faction posts."
+  },
+  "Configs.VistasConfig.ShowDiscoveryToast.Label": {
+    "zh": "显示极简地标发现提示",
+    "en": "Show minimalist discovery toast"
+  },
+  "Configs.VistasConfig.ShowDiscoveryToast.Tooltip": {
+    "zh": "初次踏入或久别重返地标时在顶部中央短暂展示无遮挡地标横条，战斗中自动隐藏。",
+    "en": "Briefly display a sleek, non-intrusive banner when discovering or revisiting a landmark. Automatically hidden during battles."
+  },
+  "Configs.VistasConfig.CompassMode.Label": {
+    "zh": "方向与进度指引条",
+    "en": "Direction & progress indicator"
+  },
+  "Configs.VistasConfig.CompassMode.Tooltip": {
+    "zh": "控制极简顶部指引条：自动（接近或位于地标内显示）、常驻（始终指向最近未肃清地标）、关闭。",
+    "en": "Controls the minimalist top indicator: Auto (near or inside landmarks), Always (points to nearest incomplete landmark), or Off."
+  },
+  "Configs.VistasConfig.AtmosphereIntensity.Label": {
+    "zh": "氛围强度",
+    "en": "Atmosphere intensity"
+  },
+  "Configs.VistasConfig.AtmosphereIntensity.Tooltip": {
+    "zh": "调整地标天空、光照与氛围粒子的整体透明度与密度（0-100%）。",
+    "en": "Adjusts overall opacity and density of landmark skies, ambient lighting, and atmospheric particles (0-100%)."
+  },
+  "Configs.VistasCompassMode.Tooltip": {
+    "zh": "选择地标方向与印记进度条的显示模式。",
+    "en": "Choose when the landmark direction and seal progress bar appears."
+  },
+  "Configs.VistasCompassMode.Auto.Label": {
+    "zh": "自动（地标附近）",
+    "en": "Auto (Near Landmarks)"
+  },
+  "Configs.VistasCompassMode.Always.Label": {
+    "zh": "始终显示",
+    "en": "Always"
+  },
+  "Configs.VistasCompassMode.Off.Label": {
+    "zh": "关闭",
+    "en": "Off"
+  },
+  "Ascension.Vistas.Site0": {
+    "zh": "黑钟城区",
+    "en": "Blackbell Ward"
+  },
+  "Ascension.Vistas.Site1": {
+    "zh": "圣焰大教堂",
+    "en": "Ember Cathedral"
+  },
+  "Ascension.Vistas.Site2": {
+    "zh": "机械工厂",
+    "en": "The Works"
+  },
+  "Ascension.Vistas.Site3": {
+    "zh": "地下虫巢",
+    "en": "Underhive"
+  },
+  "Ascension.Vistas.Site4": {
+    "zh": "折叠王陵",
+    "en": "Folded Sepulchre"
+  },
+  "Ascension.Vistas.SiteTag0": {
+    "zh": "雨幕尖塔与余烬长街",
+    "en": "Rain-swept spires & drifting embers"
+  },
+  "Ascension.Vistas.SiteTag1": {
+    "zh": "彩窗圣光与拱廊香尘",
+    "en": "Stained-glass rays & gilded nave"
+  },
+  "Ascension.Vistas.SiteTag2": {
+    "zh": "天车蒸汽与熔炉铁梁",
+    "en": "Gantry cranes & billowing steam"
+  },
+  "Ascension.Vistas.SiteTag3": {
+    "zh": "几丁肋拱与荧光孢雾",
+    "en": "Chitin vaults & drifting alien spores"
+  },
+  "Ascension.Vistas.SiteTag4": {
+    "zh": "黑曜方尖碑与翡翠符文",
+    "en": "Obsidian monoliths & emerald glyphs"
+  },
+  "Ascension.Vistas.Discovered": {
+    "zh": "已发现",
+    "en": "DISCOVERED"
+  },
+  "Ascension.Vistas.Arrived": {
+    "zh": "抵达地标",
+    "en": "LANDMARK"
+  },
+  "Ascension.Vistas.Seals": {
+    "zh": "印记 {0}/{1}",
+    "en": "{0}/{1} Seals"
+  },
+  "Ascension.Vistas.SiteCleared": {
+    "zh": "区域全清",
+    "en": "Site Cleared"
+  },
+  "Ascension.Vistas.AtPost": {
+    "zh": "已抵据点",
+    "en": "At Post"
+  },
+  "Ascension.Vistas.Distance": {
+    "zh": "{0}格",
+    "en": "{0}m"
+  },
+  "Ascension.Vistas.Rank0": {
+    "zh": "未接洽",
+    "en": "Unvisited"
+  },
+  "Ascension.Vistas.Rank1": {
+    "zh": "已接契",
+    "en": "Accepted"
+  },
+  "Ascension.Vistas.Rank2": {
+    "zh": "可试炼",
+    "en": "Trial Ready"
+  },
+  "Ascension.Vistas.Rank3": {
+    "zh": "已肃清",
+    "en": "Cleared"
+  }
+}

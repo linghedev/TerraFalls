@@ -1,0 +1,27 @@
+Produce a 2x2 wide-cell 2D pixel-art weapon sprite pack (4 distinct endgame heavy plasma siege and orbital command superweapons in 2 rows of 2 wide horizontal cells, 16:9 landscape aspect ratio) for a Terraria-style side-scrolling action game.
+
+Visual style reference: match the chunky, bold pixel-art craftsmanship of PlasmaGun.png — crisp large uniform square pixels (designed at roughly 32 to 36 logical pixels wide per weapon, shown cleanly upscaled), strict 1-pixel blackish-indigo (#0E0F18) closed outer keyline around every silhouette, 3-step top-lit metallic shading, gilded antique brass & gold trim, rich bone-ivory or obsidian-steel armor contrast, intense crisp glowing energy cores, about 12 to 16 flat colors per weapon. No gradients, no soft anti-aliasing, no glow halos, no dithering, no micro-noise, no existing IP logos or insignia.
+
+Layout reference: use 2x2-wide-layout-guide.png ONLY to understand the 2 rows by 2 columns of equal wide invisible horizontal slots, centering, spacing, and generous safe padding on all four sides of each weapon. Do NOT reproduce any guide boxes, blue rectangles, dashed crosshairs, borders, lines, frames, text, numbers, or white background.
+
+CRITICAL ORIENTATION & CONTAINMENT:
+- Every weapon is a pure orthographic flat 2D side profile, strictly horizontal, pointing directly RIGHT (+X).
+- Grips, stocks, and rear reactors are on the left; heavy muzzles, emitter snouts, prisms, and focus crowns face directly RIGHT.
+- Static standalone items only: NO hands, NO characters, NO firing beams, NO muzzle flash, NO floating detached sparks, NO drop shadows, NO UI, NO text or labels.
+- Every weapon fits comfortably within the central 70% of its invisible wide cell, with generous uninterrupted solid #FF00FF magenta margin on all four sides. No part may cross or touch any cell boundary.
+
+THE 4 WEAPONS (pinnacle heavy ordnance with starkly contrasting silhouettes and materials):
+
+1. TOP-LEFT CELL (Sunfury Heavy Plasma Siege Cannon):
+An ultra-heavy, massive plasma siege cannon pointing RIGHT (far bulkier and heavier than a standard plasma carbine). On the left: a broad stepped dark gunmetal-steel and brass-trimmed rear reactor stock with a sturdy charcoal pistol grip and heavy forward under-cradle; across the thick lower body: heavy armored steel cowling with vented cooling ribs; occupying the entire massive upper spine: an exposed dark-navy plasma coil bed housing FOUR huge, thick upright blazing azure-cyan and icy-white plasma ribs; terminating at far right in an oversized flared burnished-brass and steel siege muzzle bell with a bright icy-cyan rectangular exit aperture.
+
+2. TOP-RIGHT CELL (Fleet Macro-Battery Designator):
+A distinctive military orbital-artillery tactical designator rifle pointing RIGHT, instantly recognizable by its TWIN dorsal radar dishes. Main body: a sturdy angular dark obsidian-steel augur receiver with a glowing amber-yellow illuminated telemetry screen panel on the left flank and a crisp tactical pistol grip with trigger guard below; mounted upright along the top rail are TWO angled parabolic burnished-brass uplink radar dishes (a larger dish toward rear-center and a smaller rangefinder dish forward, facing right); extending RIGHT is a heavy stepped antique-brass laser-designator snout ending in a glowing golden-orange targeting lens with a bright pale-yellow center.
+
+3. BOTTOM-LEFT CELL (Aegis Lance Array Relayer):
+A regal, sanctified relic-tech orbital lance relayer pointing RIGHT, contrasting sharply with gritty industrial steel. On the left: a sculpted warm bone-ivory armored rear housing trimmed in bright gilded gold, with a dark-steel ergonomic pistol grip underneath and a prominent crimson-red wax purity seal with a short trailing red ribbon hanging cleanly beneath the receiver; extending RIGHT are TWO sleek parallel gilded-gold prism antennae prongs framing a central steel crystal cradle that holds a glowing faceted azure-cyan and ice-white orbital capacitor crystal.
+
+4. BOTTOM-RIGHT CELL (Cyclonic Dawn Exterminatus Beacon Cannon):
+A monumental endgame pinnacle obsidian-and-gold orbital superweapon cannon pointing RIGHT. On the left: a massive dark obsidian-charcoal and deep-crimson armored rear reactor stock with heavy gilded ribs and a sturdy pistol grip underneath; projecting RIGHT are thick upper and lower arched ornate gilded-gold containment yokes joined at the far right by a heavy vertical crowned gold focus gate accented with twin icy-cyan pips at top and bottom; suspended prominently inside the wide open central chamber between the gold arches blazes a chunky glowing solar-crimson, fiery-orange, and white-hot cyclonic warhead core.
+
+BACKGROUND: 100% solid uniform flat bright magenta #FF00FF everywhere outside the four weapons. Pure flat chroma-key #FF00FF, zero gradients, zero grid lines, zero borders, zero text.

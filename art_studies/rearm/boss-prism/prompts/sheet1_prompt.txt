@@ -1,0 +1,27 @@
+A 2x2 pixel-art boss sprite animation sheet of ONE original otherworldly mirror-winged crystalline boss creature ("Apex of Refraction"), on a 100% solid flat magenta (#FF00FF) background.
+
+VISUAL REFERENCES (strict roles):
+1. Style-only reference: /Users/linghe/project/terraria/art_studies/rearm/boss-ref/campaign.png — match ONLY its chunky Terraria-style 2x2 coarse pixel density, crisp continuous dark outlines, bold readable silhouette, limited saturated color ramps, deep shadows, and strong 3D pixel volume. DO NOT copy any character, bird-wizard, demon, armor, weapon, or silhouette from campaign.png; this boss must be a 100% original crystalline mirror-winged entity.
+2. Layout-only reference: /Users/linghe/project/terraria/art_studies/rearm/boss-prism/guides/layout_2x2_11x10.png — use ONLY to understand the 2x2 equal invisible cell slots, dead-center alignment, and generous safe padding. DO NOT draw any guide boxes, rectangles, crosshairs, grid lines, borders, labels, or white background.
+
+CREATURE IDENTITY (identical across all 4 cells):
+- An original, alive, menacing otherworldly mirror-winged crystalline creature, front-facing hovering slightly turned to the right (3/4 front hovering view).
+- HEAD: Sleek predatory beaked black-and-gold armored face mask/visor (dark obsidian-indigo plates trimmed with crisp burnished gold along the beak ridge), crowned by 5 sharp golden crown spikes jutting upward from the brow.
+- CHEST CORE (centered anchor): Directly in the center of the dark-armored chest sits a vivid faceted diamond-shaped ice-blue prism crystal containing a sharp, piercing vertical slit eye/pupil. The chest prism stays at the exact center of the creature's body in every cell.
+- WINGS: Colossal, layered, multi-tiered ice-blue crystalline mirror-wings sprouting upward and backward from articulated golden metallic shoulder-blade joints. Each wing has stacked angular crystal-mirror pinions with deep indigo inner shadows, rich sapphire-to-ice-blue crystal facets, pure white specular rim highlights, and crisp dark outlines.
+- CLAWS: Beneath the armored shoulders are two curved, articulated golden metallic talons/claws with dark mechanical-organic hinge joints.
+- TAIL: Armored dark-indigo lower torso tapering smoothly into a slender, sharp, segmented shattered-crystal ice-blue tail hanging underneath.
+- PALETTE & RENDERING: Coarse chunky pixel art (hard pixel edges, NO soft airbrush, NO anti-aliasing, NO blurry glow). Continuous dark obsidian-indigo outlines (#0B0A18), deep indigo-blue shadows (#1B2A56), crystal sapphire/cyan midtones (#386CB8, #7CD6FF), crisp white crystal specular highlights (#ECFAFF), burnished dark-to-bright gold metal (#86581A, #DAA438, #FFE076). Highest brightness and contrast concentrated on the beaked mask, chest prism eye, and layered crystal wings.
+
+4 DISTINCT POSES (2x2 grid, same creature, same body scale, same centered chest position):
+- Top-left (Frame 00 - Hover Idle): Balanced menacing hover, layered ice-blue crystal wings angled upward and back at resting spread, curved golden claws tucked ready beneath shoulders, slender crystal tail gently curved, chest prism slit-eye alert.
+- Top-right (Frame 01 - Wings Slightly Open): Subtle upward hover beat, layered crystal wings lifted higher and opened slightly wider outward and backward, golden claws angled slightly outward, slender crystal tail flexing subtly, chest prism gleaming.
+- Bottom-left (Frame 02 - Folded Wing Charge): Tense predatory windup, massive crystal wings folded tightly inward around the shoulders like overlapping mirror blades, curved golden claws drawn close over the chest prism, beaked black-gold head lowered forward intently, crystal tail coiled taut.
+- Bottom-right (Frame 03 - Full Wings Spread): Commanding full release, layered crystal wings flared wide and high from the golden shoulder joints (still comfortably inside cell margins), curved golden claws splayed outward menacingly, crowned beaked head lifted high, chest prism diamond bright with sharp vertical slit pupil, crystal tail stretched taut below.
+
+STRICT CONTAINMENT & NEGATIVE RULES:
+- Background is 100% uniform flat solid magenta (#FF00FF), zero gradients, zero lighting falloff, zero shadows.
+- EXACTLY 2x2 grid (4 equal invisible cells), NO dividing lines, NO frames, NO text, NO numbers, NO UI.
+- Every pose fits completely inside the central 72% safe area of its cell with generous solid magenta margin on ALL four sides — NO wing tip, crown spike, claw, or tail tip may ever touch or cross a cell boundary.
+- Same creature proportions, same head/torso size, same pixel scale across all 4 frames.
+- STRICTLY FORBIDDEN: NO blue sphere/orb icon, NO abstract emblem, NO lineless glow fog/mist, NO soft halo, NO full geometric rings or circles around the boss, NO runes, NO spaceship/industrial hull, NO floating particles/sparkles, NO background elements, NO ground shadow.

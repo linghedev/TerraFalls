@@ -1,0 +1,138 @@
+{
+  "target": "asset",
+  "mode": "sheet",
+  "prompt": "",
+  "role": "",
+  "input": "art_studies/rearm/neon01/raw/pack4_blades_glaives.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 3,
+  "cols": 1,
+  "cell_size": 512,
+  "fit_scale": 0.92,
+  "trim_border": 0,
+  "edge_clean_depth": 2,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "pack4-1",
+    "pack4-2",
+    "pack4-3"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1024,
+        341
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 53504,
+      "selected_component_bbox": [
+        48,
+        104,
+        976,
+        248
+      ],
+      "crop_bbox": [
+        48,
+        104,
+        976,
+        248
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        73
+      ],
+      "paste_position": [
+        20,
+        219
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        341,
+        1024,
+        682
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 83200,
+      "selected_component_bbox": [
+        56,
+        43,
+        968,
+        299
+      ],
+      "crop_bbox": [
+        56,
+        43,
+        968,
+        299
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        132
+      ],
+      "paste_position": [
+        20,
+        190
+      ]
+    },
+    {
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        682,
+        1024,
+        1023
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 56193,
+      "selected_component_bbox": [
+        56,
+        70,
+        968,
+        270
+      ],
+      "crop_bbox": [
+        56,
+        70,
+        968,
+        270
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        103
+      ],
+      "paste_position": [
+        20,
+        204
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

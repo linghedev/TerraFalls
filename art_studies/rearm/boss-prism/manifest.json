@@ -1,0 +1,496 @@
+{
+  "boss": "RefractionAvatar (折光终相)",
+  "canvas_physical": [
+    176,
+    160
+  ],
+  "canvas_logical": [
+    88,
+    80
+  ],
+  "pixel_pitch": 2,
+  "alpha_mode": "binary_0_255",
+  "anchor_physical": [
+    88,
+    80
+  ],
+  "anchor_logical": [
+    44,
+    40
+  ],
+  "uniform_scale_from_512": 0.15,
+  "total_palette_colors": 19,
+  "palette_hex": [
+    "#0C0B1B",
+    "#191634",
+    "#222756",
+    "#333F78",
+    "#4C5E9C",
+    "#7086BE",
+    "#1D3A7A",
+    "#2D5CA8",
+    "#4484CE",
+    "#6CB2EA",
+    "#9ADCF8",
+    "#CAF4FF",
+    "#F2FCFF",
+    "#50301E",
+    "#804E26",
+    "#B27834",
+    "#DCA844",
+    "#F8D672",
+    "#FFF2BC",
+    "#584E6C",
+    "#928494"
+  ],
+  "frames": [
+    {
+      "id": "00",
+      "cn": "休息振翼",
+      "en": "Hover Idle",
+      "role": "Idle / Reposition default hover",
+      "source_sheet": "raw/sheet1_raw.png",
+      "source_grid_cell": [
+        0,
+        0
+      ],
+      "raw_chest_prism_center": [
+        282.0,
+        247.0
+      ],
+      "raw_bbox": [
+        37,
+        41,
+        467,
+        492
+      ],
+      "logical_bbox": [
+        7,
+        8,
+        72,
+        77
+      ],
+      "logical_visible_size": [
+        65,
+        69
+      ],
+      "physical_bbox": [
+        14,
+        16,
+        144,
+        154
+      ],
+      "physical_visible_size": [
+        130,
+        138
+      ],
+      "physical_margins_lrtb": [
+        14,
+        32,
+        16,
+        6
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 19
+    },
+    {
+      "id": "01",
+      "cn": "翼略展开",
+      "en": "Wingbeat Spread",
+      "role": "Idle / Reposition hover beat",
+      "source_sheet": "raw/sheet1_raw.png",
+      "source_grid_cell": [
+        0,
+        1
+      ],
+      "raw_chest_prism_center": [
+        282.0,
+        247.5
+      ],
+      "raw_bbox": [
+        17,
+        29,
+        483,
+        492
+      ],
+      "logical_bbox": [
+        4,
+        7,
+        75,
+        77
+      ],
+      "logical_visible_size": [
+        71,
+        70
+      ],
+      "physical_bbox": [
+        8,
+        14,
+        150,
+        154
+      ],
+      "physical_visible_size": [
+        142,
+        140
+      ],
+      "physical_margins_lrtb": [
+        8,
+        26,
+        14,
+        6
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 19
+    },
+    {
+      "id": "02",
+      "cn": "缩翼蓄力",
+      "en": "Folded Wing Charge",
+      "role": "StepWindup energy gather",
+      "source_sheet": "raw/sheet1_raw.png",
+      "source_grid_cell": [
+        1,
+        0
+      ],
+      "raw_chest_prism_center": [
+        272.5,
+        248.5
+      ],
+      "raw_bbox": [
+        49,
+        70,
+        459,
+        475
+      ],
+      "logical_bbox": [
+        10,
+        12,
+        73,
+        74
+      ],
+      "logical_visible_size": [
+        63,
+        62
+      ],
+      "physical_bbox": [
+        20,
+        24,
+        146,
+        148
+      ],
+      "physical_visible_size": [
+        126,
+        124
+      ],
+      "physical_margins_lrtb": [
+        20,
+        30,
+        24,
+        12
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 18
+    },
+    {
+      "id": "03",
+      "cn": "完全开翼",
+      "en": "Full Wing Spread",
+      "role": "StepTransition / Peak threat",
+      "source_sheet": "raw/sheet1_raw.png",
+      "source_grid_cell": [
+        1,
+        1
+      ],
+      "raw_chest_prism_center": [
+        282.0,
+        242.0
+      ],
+      "raw_bbox": [
+        13,
+        21,
+        500,
+        483
+      ],
+      "logical_bbox": [
+        3,
+        6,
+        78,
+        77
+      ],
+      "logical_visible_size": [
+        75,
+        71
+      ],
+      "physical_bbox": [
+        6,
+        12,
+        156,
+        154
+      ],
+      "physical_visible_size": [
+        150,
+        142
+      ],
+      "physical_margins_lrtb": [
+        6,
+        20,
+        12,
+        6
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 18
+    },
+    {
+      "id": "04",
+      "cn": "棱镜施法",
+      "en": "Prism Cast",
+      "role": "StepAct Move 1/3 Volley & Ring",
+      "source_sheet": "raw/sheet2_raw.png",
+      "source_grid_cell": [
+        0,
+        0
+      ],
+      "raw_chest_prism_center": [
+        282.0,
+        249.0
+      ],
+      "raw_bbox": [
+        37,
+        41,
+        467,
+        492
+      ],
+      "logical_bbox": [
+        7,
+        9,
+        72,
+        76
+      ],
+      "logical_visible_size": [
+        65,
+        67
+      ],
+      "physical_bbox": [
+        14,
+        18,
+        144,
+        152
+      ],
+      "physical_visible_size": [
+        130,
+        134
+      ],
+      "physical_margins_lrtb": [
+        14,
+        32,
+        18,
+        8
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 19
+    },
+    {
+      "id": "05",
+      "cn": "破防蜷缩",
+      "en": "Breach Recoil",
+      "role": "BreachTick vulnerable stagger",
+      "source_sheet": "raw/sheet2_raw.png",
+      "source_grid_cell": [
+        0,
+        1
+      ],
+      "raw_chest_prism_center": [
+        281.0,
+        257.0
+      ],
+      "raw_bbox": [
+        34,
+        93,
+        478,
+        483
+      ],
+      "logical_bbox": [
+        6,
+        16,
+        74,
+        74
+      ],
+      "logical_visible_size": [
+        68,
+        58
+      ],
+      "physical_bbox": [
+        12,
+        32,
+        148,
+        148
+      ],
+      "physical_visible_size": [
+        136,
+        116
+      ],
+      "physical_margins_lrtb": [
+        12,
+        28,
+        32,
+        12
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 18
+    },
+    {
+      "id": "06",
+      "cn": "跃迁突袭",
+      "en": "Blink Dash Lunge",
+      "role": "StepAct Move 0/2 Blink & Z-Fold Dash",
+      "source_sheet": "raw/sheet2_raw.png",
+      "source_grid_cell": [
+        1,
+        0
+      ],
+      "raw_chest_prism_center": [
+        314.0,
+        273.5
+      ],
+      "raw_bbox": [
+        34,
+        41,
+        475,
+        443
+      ],
+      "logical_bbox": [
+        2,
+        5,
+        69,
+        66
+      ],
+      "logical_visible_size": [
+        67,
+        61
+      ],
+      "physical_bbox": [
+        4,
+        10,
+        138,
+        132
+      ],
+      "physical_visible_size": [
+        134,
+        122
+      ],
+      "physical_margins_lrtb": [
+        4,
+        38,
+        10,
+        28
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 19
+    },
+    {
+      "id": "07",
+      "cn": "崩溃低头",
+      "en": "Collapse Bow",
+      "role": "StepDying defeat collapse",
+      "source_sheet": "raw/sheet2_raw.png",
+      "source_grid_cell": [
+        1,
+        1
+      ],
+      "raw_chest_prism_center": [
+        281.5,
+        259.0
+      ],
+      "raw_bbox": [
+        41,
+        107,
+        463,
+        486
+      ],
+      "logical_bbox": [
+        7,
+        17,
+        72,
+        74
+      ],
+      "logical_visible_size": [
+        65,
+        57
+      ],
+      "physical_bbox": [
+        14,
+        34,
+        144,
+        148
+      ],
+      "physical_visible_size": [
+        130,
+        114
+      ],
+      "physical_margins_lrtb": [
+        14,
+        32,
+        34,
+        12
+      ],
+      "anchor_physical": [
+        88,
+        80
+      ],
+      "anchor_logical": [
+        44,
+        40
+      ],
+      "colors": 18
+    }
+  ]
+}

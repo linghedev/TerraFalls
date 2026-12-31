@@ -1,0 +1,721 @@
+{
+  "sha256": "af118683f2d340093cd5a81a01dbbed0bece6b777ad7b692e1b5403d7f26f51b",
+  "checks": {
+    "day": [
+      "visual_options",
+      "registry_localization_v11",
+      "ui_manual_zh",
+      "ui_debug_wrath_zh",
+      "armor_scout",
+      "armor_astartes_donning",
+      "backpack_jumpjets",
+      "backpack_dash",
+      "backpack_dive",
+      "armor_terminator_donning",
+      "armor_terminator_ironhalo",
+      "arsenal_chainsword_combo",
+      "arsenal_chainsword_saw",
+      "arsenal_chainsword_ripper",
+      "arsenal_bolter_primary",
+      "arsenal_bolter_rmb_burst",
+      "arsenal_bolter_low_ammo",
+      "arsenal_hammer_charge",
+      "arsenal_hammer_leap",
+      "arsenal_plasma_heat",
+      "walker_dreadnought",
+      "walker_knight",
+      "support_supply_drop",
+      "support_airstrike",
+      "support_orbital_multistage",
+      "access_full_bag_refusal",
+      "access_safe_loadout_equip_guard",
+      "access_auto_equip_and_world_safe",
+      "legions_keybind_and_ui",
+      "legions_unarmored_guard",
+      "legions_sample_art_cast",
+      "legions_rank_preview_isolated",
+      "legions_test_cast_isolated",
+      "arena_cleanup_isolation"
+    ],
+    "night": [
+      "visual_options",
+      "registry_localization_v11",
+      "ui_manual_zh",
+      "ui_debug_wrath_zh",
+      "armor_scout",
+      "armor_astartes_donning",
+      "backpack_jumpjets",
+      "backpack_dash",
+      "backpack_dive",
+      "armor_terminator_donning",
+      "armor_terminator_ironhalo",
+      "arsenal_chainsword_combo",
+      "arsenal_chainsword_saw",
+      "arsenal_chainsword_ripper",
+      "arsenal_bolter_primary",
+      "arsenal_bolter_rmb_burst",
+      "arsenal_bolter_low_ammo",
+      "arsenal_hammer_charge",
+      "arsenal_hammer_leap",
+      "arsenal_plasma_heat",
+      "walker_dreadnought",
+      "walker_knight",
+      "support_supply_drop",
+      "support_airstrike",
+      "support_orbital_multistage",
+      "access_full_bag_refusal",
+      "access_safe_loadout_equip_guard",
+      "access_auto_equip_and_world_safe",
+      "legions_keybind_and_ui",
+      "legions_unarmored_guard",
+      "legions_sample_art_cast",
+      "legions_rank_preview_isolated",
+      "legions_test_cast_isolated",
+      "arena_cleanup_isolation"
+    ],
+    "duo/Host": [
+      "duo_host_players_joined",
+      "duo_host_combat_damage",
+      "duo_host_armor_dash_pkt80",
+      "duo_host_legions_net_pkt83",
+      "duo_host_walkers_sync",
+      "duo_host_support_sync"
+    ],
+    "duo/P1": [
+      "duo_client_lang_and_mp_guard",
+      "duo_p1_jumppack",
+      "duo_client_armor_dash_pkt80",
+      "duo_client_legions_net_pkt83",
+      "duo_client_arsenal",
+      "duo_client_walkers_sync",
+      "duo_client_support_sync"
+    ],
+    "duo/P2": [
+      "duo_client_lang_and_mp_guard",
+      "duo_client_armor_dash_pkt80",
+      "duo_client_legions_net_pkt83",
+      "duo_client_arsenal",
+      "duo_client_walkers_sync",
+      "duo_client_support_sync"
+    ],
+    "doctrines/main_zh": [
+      "art_day_standard",
+      "keybinds_registered_no_conflict",
+      "localization_zh-Hans",
+      "fresh_character_baseline",
+      "gate_unarmored_blocked",
+      "gate_partial_armor_blocked",
+      "gate_scout_armor_blocked",
+      "tactical_hud_top_left_dock",
+      "default_astartes_ultramarines_cast",
+      "default_ultramarines_hit_buff_cd",
+      "terminator_armor_cd_reduction",
+      "terminator_armor_damage_boost",
+      "codex_ui_open_hides_hud",
+      "codex_trial_unlock_24",
+      "codex_active_chat_stays_open",
+      "codex_modal_mutual_exclusion",
+      "codex_ui_close",
+      "keybind_default_display_zh",
+      "keybind_default_response_G_K_fresh",
+      "keybind_custom_display_zh",
+      "keybind_custom_old_defaults_ignored",
+      "keybind_custom_response_F_H",
+      "keybind_cleared_display_zh",
+      "keybind_cleared_blocks_defaults",
+      "keybind_uninitialized_safe_display",
+      "keybind_uninitialized_safe_fallback",
+      "trial_locked_legion_rank3_no_xp_write",
+      "trial_exit_mask_and_xp_clean",
+      "trial_exit_selection_restored_and_castable",
+      "trial_exit_clears_delayed_residue",
+      "legion_set_locked_rejected",
+      "sweep_all_24_legions",
+      "sweep24_trial_zero_xp_pollution",
+      "bt_chainsword_lmb_zeal_slash",
+      "bt_chainsword_rmb_zeal_slash",
+      "bt_thunderhammer_charge_no_early_zeal",
+      "bt_thunderhammer_release_zeal_slash",
+      "blink_flat_y5_all3",
+      "blink_flat_y18_all3",
+      "blink_no_wall_clip_all3",
+      "blink_no_lava_entry_all3",
+      "target_filter_town_and_critter_safe",
+      "proving_ground_blocks_cast",
+      "armor_removal_blocks_new_cast",
+      "armor_removal_ironhands_immediate_cancel",
+      "armor_removal_imperialfists_shield_cancel",
+      "pre_trial_real_cast",
+      "trial_other_starter_autosave",
+      "trial_real_cooldown_advances"
+    ],
+    "doctrines/switch_beta": [
+      "character_switch_clean_isolation",
+      "character_switch_beta_can_cast_default",
+      "character_switch_beta_hits_enemy"
+    ],
+    "doctrines/reload_alpha": [
+      "reload_debug_unlock_reset",
+      "reload_cooldown_persisted",
+      "reload_unlocked_mask_clean",
+      "reload_selected_legion_valid_and_castable",
+      "reload_no_locked_trial_xp_or_rank"
+    ],
+    "doctrines/codex_en": [
+      "keybinds_registered_no_conflict",
+      "localization_en-US",
+      "keybind_display_en_all_states"
+    ],
+    "doctrines/night_zh": [
+      "art_night_reduced",
+      "keybinds_registered_no_conflict",
+      "localization_zh-Hans",
+      "fresh_character_baseline",
+      "gate_unarmored_blocked",
+      "gate_partial_armor_blocked",
+      "gate_scout_armor_blocked",
+      "tactical_hud_top_left_dock",
+      "default_astartes_ultramarines_cast",
+      "default_ultramarines_hit_buff_cd",
+      "terminator_armor_cd_reduction",
+      "terminator_armor_damage_boost",
+      "codex_ui_open_hides_hud",
+      "codex_trial_unlock_24",
+      "codex_active_chat_stays_open",
+      "codex_modal_mutual_exclusion",
+      "codex_ui_close",
+      "keybind_default_display_zh",
+      "keybind_default_response_G_K_fresh",
+      "keybind_custom_display_zh",
+      "keybind_custom_old_defaults_ignored",
+      "keybind_custom_response_F_H",
+      "keybind_cleared_display_zh",
+      "keybind_cleared_blocks_defaults",
+      "keybind_uninitialized_safe_display",
+      "keybind_uninitialized_safe_fallback",
+      "trial_locked_legion_rank3_no_xp_write",
+      "trial_exit_mask_and_xp_clean",
+      "trial_exit_selection_restored_and_castable",
+      "trial_exit_clears_delayed_residue",
+      "legion_set_locked_rejected",
+      "sweep_all_24_legions",
+      "sweep24_trial_zero_xp_pollution",
+      "bt_chainsword_lmb_zeal_slash",
+      "bt_chainsword_rmb_zeal_slash",
+      "bt_thunderhammer_charge_no_early_zeal",
+      "bt_thunderhammer_release_zeal_slash",
+      "blink_flat_y5_all3",
+      "blink_flat_y18_all3",
+      "blink_no_wall_clip_all3",
+      "blink_no_lava_entry_all3",
+      "target_filter_town_and_critter_safe",
+      "proving_ground_blocks_cast",
+      "armor_removal_blocks_new_cast",
+      "armor_removal_ironhands_immediate_cancel",
+      "armor_removal_imperialfists_shield_cancel",
+      "pre_trial_real_cast",
+      "trial_other_starter_autosave",
+      "trial_real_cooldown_advances"
+    ],
+    "keys/clean_tristate": [
+      "clean_first_launch_labels",
+      "clean_codex_toggle_K",
+      "clean_art_cast_G",
+      "clean_debug_toggle_O",
+      "clean_eject_V",
+      "rebind_labels",
+      "rebind_old_defaults_blocked_GKO",
+      "rebind_new_keys_FHP_work",
+      "rebind_walker_old_V_blocked",
+      "rebind_walker_new_B_ejects",
+      "rebind_mouse3",
+      "rebind_mouse3_blocks_G",
+      "rebind_gamepad_RightShoulder",
+      "cleared_labels_unbound",
+      "cleared_defaults_and_old_blocked",
+      "cleared_kb_blocks_G_with_gamepad_bound",
+      "cleared_kb_gamepad_still_triggers",
+      "reset_to_default_labels",
+      "reset_to_default_single_toggle_K",
+      "no_input_profiles_mutation"
+    ],
+    "keys/mixed_json": [
+      "mixed_json_labels",
+      "mixed_json_input_matrix",
+      "mixed_json_custom_J_works",
+      "no_input_profiles_mutation"
+    ],
+    "mastery/host_a": [
+      "hostA_nonqual_zero_xp",
+      "hostA_p1_real_hit_and_kill_xp",
+      "hostA_p2_darkangels_xp",
+      "hostA_rejoin1_exact_xp_cd_sel",
+      "hostA_abrupt_reconnect_recovery",
+      "hostA_three_disconnects_observed"
+    ],
+    "mastery/p1_phase1_2": [
+      "p1_100_migration_and_mp_guards",
+      "p1_select_salamanders",
+      "p1_nonqual_test_statue_trial_zero_xp",
+      "p1_real_hit_oneshot_and_finisher_xp",
+      "p1_pre_save_cast_and_cd",
+      "p1_disk_tplr_after_save1",
+      "p1_rejoin1_no_double_xp_cd_sel_recovered",
+      "p1_pre_crash_new_unsaved_xp"
+    ],
+    "mastery/p2_phase1": [
+      "p2_100_migration_and_mp_guards",
+      "p2_darkangels_nonstarter_xp_and_isolation"
+    ],
+    "mastery/p1_phase3": [
+      "p1_phase3_unsaved_xp_recovered_no_double",
+      "p1_phase3_cast_and_save_mid_cd"
+    ],
+    "mastery/host_b": [
+      "hostB_clean_pre_boss3_world",
+      "hostB_p1_disk_restore_exact",
+      "hostB_p1_replay_restore_idempotent",
+      "hostB_p2_nonstarter_disk_restore_and_cast"
+    ],
+    "mastery/p1_phase4": [
+      "p1_hostB_fresh_server_disk_persistence",
+      "p1_hostB_duplicate_restore_rejected"
+    ],
+    "mastery/p2_phase4": [
+      "p2_hostB_nonstarter_darkangels_persisted",
+      "p2_hostB_post_rejoin_cast_exact_delta"
+    ],
+    "mastery/character_files": [
+      "tplr_changed_on_graceful_save1",
+      "tplr_unchanged_on_abrupt_crash",
+      "tplr_updated_after_phase3_recovery_save"
+    ],
+    "legacy/legacy_fort": [
+      "legacy_campaign_9_of_9",
+      "legacy_equipment_recognized",
+      "legacy_power_armor_recognized",
+      "legacy_natural_unlock_24_of_24",
+      "non_starter_chapter_selected",
+      "non_starter_cast_and_combat_hit",
+      "natural_mastery_growth_earned",
+      "disk_tplr_updated_after_save",
+      "legacy_sources_untouched"
+    ],
+    "legacy/reload_fort": [
+      "reload_campaign_9_of_9_preserved",
+      "reload_equipment_preserved",
+      "reload_legion_selection_and_unlocks_preserved",
+      "reload_mastery_growth_preserved",
+      "reload_cooldown_persisted_and_ticks"
+    ],
+    "legacy/fresh_world": [
+      "fresh_world_is_blank",
+      "fresh_world_character_state_carried",
+      "fresh_world_non_starter_cast_and_growth",
+      "mastery_rank2_reached_naturally",
+      "mastery_rank2_cooldown_and_combat",
+      "mastery_rank3_reached_naturally",
+      "mastery_rank3_cooldown_talons_and_hit",
+      "disk_fresh_tplr_updated_after_save"
+    ],
+    "legacy/reload_fresh_rank3": [
+      "reload_rank3_mastery_persisted",
+      "reload_rank3_equipment_and_blank_world_preserved",
+      "reload_rank3_cooldown_and_maxcd_persisted"
+    ]
+  },
+  "standalone_seconds": 10.09,
+  "registrations": {
+    "items": 60,
+    "npcs": 26,
+    "buffs": 5,
+    "mounts": 2,
+    "projectiles": 30,
+    "recipes": 49,
+    "keybinds": 4
+  },
+  "art_draw_intervals_ms": {
+    "main_zh": {
+      "samples": 1136,
+      "median": 16.666,
+      "p95": 19.271,
+      "over_33_ms": 0
+    },
+    "night_zh": {
+      "samples": 1136,
+      "median": 16.764,
+      "p95": 19.873,
+      "over_33_ms": 2
+    }
+  },
+  "safe_blinks": 30,
+  "armor_volleys": {
+    "main_zh": "base 62->76, projectiles [71,49,49]->[87,60,60], rolled damage 111->152, hits=2",
+    "night_zh": "base 62->76, projectiles [71,49,49]->[87,60,60], rolled damage 115->136, hits=2"
+  },
+  "casts": {
+    "main_zh": {
+      "DarkAngels": {
+        "hits": 2,
+        "damage": 192,
+        "cooldown_ticks": 660,
+        "recast_blocked": true
+      },
+      "WhiteScars": {
+        "hits": 2,
+        "damage": 145,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "SpaceWolves": {
+        "hits": 8,
+        "damage": 544,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "ImperialFists": {
+        "hits": 1,
+        "damage": 43,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "BloodAngels": {
+        "hits": 1,
+        "damage": 136,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "IronHands": {
+        "hits": 6,
+        "damage": 180,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "Ultramarines": {
+        "hits": 2,
+        "damage": 116,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "Salamanders": {
+        "hits": 2,
+        "damage": 80,
+        "cooldown_ticks": 660,
+        "recast_blocked": true
+      },
+      "RavenGuard": {
+        "hits": 2,
+        "damage": 348,
+        "cooldown_ticks": 510,
+        "recast_blocked": true
+      },
+      "EmperorsChildren": {
+        "hits": 3,
+        "damage": 173,
+        "cooldown_ticks": 570,
+        "recast_blocked": true
+      },
+      "IronWarriors": {
+        "hits": 4,
+        "damage": 280,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "NightLords": {
+        "hits": 2,
+        "damage": 165,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "WorldEaters": {
+        "hits": 3,
+        "damage": 256,
+        "cooldown_ticks": 570,
+        "recast_blocked": true
+      },
+      "DeathGuard": {
+        "hits": 6,
+        "damage": 210,
+        "cooldown_ticks": 690,
+        "recast_blocked": true
+      },
+      "ThousandSons": {
+        "hits": 12,
+        "damage": 592,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "SonsOfHorus": {
+        "hits": 1,
+        "damage": 217,
+        "cooldown_ticks": 630,
+        "recast_blocked": true
+      },
+      "WordBearers": {
+        "hits": 4,
+        "damage": 196,
+        "cooldown_ticks": 690,
+        "recast_blocked": true
+      },
+      "AlphaLegion": {
+        "hits": 2,
+        "damage": 79,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "BlackTemplars": {
+        "hits": 2,
+        "damage": 159,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "GreyKnights": {
+        "hits": 1,
+        "damage": 131,
+        "cooldown_ticks": 660,
+        "recast_blocked": true
+      },
+      "Deathwatch": {
+        "hits": 6,
+        "damage": 383,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "BlackLegion": {
+        "hits": 9,
+        "damage": 772,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "BloodRavens": {
+        "hits": 2,
+        "damage": 152,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "Carcharodons": {
+        "hits": 1,
+        "damage": 334,
+        "cooldown_ticks": 570,
+        "recast_blocked": true
+      }
+    },
+    "night_zh": {
+      "DarkAngels": {
+        "hits": 2,
+        "damage": 230,
+        "cooldown_ticks": 660,
+        "recast_blocked": true
+      },
+      "WhiteScars": {
+        "hits": 2,
+        "damage": 150,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "SpaceWolves": {
+        "hits": 8,
+        "damage": 540,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "ImperialFists": {
+        "hits": 1,
+        "damage": 44,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "BloodAngels": {
+        "hits": 1,
+        "damage": 112,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "IronHands": {
+        "hits": 6,
+        "damage": 186,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "Ultramarines": {
+        "hits": 2,
+        "damage": 114,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "Salamanders": {
+        "hits": 2,
+        "damage": 100,
+        "cooldown_ticks": 660,
+        "recast_blocked": true
+      },
+      "RavenGuard": {
+        "hits": 2,
+        "damage": 338,
+        "cooldown_ticks": 510,
+        "recast_blocked": true
+      },
+      "EmperorsChildren": {
+        "hits": 3,
+        "damage": 165,
+        "cooldown_ticks": 570,
+        "recast_blocked": true
+      },
+      "IronWarriors": {
+        "hits": 4,
+        "damage": 309,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "NightLords": {
+        "hits": 2,
+        "damage": 150,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "WorldEaters": {
+        "hits": 3,
+        "damage": 244,
+        "cooldown_ticks": 570,
+        "recast_blocked": true
+      },
+      "DeathGuard": {
+        "hits": 6,
+        "damage": 192,
+        "cooldown_ticks": 690,
+        "recast_blocked": true
+      },
+      "ThousandSons": {
+        "hits": 12,
+        "damage": 591,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "SonsOfHorus": {
+        "hits": 1,
+        "damage": 213,
+        "cooldown_ticks": 630,
+        "recast_blocked": true
+      },
+      "WordBearers": {
+        "hits": 4,
+        "damage": 197,
+        "cooldown_ticks": 690,
+        "recast_blocked": true
+      },
+      "AlphaLegion": {
+        "hits": 2,
+        "damage": 87,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "BlackTemplars": {
+        "hits": 2,
+        "damage": 169,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "GreyKnights": {
+        "hits": 1,
+        "damage": 126,
+        "cooldown_ticks": 660,
+        "recast_blocked": true
+      },
+      "Deathwatch": {
+        "hits": 6,
+        "damage": 358,
+        "cooldown_ticks": 540,
+        "recast_blocked": true
+      },
+      "BlackLegion": {
+        "hits": 9,
+        "damage": 767,
+        "cooldown_ticks": 720,
+        "recast_blocked": true
+      },
+      "BloodRavens": {
+        "hits": 2,
+        "damage": 246,
+        "cooldown_ticks": 600,
+        "recast_blocked": true
+      },
+      "Carcharodons": {
+        "hits": 1,
+        "damage": 350,
+        "cooldown_ticks": 570,
+        "recast_blocked": true
+      }
+    }
+  },
+  "verified_arts": [
+    "DarkAngels",
+    "WhiteScars",
+    "SpaceWolves",
+    "ImperialFists",
+    "BloodAngels",
+    "IronHands",
+    "Ultramarines",
+    "Salamanders",
+    "RavenGuard",
+    "EmperorsChildren",
+    "IronWarriors",
+    "NightLords",
+    "WorldEaters",
+    "DeathGuard",
+    "ThousandSons",
+    "SonsOfHorus",
+    "WordBearers",
+    "AlphaLegion",
+    "BlackTemplars",
+    "GreyKnights",
+    "Deathwatch",
+    "BlackLegion",
+    "BloodRavens",
+    "Carcharodons"
+  ],
+  "campaign": {
+    "reference_sha256": "2891744b30d4449116a3f022e1200ae57e289b0b8e3949f65b59ce9a188cf995",
+    "languages": [
+      "zh-Hans",
+      "en-US"
+    ],
+    "unchanged_recipes": 49,
+    "unchanged_npc_loot_tables": 26,
+    "unchanged_item_ids": 60,
+    "drill_rounds_per_language": 6
+  },
+  "stress": {
+    "ticks": 3329,
+    "result": "Straight control, three paired hits, pink split, primary fire and cleanup; stress test, heal, cannon, rockets, cleanup and dismount.",
+    "shells": 65,
+    "rockets": 6,
+    "peak_npcs": 25,
+    "peak_projectiles": 15,
+    "calm": {
+      "updateMs": {
+        "count": 300,
+        "median": 0.66,
+        "p95": 0.841
+      },
+      "drawIntervalMs": {
+        "count": 299,
+        "median": 16.721,
+        "p95": 19.467
+      }
+    },
+    "battle": {
+      "updateMs": {
+        "count": 1800,
+        "median": 0.954,
+        "p95": 1.222
+      },
+      "drawIntervalMs": {
+        "count": 1799,
+        "median": 16.602,
+        "p95": 19.523
+      }
+    }
+  },
+  "assertions": 274,
+  "passed": true
+}

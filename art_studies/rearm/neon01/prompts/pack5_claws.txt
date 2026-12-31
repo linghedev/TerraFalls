@@ -1,0 +1,17 @@
+Produce a 2-row x 1-column horizontal wide-cell pixel-art weapon sprite pack (2 distinct sci-fi armored power-gauntlet lightning claws stacked vertically) for a 2D side-scrolling Terraria-style action game.
+Reference roles:
+- Use art_studies/plasma-01/PlasmaGun.png as the strict style, pixel-density, shading, and outline reference: chunky low-resolution 2D game pixel art (around 28 to 34 logical pixels wide per weapon, shown upscaled with sharp uniform square pixels), strict 1-logical-pixel dark indigo-black outer outline around every silhouette, 3-step top-lit beveled metal/armor shading, tiny warm brass accents, glowing energy core, roughly 12 to 16 flat colors per weapon, zero gradients, zero anti-aliasing, zero dithering, zero glow halos.
+- Use art_studies/rearm/neon01/guides/pack_2x1_wide_guide.png as a layout-only reference for the 2 stacked equal wide horizontal invisible rows, centering, spacing, and generous safe padding. Do NOT reproduce any guide boxes, safe-area rectangles, dashed center lines, borders, labels, or grey background.
+
+Orientation and containment rules (CRITICAL):
+- Canvas divided into EXACTLY 2 equal wide horizontal invisible rows (2 rows x 1 column), with NO dividing lines, NO borders, NO frames, NO text, NO numbers, NO UI.
+- Both weapons are strictly orthographic flat side-profile views, laid COMPLETELY HORIZONTAL, centered inside their wide row, with generous solid magenta margin on all four sides and nothing touching or crossing any cell edge.
+- Both weapons point STRAIGHT RIGHT (+X): armored forearm cuff / wrist housing on the left, razor claw/talon blades extending horizontally STRAIGHT RIGHT (+X). Zero diagonal tilt, zero disembodied human fingers or skin, zero perspective.
+- Original designs only: no existing IP emblems, skulls, letters, or logos. No slash trails, no loose lightning arcs floating off the metal, no drop shadows.
+
+Row assignments (2 strongly contrasted power-claw silhouettes and faction palettes):
+1. Top row (008 Deliverance Shadow-Claws): Sleek stealthy razor lightning-claw gauntlet. Left-to-right: streamlined angular midnight raven-slate (#282C3C) armored forearm cuff and compact faceted knuckle housing on the left third with crisp cold-silver beveled edges, a tiny brass lock stud, and a recessed glowing shadow-violet (#948AFA) energy conduit across the knuckle bridge; extending straight right (+X) are THREE long, thin, razor-sleek parallel silver-steel (#C0C8D8) blades (center blade longest, upper and lower stepped neatly, clear magenta gaps visible between the three parallel blades) with crisp dark outlines and faint violet glow near the blade roots.
+2. Bottom row (015 Cthonia Speartip-Talon): Massive brutal heavy warlord power-talon gauntlet (much chunkier, wider, and more aggressive silhouette than row 1). Left-to-right: bulky layered sea-green / jade-slate (#348272) armored forearm bracer framed by thick burnished-gold (#E4BA4C) trim plates, bolted armored knuckle block, and a bright glowing seafoam-mint (#7CF8D2) power-cell reactor recessed into the heavy dorsal casing on the left half; extending straight right (+X) are THREE thick, broad, serrated spearhead-shaped talon blades in dark forged steel with gold spine ribs and glowing seafoam-mint plasma vents along their inner edges, angled slightly like a brutal warlord spear-claw pointing straight right (+X).
+
+Background rule:
+- 100% uniform SOLID flat bright magenta (#FF00FF) chroma-key background across the entire image. No magenta inside any weapon. All parts of each weapon cleanly connected.

@@ -1,0 +1,774 @@
+{
+  "Ascension.Guide.Tab0": {
+    "zh": "总览",
+    "en": "Briefing"
+  },
+  "Ascension.Guide.Tab1": {
+    "zh": "地标",
+    "en": "Sites"
+  },
+  "Ascension.Guide.Tab2": {
+    "zh": "势力",
+    "en": "Factions"
+  },
+  "Ascension.Guide.Tab3": {
+    "zh": "战区",
+    "en": "Fronts"
+  },
+  "Ascension.Guide.Tab4": {
+    "zh": "成长",
+    "en": "Training"
+  },
+  "Ascension.Guide.Tab5": {
+    "zh": "决战",
+    "en": "Bosses"
+  },
+  "Ascension.Guide.Tab6": {
+    "zh": "武库",
+    "en": "Arsenal"
+  },
+  "Ascension.Guide.Map0": {
+    "zh": "第一道命令",
+    "en": "First orders"
+  },
+  "Ascension.Guide.Map1": {
+    "zh": "点燃三条防线",
+    "en": "Light the beacons"
+  },
+  "Ascension.Guide.Map2": {
+    "zh": "长夜与虫潮",
+    "en": "Eye and swarm"
+  },
+  "Ascension.Guide.Map3": {
+    "zh": "授印与晋升",
+    "en": "Earn your seal"
+  },
+  "Ascension.Guide.Map4": {
+    "zh": "四重神域",
+    "en": "Four domains"
+  },
+  "Ascension.Guide.MapText0": {
+    "zh": "先去机械工厂，找机械神教的联络人。星图可直达每座据点。第一次传送会留下返程点。旧世界可在地标页逐座补建。",
+    "en": "Visit the Works and speak with the Mechanist envoy. Travel straight to any post. Your first jump leaves a return point. Add missing sites from the Sites page."
+  },
+  "Ascension.Guide.MapText1": {
+    "zh": "先在工作台旁用 10 锭铁或铅、15 块石块和 4 支火把打造帝国铸造台。使用下方三件信物开启混沌、虫巢或王朝防线。击退入侵，收集军印，再挑战各线首领。",
+    "en": "Make an Imperial Forge at a work bench. Use the three tokens below to open the Rift, Hive and Dynasty fronts. Repel the waves and collect seals to challenge their leaders."
+  },
+  "Ascension.Guide.MapText2": {
+    "zh": "在开阔地表右键使用下方两件信物。注视之眼会追踪玩家，虫群会从炮阵脚下破土。战后前往城区救援，或进入地下巢穴。",
+    "en": "Use the alternate action of either token on open ground. Redirect the gaze or defend the batteries. Then escort residents or descend to the hatcheries."
+  },
+  "Ascension.Guide.MapText3": {
+    "zh": "在据点接受任务，带回战果，通过三阶段试炼。首胜获得专武与三件套，丢失后可在帝国铸造台补造。战技、基因、义体和灵能可组合。",
+    "en": "Accept a mission at a post and report back. Complete its trial for a weapon and three armor pieces. Reforge them at an Imperial Forge. Mix arts, genes, implants and psychic skills."
+  },
+  "Ascension.Guide.MapText4": {
+    "zh": "熔桥血战、腐败熔井、亚空间降临和共鸣圣殿分别解锁黄铜、腐朽、折光和紫庭神域。赢下一场即可挑战对应神域，次序自由。",
+    "en": "Blood on the bridge, Wells of rot, The Warp Descends and Echo sanctuary each open one domain, in that order on the list. Win any one to face its avatar."
+  },
+  "Ascension.Guide.Site0": {
+    "zh": "黑钟城区",
+    "en": "Blackbell Ward"
+  },
+  "Ascension.Guide.Site1": {
+    "zh": "圣焰大教堂",
+    "en": "Ember Cathedral"
+  },
+  "Ascension.Guide.Site2": {
+    "zh": "机械工厂",
+    "en": "The Works"
+  },
+  "Ascension.Guide.Site3": {
+    "zh": "地下虫巢",
+    "en": "Underhive"
+  },
+  "Ascension.Guide.Site4": {
+    "zh": "折叠王陵",
+    "en": "Folded Sepulchre"
+  },
+  "Ascension.Guide.SiteText0": {
+    "zh": "街巷里的钟需要按次序敲响。先熟悉上下层通道，风暴来时，这些路将通往避难所。",
+    "en": "Ring the street bells in order. Learn the paths between floors before the storm. They lead to shelter."
+  },
+  "Ascension.Guide.SiteText1": {
+    "zh": "沿尖拱下的回廊寻找冷却的香炉。灵能觉醒也在教堂举行，无须先完成点火。",
+    "en": "Find the unlit censers along the vaulted aisles. The cathedral also hosts the awakening rite, even if the censers are still cold."
+  },
+  "Ascension.Guide.SiteText2": {
+    "zh": "找到故障电路，依次恢复供电。探索结束后，可在此升级义体，向装配线投入材料。",
+    "en": "Isolate the fault and restart the breakers. Return to fit implants and feed raw materials to the Titan gantry."
+  },
+  "Ascension.Guide.SiteText3": {
+    "zh": "查找孵化中的卵囊，优先清理接近破壳的巢群。准备好后，在此向巢心进军。",
+    "en": "Find the egg sacs before they rupture. Deal with the ripest clutch first. Challenge the heart of the hive here."
+  },
+  "Ascension.Guide.SiteText4": {
+    "zh": "断开复苏节点，借折叠门缩短距离。绿色符号亮起时留意重组中的守卫。",
+    "en": "Disable the revival pylons and take the folding gates. Look for guards reassembling under a green glyph."
+  },
+  "Ascension.Guide.Absent": {
+    "zh": "尚未建立",
+    "en": "Awaiting construction"
+  },
+  "Ascension.Guide.Coordinates": {
+    "zh": "坐标  {0} · {1}",
+    "en": "Grid  {0} · {1}"
+  },
+  "Ascension.Guide.Weapon": {
+    "zh": "武库 {0}  ·  基础伤害 {1}",
+    "en": "Archive {0}  ·  Base damage {1}"
+  },
+  "Ascension.Guide.Craft0": {
+    "zh": "通过据点试炼后可在帝国铸造台补造。",
+    "en": "Earned in a post trial. Reforge at an Imperial Forge."
+  },
+  "Ascension.Guide.Craft1": {
+    "zh": "查看下方武器详情。向向导出示相关材料可查询配方与锻造条件。",
+    "en": "Inspect the weapon below. Show a component to the Guide for the recipe and crafting conditions."
+  },
+  "Ascension.Guide.Craft2": {
+    "zh": "在战地手册的军械页查看锻造路线。",
+    "en": "See the Field Manual for the route to this weapon."
+  },
+  "Ascension.Guide.Craft3": {
+    "zh": "完成任一誓约后在帝国铸造台合成。",
+    "en": "Swear and complete one oath, then craft at the Imperial Forge."
+  },
+  "Ascension.Guide.Craft4": {
+    "zh": "完成巨眼降临的正式章节战。",
+    "en": "Defend the bell tower in a formal Vigil."
+  },
+  "Ascension.Guide.Craft5": {
+    "zh": "击退虫巢降临的正式章节战。",
+    "en": "Complete a formal Hivefall defense."
+  },
+  "Ascension.Guide.War0": {
+    "zh": "灯火疏散",
+    "en": "Carry the light"
+  },
+  "Ascension.Guide.War1": {
+    "zh": "守住街垒",
+    "en": "Hold the barricade"
+  },
+  "Ascension.Guide.War2": {
+    "zh": "巢心深潜",
+    "en": "Broodheart"
+  },
+  "Ascension.Guide.War3": {
+    "zh": "钢铁补给线",
+    "en": "Iron Lifeline"
+  },
+  "Ascension.Guide.War4": {
+    "zh": "前线指令",
+    "en": "Field orders"
+  },
+  "Ascension.Guide.War5": {
+    "zh": "车队战术",
+    "en": "Convoy tactics"
+  },
+  "Ascension.Guide.War6": {
+    "zh": "血月污染",
+    "en": "Tainted moon"
+  },
+  "Ascension.Guide.War7": {
+    "zh": "地牢遗迹",
+    "en": "Dungeon relic"
+  },
+  "Ascension.Guide.War8": {
+    "zh": "丛林感染",
+    "en": "Jungle blight"
+  },
+  "Ascension.Guide.War9": {
+    "zh": "战争升级",
+    "en": "Escalation"
+  },
+  "Ascension.Guide.War10": {
+    "zh": "废铁狂潮",
+    "en": "Scrap stampede"
+  },
+  "Ascension.Guide.War11": {
+    "zh": "蓝色合围",
+    "en": "Azure convergence"
+  },
+  "Ascension.Guide.War12": {
+    "zh": "炮阵装配",
+    "en": "Forge battery"
+  },
+  "Ascension.Guide.WarText0": {
+    "zh": "前往黑钟城区。接近受困居民，护送他们回到灯塔。倒地后尽快救援，冲击炸弹落下前打开庇护罩。",
+    "en": "In Blackbell, reach the stranded residents and escort them home. Revive fallen allies quickly. Raise the dome before a shock bomb detonates."
+  },
+  "Ascension.Guide.WarText1": {
+    "zh": "穿过避难所，守住左右街垒。用信号支援守军，优先拦截能击穿防线的冲击炸弹。",
+    "en": "Hold both ends of the street. Signal the guard for support. Intercept the shock bombs before they breach the line."
+  },
+  "Ascension.Guide.WarText2": {
+    "zh": "先击败虫巢暴君或正式通关虫巢降临。灼烧卵囊压制感染，切断母兽与标记孵化器的连接使其失衡。",
+    "en": "Defeat the Hive Tyrant or clear Hivefall outside practice. Cauterize eggs to curb infection. Break the link to the marked incubator to stagger the matriarch."
+  },
+  "Ascension.Guide.WarText3": {
+    "zh": "从黑钟城区启程，穿过机械工厂，抵达虫巢。每段通关后可用星图转移到下一站，等待整队后再继续。",
+    "en": "Lead the convoy from Blackbell through the Works to the hive. Travel between stages after the column saves a checkpoint."
+  },
+  "Ascension.Guide.WarText4": {
+    "zh": "瞄准车队前方，用战场交互呼叫炮击。固守时可就地修理，也可命令坦克集中火力。",
+    "en": "Aim ahead of the column and use the field action to call a barrage. Hold, repair or concentrate tank fire."
+  },
+  "Ascension.Guide.WarText5": {
+    "zh": "选择车队主力，再决定加强防护或冒险超载。各兵种会单独寻找目标，注意保护补给车。",
+    "en": "Choose a formation and decide between fortification and overclocking. Each unit picks its own targets. Keep the supply rig alive."
+  },
+  "Ascension.Guide.WarText6": {
+    "zh": "启用后等待血月，在地表回应预兆。清除残留的污染，避免防线被淹没。",
+    "en": "Opt in and wait for a blood moon on the surface. Answer the omen before corruption overwhelms the line."
+  },
+  "Ascension.Guide.WarText7": {
+    "zh": "击败骷髅王后进入地牢，寻找古老信号。留意复苏的守卫与空间裂口。",
+    "en": "Defeat Skeletron and enter the dungeon. Investigate ancient signals, returning sentries and spatial rifts."
+  },
+  "Ascension.Guide.WarText8": {
+    "zh": "在丛林响应感染。利用树冠和洞穴拉开距离，先处理会扩散感染的目标。",
+    "en": "Respond in the jungle. Use the canopy and caverns for space, and prioritize the sources of infection."
+  },
+  "Ascension.Guide.WarText9": {
+    "zh": "启用后击败原版首领，挑战升级后的入侵。关闭联动可以恢复日常探索。",
+    "en": "Opt in, defeat a vanilla boss and respond to a stronger invasion. Disarm to return to ordinary exploration."
+  },
+  "Ascension.Guide.WarText10": {
+    "zh": "在空旷地带躲开战车冲锋，优先摧毁车顶武器。收集引擎和废铁，打造自己的冲撞载具。",
+    "en": "Evade charging trucks on open ground. Watch the roof guns. Salvage an engine and alloy to build your own ramming rig."
+  },
+  "Ascension.Guide.WarText11": {
+    "zh": "先切断青色火力链。击落无人机使机动战甲失去精确引导，再收集光学零件和喷射核心。",
+    "en": "Break the cyan links. Down the drones to weaken the rail sights of the mobile suits. Recover optics and jet cores."
+  },
+  "Ascension.Guide.WarText12": {
+    "zh": "站在装配架的标线内焊接，拾取军械电池加速。双联炮成形后可指挥阵地射击。",
+    "en": "Stand inside the rig brackets to weld. Collect cells to accelerate construction. Call in the twin guns as the battery comes online."
+  },
+  "Ascension.Guide.Lab0": {
+    "zh": "基因强化",
+    "en": "Gene therapy"
+  },
+  "Ascension.Guide.Lab1": {
+    "zh": "近战增幅",
+    "en": "Melee augments"
+  },
+  "Ascension.Guide.Lab2": {
+    "zh": "机械义体",
+    "en": "Implants"
+  },
+  "Ascension.Guide.Lab3": {
+    "zh": "灵能回路",
+    "en": "Psychic circuits"
+  },
+  "Ascension.Guide.Lab4": {
+    "zh": "觉醒仪式",
+    "en": "Awakening"
+  },
+  "Ascension.Guide.Lab5": {
+    "zh": "泰坦生产线",
+    "en": "Titan gantry"
+  },
+  "Ascension.Guide.Lab6": {
+    "zh": "泰坦驾驶",
+    "en": "Titan cockpit"
+  },
+  "Ascension.Guide.Lab7": {
+    "zh": "军团誓约",
+    "en": "Legion oaths"
+  },
+  "Ascension.Guide.LabText0": {
+    "zh": "强化重装生存。可在大教堂或机械工厂进行。升级会消耗材料，四条路线可以同时培养。",
+    "en": "Increase survival in heavy armor. Visit the Cathedral or Works. Upgrades consume materials. All four paths can grow together."
+  },
+  "Ascension.Guide.LabText1": {
+    "zh": "在大教堂或机械工厂强化近战，切换模式并选定主动技能。",
+    "en": "Improve close combat at the Cathedral or Works. Cycle modes and pick an active technique."
+  },
+  "Ascension.Guide.LabText2": {
+    "zh": "在机械工厂装配义体。为驾驶和机械作战调校核心，其他路线的强化仍然有效。",
+    "en": "Install implants at the Works. Tune your core for piloting and mechanical combat while keeping other tracks active."
+  },
+  "Ascension.Guide.LabText3": {
+    "zh": "先在大教堂完成觉醒仪式。再向灵能回路投入材料，切换模式，瞄准释放。",
+    "en": "Complete the awakening at the Cathedral. Upgrade the circuit, tune its mode and aim your psychic skill."
+  },
+  "Ascension.Guide.LabText4": {
+    "zh": "在大教堂进入仪式。跟随提示释放脉冲并保持稳定，注意接近的敌人。",
+    "en": "Begin at the Cathedral. Pulse on cue and protect the ritual from approaching enemies."
+  },
+  "Ascension.Guide.LabText5": {
+    "zh": "在工厂分四步制造泰坦。按当前工序投入材料，再进行锻造。完工后领取控制器。",
+    "en": "At the Works, supply each of four assembly stages. Press the forge to help the crew. Claim a relay when the Titan is ready."
+  },
+  "Ascension.Guide.LabText6": {
+    "zh": "在开阔地部署。左键发射主炮，右键蓄力攻城。驻守时泰坦自行开火，召回后可在工厂补给。",
+    "en": "Deploy in open space. Fire the primary gun or hold alternate fire for a siege strike. Station the Titan to guard a point. Recall it for repairs."
+  },
+  "Ascension.Guide.LabText7": {
+    "zh": "选择任意军团，查阅专属战技与誓约。装备完整动力甲，通过实战积累精通。",
+    "en": "Choose a legion to inspect its art and oath. Wear a complete suit and earn mastery in combat."
+  },
+  "Ascension.Guide.OathTip": {
+    "zh": "完成誓约获得特长，切换军团可改变当前特长。",
+    "en": "Complete an oath to gain a trait. Change legions to switch the active trait."
+  },
+  "Ascension.Guide.End0": {
+    "zh": "熔桥血战",
+    "en": "Blood on the bridge"
+  },
+  "Ascension.Guide.End1": {
+    "zh": "腐败熔井",
+    "en": "Wells of rot"
+  },
+  "Ascension.Guide.End2": {
+    "zh": "共鸣圣殿",
+    "en": "Echo sanctuary"
+  },
+  "Ascension.Guide.End3": {
+    "zh": "复苏王座",
+    "en": "Throne of return"
+  },
+  "Ascension.Guide.End4": {
+    "zh": "黄铜熔炉",
+    "en": "Brass crucible"
+  },
+  "Ascension.Guide.End5": {
+    "zh": "腐朽花园",
+    "en": "Rot orchard"
+  },
+  "Ascension.Guide.End6": {
+    "zh": "折光星盘",
+    "en": "Shattered astrolabe"
+  },
+  "Ascension.Guide.End7": {
+    "zh": "紫庭终曲",
+    "en": "Violet cathedral"
+  },
+  "Ascension.Guide.EndText0": {
+    "zh": "击碎两翼的冷却阀，打断熔桥斩击。抓住破防窗口追击统帅。",
+    "en": "Break the coolant valves on the flanks to interrupt the cleave. Strike when the guard breaks."
+  },
+  "Ascension.Guide.EndText1": {
+    "zh": "避开瘴气和毒池，利用场上的净化机会。击倒统帅，打开通往腐园的裂隙。",
+    "en": "Evade miasma and toxic pools. Use the purification windows to break through and open the garden."
+  },
+  "Ascension.Guide.EndText2": {
+    "zh": "辨认声浪的空隙，利用节奏反制回声。胜利后可以挑战紫庭。",
+    "en": "Find the gap in the sound waves and counter the echo. Victory opens the violet domain."
+  },
+  "Ascension.Guide.EndText3": {
+    "zh": "破坏空间门与复苏节点，阻止王座重组。每次蓄能都是反制机会。",
+    "en": "Break the gates and revival nodes before the throne can reform. Counter while the gate charges."
+  },
+  "Ascension.Guide.EndText4": {
+    "zh": "格挡金光突击，把巨剑震波弹回。最后靠近旗阵蓄能，指引友军齐射击碎铁甲，再集中火力。",
+    "en": "Parry golden strikes and return the sky blade’s shock wave. Rally near a banner to charge the guns. Break its guard with a broadside and focus fire."
+  },
+  "Ascension.Guide.EndText5": {
+    "zh": "压制毒瘴，摧毁心荚，守住净化区。巨型花园开始呼吸时，跟随增援冲出包围。",
+    "en": "Destroy the heart pods and defend the cleansing ground. Break out with reinforcements as the giant garden breathes."
+  },
+  "Ascension.Guide.EndText6": {
+    "zh": "正式通关亚空间降临后可挑战折光星盘。将星矛引向棱镜。最后给三座盟军棱镜塔充能，借轨道齐射击碎护核。",
+    "en": "Clear The Warp Descends outside practice. Lead the lance into a prism. Charge all three allied pylons in the last phase to breach the shield."
+  },
+  "Ascension.Guide.EndText7": {
+    "zh": "避开刃影与波纹，进入静默信标充能。击碎谐振枷锁，在倒计时结束前解除三道封印。",
+    "en": "Dodge the blade and ripples. Stand in silence beacons, break the shackles and undo all three seals before time runs out."
+  },
+  "Ascension.Guide.Sites": {
+    "zh": "地标导航",
+    "en": "Find a site"
+  },
+  "Ascension.Guide.Envoys": {
+    "zh": "势力名录",
+    "en": "All envoys"
+  },
+  "Ascension.Guide.Armory": {
+    "zh": "查看武库",
+    "en": "Arsenal"
+  },
+  "Ascension.Guide.Manual": {
+    "zh": "战地手册",
+    "en": "Field manual"
+  },
+  "Ascension.Guide.Codex": {
+    "zh": "军团图鉴",
+    "en": "Legion codex"
+  },
+  "Ascension.Guide.Return": {
+    "zh": "返回出发地",
+    "en": "Return"
+  },
+  "Ascension.Guide.Fronts": {
+    "zh": "战区",
+    "en": "War fronts"
+  },
+  "Ascension.Guide.Leaders": {
+    "zh": "强化首领",
+    "en": "Commanders"
+  },
+  "Ascension.Guide.Streets": {
+    "zh": "街区救援",
+    "en": "Rescue"
+  },
+  "Ascension.Guide.Hive": {
+    "zh": "巢心突袭",
+    "en": "Hive assault"
+  },
+  "Ascension.Guide.Convoy": {
+    "zh": "护送车队",
+    "en": "Convoy"
+  },
+  "Ascension.Guide.Labs": {
+    "zh": "成长路线",
+    "en": "Training"
+  },
+  "Ascension.Guide.Production": {
+    "zh": "泰坦生产",
+    "en": "Build Titan"
+  },
+  "Ascension.Guide.Finals": {
+    "zh": "神域",
+    "en": "Domains"
+  },
+  "Ascension.Guide.AbsentHint": {
+    "zh": "补建地标",
+    "en": "Add landmark"
+  },
+  "Ascension.Guide.Build": {
+    "zh": "在空地补建",
+    "en": "Build on vacant land"
+  },
+  "Ascension.Guide.Establish": {
+    "zh": "前往地标页",
+    "en": "Locate site"
+  },
+  "Ascension.Guide.Travel": {
+    "zh": "传送至入口",
+    "en": "Travel to gate"
+  },
+  "Ascension.Guide.Explore": {
+    "zh": "开始探索",
+    "en": "Explore"
+  },
+  "Ascension.Guide.Contact": {
+    "zh": "查看联络人",
+    "en": "View envoy"
+  },
+  "Ascension.Guide.Interact": {
+    "zh": "战场交互",
+    "en": "Interact"
+  },
+  "Ascension.Guide.Withdraw": {
+    "zh": "撤离",
+    "en": "Withdraw"
+  },
+  "Ascension.Guide.Ritual": {
+    "zh": "觉醒仪式",
+    "en": "Awakening"
+  },
+  "Ascension.Guide.ToPost": {
+    "zh": "前往据点",
+    "en": "Go to post"
+  },
+  "Ascension.Guide.Accept": {
+    "zh": "接受任务",
+    "en": "Accept"
+  },
+  "Ascension.Guide.TurnIn": {
+    "zh": "报告进度",
+    "en": "Report back"
+  },
+  "Ascension.Guide.Talk": {
+    "zh": "交谈",
+    "en": "Talk"
+  },
+  "Ascension.Guide.Signal": {
+    "zh": "发送信号",
+    "en": "Signal"
+  },
+  "Ascension.Guide.Retry": {
+    "zh": "再战",
+    "en": "Replay"
+  },
+  "Ascension.Guide.Trial": {
+    "zh": "开启试炼",
+    "en": "Start trial"
+  },
+  "Ascension.Guide.Inspect": {
+    "zh": "查看专武",
+    "en": "Signature"
+  },
+  "Ascension.Guide.Skip": {
+    "zh": "再战快进",
+    "en": "Skip intro"
+  },
+  "Ascension.Guide.Challenge": {
+    "zh": "发起挑战",
+    "en": "Challenge"
+  },
+  "Ascension.Guide.Counter": {
+    "zh": "反制",
+    "en": "Counter"
+  },
+  "Ascension.Guide.Gunline": {
+    "zh": "炮阵齐射",
+    "en": "Gunline"
+  },
+  "Ascension.Guide.Origin": {
+    "zh": "解锁路线",
+    "en": "Prerequisite"
+  },
+  "Ascension.Guide.Category34": {
+    "zh": "近战",
+    "en": "Melee"
+  },
+  "Ascension.Guide.Category46": {
+    "zh": "远程",
+    "en": "Ranged"
+  },
+  "Ascension.Guide.Category58": {
+    "zh": "灵能",
+    "en": "Psychic"
+  },
+  "Ascension.Guide.Category70": {
+    "zh": "召唤",
+    "en": "Summon"
+  },
+  "Ascension.Guide.Category82": {
+    "zh": "重型",
+    "en": "Heavy"
+  },
+  "Ascension.Guide.Start": {
+    "zh": "开始行动",
+    "en": "Begin"
+  },
+  "Ascension.Guide.Shelter": {
+    "zh": "展开庇护罩",
+    "en": "Raise dome"
+  },
+  "Ascension.Guide.Debrief": {
+    "zh": "查看战报",
+    "en": "Debrief"
+  },
+  "Ascension.Guide.Escalate": {
+    "zh": "强化攻势",
+    "en": "Escalate"
+  },
+  "Ascension.Guide.Burn": {
+    "zh": "热能灼烧",
+    "en": "Cauterize"
+  },
+  "Ascension.Guide.Continue": {
+    "zh": "推进战线",
+    "en": "Advance"
+  },
+  "Ascension.Guide.Orders": {
+    "zh": "前线指令",
+    "en": "Orders"
+  },
+  "Ascension.Guide.Tactics": {
+    "zh": "车队战术",
+    "en": "Formation"
+  },
+  "Ascension.Guide.Advance": {
+    "zh": "前进",
+    "en": "Push"
+  },
+  "Ascension.Guide.Hold": {
+    "zh": "坚守",
+    "en": "Hold"
+  },
+  "Ascension.Guide.Focus": {
+    "zh": "集火",
+    "en": "Focus fire"
+  },
+  "Ascension.Guide.Repair": {
+    "zh": "修理",
+    "en": "Repair"
+  },
+  "Ascension.Guide.Barrage": {
+    "zh": "标记炮击",
+    "en": "Barrage"
+  },
+  "Ascension.Guide.Spear": {
+    "zh": "装甲先锋",
+    "en": "Spearhead"
+  },
+  "Ascension.Guide.Combined": {
+    "zh": "协同炮击",
+    "en": "Artillery"
+  },
+  "Ascension.Guide.Speed": {
+    "zh": "快速补给",
+    "en": "Rapid supply"
+  },
+  "Ascension.Guide.Fortify": {
+    "zh": "加固",
+    "en": "Fortify"
+  },
+  "Ascension.Guide.Risk": {
+    "zh": "超载",
+    "en": "Overclock"
+  },
+  "Ascension.Guide.Arm": {
+    "zh": "启用联动",
+    "en": "Opt in"
+  },
+  "Ascension.Guide.Off": {
+    "zh": "关闭联动",
+    "en": "Opt out"
+  },
+  "Ascension.Guide.Trigger": {
+    "zh": "回应预兆",
+    "en": "Respond"
+  },
+  "Ascension.Guide.Upgrade": {
+    "zh": "投入升级",
+    "en": "Upgrade"
+  },
+  "Ascension.Guide.Cycle": {
+    "zh": "切换模式",
+    "en": "Cycle mode"
+  },
+  "Ascension.Guide.Select": {
+    "zh": "设为主动技",
+    "en": "Set active"
+  },
+  "Ascension.Guide.Cast": {
+    "zh": "释放",
+    "en": "Cast"
+  },
+  "Ascension.Guide.Report": {
+    "zh": "查看报告",
+    "en": "Report"
+  },
+  "Ascension.Guide.Pulse": {
+    "zh": "稳定脉冲",
+    "en": "Pulse"
+  },
+  "Ascension.Guide.Invest": {
+    "zh": "投入材料",
+    "en": "Supply"
+  },
+  "Ascension.Guide.Fabricate": {
+    "zh": "锻造增压",
+    "en": "Forge"
+  },
+  "Ascension.Guide.Relay": {
+    "zh": "领取控制器",
+    "en": "Claim relay"
+  },
+  "Ascension.Guide.Pilot": {
+    "zh": "驾驶泰坦",
+    "en": "Pilot"
+  },
+  "Ascension.Guide.Board": {
+    "zh": "部署或登机",
+    "en": "Deploy / board"
+  },
+  "Ascension.Guide.Station": {
+    "zh": "驻守",
+    "en": "Station"
+  },
+  "Ascension.Guide.Recall": {
+    "zh": "召回",
+    "en": "Recall"
+  },
+  "Ascension.Guide.Refit": {
+    "zh": "修复补给",
+    "en": "Refit"
+  },
+  "Ascension.Guide.Anvil": {
+    "zh": "铁砧或铅砧",
+    "en": "Iron or Lead Anvil"
+  },
+  "Ascension.Guide.Alternative": {
+    "zh": "或",
+    "en": "OR"
+  },
+  "Ascension.Guide.Held": {
+    "zh": "随身携带",
+    "en": "Carried"
+  },
+  "Ascension.Guide.Recorded": {
+    "zh": "已收录",
+    "en": "Recorded"
+  },
+  "Ascension.Guide.Unseen": {
+    "zh": "未收录",
+    "en": "Undiscovered"
+  },
+  "Ascension.Guide.ResetConvoy": {
+    "zh": "重开车队战役",
+    "en": "Replay convoy"
+  },
+  "Ascension.Guide.OrdersBuild": {
+    "zh": "打开「地标」，在空地补建{0}。这是永久施工，请先备份存档。",
+    "en": "Open Sites and build {0} on vacant land. Back up the world first. Construction is permanent."
+  },
+  "Ascension.Guide.OrdersVisit": {
+    "zh": "查看联络人 → 前往据点。在机械工厂找到{0}，再次打开势力页接受任务。",
+    "en": "View envoy → Go to post. At the Works, find {0} and reopen Factions to accept the mission."
+  },
+  "Ascension.Guide.OrdersCalibrate": {
+    "zh": "前往折叠王陵，在入口附近停留 2 秒，直到收到校准完成的提示。",
+    "en": "Travel to the Folded Sepulchre. Stay near the gate for two seconds to calibrate the signal."
+  },
+  "Ascension.Guide.OrdersReport": {
+    "zh": "导频已校准。回到机械神教据点，靠近{0}，点「报告进度」。",
+    "en": "Signal calibrated. Return to the Mechanist post. Stand near {0} and choose Report back."
+  },
+  "Ascension.Guide.OrdersTrial": {
+    "zh": "委托已完成。回到机械神教据点，点击「开启试炼」。首胜可领取战甲和电弧步枪。",
+    "en": "Contract complete. Choose Start trial at the Mechanist post to win an armor set and arc rifle."
+  },
+  "Ascension.Guide.OrdersSeal": {
+    "zh": "机械神教的专武和战甲已解锁。可在帝国铸造台补造，或选择下一支势力。",
+    "en": "Your Mechanist weapon and armor are unlocked. Reforge them at the Imperial Forge or choose another faction."
+  },
+  "Ascension.Guide.OrdersMark": {
+    "zh": "前往王陵",
+    "en": "Find sepulchre"
+  },
+  "Ascension.Guide.OrdersDefense": {
+    "zh": "已守住 {0}/3 条防线，击败 {1}/6 位战役首领。信物配方和条件见战地手册。",
+    "en": "{0}/3 fronts held · {1}/6 commanders defeated. The Field Manual lists tokens and requirements."
+  },
+  "Ascension.Guide.OrdersChapters": {
+    "zh": "亚空间降临 · {0}　　 虫巢降临 · {1}\n使用对应信物的右键模式。演练不记录战果。",
+    "en": "The Warp Descends · {0}    Hivefall · {1}\nRight-click the matching token. Practice gives no credit."
+  },
+  "Ascension.Guide.OrdersVeterans": {
+    "zh": "已通过 {0}/34 场势力试炼，完成 {1}/24 项军团誓约。",
+    "en": "{0}/34 faction trials cleared · {1}/24 Legion oaths fulfilled."
+  },
+  "Ascension.Guide.OrdersFinal": {
+    "zh": "已通关 {0}/4 场强化战和 {1}/4 座神域。",
+    "en": "{0}/4 enhanced encounters and {1}/4 domains cleared."
+  },
+  "Ascension.Guide.OrdersField": {
+    "zh": "已提交委托。先击败一位常规战役首领或进入困难模式，再回来开启试炼。",
+    "en": "Contract delivered. Defeat one campaign commander or enter Hardmode, then return for the trial."
+  },
+  "Ascension.Guide.OrdersDone": {
+    "zh": "已通关",
+    "en": "cleared"
+  },
+  "Ascension.Guide.OrdersOpen": {
+    "zh": "待通关",
+    "en": "pending"
+  },
+  "Ascension.Guide.OrdersBuildSite": {
+    "zh": "查看地标",
+    "en": "View site"
+  },
+  "Ascension.Guide.ToDefense": {
+    "zh": "前往防线",
+    "en": "Find fronts"
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "Oaths.Msg.Completed": {
+    "zh": "[军团誓约] 已达成 {0} 荣誉！解锁专属特长：{1}（穿甲选中该军团时生效）",
+    "en": "[Legion Oath] {0} Honored! Unlocked trait: {1} (active while armored & selected)"
+  },
+  "Oaths.Msg.Popup": {
+    "zh": "{0} · 誓约达成",
+    "en": "{0} · Oath Fulfilled"
+  },
+  "Oaths.Msg.Activated": {
+    "zh": "[军团誓约] 已启用 {0} 专属特长：{1}",
+    "en": "[Legion Oath] Active trait for {0}: {1}"
+  },
+  "Oaths.Msg.Tracking": {
+    "zh": "[军团誓约] 正在追踪 {0}：{1}",
+    "en": "[Legion Oath] Tracking {0}: {1}"
+  },
+  "Oaths.Msg.StreakReset": {
+    "zh": "[军团誓约] 帝皇之子无伤连杀中断，当前进度已归零。",
+    "en": "[Legion Oath] Emperor's Children unscathed streak broken; progress reset."
+  },
+  "Oaths.Objective.DarkAngels": {
+    "zh": "使用等离子枪或暗黑天使战技击杀敌人 ({0}/{1})",
+    "en": "Slay foes with Plasma Gun or Dark Angels Art ({0}/{1})"
+  },
+  "Oaths.Objective.WhiteScars": {
+    "zh": "高速移动、喷射冲刺或疾风战技期间击杀敌人 ({0}/{1})",
+    "en": "Slay foes at high speed, Thruster Dash, or Gale Rush ({0}/{1})"
+  },
+  "Oaths.Objective.SpaceWolves": {
+    "zh": "在 11 格内击杀受霜火、流血或本军团战技影响的敌人 ({0}/{1})",
+    "en": "Within 11 tiles, slay foes hit by Frostburn, bleed or your Legion art ({0}/{1})"
+  },
+  "Oaths.Objective.ImperialFists": {
+    "zh": "使用方阵壁垒护盾墙拦截敌方弹幕 ({0}/{1})",
+    "en": "Intercept hostile projectiles with Phalanx Bastion ({0}/{1})"
+  },
+  "Oaths.Objective.BloodAngels": {
+    "zh": "空中滞空、俯冲震击或圣血俯冲期间击杀敌人 ({0}/{1})",
+    "en": "Slay foes while airborne, with Dive-Slam, or Sanguinary Descent ({0}/{1})"
+  },
+  "Oaths.Objective.IronHands": {
+    "zh": "血量不低于50%或伺服护盾下击杀重甲/死灵/高血目标 ({0}/{1})",
+    "en": "Slay tough/armored/Necron foes at >=50% HP or under Servo-Aegis ({0}/{1})"
+  },
+  "Oaths.Objective.Ultramarines": {
+    "zh": "穿甲坚守并赢得 1 场正式防线防御战 ({0}/{1})",
+    "en": "Win 1 real Front Defense battle while armored ({0}/{1})"
+  },
+  "Oaths.Objective.Salamanders": {
+    "zh": "击杀处于燃烧或浸油状态的敌人 ({0}/{1})",
+    "en": "Slay burning or oiled foes ({0}/{1})"
+  },
+  "Oaths.Objective.RavenGuard": {
+    "zh": "暴击斩杀或在暗影闪袭战技期间击杀敌人 ({0}/{1})",
+    "en": "Score critical kills or kills during Shadowstep Blitz ({0}/{1})"
+  },
+  "Oaths.Objective.EmperorsChildren": {
+    "zh": "不受任何伤害连续击杀敌人（受伤重置） ({0}/{1})",
+    "en": "Slay foes in a row without taking damage (resets on hit) ({0}/{1})"
+  },
+  "Oaths.Objective.IronWarriors": {
+    "zh": "击杀破甲(灵液)目标或用攻城炮火/爆弹枪/雷霆战锤击杀 ({0}/{1})",
+    "en": "Slay Ichor-broken foes or with Siege Barrage/Bolter/Thunder Hammer ({0}/{1})"
+  },
+  "Oaths.Objective.NightLords": {
+    "zh": "在夜间或对受恐惧印记影响的敌人完成击杀 ({0}/{1})",
+    "en": "Slay foes at night or afflicted by Night Lords Terror ({0}/{1})"
+  },
+  "Oaths.Objective.WorldEaters": {
+    "zh": "低于75%生命或屠夫之钉狂暴下用近战/战技击杀 ({0}/{1})",
+    "en": "Slay foes with Melee/Art while below 75% HP or Rampaging ({0}/{1})"
+  },
+  "Oaths.Objective.DeathGuard": {
+    "zh": "击杀中毒、酸毒、灵液或咒火缠身的敌人 ({0}/{1})",
+    "en": "Slay poisoned, venomed, ichor, or cursed-flame foes ({0}/{1})"
+  },
+  "Oaths.Objective.ThousandSons": {
+    "zh": "使用魔法武器或灵能幻刃战技击杀敌人 ({0}/{1})",
+    "en": "Slay foes with Magic weapons or Kinesis Phantom Blades ({0}/{1})"
+  },
+  "Oaths.Objective.SonsOfHorus": {
+    "zh": "斩首积分：300+血精英+1，正式首领+4 ({0}/{1})",
+    "en": "Speartip points: 300+ HP elite +1, real Boss +4 ({0}/{1})"
+  },
+  "Oaths.Objective.WordBearers": {
+    "zh": "击杀受黑暗连祷、暗影焰或咒火影响的敌人 ({0}/{1})",
+    "en": "Slay foes under Dark Litany, Shadowflame, or Cursed Inferno ({0}/{1})"
+  },
+  "Oaths.Objective.AlphaLegion": {
+    "zh": "在 22 格外远距狙杀或由九头蛇诱饵击杀敌人 ({0}/{1})",
+    "en": "Slay foes from 22+ tiles away or with Hydra Decoys ({0}/{1})"
+  },
+  "Oaths.Objective.BlackTemplars": {
+    "zh": "用帝国近战武器或在远征誓言战技期间近战击杀 ({0}/{1})",
+    "en": "Slay foes with Imperial melee weapons or during Crusader's Vow ({0}/{1})"
+  },
+  "Oaths.Objective.GreyKnights": {
+    "zh": "驱逐混沌战士、战帮或恶魔敌人 ({0}/{1})",
+    "en": "Banish Chaos Marines, Warbands, or Daemon foes ({0}/{1})"
+  },
+  "Oaths.Objective.Deathwatch": {
+    "zh": "清除泰伦虫族、太空死灵或异形入侵者 ({0}/{1})",
+    "en": "Purge Tyranid, Necron, or Xenos foes ({0}/{1})"
+  },
+  "Oaths.Objective.BlackLegion": {
+    "zh": "达成战帅凯旋：击杀正式首领或赢得正式防线战 ({0}/{1})",
+    "en": "Claim triumphs: slay a real Boss or win a real Front Defense ({0}/{1})"
+  },
+  "Oaths.Objective.BloodRavens": {
+    "zh": "击杀预视标记目标或以魔法/远程暴击斩杀 ({0}/{1})",
+    "en": "Slay Prescience-marked foes or score Magic/Ranged crit kills ({0}/{1})"
+  },
+  "Oaths.Objective.Carcharodons": {
+    "zh": "用近战或虚空鲨袭处决流血或半血以下目标 ({0}/{1})",
+    "en": "Execute bleeding or <=50% HP foes with Melee or Void Shark Ambush ({0}/{1})"
+  },
+  "Oaths.Trait.DarkAngels": {
+    "zh": "等离子圣化",
+    "en": "Plasma Consecration"
+  },
+  "Oaths.Trait.WhiteScars": {
+    "zh": "巧高里斯疾风",
+    "en": "Chogorian Gale"
+  },
+  "Oaths.Trait.SpaceWolves": {
+    "zh": "芬里斯狼心",
+    "en": "Heart of Fenris"
+  },
+  "Oaths.Trait.ImperialFists": {
+    "zh": "泰拉禁卫壁垒",
+    "en": "Praetorian Bastion"
+  },
+  "Oaths.Trait.BloodAngels": {
+    "zh": "圣血迅捷",
+    "en": "Sanguinary Alacrity"
+  },
+  "Oaths.Trait.IronHands": {
+    "zh": "义体演算",
+    "en": "Bionic Calculus"
+  },
+  "Oaths.Trait.Ultramarines": {
+    "zh": "阿斯塔特圣典精通",
+    "en": "Codex Astartes Mastery"
+  },
+  "Oaths.Trait.Salamanders": {
+    "zh": "普罗米修斯淬火",
+    "en": "Promethean Tempering"
+  },
+  "Oaths.Trait.RavenGuard": {
+    "zh": "幽影突袭",
+    "en": "Wraith-Slip Precision"
+  },
+  "Oaths.Trait.EmperorsChildren": {
+    "zh": "完美交响",
+    "en": "Symphony of Perfection"
+  },
+  "Oaths.Trait.IronWarriors": {
+    "zh": "攻城消耗战",
+    "en": "Siegecraft Attrition"
+  },
+  "Oaths.Trait.NightLords": {
+    "zh": "披戴午夜",
+    "en": "In Midnight Clad"
+  },
+  "Oaths.Trait.WorldEaters": {
+    "zh": "猩红狂热",
+    "en": "Crimson Fervor"
+  },
+  "Oaths.Trait.DeathGuard": {
+    "zh": "坚韧不腐",
+    "en": "Disgustingly Resilient"
+  },
+  "Oaths.Trait.ThousandSons": {
+    "zh": "鸦灵奥术",
+    "en": "Corvidae Arcana"
+  },
+  "Oaths.Trait.SonsOfHorus": {
+    "zh": "矛尖斩首",
+    "en": "Speartip Command"
+  },
+  "Oaths.Trait.WordBearers": {
+    "zh": "毁灭圣约",
+    "en": "Covenant of Ruin"
+  },
+  "Oaths.Trait.AlphaLegion": {
+    "zh": "幽灵协议",
+    "en": "Ghost Protocol"
+  },
+  "Oaths.Trait.BlackTemplars": {
+    "zh": "迎战万难",
+    "en": "Accept Any Challenge"
+  },
+  "Oaths.Trait.GreyKnights": {
+    "zh": "泰坦灵能圣盾",
+    "en": "Aegis of Titan"
+  },
+  "Oaths.Trait.Deathwatch": {
+    "zh": "特种弹药精通",
+    "en": "Special-Issue Mastery"
+  },
+  "Oaths.Trait.BlackLegion": {
+    "zh": "掠夺者印记",
+    "en": "Mark of the Despoiler"
+  },
+  "Oaths.Trait.BloodRavens": {
+    "zh": "先知洞察",
+    "en": "Foreknowledge"
+  },
+  "Oaths.Trait.Carcharodons": {
+    "zh": "虚空掠食者",
+    "en": "Void Apex Predator"
+  },
+  "Oaths.Reward.DarkAngels": {
+    "zh": "等离子圣化：等离子蓄热-20%、散热+35%，远程+8穿甲与+8%暴击",
+    "en": "Plasma Consecration: -20% plasma heat, +35% cooling, +8 ranged pen & +8% crit"
+  },
+  "Oaths.Reward.WhiteScars": {
+    "zh": "巧高里斯疾风：移速+14%、加速更敏锐，高速移动时伤害+10%",
+    "en": "Chogorian Gale: +14% move speed, sharper acceleration, +10% damage at high speed"
+  },
+  "Oaths.Reward.SpaceWolves": {
+    "zh": "芬里斯狼心：近战攻速+12%、近战附带霜火，近距击杀回血4点",
+    "en": "Heart of Fenris: +12% melee speed, melee inflicts Frostburn, close kills heal 4 HP"
+  },
+  "Oaths.Reward.ImperialFists": {
+    "zh": "泰拉禁卫壁垒：防御+10、减伤+6%、免疫击退，立足地面时伤害+10%",
+    "en": "Praetorian Bastion: +10 defense, +6% endurance, no knockback, +10% grounded damage"
+  },
+  "Oaths.Reward.BloodAngels": {
+    "zh": "圣血迅捷：近战伤害+12%、跃升增强，空中近战+8%暴击，近战击杀短暂回血",
+    "en": "Sanguinary Alacrity: +12% melee dmg, stronger leap, +8% air melee crit, melee kill regen"
+  },
+  "Oaths.Reward.IronHands": {
+    "zh": "义体演算：防御+8、减伤+6%，生命>=60%时伤害+10%且穿甲+12",
+    "en": "Bionic Calculus: +8 defense, +6% endurance, +10% damage & +12 armor pen at >=60% HP"
+  },
+  "Oaths.Reward.Ultramarines": {
+    "zh": "阿斯塔特圣典精通：全伤害+7%、暴击+6%、移速+8%，军团战技冷却-8%",
+    "en": "Codex Astartes Mastery: +7% damage, +6% crit, +8% speed, -8% Legion Art cooldown"
+  },
+  "Oaths.Reward.Salamanders": {
+    "zh": "普罗米修斯淬火：防御+6、免疫灼烧，攻击点燃目标并对燃烧/浸油敌伤害+10%",
+    "en": "Promethean Tempering: +6 defense, burn immune, attacks ignite & +10% dmg vs burning"
+  },
+  "Oaths.Reward.RavenGuard": {
+    "zh": "幽影突袭：仇恨-350、暴击+10%、移速+10%，穿甲+12且暴击伤害+8%",
+    "en": "Wraith-Slip Precision: -350 aggro, +10% crit, +10% speed, +12 pen & +8% crit damage"
+  },
+  "Oaths.Reward.EmperorsChildren": {
+    "zh": "完美交响：攻速+12%、移速+8%，生命>=90%时伤害+12%与暴击+6%",
+    "en": "Symphony of Perfection: +12% attack speed, +8% speed, +12% dmg & +6% crit at >=90% HP"
+  },
+  "Oaths.Reward.IronWarriors": {
+    "zh": "攻城消耗战：穿甲+14、远程伤害+10%、防御+6%，对首领与高防敌伤害+12%",
+    "en": "Siegecraft Attrition: +14 armor pen, +10% ranged dmg, +6 def, +12% vs bosses/heavy armor"
+  },
+  "Oaths.Reward.NightLords": {
+    "zh": "披戴午夜：夜间或地下伤害+10%/暴击+8%，对恐惧/混乱/流血目标伤害+12%",
+    "en": "In Midnight Clad: +10% dmg & +8% crit at night/underground, +12% vs Terror/bleed/confused"
+  },
+  "Oaths.Reward.WorldEaters": {
+    "zh": "猩红狂热：近战攻速+10%、近战伤害+10%且随失血最高再+14%，近战击杀回血3点",
+    "en": "Crimson Fervor: +10% melee speed, +10-24% melee dmg as HP drops, melee kills heal 3 HP"
+  },
+  "Oaths.Reward.DeathGuard": {
+    "zh": "坚韧不腐：免疫中毒与酸毒、减伤+8%、生命恢复+3，对中毒/破甲敌伤害+10%",
+    "en": "Disgustingly Resilient: poison/venom immune, +8% endurance, +3 regen, +10% vs blighted"
+  },
+  "Oaths.Reward.ThousandSons": {
+    "zh": "鸦灵奥术：魔法伤害+12%、魔力上限+40、魔耗-12%、魔力恢复提升",
+    "en": "Corvidae Arcana: +12% magic damage, +40 max mana, -12% mana cost, faster mana regen"
+  },
+  "Oaths.Reward.SonsOfHorus": {
+    "zh": "矛尖斩首：穿甲+12、暴击+8%，对首领及300+血精英目标伤害+12%",
+    "en": "Speartip Command: +12 armor pen, +8% crit, +12% damage vs bosses & 300+ HP elites"
+  },
+  "Oaths.Reward.WordBearers": {
+    "zh": "毁灭圣约：魔法伤害+10%、全伤害+5%，击杀减益敌人后3秒暴击+8%/移速+12%",
+    "en": "Covenant of Ruin: +10% magic & +5% all dmg; killing debuffed foes grants +8% crit & +12% speed"
+  },
+  "Oaths.Reward.AlphaLegion": {
+    "zh": "幽灵协议：仇恨-400、远程伤害+8%/暴击+8%，对20格外目标伤害+12%",
+    "en": "Ghost Protocol: -400 aggro, +8% ranged dmg/crit, +12% damage at 20+ tiles"
+  },
+  "Oaths.Reward.BlackTemplars": {
+    "zh": "迎战万难：近战伤害+12%/攻速+8%、免疫击退混乱，持近战武器时防御+8",
+    "en": "Accept Any Challenge: +12% melee dmg, +8% speed, no KB/confused, +8 def holding melee"
+  },
+  "Oaths.Reward.GreyKnights": {
+    "zh": "泰坦灵能圣盾：减伤+8%、免疫混乱/咒火/暗影焰，对混沌恶魔与首领伤害+12%",
+    "en": "Aegis of Titan: +8% endurance, immune to chaos debuffs, +12% dmg vs Chaos/Daemons/Bosses"
+  },
+  "Oaths.Reward.Deathwatch": {
+    "zh": "特种弹药精通：穿甲+10、远程暴击+8%，对泰伦/死灵等异形与首领伤害+14%",
+    "en": "Special-Issue Mastery: +10 armor pen, +8% ranged crit, +14% dmg vs Xenos & Bosses"
+  },
+  "Oaths.Reward.BlackLegion": {
+    "zh": "掠夺者印记：全伤害+10%、穿甲+12、暴击+6%、减伤+5%",
+    "en": "Mark of the Despoiler: +10% all damage, +12 armor pen, +6% crit, +5% endurance"
+  },
+  "Oaths.Reward.BloodRavens": {
+    "zh": "先知洞察：全暴击+10%、魔法与远程伤害+8%，对标记或减益目标伤害+10%",
+    "en": "Foreknowledge: +10% crit, +8% magic/ranged dmg, +10% damage vs marked or debuffed foes"
+  },
+  "Oaths.Reward.Carcharodons": {
+    "zh": "虚空掠食者：穿甲+10、近战施加链锯流血，对生命<=50%敌人伤害+15%",
+    "en": "Void Apex Predator: +10 armor pen, melee inflicts Chainsaw Bleed, +15% dmg vs <=50% HP foes"
+  }
+}

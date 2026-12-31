@@ -1,0 +1,42 @@
+Terraria-style chunky 2D pixel art character modeling sheet for "Fall of Terra", an original dark gothic sci-fi action platformer. Exactly 4 columns by 2 rows (8 equal invisible cells) on a 100% solid flat brilliant magenta (#FF00FF) background. NO borders, NO dividing lines, NO frames, NO boxes, NO text, NO numbers, NO labels, NO UI, NO ground shadows, NO pedestals, NO weapons, NO detached FX.
+
+Use the attached 2x4 layout guide image as a layout-only reference to understand the exact 4 columns, 2 rows, equal invisible frame slots, horizontal centering, common bottom feet line, and generous safe padding. Do NOT reproduce any part of the layout guide: no boxes, no blue safe-area lines, no dashed crosshairs, no white background.
+Use the attached pixel armor sprite (power-idle.png) ONLY as a reference for chunky Terraria pixel-art proportions, compact heroic silhouette density, crisp stepped edges, and bold lighting planes. Do NOT copy its blue armor design or recolor it; every one of the 8 suits below must be a completely original armor silhouette with zero copyrighted logos, emblems, wings-and-skulls, aquilas, chaos stars, or IP symbols.
+
+SHARED POSE, PROPORTIONS, AND STYLE FOR ALL 8 CELLS:
+- Every cell contains ONE isolated full-body armored warrior standing idle in a level side view facing RIGHT with a slight 3/4 turn (~70 degrees) exposing part of the chest plate.
+- Empty-handed, both armored arms lowered naturally at the sides in a braced ready stance. No held weapons, no shields in hand, no glowing aura halos, no floating sparks or dust.
+- Identical standing visual height in all 8 cells, flat boots resting on the exact same horizontal bottom baseline in every cell, figure width-to-height ratio roughly 0.68–0.72.
+- Chunky Terraria heroic proportions: helmet/head ~30% of height, armored torso/shoulders ~40% of height, greaves and boots ~30% of height.
+- Crisp dark seam boundaries separating helmet/shoulders, waistline, and thighs/boots. Both boots slightly staggered front and back with a clear narrow magenta gap between the legs/boots.
+- Compact silhouettes: no wide outstretched wings, no tall thin antennas, no long flowing capes hiding the legs. Each entire figure fits comfortably inside the central ~70% safe zone of its cell with generous solid magenta margin on all four sides and zero cropping.
+- Art style: chunky hand-pixeled Terraria pixel art, industrial gothic metallic volume, clean stepped pixel edges, thick closed dark indigo-black outer keyline (#12101C), overhead top-down lighting, large clean flat light/mid/shadow planes with minimal crisp highlights. Narrow bright glowing eye slits. NO noisy micro-texture, NO anti-aliasing, NO smooth painterly gradients, NO bloom halos, NO random floating pixels.
+
+ROW 1 (LEFT TO RIGHT):
+1) Row 1, Column 1 (Suit 26 — Sacred Flame Battle Nun):
+Slender dark plum-charcoal gothic plate armor (#2A222E) with warm parchment-ivory trim (#E8E0CA) and glowing amber-orange narrow eye slit (#FF9436). Compact pointed gothic visor helmet with a short sculpted ivory brow crest (original floral-flame ridge, no IP emblem); slim corseted dark breastplate with vertical ivory trim and neat rounded dark pauldrons edged in ivory; short split ivory waist tabard kept high enough that both slim dark greaves and staggered ivory-trimmed armored boots are clearly separated; compact curved back collar ornament tucked close behind the shoulders.
+
+2) Row 1, Column 2 (Suit 27 — Cybernetic Forge Acolyte):
+Deep crimson forge-red plate and hooded mantle (#A82428) with antique brass-gold trim (#CAA04A) and bright mint-cyan glowing bionic eye optics (#5CF2CA). Peaked crimson cloth cowl hood framing an angular dark-steel cybernetic respirator mask with narrow glowing mint-cyan ocular slits; bolted layered brass-and-iron shoulder pads; ribbed bionic steel chest armor with dark pipes and brass banding; compact articulated metallic servo-clamps tucked closely behind the back (not sticking out wide); exposed mechanical piston legs with brass knee joints and heavy metal boots.
+
+3) Row 1, Column 3 (Suit 28 — Bastion God-Engine Heavy Suit):
+Massive hulking fortress-heavy silhouette in steel-navy slate plate (#344866) with thick regal gold armor trim (#E0B444) and glowing sky-cyan recessed visor slit (#58DAFF). Flat-topped crenellated castle-battlement crown helmet with blocky merlon teeth along the top brow; colossal boxy bunker pauldrons with thick gold bevel trim; towering armored reactor carapace housing rising snugly behind the neck; blocky fortified chestplate with a recessed horizontal cyan reactor core bar; thick hydraulic armored block greaves and giant flat stomping heavy sabatons.
+
+4) Row 1, Column 4 (Suit 29 — Horned Rift Warhost Plate):
+Menacing spiky dark void-plum charcoal armor (#2C1E38) with burnished tarnished brass-gold barbed trim (#C89438) and fierce pale ice-lavender glowing eye slit (#D8B4FF, cool pale violet-white, NOT magenta). Angular horned combat helmet with twin compact upward-curving ridged dark brass horns well inside the top margin; aggressive jagged spiked pauldrons with barbed bronze rims and short spikes; segmented dark spiked breastplate with angular brass ribs (no eight-pointed star symbol); compact spiked dorsal vent pack; sharp ridged dark greaves and armored clawed boots.
+
+ROW 2 (LEFT TO RIGHT):
+5) Row 2, Column 1 (Suit 30 — Bio-Chitin Hive Carapace):
+Organic alien insectoid exoskeleton armor in deep hive-purple chitin (#602A7A) with layered pale bone-ivory armor plates (#E0D2AE) and glowing acid lime-green narrow slit eyes (#A8F444). Swept-back crested organic bone-and-purple carapace head with articulated mandible jawplates; overlapping segmented curved chitin shoulder shells; compact hunched dorsal bio-vent chimneys on upper back; rib-like interlocking pale bone chest plates over purple bio-carapace; angled predatory digitigrade-styled bone-and-chitin legs and dark taloned feet with a clean gap between legs.
+
+6) Row 2, Column 2 (Suit 31 — Ancient Tomb Living-Metal Automaton):
+Lean, sharp geometric metallic skeleton-armor in dark gunmetal-jade steel (#2C3838) with antique tomb bronze-gold trim (#D2AA48) and glowing emerald-green slit eyes (#38FF7A). Angular geometric pharaonic death-mask helmet topped with a flat stepped trapezoidal gold crown crest and sunken glowing green eye slits; sharp beveled trapezoidal metal shoulder plates; sculpted dark metallic skeletal ribcage chest with a crisp glowing emerald-green vertical core bar; compact angular spine-rib collar behind shoulders; lean skeletal gunmetal piston legs with gold kneecaps and narrow angular metal feet.
+
+7) Row 2, Column 3 (Suit 32 — Heavy Riveted Scrap-Iron Plate):
+Chunky brutalist asymmetrical heavy bolted scrap-metal armor in weathered iron-brown (#5E564A) with bold olive-green warpaint plates (#4E8E36) and fiery furnace-orange glowing eye slit (#FF7C28). Thick bucket-style iron helmet with a heavy bolted vertical-slat iron jaw grate and two stubby riveted iron plates on top; oversized asymmetrical mismatched chunky riveted pauldrons with bold rivets and olive-green painted trim; bulky welded scrap-iron breastplate with coarse bolt heads and a small dark-and-light checker strip; stubby dark iron exhaust stack tucked tight behind shoulder; thick bolted scrap-iron stompa greaves and heavy blocky boots.
+
+8) Row 2, Column 4 (Suit 33 — Sleek Azure High-Tech Battlesuit):
+Clean futuristic angular mecha battlesuit in azure ceramic-blue (#2C72AC) with crisp matte white trim (#E6EEF4) and bright sky-cyan optical visor lens (#48F2FF). Sleek geometric white-and-azure sensor helmet with a sharp recessed glowing cyan optic lens and one compact swept-up sensor fin on the side of the head (well inside top margin); large clean rectangular white-bordered shield pauldron on the foreground shoulder; streamlined layered azure-and-white ceramic torso plates with clean panel seams; compact angled twin thruster jet-fins tucked behind shoulders; articulated angular reverse-jointed mecha shins and sleek split-toe high-tech armored boots.
+
+ABSOLUTE FINAL CHECK:
+100% solid flat magenta (#FF00FF) background everywhere with zero gradients, zero grid lines, zero borders, zero text, zero labels, zero shadows. All 8 warriors face RIGHT in the exact same empty-handed standing pose at the exact same height and baseline, fully inside their 4x2 grid slots with generous magenta margins around every single character.

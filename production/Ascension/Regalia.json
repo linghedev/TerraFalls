@@ -1,0 +1,966 @@
+{
+  "Ascension.Regalia.Title": {
+    "zh": "势力圣印战甲",
+    "en": "Faction Seal Regalia"
+  },
+  "Ascension.Regalia.SuitClassAstartes": {
+    "zh": "圣印动力战甲 · 整套激活阿斯塔特动力甲、喷射推进与冲刺/震地",
+    "en": "Regalia Power Armor · Full set activates Astartes Power Armor, Jump Jets & thruster maneuvers"
+  },
+  "Ascension.Regalia.SuitClassHeavy": {
+    "zh": "重型圣印战甲 · 整套激活终结者动力甲、铁光环与重装冲撞/震地",
+    "en": "Heavy Regalia Plate · Full set activates Terminator Power Armor, Iron Halo & heavy thruster maneuvers"
+  },
+  "Items.SealHelm00.DisplayName": {
+    "zh": "暗黑天使 · 兜帽翼盔",
+    "en": "Dark Angels Winged Cowl"
+  },
+  "Items.SealHelm00.Tooltip": {
+    "zh": "远程暴击率提高 8%，远程穿甲提高 6，获得夜视",
+    "en": "+8% ranged critical strike chance, +6 ranged armor penetration, Grants night vision"
+  },
+  "Items.SealHelm00.SetBonus": {
+    "zh": "远程伤害 +16%，防御 +8，减伤 +8%\n穿甲 +10，暴击 +6%，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n等离子过热持续加速冷却；远程暴击额外排出 10 点等离子热量",
+    "en": "+16% ranged damage, +8 defense, +8% endurance\n+10 armor pen, +6% crit, 20% ammo save\nAstartes Power Armor, Jump Jets, +0.8s wing flight, no fall damage\nContinuously accelerates plasma cooling; ranged crits vent 10 plasma heat"
+  },
+  "Items.SealBody00.DisplayName": {
+    "zh": "暗黑天使 · 圣袍胸甲",
+    "en": "Dark Angels Robed Cuirass"
+  },
+  "Items.SealBody00.Tooltip": {
+    "zh": "免疫击退，远程伤害提高 10%，生命上限提高 20，伤害减免提高 4%",
+    "en": "Prevents knockback, +10% ranged damage, +20 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs00.DisplayName": {
+    "zh": "暗黑天使 · 圣袍护腿",
+    "en": "Dark Angels Tabard Greaves"
+  },
+  "Items.SealLegs00.Tooltip": {
+    "zh": "移动速度提高 14%，跳跃高度提升，远程攻速提高 4%，暴击率提高 5%",
+    "en": "+14% movement speed, Increased jump height, +4% ranged attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm01.DisplayName": {
+    "zh": "白色疤痕 · 疾风顶盔",
+    "en": "White Scars Plumed Helm"
+  },
+  "Items.SealHelm01.Tooltip": {
+    "zh": "近战暴击率提高 7%，近战穿甲提高 4",
+    "en": "+7% melee critical strike chance, +4 melee armor penetration"
+  },
+  "Items.SealHelm01.SetBonus": {
+    "zh": "近战伤害 +14%，远程伤害 +10%，防御 +6，减伤 +6%\n穿甲 +6，暴击 +5%，近战攻速 +10%\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落\n移动速度越快，近战与远程伤害最高额外提高 18%",
+    "en": "+14% melee damage, +10% ranged damage, +6 defense, +6% endurance\n+6 armor pen, +5% crit, +10% melee speed\nAstartes Power Armor, Jump Jets, +1.2s wing flight, no fall damage\nHigh movement speed grants up to +18% bonus melee and ranged damage"
+  },
+  "Items.SealBody01.DisplayName": {
+    "zh": "白色疤痕 · 闪电战甲",
+    "en": "White Scars Storm Cuirass"
+  },
+  "Items.SealBody01.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 9%，伤害减免提高 3%",
+    "en": "Prevents knockback, +9% melee damage, +3% damage reduction"
+  },
+  "Items.SealLegs01.DisplayName": {
+    "zh": "白色疤痕 · 掠风护腿",
+    "en": "White Scars Gale Greaves"
+  },
+  "Items.SealLegs01.Tooltip": {
+    "zh": "移动速度提高 22%，跳跃高度提升，近战攻速提高 8%，暴击率提高 5%",
+    "en": "+22% movement speed, Increased jump height, +8% melee attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm02.DisplayName": {
+    "zh": "太空野狼 · 霜牙狼盔",
+    "en": "Space Wolves Lupine Helm"
+  },
+  "Items.SealHelm02.Tooltip": {
+    "zh": "近战暴击率提高 7%，近战穿甲提高 5，探测附近生物",
+    "en": "+7% melee critical strike chance, +5 melee armor penetration, Detects nearby creatures"
+  },
+  "Items.SealHelm02.SetBonus": {
+    "zh": "近战伤害 +18%，防御 +8，减伤 +8%\n穿甲 +8，暴击 +6%，近战攻速 +12%\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n近战攻击施加霜冻灼烧；近距击杀敌人回复 6 点生命",
+    "en": "+18% melee damage, +8 defense, +8% endurance\n+8 armor pen, +6% crit, +12% melee speed\nAstartes Power Armor, Jump Jets, +0.8s wing flight, no fall damage\nMelee attacks inflict Frostbite; close-range kills restore 6 life"
+  },
+  "Items.SealBody02.DisplayName": {
+    "zh": "太空野狼 · 狼裘胸甲",
+    "en": "Space Wolves Pelt Cuirass"
+  },
+  "Items.SealBody02.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 10%，生命上限提高 20，伤害减免提高 4%",
+    "en": "Prevents knockback, +10% melee damage, +20 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs02.DisplayName": {
+    "zh": "太空野狼 · 霜爪护腿",
+    "en": "Space Wolves Claw Greaves"
+  },
+  "Items.SealLegs02.Tooltip": {
+    "zh": "移动速度提高 16%，跳跃高度提升，近战攻速提高 8%，暴击率提高 4%",
+    "en": "+16% movement speed, Increased jump height, +8% melee attack speed, +4% critical strike chance"
+  },
+  "Items.SealHelm03.DisplayName": {
+    "zh": "帝国之拳 · 堡垒重盔",
+    "en": "Imperial Fists Bastion Helm"
+  },
+  "Items.SealHelm03.Tooltip": {
+    "zh": "全暴击率提高 6%，全穿甲提高 6，探测附近生物",
+    "en": "+6% critical strike chance, +6 armor penetration, Detects nearby creatures"
+  },
+  "Items.SealHelm03.SetBonus": {
+    "zh": "全伤害 +16%，防御 +12，减伤 +12%\n穿甲 +10，暴击 +5%，哨兵 +1\n终结者动力甲与铁光环、翼飞时长 +0.4 秒、免疫摔落\n立足地面时防御 +10 且全伤害 +16%；受击时向近身敌人反震",
+    "en": "+16% damage, +12 defense, +12% endurance\n+10 armor pen, +5% crit, +1 sentries\nTerminator Power Armor & Iron Halo, +0.4s wing flight, no fall damage\nStanding grounded grants +10 defense and +16% damage; retaliates on hit"
+  },
+  "Items.SealBody03.DisplayName": {
+    "zh": "帝国之拳 · 禁卫重甲",
+    "en": "Imperial Fists Bulwark Carapace"
+  },
+  "Items.SealBody03.Tooltip": {
+    "zh": "免疫击退，全伤害提高 10%，生命上限提高 60，伤害减免提高 6%",
+    "en": "Prevents knockback, +10% damage, +60 maximum life, +6% damage reduction"
+  },
+  "Items.SealLegs03.DisplayName": {
+    "zh": "帝国之拳 · 锚固重靴",
+    "en": "Imperial Fists Anchor Sabatons"
+  },
+  "Items.SealLegs03.Tooltip": {
+    "zh": "移动速度提高 6%，跳跃高度提升，暴击率提高 4%，免疫摔落伤害",
+    "en": "+6% movement speed, Increased jump height, +4% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm04.DisplayName": {
+    "zh": "圣血天使 · 圣光面甲",
+    "en": "Blood Angels Halo Mask"
+  },
+  "Items.SealHelm04.Tooltip": {
+    "zh": "近战暴击率提高 8%，近战穿甲提高 5",
+    "en": "+8% melee critical strike chance, +5 melee armor penetration"
+  },
+  "Items.SealHelm04.SetBonus": {
+    "zh": "近战伤害 +18%，防御 +8，减伤 +8%\n穿甲 +8，暴击 +6%，近战攻速 +8%\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.5 秒、免疫摔落\n滞空时近战伤害 +22%、近战暴击 +8%；近战击杀触发短暂生命涌动",
+    "en": "+18% melee damage, +8 defense, +8% endurance\n+8 armor pen, +6% crit, +8% melee speed\nAstartes Power Armor, Jump Jets, +1.5s wing flight, no fall damage\nAirborne melee gains +22% damage and +8% crit; melee kills trigger regen surge"
+  },
+  "Items.SealBody04.DisplayName": {
+    "zh": "圣血天使 · 羽翼胸甲",
+    "en": "Blood Angels Winged Cuirass"
+  },
+  "Items.SealBody04.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 11%，生命上限提高 20，伤害减免提高 4%",
+    "en": "Prevents knockback, +11% melee damage, +20 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs04.DisplayName": {
+    "zh": "圣血天使 · 翔翼护腿",
+    "en": "Blood Angels Sanguinary Greaves"
+  },
+  "Items.SealLegs04.Tooltip": {
+    "zh": "移动速度提高 16%，跳跃高度提升，近战攻速提高 8%，暴击率提高 5%",
+    "en": "+16% movement speed, Increased jump height, +8% melee attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm05.DisplayName": {
+    "zh": "钢铁之手 · 义眼重盔",
+    "en": "Iron Hands Bionic Helm"
+  },
+  "Items.SealHelm05.Tooltip": {
+    "zh": "远程暴击率提高 7%，远程穿甲提高 8，获得夜视，探测附近生物",
+    "en": "+7% ranged critical strike chance, +8 ranged armor penetration, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm05.SetBonus": {
+    "zh": "远程伤害 +14%，全伤害 +6%，防御 +10，减伤 +12%\n穿甲 +12，暴击 +5%，哨兵 +1，再生 +3\n终结者动力甲与铁光环、翼飞时长 +0.5 秒、免疫摔落\n生命不低于 50% 时全伤害 +15%、穿甲 +16",
+    "en": "+14% ranged damage, +6% damage, +10 defense, +12% endurance\n+12 armor pen, +5% crit, +1 sentries, +3 life regen\nTerminator Power Armor & Iron Halo, +0.5s wing flight, no fall damage\nAt >=50% life, grants +15% damage and +16 armor penetration"
+  },
+  "Items.SealBody05.DisplayName": {
+    "zh": "钢铁之手 · 伺服重甲",
+    "en": "Iron Hands Servo Carapace"
+  },
+  "Items.SealBody05.Tooltip": {
+    "zh": "免疫击退，远程伤害提高 10%，生命上限提高 50，伤害减免提高 6%",
+    "en": "Prevents knockback, +10% ranged damage, +50 maximum life, +6% damage reduction"
+  },
+  "Items.SealLegs05.DisplayName": {
+    "zh": "钢铁之手 · 活塞重腿",
+    "en": "Iron Hands Piston Greaves"
+  },
+  "Items.SealLegs05.Tooltip": {
+    "zh": "移动速度提高 8%，跳跃高度提升，远程攻速提高 4%，暴击率提高 4%，免疫摔落伤害",
+    "en": "+8% movement speed, Increased jump height, +4% ranged attack speed, +4% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm06.DisplayName": {
+    "zh": "极限战士 · 冠羽指挥盔",
+    "en": "Ultramarines Centurion Helm"
+  },
+  "Items.SealHelm06.Tooltip": {
+    "zh": "全暴击率提高 8%，全穿甲提高 6，法力上限提高 20，探测附近生物",
+    "en": "+8% critical strike chance, +6 armor penetration, +20 maximum mana, Detects nearby creatures"
+  },
+  "Items.SealHelm06.SetBonus": {
+    "zh": "全伤害 +16%，防御 +9，减伤 +9%\n穿甲 +10，暴击 +8%，全攻速 +6%，法力上限 +20，法耗 -12%，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n均衡全能战术增幅：兼顾弹药节约、法力消耗降低与稳态回复",
+    "en": "+16% damage, +9 defense, +9% endurance\n+10 armor pen, +8% crit, +6% speed, +20 max mana, -12% mana cost, 20% ammo save\nAstartes Power Armor, Jump Jets, +0.8s wing flight, no fall damage\nBalanced tactical mastery combining ammo conservation, lower mana cost, and steady regen"
+  },
+  "Items.SealBody06.DisplayName": {
+    "zh": "极限战士 · 圣典胸甲",
+    "en": "Ultramarines Codex Cuirass"
+  },
+  "Items.SealBody06.Tooltip": {
+    "zh": "免疫击退，全伤害提高 10%，生命上限提高 25，伤害减免提高 4%",
+    "en": "Prevents knockback, +10% damage, +25 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs06.DisplayName": {
+    "zh": "极限战士 · 凯旋护腿",
+    "en": "Ultramarines Triumph Greaves"
+  },
+  "Items.SealLegs06.Tooltip": {
+    "zh": "移动速度提高 15%，跳跃高度提升，全攻速提高 6%，暴击率提高 5%",
+    "en": "+15% movement speed, Increased jump height, +6% attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm07.DisplayName": {
+    "zh": "火蜥蜴 · 龙鳞熔炉盔",
+    "en": "Salamanders Drake Helm"
+  },
+  "Items.SealHelm07.Tooltip": {
+    "zh": "全暴击率提高 7%，全穿甲提高 6",
+    "en": "+7% critical strike chance, +6 armor penetration"
+  },
+  "Items.SealHelm07.SetBonus": {
+    "zh": "全伤害 +16%，防御 +10，减伤 +11%\n穿甲 +10，暴击 +5%\n终结者动力甲与铁光环、喷射跳、翼飞时长 +0.6 秒、免疫摔落\n免疫熔岩；所有攻击施加地狱火，对燃烧敌伤害 +18%，受击爆发热浪",
+    "en": "+16% damage, +10 defense, +11% endurance\n+10 armor pen, +5% crit\nTerminator Power Armor & Iron Halo, Jump Jets, +0.6s wing flight, no fall damage\nLava immune; all hits inflict Hellfire, +18% damage vs burning foes, heat burst when struck"
+  },
+  "Items.SealBody07.DisplayName": {
+    "zh": "火蜥蜴 · 火山重甲",
+    "en": "Salamanders Forge Carapace"
+  },
+  "Items.SealBody07.Tooltip": {
+    "zh": "免疫击退，全伤害提高 10%，生命上限提高 50，伤害减免提高 5%",
+    "en": "Prevents knockback, +10% damage, +50 maximum life, +5% damage reduction"
+  },
+  "Items.SealLegs07.DisplayName": {
+    "zh": "火蜥蜴 · 熔岩重靴",
+    "en": "Salamanders Magma Sabatons"
+  },
+  "Items.SealLegs07.Tooltip": {
+    "zh": "移动速度提高 10%，跳跃高度提升，全攻速提高 4%，暴击率提高 4%，免疫摔落伤害",
+    "en": "+10% movement speed, Increased jump height, +4% attack speed, +4% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm08.DisplayName": {
+    "zh": "暗鸦守卫 · 鸦喙潜影盔",
+    "en": "Raven Guard Corvus Helm"
+  },
+  "Items.SealHelm08.Tooltip": {
+    "zh": "近战暴击率提高 10%，近战穿甲提高 8，获得夜视，探测附近生物",
+    "en": "+10% melee critical strike chance, +8 melee armor penetration, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm08.SetBonus": {
+    "zh": "近战伤害 +14%，远程伤害 +10%，防御 +6，减伤 +6%\n穿甲 +14，暴击 +10%，近战攻速 +6%\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.3 秒、免疫摔落\n暴击伤害 +15%；暴击斩杀触发 3 秒影幕加速与隐匿",
+    "en": "+14% melee damage, +10% ranged damage, +6 defense, +6% endurance\n+14 armor pen, +10% crit, +6% melee speed\nAstartes Power Armor, Jump Jets, +1.3s wing flight, no fall damage\n+15% critical damage; critical kills grant 3s Shadow Veil speed and stealth"
+  },
+  "Items.SealBody08.DisplayName": {
+    "zh": "暗鸦守卫 · 影羽胸甲",
+    "en": "Raven Guard Shadow Cuirass"
+  },
+  "Items.SealBody08.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 10%，伤害减免提高 3%",
+    "en": "Prevents knockback, +10% melee damage, +3% damage reduction"
+  },
+  "Items.SealLegs08.DisplayName": {
+    "zh": "暗鸦守卫 · 疾影护腿",
+    "en": "Raven Guard Wraith Greaves"
+  },
+  "Items.SealLegs08.Tooltip": {
+    "zh": "移动速度提高 20%，跳跃高度提升，近战攻速提高 8%，暴击率提高 7%",
+    "en": "+20% movement speed, Increased jump height, +8% melee attack speed, +7% critical strike chance"
+  },
+  "Items.SealHelm09.DisplayName": {
+    "zh": "帝皇之子 · 华羽决斗盔",
+    "en": "Emperor's Children Plumed Helm"
+  },
+  "Items.SealHelm09.Tooltip": {
+    "zh": "魔法暴击率提高 9%，魔法穿甲提高 5，法力上限提高 30",
+    "en": "+9% magic critical strike chance, +5 magic armor penetration, +30 maximum mana"
+  },
+  "Items.SealHelm09.SetBonus": {
+    "zh": "魔法伤害 +16%，近战伤害 +12%，防御 +6，减伤 +6%\n穿甲 +8，暴击 +8%，魔法攻速 +12%，法力上限 +40，法耗 -12%\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落\n生命不低于 85% 时魔法与近战伤害 +20%、暴击 +10%；暴击可震晕非首领敌人",
+    "en": "+16% magic damage, +12% melee damage, +6 defense, +6% endurance\n+8 armor pen, +8% crit, +12% magic speed, +40 max mana, -12% mana cost\nAstartes Power Armor, Jump Jets, +1.1s wing flight, no fall damage\nAt >=85% life, +20% magic/melee damage and +10% crit; crits confuse non-boss foes"
+  },
+  "Items.SealBody09.DisplayName": {
+    "zh": "帝皇之子 · 音律胸甲",
+    "en": "Emperor's Children Filigree Cuirass"
+  },
+  "Items.SealBody09.Tooltip": {
+    "zh": "免疫击退，魔法伤害提高 10%，伤害减免提高 3%",
+    "en": "Prevents knockback, +10% magic damage, +3% damage reduction"
+  },
+  "Items.SealLegs09.DisplayName": {
+    "zh": "帝皇之子 · 迅捷护腿",
+    "en": "Emperor's Children Duelist Greaves"
+  },
+  "Items.SealLegs09.Tooltip": {
+    "zh": "移动速度提高 18%，跳跃高度提升，魔法攻速提高 10%，暴击率提高 6%",
+    "en": "+18% movement speed, Increased jump height, +10% magic attack speed, +6% critical strike chance"
+  },
+  "Items.SealHelm10.DisplayName": {
+    "zh": "钢铁勇士 · 铁栅攻城盔",
+    "en": "Iron Warriors Grate Helm"
+  },
+  "Items.SealHelm10.Tooltip": {
+    "zh": "远程暴击率提高 7%，远程穿甲提高 10，探测附近生物",
+    "en": "+7% ranged critical strike chance, +10 ranged armor penetration, Detects nearby creatures"
+  },
+  "Items.SealHelm10.SetBonus": {
+    "zh": "远程伤害 +18%，防御 +10，减伤 +10%\n穿甲 +16，暴击 +6%，远程攻速 +4%，哨兵 +1，20% 几率省弹\n终结者动力甲与铁光环、翼飞时长 +0.4 秒、免疫摔落\n攻击施加灵液破甲，对首领与高防敌人伤害 +16%",
+    "en": "+18% ranged damage, +10 defense, +10% endurance\n+16 armor pen, +6% crit, +4% ranged speed, +1 sentries, 20% ammo save\nTerminator Power Armor & Iron Halo, +0.4s wing flight, no fall damage\nHits inflict Ichor armor shred; +16% damage against bosses and armored foes"
+  },
+  "Items.SealBody10.DisplayName": {
+    "zh": "钢铁勇士 · 警戒重甲",
+    "en": "Iron Warriors Hazard Carapace"
+  },
+  "Items.SealBody10.Tooltip": {
+    "zh": "免疫击退，远程伤害提高 11%，生命上限提高 45，伤害减免提高 5%",
+    "en": "Prevents knockback, +11% ranged damage, +45 maximum life, +5% damage reduction"
+  },
+  "Items.SealLegs10.DisplayName": {
+    "zh": "钢铁勇士 · 壕沟重靴",
+    "en": "Iron Warriors Trench Sabatons"
+  },
+  "Items.SealLegs10.Tooltip": {
+    "zh": "移动速度提高 8%，跳跃高度提升，远程攻速提高 4%，暴击率提高 4%，免疫摔落伤害",
+    "en": "+8% movement speed, Increased jump height, +4% ranged attack speed, +4% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm11.DisplayName": {
+    "zh": "午夜领主 · 蝠翼恐吓盔",
+    "en": "Night Lords Terror Helm"
+  },
+  "Items.SealHelm11.Tooltip": {
+    "zh": "近战暴击率提高 9%，近战穿甲提高 6，获得夜视，探测附近生物",
+    "en": "+9% melee critical strike chance, +6 melee armor penetration, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm11.SetBonus": {
+    "zh": "近战伤害 +16%，防御 +7，减伤 +7%\n穿甲 +10，暴击 +8%，近战攻速 +8%\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落\n夜间或地下伤害 +18%、暴击 +12%；攻击施加暗影焰，对减益敌伤害 +18%",
+    "en": "+16% melee damage, +7 defense, +7% endurance\n+10 armor pen, +8% crit, +8% melee speed\nAstartes Power Armor, Jump Jets, +1.2s wing flight, no fall damage\nAt night or underground +18% damage and +12% crit; inflicts Shadowflame and +18% vs debuffed foes"
+  },
+  "Items.SealBody11.DisplayName": {
+    "zh": "午夜领主 · 午夜胸甲",
+    "en": "Night Lords Midnight Cuirass"
+  },
+  "Items.SealBody11.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 10%，生命上限提高 10，伤害减免提高 3%",
+    "en": "Prevents knockback, +10% melee damage, +10 maximum life, +3% damage reduction"
+  },
+  "Items.SealLegs11.DisplayName": {
+    "zh": "午夜领主 · 利爪护腿",
+    "en": "Night Lords Talon Greaves"
+  },
+  "Items.SealLegs11.Tooltip": {
+    "zh": "移动速度提高 18%，跳跃高度提升，近战攻速提高 8%，暴击率提高 6%",
+    "en": "+18% movement speed, Increased jump height, +8% melee attack speed, +6% critical strike chance"
+  },
+  "Items.SealHelm12.DisplayName": {
+    "zh": "吞世者 · 屠夫双冠盔",
+    "en": "World Eaters Butcher Helm"
+  },
+  "Items.SealHelm12.Tooltip": {
+    "zh": "近战暴击率提高 8%，近战穿甲提高 8",
+    "en": "+8% melee critical strike chance, +8 melee armor penetration"
+  },
+  "Items.SealHelm12.SetBonus": {
+    "zh": "近战伤害 +20%，防御 +6，减伤 +8%\n穿甲 +10，暴击 +6%，近战攻速 +14%\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n随失血最高额外提高 24% 近战伤害；近战施加链锯流血，近战击杀回血 6 点",
+    "en": "+20% melee damage, +6 defense, +8% endurance\n+10 armor pen, +6% crit, +14% melee speed\nAstartes Power Armor, Jump Jets, +0.8s wing flight, no fall damage\nUp to +24% extra melee damage as life drops; melee inflicts bleed and kills restore 6 life"
+  },
+  "Items.SealBody12.DisplayName": {
+    "zh": "吞世者 · 链颅胸甲",
+    "en": "World Eaters Bloodplate"
+  },
+  "Items.SealBody12.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 12%，生命上限提高 30，伤害减免提高 4%",
+    "en": "Prevents knockback, +12% melee damage, +30 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs12.DisplayName": {
+    "zh": "吞世者 · 狂奔护腿",
+    "en": "World Eaters Charge Greaves"
+  },
+  "Items.SealLegs12.Tooltip": {
+    "zh": "移动速度提高 16%，跳跃高度提升，近战攻速提高 12%，暴击率提高 5%",
+    "en": "+16% movement speed, Increased jump height, +12% melee attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm13.DisplayName": {
+    "zh": "死亡守卫 · 独角毒面盔",
+    "en": "Death Guard Plague Helm"
+  },
+  "Items.SealHelm13.Tooltip": {
+    "zh": "全暴击率提高 5%，全穿甲提高 6",
+    "en": "+5% critical strike chance, +6 armor penetration"
+  },
+  "Items.SealHelm13.SetBonus": {
+    "zh": "全伤害 +14%，防御 +12，减伤 +14%\n穿甲 +8，暴击 +4%，再生 +5\n终结者动力甲与铁光环、翼飞时长 +0.3 秒、免疫摔落\n攻击施加酸毒，对中毒/酸毒/灵液敌人伤害 +15%，极高生命恢复与全毒免疫",
+    "en": "+14% damage, +12 defense, +14% endurance\n+8 armor pen, +4% crit, +5 life regen\nTerminator Power Armor & Iron Halo, +0.3s wing flight, no fall damage\nHits inflict Venom; +15% damage vs poisoned/venomed/ichor foes with heavy regen and toxin immunity"
+  },
+  "Items.SealBody13.DisplayName": {
+    "zh": "死亡守卫 · 腐铠重甲",
+    "en": "Death Guard Blight Carapace"
+  },
+  "Items.SealBody13.Tooltip": {
+    "zh": "免疫击退，全伤害提高 9%，生命上限提高 70，伤害减免提高 7%",
+    "en": "Prevents knockback, +9% damage, +70 maximum life, +7% damage reduction"
+  },
+  "Items.SealLegs13.DisplayName": {
+    "zh": "死亡守卫 · 锈蚀重靴",
+    "en": "Death Guard Corroded Sabatons"
+  },
+  "Items.SealLegs13.Tooltip": {
+    "zh": "移动速度提高 5%，跳跃高度提升，暴击率提高 4%，免疫摔落伤害",
+    "en": "+5% movement speed, Increased jump height, +4% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm14.DisplayName": {
+    "zh": "千子 · 法老冠冕盔",
+    "en": "Thousand Sons Nemes Helm"
+  },
+  "Items.SealHelm14.Tooltip": {
+    "zh": "魔法暴击率提高 9%，魔法穿甲提高 6，法力上限提高 60，获得夜视，探测附近生物",
+    "en": "+9% magic critical strike chance, +6 magic armor penetration, +60 maximum mana, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm14.SetBonus": {
+    "zh": "魔法伤害 +22%，防御 +7，减伤 +8%\n穿甲 +12，暴击 +10%，法力上限 +80，法耗 -20%\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落\n大幅强化法力回复速率与法力上限，奥术施法连绵不绝",
+    "en": "+22% magic damage, +7 defense, +8% endurance\n+12 armor pen, +10% crit, +80 max mana, -20% mana cost\nAstartes Power Armor, Jump Jets, +1.1s wing flight, no fall damage\nGreatly accelerates mana regeneration and reserves for relentless arcane casting"
+  },
+  "Items.SealBody14.DisplayName": {
+    "zh": "千子 · 圣甲虫法袍甲",
+    "en": "Thousand Sons Arcana Cuirass"
+  },
+  "Items.SealBody14.Tooltip": {
+    "zh": "免疫击退，魔法伤害提高 11%，伤害减免提高 4%",
+    "en": "Prevents knockback, +11% magic damage, +4% damage reduction"
+  },
+  "Items.SealLegs14.DisplayName": {
+    "zh": "千子 · 秘法护腿",
+    "en": "Thousand Sons Rubric Greaves"
+  },
+  "Items.SealLegs14.Tooltip": {
+    "zh": "移动速度提高 14%，跳跃高度提升，魔法攻速提高 6%，暴击率提高 6%",
+    "en": "+14% movement speed, Increased jump height, +6% magic attack speed, +6% critical strike chance"
+  },
+  "Items.SealHelm15.DisplayName": {
+    "zh": "荷鲁斯之子 · 战帅冠盔",
+    "en": "Sons of Horus Warmaster Helm"
+  },
+  "Items.SealHelm15.Tooltip": {
+    "zh": "全暴击率提高 9%，全穿甲提高 10，探测附近生物",
+    "en": "+9% critical strike chance, +10 armor penetration, Detects nearby creatures"
+  },
+  "Items.SealHelm15.SetBonus": {
+    "zh": "全伤害 +18%，防御 +10，减伤 +11%\n穿甲 +14，暴击 +8%，全攻速 +6%\n终结者动力甲与铁光环、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n对首领及 300 血以上精英目标伤害 +18%",
+    "en": "+18% damage, +10 defense, +11% endurance\n+14 armor pen, +8% crit, +6% speed\nTerminator Power Armor & Iron Halo, Jump Jets, +0.8s wing flight, no fall damage\n+18% damage against bosses and high-life elite targets"
+  },
+  "Items.SealBody15.DisplayName": {
+    "zh": "荷鲁斯之子 · 矛尖重甲",
+    "en": "Sons of Horus Speartip Carapace"
+  },
+  "Items.SealBody15.Tooltip": {
+    "zh": "免疫击退，全伤害提高 11%，生命上限提高 50，伤害减免提高 5%",
+    "en": "Prevents knockback, +11% damage, +50 maximum life, +5% damage reduction"
+  },
+  "Items.SealLegs15.DisplayName": {
+    "zh": "荷鲁斯之子 · 先锋重靴",
+    "en": "Sons of Horus Vanguard Sabatons"
+  },
+  "Items.SealLegs15.Tooltip": {
+    "zh": "移动速度提高 12%，跳跃高度提升，全攻速提高 6%，暴击率提高 6%，免疫摔落伤害",
+    "en": "+12% movement speed, Increased jump height, +6% attack speed, +6% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm16.DisplayName": {
+    "zh": "怀言者 · 铭文角冠盔",
+    "en": "Word Bearers Horned Helm"
+  },
+  "Items.SealHelm16.Tooltip": {
+    "zh": "魔法暴击率提高 8%，魔法穿甲提高 6，法力上限提高 40，仆从上限 +1",
+    "en": "+8% magic critical strike chance, +6 magic armor penetration, +40 maximum mana, +1 max minions"
+  },
+  "Items.SealHelm16.SetBonus": {
+    "zh": "魔法伤害 +16%，召唤伤害 +14%，防御 +7，减伤 +8%\n穿甲 +10，暴击 +6%，法力上限 +60，法耗 -15%，仆从 +1\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落\n攻击施加暗影焰；击杀敌人后 4 秒内暴击 +12%、移速 +15%",
+    "en": "+16% magic damage, +14% summon damage, +7 defense, +8% endurance\n+10 armor pen, +6% crit, +60 max mana, -15% mana cost, +1 minions\nAstartes Power Armor, Jump Jets, +0.9s wing flight, no fall damage\nHits inflict Shadowflame; kills grant 4s Dark Zeal (+12% crit, +15% movement speed)"
+  },
+  "Items.SealBody16.DisplayName": {
+    "zh": "怀言者 · 圣约法袍甲",
+    "en": "Word Bearers Litany Cuirass"
+  },
+  "Items.SealBody16.Tooltip": {
+    "zh": "免疫击退，魔法伤害提高 10%，生命上限提高 10，伤害减免提高 4%",
+    "en": "Prevents knockback, +10% magic damage, +10 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs16.DisplayName": {
+    "zh": "怀言者 · 经卷护腿",
+    "en": "Word Bearers Covenant Greaves"
+  },
+  "Items.SealLegs16.Tooltip": {
+    "zh": "移动速度提高 14%，跳跃高度提升，魔法攻速提高 5%，暴击率提高 5%",
+    "en": "+14% movement speed, Increased jump height, +5% magic attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm17.DisplayName": {
+    "zh": "阿尔法军团 · 蛇鳞嵴盔",
+    "en": "Alpha Legion Hydra Helm"
+  },
+  "Items.SealHelm17.Tooltip": {
+    "zh": "远程暴击率提高 10%，远程穿甲提高 8，获得夜视，探测附近生物",
+    "en": "+10% ranged critical strike chance, +8 ranged armor penetration, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm17.SetBonus": {
+    "zh": "远程伤害 +16%，防御 +7，减伤 +7%\n穿甲 +14，暴击 +8%，远程攻速 +5%，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落\n18 格外远程命中伤害 +20%；10% 几率触发幻影闪避（3 秒冷却）",
+    "en": "+16% ranged damage, +7 defense, +7% endurance\n+14 armor pen, +8% crit, +5% ranged speed, 20% ammo save\nAstartes Power Armor, Jump Jets, +1.1s wing flight, no fall damage\n+20% damage to targets 18+ tiles away; 10% mirage dodge chance (3s cooldown)"
+  },
+  "Items.SealBody17.DisplayName": {
+    "zh": "阿尔法军团 · 幻鳞胸甲",
+    "en": "Alpha Legion Scale Cuirass"
+  },
+  "Items.SealBody17.Tooltip": {
+    "zh": "免疫击退，远程伤害提高 10%，生命上限提高 10，伤害减免提高 3%",
+    "en": "Prevents knockback, +10% ranged damage, +10 maximum life, +3% damage reduction"
+  },
+  "Items.SealLegs17.DisplayName": {
+    "zh": "阿尔法军团 · 幽步护腿",
+    "en": "Alpha Legion Ghost Greaves"
+  },
+  "Items.SealLegs17.Tooltip": {
+    "zh": "移动速度提高 18%，跳跃高度提升，远程攻速提高 6%，暴击率提高 7%",
+    "en": "+18% movement speed, Increased jump height, +6% ranged attack speed, +7% critical strike chance"
+  },
+  "Items.SealHelm18.DisplayName": {
+    "zh": "黑色圣堂 · 十字巨盔",
+    "en": "Black Templars Crusader Greathelm"
+  },
+  "Items.SealHelm18.Tooltip": {
+    "zh": "近战暴击率提高 7%，近战穿甲提高 6",
+    "en": "+7% melee critical strike chance, +6 melee armor penetration"
+  },
+  "Items.SealHelm18.SetBonus": {
+    "zh": "近战伤害 +20%，防御 +10，减伤 +10%\n穿甲 +10，暴击 +6%，近战攻速 +10%\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n手持近战武器时额外获得 +10 防御，免疫混乱与混沌灼烧",
+    "en": "+20% melee damage, +10 defense, +10% endurance\n+10 armor pen, +6% crit, +10% melee speed\nAstartes Power Armor, Jump Jets, +0.8s wing flight, no fall damage\n+10 bonus defense while holding a melee weapon; immune to confusion and dark flames"
+  },
+  "Items.SealBody18.DisplayName": {
+    "zh": "黑色圣堂 · 誓言战袍甲",
+    "en": "Black Templars Tabard Cuirass"
+  },
+  "Items.SealBody18.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 11%，生命上限提高 35，伤害减免提高 5%",
+    "en": "Prevents knockback, +11% melee damage, +35 maximum life, +5% damage reduction"
+  },
+  "Items.SealLegs18.DisplayName": {
+    "zh": "黑色圣堂 · 链誓护腿",
+    "en": "Black Templars Crusade Greaves"
+  },
+  "Items.SealLegs18.Tooltip": {
+    "zh": "移动速度提高 15%，跳跃高度提升，近战攻速提高 9%，暴击率提高 5%",
+    "en": "+15% movement speed, Increased jump height, +9% melee attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm19.DisplayName": {
+    "zh": "灰骑士 · 灵盾兜帽盔",
+    "en": "Grey Knights Aegis Helm"
+  },
+  "Items.SealHelm19.Tooltip": {
+    "zh": "近战暴击率提高 8%，近战穿甲提高 8，法力上限提高 40，探测附近生物",
+    "en": "+8% melee critical strike chance, +8 melee armor penetration, +40 maximum mana, Detects nearby creatures"
+  },
+  "Items.SealHelm19.SetBonus": {
+    "zh": "近战伤害 +16%，魔法伤害 +16%，防御 +10，减伤 +12%\n穿甲 +12，暴击 +6%，近战攻速 +6%，法力上限 +60，法耗 -15%\n终结者动力甲与铁光环、喷射跳、翼飞时长 +0.9 秒、免疫摔落\n对混沌、恶魔与首领目标伤害 +20%，免疫混沌类减益",
+    "en": "+16% melee damage, +16% magic damage, +10 defense, +12% endurance\n+12 armor pen, +6% crit, +6% melee speed, +60 max mana, -15% mana cost\nTerminator Power Armor & Iron Halo, Jump Jets, +0.9s wing flight, no fall damage\n+20% damage against Chaos, Daemons, and bosses; immune to warp debuffs"
+  },
+  "Items.SealBody19.DisplayName": {
+    "zh": "灰骑士 · 圣银重甲",
+    "en": "Grey Knights Sanctic Carapace"
+  },
+  "Items.SealBody19.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 10%，生命上限提高 50，伤害减免提高 6%",
+    "en": "Prevents knockback, +10% melee damage, +50 maximum life, +6% damage reduction"
+  },
+  "Items.SealLegs19.DisplayName": {
+    "zh": "灰骑士 · 驱魔重靴",
+    "en": "Grey Knights Silver Sabatons"
+  },
+  "Items.SealLegs19.Tooltip": {
+    "zh": "移动速度提高 12%，跳跃高度提升，近战攻速提高 6%，暴击率提高 5%，免疫摔落伤害",
+    "en": "+12% movement speed, Increased jump height, +6% melee attack speed, +5% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm20.DisplayName": {
+    "zh": "死亡守望 · 测距战术盔",
+    "en": "Deathwatch Targeter Helm"
+  },
+  "Items.SealHelm20.Tooltip": {
+    "zh": "远程暴击率提高 10%，远程穿甲提高 10，获得夜视，探测附近生物",
+    "en": "+10% ranged critical strike chance, +10 ranged armor penetration, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm20.SetBonus": {
+    "zh": "远程伤害 +18%，防御 +8，减伤 +8%\n穿甲 +14，暴击 +10%，远程攻速 +6%，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落\n对泰伦、死灵等异形与首领目标伤害 +20%，自带生物探测与夜视",
+    "en": "+18% ranged damage, +8 defense, +8% endurance\n+14 armor pen, +10% crit, +6% ranged speed, 20% ammo save\nAstartes Power Armor, Jump Jets, +0.9s wing flight, no fall damage\n+20% damage against Xenos and bosses; includes creature detection and night vision"
+  },
+  "Items.SealBody20.DisplayName": {
+    "zh": "死亡守望 · 银肩胸甲",
+    "en": "Deathwatch Kill-Team Cuirass"
+  },
+  "Items.SealBody20.Tooltip": {
+    "zh": "免疫击退，远程伤害提高 10%，生命上限提高 20，伤害减免提高 4%",
+    "en": "Prevents knockback, +10% ranged damage, +20 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs20.DisplayName": {
+    "zh": "死亡守望 · 猎异护腿",
+    "en": "Deathwatch Recon Greaves"
+  },
+  "Items.SealLegs20.Tooltip": {
+    "zh": "移动速度提高 16%，跳跃高度提升，远程攻速提高 6%，暴击率提高 6%",
+    "en": "+16% movement speed, Increased jump height, +6% ranged attack speed, +6% critical strike chance"
+  },
+  "Items.SealHelm21.DisplayName": {
+    "zh": "黑色军团 · 獠牙战帅盔",
+    "en": "Black Legion Despoiler Helm"
+  },
+  "Items.SealHelm21.Tooltip": {
+    "zh": "全暴击率提高 9%，全穿甲提高 10，法力上限提高 20，探测附近生物",
+    "en": "+9% critical strike chance, +10 armor penetration, +20 maximum mana, Detects nearby creatures"
+  },
+  "Items.SealHelm21.SetBonus": {
+    "zh": "全伤害 +18%，防御 +10，减伤 +10%\n穿甲 +14，暴击 +8%，全攻速 +6%，法力上限 +40，法耗 -10%\n终结者动力甲与铁光环、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n攻击施加咒火，全面强化全系伤害、穿甲与生存能力",
+    "en": "+18% damage, +10 defense, +10% endurance\n+14 armor pen, +8% crit, +6% speed, +40 max mana, -10% mana cost\nTerminator Power Armor & Iron Halo, Jump Jets, +0.8s wing flight, no fall damage\nHits inflict Cursed Inferno with dominant all-class damage, penetration, and durability"
+  },
+  "Items.SealBody21.DisplayName": {
+    "zh": "黑色军团 · 八芒星重甲",
+    "en": "Black Legion Warmaster Carapace"
+  },
+  "Items.SealBody21.Tooltip": {
+    "zh": "免疫击退，全伤害提高 12%，生命上限提高 50，伤害减免提高 5%",
+    "en": "Prevents knockback, +12% damage, +50 maximum life, +5% damage reduction"
+  },
+  "Items.SealLegs21.DisplayName": {
+    "zh": "黑色军团 · 裂爪重靴",
+    "en": "Black Legion Clawed Sabatons"
+  },
+  "Items.SealLegs21.Tooltip": {
+    "zh": "移动速度提高 12%，跳跃高度提升，全攻速提高 6%，暴击率提高 6%，免疫摔落伤害",
+    "en": "+12% movement speed, Increased jump height, +6% attack speed, +6% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm22.DisplayName": {
+    "zh": "鲜血鸦 · 智库圣物盔",
+    "en": "Blood Ravens Librarius Helm"
+  },
+  "Items.SealHelm22.Tooltip": {
+    "zh": "魔法暴击率提高 10%，魔法穿甲提高 6，法力上限提高 40，获得夜视，探测附近生物",
+    "en": "+10% magic critical strike chance, +6 magic armor penetration, +40 maximum mana, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm22.SetBonus": {
+    "zh": "魔法伤害 +16%，远程伤害 +14%，防御 +7，减伤 +7%\n穿甲 +10，暴击 +10%，魔法攻速 +4%，法力上限 +60，法耗 -15%\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落\n对处于减益状态的目标伤害 +14%，兼顾魔法与远程高暴击",
+    "en": "+16% magic damage, +14% ranged damage, +7 defense, +7% endurance\n+10 armor pen, +10% crit, +4% magic speed, +60 max mana, -15% mana cost\nAstartes Power Armor, Jump Jets, +0.9s wing flight, no fall damage\n+14% damage against debuffed targets with high magic and ranged crit synergy"
+  },
+  "Items.SealBody22.DisplayName": {
+    "zh": "鲜血鸦 · 秘典胸甲",
+    "en": "Blood Ravens Reliquary Cuirass"
+  },
+  "Items.SealBody22.Tooltip": {
+    "zh": "免疫击退，魔法伤害提高 10%，生命上限提高 15，伤害减免提高 4%",
+    "en": "Prevents knockback, +10% magic damage, +15 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs22.DisplayName": {
+    "zh": "鲜血鸦 · 铭记护腿",
+    "en": "Blood Ravens Scholar Greaves"
+  },
+  "Items.SealLegs22.Tooltip": {
+    "zh": "移动速度提高 15%，跳跃高度提升，魔法攻速提高 5%，暴击率提高 7%",
+    "en": "+15% movement speed, Increased jump height, +5% magic attack speed, +7% critical strike chance"
+  },
+  "Items.SealHelm23.DisplayName": {
+    "zh": "鲨人战团 · 鲨鳍猎盔",
+    "en": "Carcharodons Apex Helm"
+  },
+  "Items.SealHelm23.Tooltip": {
+    "zh": "近战暴击率提高 8%，近战穿甲提高 8，获得夜视，探测附近生物",
+    "en": "+8% melee critical strike chance, +8 melee armor penetration, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm23.SetBonus": {
+    "zh": "近战伤害 +18%，防御 +7，减伤 +8%\n穿甲 +14，暴击 +6%，近战攻速 +10%\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落\n近战施加链锯流血；对半血以下敌人伤害 +22%；完全水下行动自由",
+    "en": "+18% melee damage, +7 defense, +8% endurance\n+14 armor pen, +6% crit, +10% melee speed\nAstartes Power Armor, Jump Jets, +0.9s wing flight, no fall damage\nMelee inflicts Chainsaw Rend; +22% damage vs <=50% life foes; full underwater mobility"
+  },
+  "Items.SealBody23.DisplayName": {
+    "zh": "鲨人战团 · 放逐胸甲",
+    "en": "Carcharodons Exile Cuirass"
+  },
+  "Items.SealBody23.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 11%，生命上限提高 20，伤害减免提高 4%",
+    "en": "Prevents knockback, +11% melee damage, +20 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs23.DisplayName": {
+    "zh": "鲨人战团 · 深渊护腿",
+    "en": "Carcharodons Abyss Greaves"
+  },
+  "Items.SealLegs23.Tooltip": {
+    "zh": "移动速度提高 18%，跳跃高度提升，近战攻速提高 10%，暴击率提高 5%",
+    "en": "+18% movement speed, Increased jump height, +10% melee attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm24.DisplayName": {
+    "zh": "帝国卫队 · 战术护目盔",
+    "en": "Imperial Guard Tactical Helm"
+  },
+  "Items.SealHelm24.Tooltip": {
+    "zh": "远程暴击率提高 9%，远程穿甲提高 6，仆从上限 +1，获得夜视，探测附近生物",
+    "en": "+9% ranged critical strike chance, +6 ranged armor penetration, +1 max minions, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm24.SetBonus": {
+    "zh": "远程伤害 +18%，召唤伤害 +12%，防御 +8，减伤 +8%\n穿甲 +10，暴击 +8%，远程攻速 +6%，仆从 +1，哨兵 +1，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.7 秒、免疫摔落\n站定射击时防御 +8、远程攻速 +10%；额外 15% 几率不消耗弹药",
+    "en": "+18% ranged damage, +12% summon damage, +8 defense, +8% endurance\n+10 armor pen, +8% crit, +6% ranged speed, +1 minions, +1 sentries, 20% ammo save\nAstartes Power Armor, Jump Jets, +0.7s wing flight, no fall damage\nStanding steady grants +8 defense and +10% ranged speed; extra 15% ammo conservation"
+  },
+  "Items.SealBody24.DisplayName": {
+    "zh": "帝国卫队 · 指挥防弹甲",
+    "en": "Imperial Guard Command Flak"
+  },
+  "Items.SealBody24.Tooltip": {
+    "zh": "免疫击退，远程伤害提高 10%，生命上限提高 25，伤害减免提高 4%",
+    "en": "Prevents knockback, +10% ranged damage, +25 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs24.DisplayName": {
+    "zh": "帝国卫队 · 行军战靴",
+    "en": "Imperial Guard Combat Boots"
+  },
+  "Items.SealLegs24.Tooltip": {
+    "zh": "移动速度提高 16%，跳跃高度提升，远程攻速提高 6%，暴击率提高 6%",
+    "en": "+16% movement speed, Increased jump height, +6% ranged attack speed, +6% critical strike chance"
+  },
+  "Items.SealHelm25.DisplayName": {
+    "zh": "帝皇禁军 · 金锥羽冠盔",
+    "en": "Golden Guardian Auramite Helm"
+  },
+  "Items.SealHelm25.Tooltip": {
+    "zh": "近战暴击率提高 10%，近战穿甲提高 10，探测附近生物",
+    "en": "+10% melee critical strike chance, +10 melee armor penetration, Detects nearby creatures"
+  },
+  "Items.SealHelm25.SetBonus": {
+    "zh": "近战伤害 +22%，防御 +10，减伤 +12%\n穿甲 +14，暴击 +8%，近战攻速 +12%，再生 +3\n终结者动力甲与铁光环、喷射跳、翼飞时长 +1.2 秒、免疫摔落\n近战暴击触发 2.5 秒金辉迅捷（近战攻速 +14%、移速 +12%）",
+    "en": "+22% melee damage, +10 defense, +12% endurance\n+14 armor pen, +8% crit, +12% melee speed, +3 life regen\nTerminator Power Armor & Iron Halo, Jump Jets, +1.2s wing flight, no fall damage\nMelee crits trigger 2.5s Golden Surge (+14% melee speed, +12% movement speed)"
+  },
+  "Items.SealBody25.DisplayName": {
+    "zh": "帝皇禁军 · 黄金重甲",
+    "en": "Golden Guardian Auramite Plate"
+  },
+  "Items.SealBody25.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 12%，生命上限提高 60，伤害减免提高 6%",
+    "en": "Prevents knockback, +12% melee damage, +60 maximum life, +6% damage reduction"
+  },
+  "Items.SealLegs25.DisplayName": {
+    "zh": "帝皇禁军 · 禁卫重靴",
+    "en": "Golden Guardian Praetorian Greaves"
+  },
+  "Items.SealLegs25.Tooltip": {
+    "zh": "移动速度提高 18%，跳跃高度提升，近战攻速提高 10%，暴击率提高 6%，免疫摔落伤害",
+    "en": "+18% movement speed, Increased jump height, +10% melee attack speed, +6% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm26.DisplayName": {
+    "zh": "战斗修女 · 圣花面甲盔",
+    "en": "Sisters of Battle Fleur Helm"
+  },
+  "Items.SealHelm26.Tooltip": {
+    "zh": "魔法暴击率提高 8%，魔法穿甲提高 6，法力上限提高 40",
+    "en": "+8% magic critical strike chance, +6 magic armor penetration, +40 maximum mana"
+  },
+  "Items.SealHelm26.SetBonus": {
+    "zh": "魔法伤害 +18%，远程伤害 +14%，防御 +8，减伤 +10%\n穿甲 +10，暴击 +8%，魔法攻速 +6%，法力上限 +60，法耗 -15%，再生 +3\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落\n攻击施加地狱火且对燃烧敌伤害 +16%；低血受击触发信仰圣盾回复（20 秒冷却）",
+    "en": "+18% magic damage, +14% ranged damage, +8 defense, +10% endurance\n+10 armor pen, +8% crit, +6% magic speed, +60 max mana, -15% mana cost, +3 life regen\nAstartes Power Armor, Jump Jets, +1.2s wing flight, no fall damage\nHits inflict Hellfire and +16% vs burning; low-life hits trigger Faith Aegis heal (20s cd)"
+  },
+  "Items.SealBody26.DisplayName": {
+    "zh": "战斗修女 · 圣焰战甲",
+    "en": "Sisters of Battle Convent Plate"
+  },
+  "Items.SealBody26.Tooltip": {
+    "zh": "免疫击退，魔法伤害提高 10%，生命上限提高 20，伤害减免提高 5%",
+    "en": "Prevents knockback, +10% magic damage, +20 maximum life, +5% damage reduction"
+  },
+  "Items.SealLegs26.DisplayName": {
+    "zh": "战斗修女 · 圣誓护腿",
+    "en": "Sisters of Battle Sanctified Greaves"
+  },
+  "Items.SealLegs26.Tooltip": {
+    "zh": "移动速度提高 16%，跳跃高度提升，魔法攻速提高 6%，暴击率提高 6%",
+    "en": "+16% movement speed, Increased jump height, +6% magic attack speed, +6% critical strike chance"
+  },
+  "Items.SealHelm27.DisplayName": {
+    "zh": "机械神教 · 红兜义眼盔",
+    "en": "Mechanicus Skitarii Hood"
+  },
+  "Items.SealHelm27.Tooltip": {
+    "zh": "召唤暴击率提高 6%，召唤穿甲提高 8，法力上限提高 20，仆从上限 +1，获得夜视，探测附近生物",
+    "en": "+6% summon critical strike chance, +8 summon armor penetration, +20 maximum mana, +1 max minions, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm27.SetBonus": {
+    "zh": "召唤伤害 +22%，远程伤害 +16%，防御 +8，减伤 +8%\n穿甲 +12，暴击 +6%，召唤攻速 +4%，法力上限 +40，法耗 -10%，仆从 +1，哨兵 +2，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.9 秒、免疫摔落\n受击时释放近程电弧反击并施加感电，大幅强化召唤与炮台协同",
+    "en": "+22% summon damage, +16% ranged damage, +8 defense, +8% endurance\n+12 armor pen, +6% crit, +4% summon speed, +40 max mana, -10% mana cost, +1 minions, +2 sentries, 20% ammo save\nAstartes Power Armor, Jump Jets, +0.9s wing flight, no fall damage\nStruck triggers close arc-shock retaliation; boosts minion and sentry orchestration"
+  },
+  "Items.SealBody27.DisplayName": {
+    "zh": "机械神教 · 齿轮义体甲",
+    "en": "Mechanicus Augmetic Rig"
+  },
+  "Items.SealBody27.Tooltip": {
+    "zh": "免疫击退，召唤伤害提高 11%，生命上限提高 20，伤害减免提高 4%，仆从上限 +1",
+    "en": "Prevents knockback, +11% summon damage, +20 maximum life, +4% damage reduction, +1 max minions"
+  },
+  "Items.SealLegs27.DisplayName": {
+    "zh": "机械神教 · 伺服义腿",
+    "en": "Mechanicus Servo Stilts"
+  },
+  "Items.SealLegs27.Tooltip": {
+    "zh": "移动速度提高 15%，跳跃高度提升，召唤攻速提高 6%，暴击率提高 5%",
+    "en": "+15% movement speed, Increased jump height, +6% summon attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm28.DisplayName": {
+    "zh": "泰坦军团 · 城垛冠冕盔",
+    "en": "Titan Legion Princeps Crown"
+  },
+  "Items.SealHelm28.Tooltip": {
+    "zh": "全暴击率提高 8%，全穿甲提高 12，获得夜视，探测附近生物",
+    "en": "+8% critical strike chance, +12 armor penetration, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm28.SetBonus": {
+    "zh": "全伤害 +20%，防御 +14，减伤 +15%\n穿甲 +16，暴击 +6%，哨兵 +1，再生 +3，20% 几率省弹\n终结者动力甲与铁光环、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n最高防重型机甲外壳；攻击施加持久灵液破甲，压倒性承伤与穿透",
+    "en": "+20% damage, +14 defense, +15% endurance\n+16 armor pen, +6% crit, +1 sentries, +3 life regen, 20% ammo save\nTerminator Power Armor & Iron Halo, Jump Jets, +0.8s wing flight, no fall damage\nApex superheavy armor; attacks shatter defenses with prolonged Ichor"
+  },
+  "Items.SealBody28.DisplayName": {
+    "zh": "泰坦军团 · 反应堆重甲",
+    "en": "Titan Legion Reactor Carapace"
+  },
+  "Items.SealBody28.Tooltip": {
+    "zh": "免疫击退，全伤害提高 12%，生命上限提高 80，伤害减免提高 7%",
+    "en": "Prevents knockback, +12% damage, +80 maximum life, +7% damage reduction"
+  },
+  "Items.SealLegs28.DisplayName": {
+    "zh": "泰坦军团 · 液压重足",
+    "en": "Titan Legion Hydraulic Sabatons"
+  },
+  "Items.SealLegs28.Tooltip": {
+    "zh": "移动速度提高 6%，跳跃高度提升，全攻速提高 4%，暴击率提高 5%，免疫摔落伤害",
+    "en": "+6% movement speed, Increased jump height, +4% attack speed, +5% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm29.DisplayName": {
+    "zh": "混沌联军 · 魔角冠盔",
+    "en": "Chaos Warhost Horned Helm"
+  },
+  "Items.SealHelm29.Tooltip": {
+    "zh": "全暴击率提高 9%，全穿甲提高 8，法力上限提高 40，仆从上限 +1",
+    "en": "+9% critical strike chance, +8 armor penetration, +40 maximum mana, +1 max minions"
+  },
+  "Items.SealHelm29.SetBonus": {
+    "zh": "全伤害 +18%，防御 +8，减伤 +9%\n穿甲 +12，暴击 +8%，全攻速 +8%，法力上限 +40，法耗 -12%，仆从 +1\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.1 秒、免疫摔落\n攻击轮换施加暗影焰/咒火/灵液；击杀恢复 4 点生命与 15 点法力",
+    "en": "+18% damage, +8 defense, +9% endurance\n+12 armor pen, +8% crit, +8% speed, +40 max mana, -12% mana cost, +1 minions\nAstartes Power Armor, Jump Jets, +1.1s wing flight, no fall damage\nHits cycle Shadowflame, Cursed Inferno, and Ichor; kills restore 4 life and 15 mana"
+  },
+  "Items.SealBody29.DisplayName": {
+    "zh": "混沌联军 · 裂隙魔甲",
+    "en": "Chaos Warhost Ruinous Plate"
+  },
+  "Items.SealBody29.Tooltip": {
+    "zh": "免疫击退，全伤害提高 12%，生命上限提高 25，伤害减免提高 4%",
+    "en": "Prevents knockback, +12% damage, +25 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs29.DisplayName": {
+    "zh": "混沌联军 · 邪爪护腿",
+    "en": "Chaos Warhost Clawed Greaves"
+  },
+  "Items.SealLegs29.Tooltip": {
+    "zh": "移动速度提高 16%，跳跃高度提升，全攻速提高 8%，暴击率提高 6%",
+    "en": "+16% movement speed, Increased jump height, +8% attack speed, +6% critical strike chance"
+  },
+  "Items.SealHelm30.DisplayName": {
+    "zh": "泰伦虫巢 · 骨嵴颚盔",
+    "en": "Tyranid Hive Crest Helm"
+  },
+  "Items.SealHelm30.Tooltip": {
+    "zh": "召唤暴击率提高 7%，召唤穿甲提高 6，仆从上限 +1，获得夜视，探测附近生物",
+    "en": "+7% summon critical strike chance, +6 summon armor penetration, +1 max minions, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm30.SetBonus": {
+    "zh": "召唤伤害 +20%，近战伤害 +16%，防御 +8，减伤 +8%\n穿甲 +10，暴击 +6%，召唤攻速 +8%，仆从 +1，再生 +4\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.2 秒、免疫摔落\n攻击施加酸毒，暴击飞溅酸液孢子；兼具高再生与水陆敏捷",
+    "en": "+20% summon damage, +16% melee damage, +8 defense, +8% endurance\n+10 armor pen, +6% crit, +8% summon speed, +1 minions, +4 life regen\nAstartes Power Armor, Jump Jets, +1.2s wing flight, no fall damage\nHits inflict Venom with acid-spore crits; strong bio-regeneration and amphibious agility"
+  },
+  "Items.SealBody30.DisplayName": {
+    "zh": "泰伦虫巢 · 突触骨甲",
+    "en": "Tyranid Hive Chitin Carapace"
+  },
+  "Items.SealBody30.Tooltip": {
+    "zh": "免疫击退，召唤伤害提高 11%，生命上限提高 35，伤害减免提高 4%，仆从上限 +1",
+    "en": "Prevents knockback, +11% summon damage, +35 maximum life, +4% damage reduction, +1 max minions"
+  },
+  "Items.SealLegs30.DisplayName": {
+    "zh": "泰伦虫巢 · 掠食骨腿",
+    "en": "Tyranid Hive Digitigrade Legs"
+  },
+  "Items.SealLegs30.Tooltip": {
+    "zh": "移动速度提高 18%，跳跃高度提升，召唤攻速提高 9%，暴击率提高 5%",
+    "en": "+18% movement speed, Increased jump height, +9% summon attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm31.DisplayName": {
+    "zh": "太空死灵 · 法老死面盔",
+    "en": "Necron Tomb Deathmask"
+  },
+  "Items.SealHelm31.Tooltip": {
+    "zh": "魔法暴击率提高 8%，魔法穿甲提高 10，法力上限提高 40，获得夜视，探测附近生物",
+    "en": "+8% magic critical strike chance, +10 magic armor penetration, +40 maximum mana, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm31.SetBonus": {
+    "zh": "魔法伤害 +18%，远程伤害 +16%，防御 +10，减伤 +12%\n穿甲 +16，暴击 +8%，法力上限 +60，法耗 -15%，再生 +5\n终结者动力甲与铁光环、喷射跳、翼飞时长 +0.9 秒、免疫摔落\n攻击施加灵液剥甲；生命低于 50% 时活体金属再生暴涨（额外 +7/秒）",
+    "en": "+18% magic damage, +16% ranged damage, +10 defense, +12% endurance\n+16 armor pen, +8% crit, +60 max mana, -15% mana cost, +5 life regen\nTerminator Power Armor & Iron Halo, Jump Jets, +0.9s wing flight, no fall damage\nHits inflict Ichor gauss shred; Living Metal surges regen (+7/s extra) below 50% life"
+  },
+  "Items.SealBody31.DisplayName": {
+    "zh": "太空死灵 · 活体金属甲",
+    "en": "Necron Tomb Necrodermis Plate"
+  },
+  "Items.SealBody31.Tooltip": {
+    "zh": "免疫击退，魔法伤害提高 10%，生命上限提高 50，伤害减免提高 6%",
+    "en": "Prevents knockback, +10% magic damage, +50 maximum life, +6% damage reduction"
+  },
+  "Items.SealLegs31.DisplayName": {
+    "zh": "太空死灵 · 骸骨护腿",
+    "en": "Necron Tomb Skeletal Greaves"
+  },
+  "Items.SealLegs31.Tooltip": {
+    "zh": "移动速度提高 10%，跳跃高度提升，魔法攻速提高 5%，暴击率提高 5%，免疫摔落伤害",
+    "en": "+10% movement speed, Increased jump height, +5% magic attack speed, +5% critical strike chance, Negates fall damage"
+  },
+  "Items.SealHelm32.DisplayName": {
+    "zh": "兽人废铁 · 铁颚废料盔",
+    "en": "Ork Scrap Iron-Jaw Helm"
+  },
+  "Items.SealHelm32.Tooltip": {
+    "zh": "近战暴击率提高 8%，近战穿甲提高 6",
+    "en": "+8% melee critical strike chance, +6 melee armor penetration"
+  },
+  "Items.SealHelm32.SetBonus": {
+    "zh": "近战伤害 +20%，远程伤害 +18%，防御 +8，减伤 +8%\n穿甲 +10，暴击 +6%，近战攻速 +12%，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +0.8 秒、免疫摔落\n受击触发 4 秒哇啊啊狂潮（近战/远程伤害 +15%、移速 +16%）；额外 15% 省弹",
+    "en": "+20% melee damage, +18% ranged damage, +8 defense, +8% endurance\n+10 armor pen, +6% crit, +12% melee speed, 20% ammo save\nAstartes Power Armor, Jump Jets, +0.8s wing flight, no fall damage\nTaking damage triggers 4s Waaagh! Frenzy (+15% melee/ranged dmg, +16% speed); extra 15% ammo save"
+  },
+  "Items.SealBody32.DisplayName": {
+    "zh": "兽人废铁 · 铆钉格纹甲",
+    "en": "Ork Scrap Checker Plate"
+  },
+  "Items.SealBody32.Tooltip": {
+    "zh": "免疫击退，近战伤害提高 12%，生命上限提高 50，伤害减免提高 5%",
+    "en": "Prevents knockback, +12% melee damage, +50 maximum life, +5% damage reduction"
+  },
+  "Items.SealLegs32.DisplayName": {
+    "zh": "兽人废铁 · 重踏废靴",
+    "en": "Ork Scrap Stompa Boots"
+  },
+  "Items.SealLegs32.Tooltip": {
+    "zh": "移动速度提高 15%，跳跃高度提升，近战攻速提高 10%，暴击率提高 5%",
+    "en": "+15% movement speed, Increased jump height, +10% melee attack speed, +5% critical strike chance"
+  },
+  "Items.SealHelm33.DisplayName": {
+    "zh": "钛帝国 · 苍蓝传感战盔",
+    "en": "Azure Battlesuit Sensor Helm"
+  },
+  "Items.SealHelm33.Tooltip": {
+    "zh": "远程暴击率提高 10%，远程穿甲提高 10，仆从上限 +1，获得夜视，探测附近生物",
+    "en": "+10% ranged critical strike chance, +10 ranged armor penetration, +1 max minions, Grants night vision, Detects nearby creatures"
+  },
+  "Items.SealHelm33.SetBonus": {
+    "zh": "远程伤害 +20%，召唤伤害 +14%，防御 +7，减伤 +8%\n穿甲 +14，暴击 +10%，远程攻速 +6%，仆从 +1，哨兵 +1，20% 几率省弹\n阿斯塔特动力甲、喷射跳、翼飞时长 +1.7 秒、免疫摔落\n最强飞行时长增幅；16 格外命中伤害 +18%，兼具无人机召唤与高远程暴击",
+    "en": "+20% ranged damage, +14% summon damage, +7 defense, +8% endurance\n+14 armor pen, +10% crit, +6% ranged speed, +1 minions, +1 sentries, 20% ammo save\nAstartes Power Armor, Jump Jets, +1.7s wing flight, no fall damage\nTop flight-time boost; +18% damage at 16+ tiles with drone summon and ranged crit mastery"
+  },
+  "Items.SealBody33.DisplayName": {
+    "zh": "钛帝国 · 苍蓝机动胸甲",
+    "en": "Azure Battlesuit Chassis"
+  },
+  "Items.SealBody33.Tooltip": {
+    "zh": "免疫击退，远程伤害提高 11%，生命上限提高 20，伤害减免提高 4%",
+    "en": "Prevents knockback, +11% ranged damage, +20 maximum life, +4% damage reduction"
+  },
+  "Items.SealLegs33.DisplayName": {
+    "zh": "钛帝国 · 反关节战腿",
+    "en": "Azure Battlesuit Servos"
+  },
+  "Items.SealLegs33.Tooltip": {
+    "zh": "移动速度提高 18%，跳跃高度提升，远程攻速提高 6%，暴击率提高 6%",
+    "en": "+18% movement speed, Increased jump height, +6% ranged attack speed, +6% critical strike chance"
+  }
+}

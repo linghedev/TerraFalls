@@ -1,0 +1,474 @@
+{
+  "Ascension.Portents.Title": {
+    "zh": "世界异象（可选联动）",
+    "en": "World Portents (Opt-In)"
+  },
+  "Ascension.Portents.Name0": {
+    "zh": "血月污染",
+    "en": "Tainted Moon"
+  },
+  "Ascension.Portents.Name1": {
+    "zh": "地牢遗迹",
+    "en": "Dungeon Relic"
+  },
+  "Ascension.Portents.Name2": {
+    "zh": "丛林感染",
+    "en": "Jungle Blight"
+  },
+  "Ascension.Portents.Name3": {
+    "zh": "战争升级",
+    "en": "Escalation"
+  },
+  "Ascension.Portents.DisabledByServer": {
+    "zh": "当前服务器配置已关闭世界异象联动。",
+    "en": "World Portents are disabled by server configuration."
+  },
+  "Ascension.Portents.HostOnly": {
+    "zh": "当前私人世界仅允许主机切换或取消世界异象。",
+    "en": "Only the host may toggle or cancel World Portents on this private world."
+  },
+  "Ascension.Portents.InvalidAction": {
+    "zh": "无效的异象操作（请使用战区星图按钮，或输入 0 启用 / 1 关闭 / 2 撤离 / 3 回应 / 4 切换）。",
+    "en": "Invalid Portents command (use War Atlas buttons, or 0 opt-in / 1 opt-out / 2 withdraw / 3 respond / 4 toggle)."
+  },
+  "Ascension.Portents.InvalidValue": {
+    "zh": "无效的异象项（0 血月污染 / 1 地牢遗迹 / 2 丛林感染 / 3 战争升级，关闭时 4 为全部）。",
+    "en": "Invalid Portent selection (0 Tainted Moon / 1 Dungeon Relic / 2 Jungle Blight / 3 Escalation; 4 for all on opt-out)."
+  },
+  "Ascension.Portents.Armed": {
+    "zh": "已启用世界异象：{0}。将按对应时间、地点与进度响应（不会破坏地形，随时可关闭或撤离）。",
+    "en": "Opted into World Portent: {0}. It will respond to matching time, location, and progression (no tile damage; opt out or cancel anytime)."
+  },
+  "Ascension.Portents.AlreadyArmed": {
+    "zh": "{0} 已处于启用状态。当前条件：{1}",
+    "en": "{0} is already armed. Readiness: {1}"
+  },
+  "Ascension.Portents.ArmHint": {
+    "zh": "触发提示：{0}",
+    "en": "Trigger hint: {0}"
+  },
+  "Ascension.Portents.Disarmed": {
+    "zh": "已关闭世界异象：{0}。",
+    "en": "Opted out of World Portent: {0}."
+  },
+  "Ascension.Portents.AlreadyDisarmed": {
+    "zh": "{0} 当前未启用。",
+    "en": "{0} is already opted out."
+  },
+  "Ascension.Portents.DisarmedAll": {
+    "zh": "已关闭本世界的全部世界异象联动。",
+    "en": "Opted out of all World Portents for this world."
+  },
+  "Ascension.Portents.NoneArmed": {
+    "zh": "当前没有任何已启用的世界异象。",
+    "en": "No World Portents are currently armed."
+  },
+  "Ascension.Portents.NothingToCancel": {
+    "zh": "当前没有进行中的异象遭遇或征兆。",
+    "en": "There is no active Portent encounter or omen to cancel."
+  },
+  "Ascension.Portents.Canceled": {
+    "zh": "已取消并撤离异象遭遇：{0}。所有临时威胁已清除，未发放战利品。",
+    "en": "Portent encounter withdrawn: {0}. All temporary threats cleared; no rewards granted."
+  },
+  "Ascension.Portents.NotArmed": {
+    "zh": "{0} 尚未启用。请在战区星图点击「启用联动」（或输入 /tf 10 0 {1}）。",
+    "en": "{0} is not armed. Use Opt In in the War Atlas (or /tf 10 0 {1})."
+  },
+  "Ascension.Portents.Cooling": {
+    "zh": "异象波动正在平息，请等待 {0} 秒。",
+    "en": "Portent resonance is cooling down ({0}s remaining)."
+  },
+  "Ascension.Portents.WorldBusy": {
+    "zh": "当前已有战役、入侵或首领战进行中，异象不会与之竞争。",
+    "en": "Another campaign, invasion, or boss battle is active; Portents will not compete."
+  },
+  "Ascension.Portents.InvalidLocation": {
+    "zh": "当前位置地形过于狭窄或靠近世界边缘，请移至开阔处。",
+    "en": "Current location is obstructed or near the world edge; move to a clearer spot."
+  },
+  "Ascension.Portents.ReqBloodMoon": {
+    "zh": "需先击败克苏鲁之眼、邪恶首领或史莱姆王（或进入困难模式）。",
+    "en": "Requires defeating Eye of Cthulhu, the Evil Boss, or King Slime (or Hardmode)."
+  },
+  "Ascension.Portents.ReqDungeonRuin": {
+    "zh": "需先击败骷髅王以开启地牢。",
+    "en": "Requires defeating Skeletron to unlock the Dungeon."
+  },
+  "Ascension.Portents.ReqJungleHive": {
+    "zh": "需先击败蜂王或邪恶首领（或进入困难模式）。",
+    "en": "Requires defeating Queen Bee or the Evil Boss (or Hardmode)."
+  },
+  "Ascension.Portents.ReqBossEscalation": {
+    "zh": "需先击败任意原版首领以引动战火回响。",
+    "en": "Requires defeating any vanilla boss to spark a war echo."
+  },
+  "Ascension.Portents.NeedBloodMoon": {
+    "zh": "等待原版血月之夜降临。",
+    "en": "Awaiting a vanilla Blood Moon night."
+  },
+  "Ascension.Portents.NeedSurface": {
+    "zh": "需要身处地表层。",
+    "en": "Requires standing on the Surface layer."
+  },
+  "Ascension.Portents.NeedDungeon": {
+    "zh": "需要进入地牢区域。",
+    "en": "Requires entering the Dungeon."
+  },
+  "Ascension.Portents.NeedJungle": {
+    "zh": "需要进入丛林或地下丛林区域。",
+    "en": "Requires entering the Jungle or Underground Jungle."
+  },
+  "Ascension.Portents.NeedBossVictory": {
+    "zh": "启用后击败任意原版首领即可充能一次战火升级。",
+    "en": "Defeat any vanilla boss while armed to charge an Escalating War."
+  },
+  "Ascension.Portents.ReadyBossCharged": {
+    "zh": "已捕获 {0} 层原版首领战火信号（当前第 {1} 级），身处地表即可开战。",
+    "en": "{0} Boss War signal(s) charged (Tier {1}); ready on the Surface."
+  },
+  "Ascension.Portents.ReadyHere": {
+    "zh": "所有条件已满足！停留片刻将自动显现，或在战区星图点击「回应预兆」立即交战。",
+    "en": "All conditions met! Remain nearby for the omen, or use Respond in the War Atlas to engage now."
+  },
+  "Ascension.Portents.PingActive": {
+    "zh": "{0} 正在交战中（方向 {1}，距离 {2} 格）：{3}",
+    "en": "{0} active ({1} {2} tiles): {3}"
+  },
+  "Ascension.Portents.OmenWaiting": {
+    "zh": "{0} 征兆将在 {1} 秒后降临（可按战场交互键提前接战，或使用星图「撤离」/ /tf 10 2 取消）。",
+    "en": "{0} omen manifests in {1}s (press Field Action to engage early, or Withdraw / /tf 10 2 to cancel)."
+  },
+  "Ascension.Portents.OmenAnnounce": {
+    "zh": "异象征兆：{0} 将在 {1} 秒后于附近显现！若尚未准备，可用星图「撤离」或 /tf 10 2 取消。",
+    "en": "Portent Omen: {0} manifests nearby in {1}s! Use Withdraw in War Atlas or /tf 10 2 to cancel."
+  },
+  "Ascension.Portents.OmenDeferred": {
+    "zh": "检测到其他首领战或战役，异象征兆 {0} 已自动礼让退去。",
+    "en": "Another battle or boss took precedence; {0} omen deferred cleanly."
+  },
+  "Ascension.Portents.BossEchoSurface": {
+    "zh": "{0} 的陨落引发了星区战火回响！第 {1} 级战争升级将于 18 秒后降临地表（可先拾取战利品，或用星图「撤离」/ /tf 10 2 取消）。",
+    "en": "The fall of {0} echoes across the sector! Tier {1} Escalation descends in 18s (loot freely, or cancel via Withdraw / /tf 10 2)."
+  },
+  "Ascension.Portents.BossEchoStored": {
+    "zh": "{0} 的陨落已锁定第 {1} 级地表战火信号（当前充能 {2}）。返回地表后将显现征兆。",
+    "en": "The fall of {0} locked a Tier {1} Surface War Signal ({2} charged). Return to the Surface to meet the escalation."
+  },
+  "Ascension.Portents.Start0": {
+    "zh": "{0} 降临！击碎环绕的血月汲取瓶以削弱核心屏障并压制污染。",
+    "en": "{0} erupts! Shatter orbiting Blood Vials to break the Spire barrier and cleanse contamination."
+  },
+  "Ascension.Portents.Start1": {
+    "zh": "{0} 苏醒！击碎相位方尖碑生成翡翠稳定环，抵御空间折叠并重创遗迹核心。",
+    "en": "{0} awakens! Shatter Phase Pylons to create emerald Stabilizer Rings against Spatial Fold."
+  },
+  "Ascension.Portents.Start2": {
+    "zh": "{0} 蔓延！清除孵化囊泡触发突触反噬与净化治疗，再集火虫巢菌核。",
+    "en": "{0} blooms! Purge Incubation Cysts for Synapse Backlash and healing, then focus the Hive Core."
+  },
+  "Ascension.Portents.Start3": {
+    "zh": "{0}（第 {1} 级）全面开火！击退升级波次并摧毁护盾信标，随后击毁战争中继塔。",
+    "en": "{0} (Tier {1}) deployed! Break escalating waves and Shield Beacons to expose the War Relay."
+  },
+  "Ascension.Portents.Phase2_0": {
+    "zh": "血月污染进入猩红潮汐！更多汲取瓶升起，注意垂直血蚀光柱预警。",
+    "en": "Crimson Tide! Extra Blood Vials ascend—watch for vertical Blood Eclipse lances."
+  },
+  "Ascension.Portents.Phase2_1": {
+    "zh": "地牢空间开始剧烈折跃！保持关注翡翠稳定环的位置。",
+    "en": "Dungeon space buckles! Watch for emerald Stabilizer Rings before each Spatial Fold."
+  },
+  "Ascension.Portents.Phase2_2": {
+    "zh": "虫巢菌核进入狂躁孢子喷发阶段！加速清理孵化囊泡。",
+    "en": "Hive Core enters violent spore bloom! Purge Incubation Cysts rapidly."
+  },
+  "Ascension.Portents.Phase2_3": {
+    "zh": "战争中继塔超载增援！注意轨道打击金红预警光柱。",
+    "en": "War Relay overloads! Evade the golden-crimson Orbital Drop columns."
+  },
+  "Ascension.Portents.WarWaveAdvance": {
+    "zh": "升级战火推进至第 {0}/{1} 波！战争中继塔屏障短暂暴露！",
+    "en": "Escalating War advances to Wave {0}/{1}! War Relay barrier briefly breached!"
+  },
+  "Ascension.Portents.WarCoreOpen": {
+    "zh": "最终波次已瓦解！摧毁剩余信标并彻底击碎战争中继塔！",
+    "en": "Final wave broken! Clear remaining beacons and shatter the War Relay!"
+  },
+  "Ascension.Portents.Victory0": {
+    "zh": "血月污染已被净化！所有在场战士获得血月净化星盘与远征战利品，往后血月将获得净月庇佑。",
+    "en": "Blood Moon Contamination cleansed! Eligible defenders claim the Sanguine Astrolabe and spoils, plus lasting Blood Moon Ward."
+  },
+  "Ascension.Portents.Victory1": {
+    "zh": "地牢空间遗迹已重归稳定！获得空间残响罗盘与战利品，往后探索地牢将获得空间稳态增益。",
+    "en": "Dungeon Spatial Ruins stabilized! Claim the Phase-Fold Compass and spoils, plus lasting Dungeon Spatial Ward."
+  },
+  "Ascension.Portents.Victory2": {
+    "zh": "丛林虫巢感染已被根除！获得虫巢滤毒面甲与战利品，往后在丛林中获得滤毒再生庇佑。",
+    "en": "Jungle Hive Infection purged! Claim the Chitin Spore Rebreather and spoils, plus lasting Jungle Purge Ward."
+  },
+  "Ascension.Portents.Victory3": {
+    "zh": "第 {1} 级首领升级战线被彻底击溃！获得战火升级军旗徽章与高阶物资，后续首领战将附带战火护佑。",
+    "en": "Tier {1} Escalating War crushed! Claim the Escalation War Pennant and spoils, plus lasting Boss War Ward."
+  },
+  "Ascension.Portents.RelicGranted": {
+    "zh": "获得异象遗物：{0}",
+    "en": "Portent Relic claimed: {0}"
+  },
+  "Ascension.Portents.NoCredit": {
+    "zh": "异象已结束，但因当前处于练习或调试保护状态，未计入进度或奖励。",
+    "en": "Portent ended without progression credit due to practice/debug state."
+  },
+  "Ascension.Portents.BloodDawn": {
+    "zh": "黎明将至，血月污染随夜色一同散去。",
+    "en": "Dawn breaks; the Blood Moon contamination recedes cleanly."
+  },
+  "Ascension.Portents.AbandonWarn": {
+    "zh": "所有战士已离开异象战区，若不返回，异象将在数秒后撤离。",
+    "en": "All defenders left the Portent arena; encounter will withdraw shortly."
+  },
+  "Ascension.Portents.Abandoned": {
+    "zh": "战区无人坚守，异象 {0} 已自行消散。",
+    "en": "Arena abandoned; {0} dispersed cleanly."
+  },
+  "Ascension.Portents.Timeout": {
+    "zh": "压制时限已到，异象 {0} 退入亚空间。",
+    "en": "Time limit reached; {0} withdrew back into the warp."
+  },
+  "Ascension.Portents.Lost": {
+    "zh": "异象遭遇 {0} 未能压制，威胁已清理退去。",
+    "en": "Portent encounter {0} ended without victory; threats cleared."
+  },
+  "Ascension.Portents.Overwhelmed0": {
+    "zh": "血月污染达到 100%！核心撤离并消散，不会破坏地表地形。",
+    "en": "Blood Moon contamination hit 100%! The spire receded without damaging terrain."
+  },
+  "Ascension.Portents.Overwhelmed1": {
+    "zh": "空间畸变达到 100%！遗迹塌缩退去，地牢结构完好无损。",
+    "en": "Spatial distortion hit 100%! The ruin collapsed cleanly with no tile loss."
+  },
+  "Ascension.Portents.Overwhelmed2": {
+    "zh": "虫巢感染达到 100%！孢子群退散，丛林地形保持原样。",
+    "en": "Hive infection hit 100%! The bloom dispersed without altering the Jungle."
+  },
+  "Ascension.Portents.Overwhelmed3": {
+    "zh": "升级战火压制失败，敌军中继塔撤回轨道。",
+    "en": "Escalation line overwhelmed; enemy relay withdrew to orbit."
+  },
+  "Ascension.Portents.StatusDisabled": {
+    "zh": "服务器已关闭世界异象",
+    "en": "World Portents disabled by server"
+  },
+  "Ascension.Portents.StatusSummary": {
+    "zh": "已净化 {0}/4 | 已启用 {1}/4 | 首领战火充能 {2}",
+    "en": "Cleared {0}/4 | Armed {1}/4 | Boss War Charges: {2}"
+  },
+  "Ascension.Portents.StatusActive": {
+    "zh": "{0} 激战中：{1}（压力 {2}%）",
+    "en": "{0} Active: {1} ({2}%)"
+  },
+  "Ascension.Portents.StatusOmen": {
+    "zh": "{0} 征兆倒计时：{1} 秒",
+    "en": "{0} Omen: {1}s"
+  },
+  "Ascension.Portents.StatusOtherActive": {
+    "zh": "{0} 待命中（当前进行：{1} — {2}）",
+    "en": "{0} standby (Active: {1} - {2})"
+  },
+  "Ascension.Portents.StatusOff": {
+    "zh": "{0}：未启用（可单独开启）",
+    "en": "{0}: Opted out"
+  },
+  "Ascension.Portents.StatusClearedOff": {
+    "zh": "{0}：已净化（当前关闭）",
+    "en": "{0}: Cleared (Opted out)"
+  },
+  "Ascension.Portents.StatusArmed": {
+    "zh": "{0}：已启用 — {1}",
+    "en": "{0}: Armed - {1}"
+  },
+  "Ascension.Portents.StatusClearedArmed": {
+    "zh": "{0}：已净化/已启用 — {1}",
+    "en": "{0}: Cleared & Armed - {1}"
+  },
+  "Ascension.Portents.HudTierTitle": {
+    "zh": "{0} · 第{1}级",
+    "en": "{0} · T{1}"
+  },
+  "Ascension.Portents.HudOmen": {
+    "zh": "异象降临 {0}s（星图「撤离」或 /tf 10 2 取消）",
+    "en": "Manifesting in {0}s (Withdraw or /tf 10 2)"
+  },
+  "Ascension.Portents.HudReturn": {
+    "zh": "返回战区 {0} {1}格（{2}秒后撤离）",
+    "en": "Return {0} {1} tiles ({2}s to withdraw)"
+  },
+  "Ascension.Portents.HudExposed": {
+    "zh": "屏障破损！全力集火核心（{0}秒）",
+    "en": "BARRIER BROKEN! Focus core ({0}s)"
+  },
+  "Ascension.Portents.HudBloodNodes": {
+    "zh": "击碎血月汲取瓶（剩余 {0}）破除屏障",
+    "en": "Shatter Blood Vials ({0} left) to break shield"
+  },
+  "Ascension.Portents.HudBloodCore": {
+    "zh": "摧毁血月汲取尖塔",
+    "en": "Destroy the Blood Siphon Spire"
+  },
+  "Ascension.Portents.HudRuinNodes": {
+    "zh": "击碎相位碑（剩余 {0}）生成翡翠稳定环",
+    "en": "Shatter Phase Pylons ({0} left) for safe ring"
+  },
+  "Ascension.Portents.HudRuinCore": {
+    "zh": "击毁地牢空间遗迹方尖碑",
+    "en": "Shatter the Spatial Ruin Monolith"
+  },
+  "Ascension.Portents.HudHiveNodes": {
+    "zh": "清除孵化囊泡（剩余 {0}）触发反噬与治疗",
+    "en": "Purge Incubation Cysts ({0} left) to backlash"
+  },
+  "Ascension.Portents.HudHiveCore": {
+    "zh": "摧毁丛林虫巢菌核",
+    "en": "Destroy the Mycelial Hive Core"
+  },
+  "Ascension.Portents.HudWarWave": {
+    "zh": "击退第 {0}/{1} 波增援（{2}/{3}）",
+    "en": "Defeat Wave {0}/{1} ({2}/{3})"
+  },
+  "Ascension.Portents.HudWarNodes": {
+    "zh": "击碎护盾信标（剩余 {0}）获取反击增益",
+    "en": "Break Shield Beacons ({0} left) for surge"
+  },
+  "Ascension.Portents.HudWarCore": {
+    "zh": "摧毁升级战争中继塔",
+    "en": "Destroy the Escalation War Relay"
+  },
+  "Ascension.Portents.CraftCond0": {
+    "zh": "在当前世界净化「血月污染」后可重铸",
+    "en": "Clear Tainted Moon in this world"
+  },
+  "Ascension.Portents.CraftCond1": {
+    "zh": "在当前世界稳定「地牢遗迹」后可重铸",
+    "en": "Clear Dungeon Relic in this world"
+  },
+  "Ascension.Portents.CraftCond2": {
+    "zh": "在当前世界清除「丛林感染」后可重铸",
+    "en": "Clear Jungle Blight in this world"
+  },
+  "Ascension.Portents.CraftCond3": {
+    "zh": "在当前世界击溃「战争升级」后可重铸",
+    "en": "Clear Escalation in this world"
+  },
+  "Items.PortentsBloodCharm.DisplayName": {
+    "zh": "血月净化星盘",
+    "en": "Sanguine Astrolabe"
+  },
+  "Items.PortentsBloodCharm.Tooltip": {
+    "zh": "免疫流血\n夜晚伤害提高 5%、暴击率提高 5%（血月期间提升至 8% / 10%）\n血月期间击杀敌人回复 4 点生命（1.5 秒冷却）",
+    "en": "Immunity to Bleeding\n+5% damage and +5% crit at night (+8% / +10% during Blood Moon)\nSlaying enemies during a Blood Moon restores 4 life (1.5s cooldown)"
+  },
+  "Items.PortentsRuinCompass.DisplayName": {
+    "zh": "空间残响罗盘",
+    "en": "Phase-Fold Compass"
+  },
+  "Items.PortentsRuinCompass.Tooltip": {
+    "zh": "免疫破甲，移动速度提高 8%，护甲穿透提高 10\n身处地牢或地下时强化起步机动并散发柔和翡翠辉光",
+    "en": "Immunity to Broken Armor, +8% movement speed, +10 armor penetration\nEnhances mobility and emits soft emerald light in the Dungeon and Underground"
+  },
+  "Items.PortentsHiveFilter.DisplayName": {
+    "zh": "虫巢滤毒面甲",
+    "en": "Chitin Spore Rebreather"
+  },
+  "Items.PortentsHiveFilter.Tooltip": {
+    "zh": "免疫中毒与剧毒，生命再生提高 2（在丛林中提高至 4）\n生命值不低于 50% 时攻击速度提高 8%（在丛林中额外提高 6% 伤害）",
+    "en": "Immunity to Poisoned and Acid Venom; +2 life regen (+4 in the Jungle)\n+8% attack speed while at or above 50% life (+6% damage in the Jungle)"
+  },
+  "Items.PortentsWarBanner.DisplayName": {
+    "zh": "战火升级军旗徽章",
+    "en": "Escalation War Pennant"
+  },
+  "Items.PortentsWarBanner.Tooltip": {
+    "zh": "伤害提高 5%（每净化 1 项世界异象额外 +1%），防御 +4，移速 +8%\n在首领战或世界事件中击杀敌人可获得 4 秒 +8% 战意伤害加成",
+    "en": "+5% damage (+1% per cleared World Portent), +4 defense, +8% movement speed\nKills during bosses or world events grant +8% damage for 4 seconds"
+  },
+  "NPCs.PortentsAnomalyNpc.DisplayName": {
+    "zh": "异象核心实体",
+    "en": "Portent Anomaly Core"
+  },
+  "NPCs.PortentsNodeNpc.DisplayName": {
+    "zh": "异象谐振节点",
+    "en": "Portent Resonance Node"
+  },
+  "Projectiles.PortentsHazardProj.DisplayName": {
+    "zh": "异象天罚震波",
+    "en": "Portent Cataclysm Wave"
+  },
+  "Buffs.PortentsBloodWardBuff.DisplayName": {
+    "zh": "净月庇佑",
+    "en": "Sanctified Moon Ward"
+  },
+  "Buffs.PortentsBloodWardBuff.Description": {
+    "zh": "血月污染已被净化：防御 +4，伤害 +5%",
+    "en": "Blood Moon purified: +4 defense and +5% damage"
+  },
+  "Buffs.PortentsRuinWardBuff.DisplayName": {
+    "zh": "空间稳态",
+    "en": "Spatial Stabilization"
+  },
+  "Buffs.PortentsRuinWardBuff.Description": {
+    "zh": "地牢遗迹已稳定：护甲穿透 +6 并照亮四周",
+    "en": "Dungeon ruins stabilized: +6 armor penetration and ambient light"
+  },
+  "Buffs.PortentsHiveWardBuff.DisplayName": {
+    "zh": "滤毒生息",
+    "en": "Purged Canopy Ward"
+  },
+  "Buffs.PortentsHiveWardBuff.Description": {
+    "zh": "丛林虫巢已清除：生命再生 +2，移速 +5%",
+    "en": "Jungle Hive purged: +2 life regen and +5% movement speed"
+  },
+  "Buffs.PortentsWarWardBuff.DisplayName": {
+    "zh": "百战护佑",
+    "en": "Escalation Readiness"
+  },
+  "Buffs.PortentsWarWardBuff.Description": {
+    "zh": "首领升级战线已胜：防御 +4，伤害 +5%",
+    "en": "Escalating War overcome: +4 defense and +5% damage"
+  },
+  "Buffs.PortentsSurgeBuff.DisplayName": {
+    "zh": "稳态反击",
+    "en": "Stabilized Counter-Surge"
+  },
+  "Buffs.PortentsSurgeBuff.Description": {
+    "zh": "伤害 +20%，移速 +15%，并免疫地牢空间折叠冲击",
+    "en": "+20% damage, +15% movement speed, and immunity to Spatial Fold pulse"
+  },
+  "Configs.PortentsServerConfig.DisplayName": {
+    "zh": "世界异象（私人世界与联机权限）",
+    "en": "World Portents (Server & Private World Policy)"
+  },
+  "Configs.PortentsServerConfig.EnableWorldPortents.Label": {
+    "zh": "启用世界异象联动总开关",
+    "en": "Enable World Portents"
+  },
+  "Configs.PortentsServerConfig.EnableWorldPortents.Tooltip": {
+    "zh": "关闭后本世界无法开启或触发任何原版世界联动异象，适合纯建筑或私人休闲存档。",
+    "en": "Master switch for opt-in vanilla-world-linked Portents. Disable on private builder worlds to block all Portents."
+  },
+  "Configs.PortentsServerConfig.AllowNonHostToggles.Label": {
+    "zh": "允许联机访客切换异象开关",
+    "en": "Allow Non-Host Players to Toggle Portents"
+  },
+  "Configs.PortentsServerConfig.AllowNonHostToggles.Tooltip": {
+    "zh": "关闭后，在多人服务器中仅限本机房主可启用、关闭或取消世界异象。",
+    "en": "When disabled on multiplayer servers, only the local host may arm, opt out, trigger, or cancel Portents."
+  },
+  "Configs.PortentsServerConfig.AutoTriggerWhenArmed.Label": {
+    "zh": "已启用异象满足条件时自动显现征兆",
+    "en": "Auto-Trigger Omen When Armed"
+  },
+  "Configs.PortentsServerConfig.AutoTriggerWhenArmed.Tooltip": {
+    "zh": "关闭后，已启用的异象仅在玩家于战区星图点击「回应预兆」（或按战场交互键）时开启，不会自动倒计时。",
+    "en": "When disabled, armed Portents only begin when you use Respond in the War Atlas (or the Field Action key) instead of auto-starting omens."
+  }
+}

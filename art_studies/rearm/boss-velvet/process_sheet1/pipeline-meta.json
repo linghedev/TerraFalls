@@ -1,0 +1,175 @@
+{
+  "target": "creature",
+  "mode": "actions",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/linghe/project/terraria/art_studies/rearm/boss-velvet/raw/sheet1_raw.png",
+  "threshold": 90,
+  "edge_threshold": 155,
+  "duration": 220,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 512,
+  "fit_scale": 0.9,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "largest",
+  "component_padding": 4,
+  "min_component_area": 1,
+  "edge_touch_margin": 2,
+  "frame_labels": [
+    "s1-1",
+    "s1-2",
+    "s1-3",
+    "s1-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 72700,
+      "selected_component_bbox": [
+        96,
+        12,
+        420,
+        492
+      ],
+      "crop_bbox": [
+        92,
+        8,
+        424,
+        496
+      ],
+      "edge_touch": false,
+      "output_size": [
+        313,
+        460
+      ],
+      "paste_position": [
+        99,
+        26
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 77512,
+      "selected_component_bbox": [
+        56,
+        16,
+        456,
+        488
+      ],
+      "crop_bbox": [
+        52,
+        12,
+        460,
+        492
+      ],
+      "edge_touch": false,
+      "output_size": [
+        385,
+        453
+      ],
+      "paste_position": [
+        63,
+        29
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 77601,
+      "selected_component_bbox": [
+        52,
+        20,
+        432,
+        480
+      ],
+      "crop_bbox": [
+        48,
+        16,
+        436,
+        484
+      ],
+      "edge_touch": false,
+      "output_size": [
+        366,
+        441
+      ],
+      "paste_position": [
+        73,
+        35
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 79985,
+      "selected_component_bbox": [
+        20,
+        32,
+        492,
+        476
+      ],
+      "crop_bbox": [
+        16,
+        28,
+        496,
+        480
+      ],
+      "edge_touch": false,
+      "output_size": [
+        453,
+        426
+      ],
+      "paste_position": [
+        29,
+        43
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

@@ -1,0 +1,139 @@
+{
+  "batch": "armor04",
+  "suits": [26, 27, 28, 29, 30, 31, 32, 33],
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "order": "row-major (left-to-right, top-to-bottom)"
+  },
+  "cells": [
+    {
+      "slot": 0,
+      "row": 0,
+      "col": 0,
+      "suit_id": 26,
+      "code": "26",
+      "key": "SistersOfBattle",
+      "label_zh": "战斗修女",
+      "archetype": "Sacred Flame Battle Nun",
+      "palette": {
+        "primary": "#2A222E",
+        "trim": "#E8E0CA",
+        "visor": "#FF9436"
+      },
+      "silhouette_notes": "Pointed gothic visor helm with short ivory crest ridge, slender corseted torso, rounded ivory-trimmed pauldrons, split short ivory waist tabard, slim dark greaves"
+    },
+    {
+      "slot": 1,
+      "row": 0,
+      "col": 1,
+      "suit_id": 27,
+      "code": "27",
+      "key": "Mechanicus",
+      "label_zh": "机械神教",
+      "archetype": "Cybernetic Forge Acolyte",
+      "palette": {
+        "primary": "#A82428",
+        "trim": "#CAA04A",
+        "visor": "#5CF2CA"
+      },
+      "silhouette_notes": "Peaked crimson cowl hood over metallic bionic respirator mask, bolted brass shoulder plates, ribbed piped chest, compact tucked back servo-clamps, hydraulic piston legs"
+    },
+    {
+      "slot": 2,
+      "row": 0,
+      "col": 2,
+      "suit_id": 28,
+      "code": "28",
+      "key": "TitanLegion",
+      "label_zh": "泰坦军团",
+      "archetype": "Bastion God-Engine Heavy Suit",
+      "palette": {
+        "primary": "#344866",
+        "trim": "#E0B444",
+        "visor": "#58DAFF"
+      },
+      "silhouette_notes": "Broadest heavy fortress silhouette, crenellated castle-battlement crown helm, massive boxy bunker pauldrons, raised carapace collar, reactor chest grille, hydraulic block sabatons"
+    },
+    {
+      "slot": 3,
+      "row": 0,
+      "col": 3,
+      "suit_id": 29,
+      "code": "29",
+      "key": "ChaosUndivided",
+      "label_zh": "混沌联军",
+      "archetype": "Horned Rift Warhost Plate",
+      "palette": {
+        "primary": "#2C1E38",
+        "trim": "#C89438",
+        "visor": "#D8B4FF"
+      },
+      "silhouette_notes": "Angular horned helm with twin upward-curving dark brass horns, barbed jagged spiked pauldrons, ribbed spiked breastplate, compact spiked vent pack, clawed boots"
+    },
+    {
+      "slot": 4,
+      "row": 1,
+      "col": 0,
+      "suit_id": 30,
+      "code": "30",
+      "key": "TyranidHive",
+      "label_zh": "泰伦虫巢",
+      "archetype": "Bio-Chitin Hive Carapace",
+      "palette": {
+        "primary": "#602A7A",
+        "trim": "#E0D2AE",
+        "visor": "#A8F444"
+      },
+      "silhouette_notes": "Swept-back crested insectoid bone-and-chitin head with mandibles, overlapping organic carapace shoulders, dorsal bio-vent chimneys, rib-like bone chest plates, predatory digitigrade taloned legs"
+    },
+    {
+      "slot": 5,
+      "row": 1,
+      "col": 1,
+      "suit_id": 31,
+      "code": "31",
+      "key": "NecronTomb",
+      "label_zh": "太空死灵",
+      "archetype": "Ancient Tomb Living-Metal Automaton",
+      "palette": {
+        "primary": "#2C3838",
+        "trim": "#D2AA48",
+        "visor": "#38FF7A"
+      },
+      "silhouette_notes": "Angular geometric pharaonic death-mask with flat stepped gold crown crest, sharp trapezoidal metal shoulders, skeletal metallic ribcage chest with green core bar, lean skeletal piston legs"
+    },
+    {
+      "slot": 6,
+      "row": 1,
+      "col": 2,
+      "suit_id": 32,
+      "code": "32",
+      "key": "OrkWaaagh",
+      "label_zh": "兽人废铁",
+      "archetype": "Heavy Riveted Scrap-Iron Plate",
+      "palette": {
+        "primary": "#5E564A",
+        "trim": "#4E8E36",
+        "visor": "#FF7C28"
+      },
+      "silhouette_notes": "Chunky bucket iron-jaw grate helm with stubby bolted horns, oversized asymmetrical mismatched riveted pauldrons with green warpaint, welded checker chest, stubby exhaust stack, thick stompa boots"
+    },
+    {
+      "slot": 7,
+      "row": 1,
+      "col": 3,
+      "suit_id": 33,
+      "code": "33",
+      "key": "TauEmpire",
+      "label_zh": "钛帝国",
+      "archetype": "Sleek Azure High-Tech Battlesuit",
+      "palette": {
+        "primary": "#2C72AC",
+        "trim": "#E6EEF4",
+        "visor": "#48F2FF"
+      },
+      "silhouette_notes": "Sleek geometric white-and-azure sensor helm with compact upright side fin and cyan optic lens, large flat rectangular shield pauldron, streamlined ceramic chest, compact twin jet-fins, angular reverse-jointed mecha legs"
+    }
+  ]
+}

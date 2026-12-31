@@ -1,0 +1,278 @@
+{
+  "Ascension.Ordnance.Title": {
+    "zh": "重型军械库",
+    "en": "Heavy Ordnance Arsenal"
+  },
+  "Ascension.Ordnance.Cond.Works": {
+    "zh": "需要完成「机械工厂」圣匣探索",
+    "en": "Requires clearing The Works Reliquary expedition"
+  },
+  "Ascension.Ordnance.Cond.Overlord": {
+    "zh": "需要通关「复苏王座」",
+    "en": "Requires clearing Throne of Return"
+  },
+  "Ascension.Ordnance.Cond.HiveInterior": {
+    "zh": "需要通关「巢心深潜」",
+    "en": "Requires clearing Broodheart"
+  },
+  "Ascension.Ordnance.Cond.Finale": {
+    "zh": "需要通关「钢铁补给线」",
+    "en": "Requires clearing Iron Lifeline"
+  },
+  "Ascension.Ordnance.Cond.Titan": {
+    "zh": "需要完成「泰坦生产线」建造",
+    "en": "Requires completing the Titan gantry"
+  },
+  "Ascension.Ordnance.Cond.FinalAvatar": {
+    "zh": "需要通关四重神域中的任意一座",
+    "en": "Requires clearing any of the Four Domains"
+  },
+  "Ascension.Ordnance.Status.BraceActive": {
+    "zh": "状态：装甲支架已展开（抗击退、防御提升）",
+    "en": "Status: Armored Brace active (knockback immunity & defense up)"
+  },
+  "Ascension.Ordnance.Status.CooldownSec": {
+    "zh": "副模式冷却中：{0} 秒",
+    "en": "Alt-fire cooling down: {0}s"
+  },
+  "Ascension.Ordnance.Status.Sentries": {
+    "zh": "已部署炮台：{0} / {1}（右键下达集火齐射）",
+    "en": "Active Sentries: {0} / {1} (Right-click for overdrive salvo)"
+  },
+  "Ascension.Ordnance.Status.GravWells": {
+    "zh": "活跃引力井：{0} / {1}（右键立刻连锁坍缩）",
+    "en": "Active Gravity Wells: {0} / {1} (Right-click for chain collapse)"
+  },
+  "Ascension.Ordnance.Status.SiegeHeat": {
+    "zh": "攻城线圈热量：{0}%（右键热能排泄可清热并获增益）",
+    "en": "Siege Coil Heat: {0}% (Right-click vents heat for a surge buff)"
+  },
+  "Ascension.Ordnance.Status.OrbitalReady": {
+    "zh": "轨道链路状态：就绪",
+    "en": "Orbital Uplink: Ready"
+  },
+  "Ascension.Ordnance.Status.OrbitalWait": {
+    "zh": "轨道装填中：{0} 秒",
+    "en": "Orbital Reloading: {0}s"
+  },
+  "Ascension.Ordnance.Status.SuperReady": {
+    "zh": "旋风信标状态：武装就绪",
+    "en": "Cyclonic Beacon: Armed and Ready"
+  },
+  "Ascension.Ordnance.Status.CyclonicArmed": {
+    "zh": "旋风信标倒计时中：右键立即执行紧急过载引爆（无耗魔）",
+    "en": "Cyclonic Beacon arming: Right-click for immediate Emergency Overdrive (0 mana)"
+  },
+  "Items.SealWeapon82.DisplayName": {
+    "zh": "堡垒肩扛火箭筒",
+    "en": "Bastion Missile Launcher"
+  },
+  "Items.SealWeapon82.Tooltip": {
+    "zh": "左键：发射高速穿甲破甲弹，命中产生强后坐力与破甲爆裂\n右键：发射空爆破片弹，飞至准星距离或碰撞时散射 5 枚跳弹破片\n消耗 .75 爆弹，25% 几率不消耗弹药；不破坏地形与城镇 NPC",
+    "en": "Left-click: Fires a high-velocity Krak anti-armor rocket with heavy recoil\nRight-click: Fires a Frag airburst shell that splits near cursor range into 5 ricocheting shrapnel shards\nUses .75 Bolt Rounds (25% chance not to consume); never damages tiles or town NPCs"
+  },
+  "Items.SealWeapon83.DisplayName": {
+    "zh": "收割者双联重机炮",
+    "en": "Reaper Heavy Autocannon"
+  },
+  "Items.SealWeapon83.Tooltip": {
+    "zh": "左键：双管交替连射并持续加速射速，每第 4 发为高爆曳光弹\n右键：展开装甲支架（抗击退、+10 防御）并齐射 4 发防空空爆破片弹\n消耗 .75 爆弹，预热或架设期间 40% 几率省弹",
+    "en": "Left-click: Alternating twin-barrel fire that ramps fire rate; every 4th round is an HE tracer\nRight-click: Plants an Armored Brace (knockback immunity, +10 defense) and fires a 4-round flak airburst volley\nUses .75 Bolt Rounds (40% ammo save while braced or spun up)"
+  },
+  "Items.SealWeapon84.DisplayName": {
+    "zh": "震地攻城迫击炮",
+    "en": "Earthshaker Siege Mortar"
+  },
+  "Items.SealWeapon84.Tooltip": {
+    "zh": "左键：抛射重型震地迫击炮弹，落地引发冲击波与两次延迟余震\n右键：投掷标定烟雾弹，在地面拉出预警走廊后呼唤 3 发错峰滚进炮击\n消耗 .75 爆弹；绝不破坏地形或伤害友善单位",
+    "en": "Left-click: Lobs a high-arc tremor shell triggering a ground shockwave and two delayed aftershocks\nRight-click: Marks a ground hazard lane with a spotting flare, calling 3 staggered rolling mortar shells\nUses .75 Bolt Rounds; safe for all terrain and town NPCs"
+  },
+  "Items.SealWeapon85.DisplayName": {
+    "zh": "掠食者双联激光炮",
+    "en": "Predator Twin Lascannon"
+  },
+  "Items.SealWeapon85.Tooltip": {
+    "zh": "左键：瞬发双束平行高穿甲激光，灼烧并点燃目标\n右键：短按或按住汇聚瞄准线，释放 2.35 倍伤害的超载红宝石光矛与熔渣爆裂\n内置电容供能，无需弹药或魔力",
+    "en": "Left-click: Fires an instant twin-parallel high-penetration laser beam\nRight-click: Tap or hold to converge warning sightlines, releasing an overcharged piercing ruby lance (up to 2.35x damage) with slag blast\nSelf-contained capacitor power; consumes no ammo or mana"
+  },
+  "Items.SealWeapon86.DisplayName": {
+    "zh": "旋风集束弹幕架",
+    "en": "Whirlwind Cluster Pod"
+  },
+  "Items.SealWeapon86.Tooltip": {
+    "zh": "左键：发射跃升母弹，在准星距离上空分裂为 6 枚错峰引爆的集束子雷\n右键：平射 4 枚低空微导扇面火箭，自动微调追踪视野内敌对目标\n消耗 .75 爆弹；绝不误伤城镇 NPC 与小动物",
+    "en": "Left-click: Launches a lofted carrier rocket that splits near cursor range into 6 staggered cluster bomblets\nRight-click: Fires a 4-missile low-altitude fan with gentle guidance toward hostiles in sight\nUses .75 Bolt Rounds; strictly ignores town NPCs and critters"
+  },
+  "Items.SealWeapon87.DisplayName": {
+    "zh": "狼蛛重型自动炮台",
+    "en": "Tarantula Heavy Sentry"
+  },
+  "Items.SealWeapon87.Tooltip": {
+    "zh": "左键：在准星地面部署装甲双联自动重炮台（最多同时存在 2 座）\n右键：下达火控集火指令，令所有炮台转向准星并齐射 3 枚穿甲微火箭\n不占用常规召唤栏位，自动规避友善单位与小动物",
+    "en": "Left-click: Deploys an armored twin-autocannon sentry on the ground at cursor (max 2 active)\nRight-click: Issues a Fire-Control Focus Order, causing all sentries to swivel and fire a 3-rocket overdrive salvo\nDoes not consume minion slots; ignores town NPCs and critters"
+  },
+  "Items.SealWeapon88.DisplayName": {
+    "zh": "女武神磁轨加速炮",
+    "en": "Valkyrie Rail Cannon"
+  },
+  "Items.SealWeapon88.Tooltip": {
+    "zh": "左键按住：三段电磁导轨蓄力，松开发射超高速贯通脱壳穿甲弹（最高 2.6 倍伤害）并带强烈后坐力\n右键：瞬发速射磁轨弹，并释放近距离磁暴排气锥击退贴身敌人\n消耗 .75 爆弹",
+    "en": "Hold Left-click: Charges through 3 electromagnetic rail stages; release for a hypersonic piercing sabot (up to 2.6x damage) with heavy recoil\nRight-click: Instant snap-shot rail bolt plus a close-range magnetic vent blast that repels nearby foes\nUses .75 Bolt Rounds"
+  },
+  "Items.SealWeapon89.DisplayName": {
+    "zh": "奇点引力坍缩重炮",
+    "en": "Singularity Grav-Cannon"
+  },
+  "Items.SealWeapon89.Tooltip": {
+    "zh": "左键：发射脉冲引力井，轻柔牵引附近非首领敌人并施加「引力碾压」，随后内爆（最多 2 个）\n右键：立刻连锁引爆全部活跃引力井，附加基于敌人生命上限的破甲碾压伤害\n仅影响敌对目标，不扰动城镇 NPC 与地形",
+    "en": "Left-click: Launches a pulsing Gravity Well that draws non-boss hostiles inward and inflicts Graviton Crush before imploding (max 2)\nRight-click: Immediately triggers a staggered chain-collapse across all active wells with bonus armor-crush damage\nAffects hostiles only; safe for town NPCs and terrain"
+  },
+  "Items.SealWeapon90.DisplayName": {
+    "zh": "日怒重型等离子攻城炮",
+    "en": "Sunfury Plasma Siege Cannon"
+  },
+  "Items.SealWeapon90.Tooltip": {
+    "zh": "左键按住：蓄力发射大弧线太阳等离子攻城弹，爆炸后留下持续 2.5 秒的安全等离子余烬区\n右键：热能排泄横扫，清空蓄积热量并解除过热锁定，释放等离子浪潮且获得「热能排泄」增益\n高热量会短暂锁止左键而非致死",
+    "en": "Hold Left-click: Charges an arcing solar plasma mortar that leaves a safe 2.5s thermal ember pool\nRight-click: Thermal Vent Sweep — clears built heat and overheat lockout, fires a sweeping plasma arc, and grants Thermal Vent Surge\nReaching 100% heat safely locks primary fire until cooled or vented"
+  },
+  "Items.SealWeapon91.DisplayName": {
+    "zh": "舰队宏炮齐射标定仪",
+    "en": "Macro-Battery Designator"
+  },
+  "Items.SealWeapon91.Tooltip": {
+    "zh": "左键：在地面拉出 5 道轨道预警走廊，警报后依次降下 5 发错峰舰队宏炮弹\n右键：近距精确锁点，更快降下 3 发叠加穿甲钻地宏炮\n清晰地面预警，绝不破坏物块或伤害城镇 NPC",
+    "en": "Left-click: Marks a 5-lane orbital hazard corridor; after warnings, 5 staggered fleet macro-shells descend from high orbit\nRight-click: Danger-Close Pinpoint Salvo — faster lock-on dropping 3 stacked armor-piercing shells onto one spot\nClear ground warnings; zero tile or town NPC damage"
+  },
+  "Items.SealWeapon92.DisplayName": {
+    "zh": "圣盾光矛阵列呼唤器",
+    "en": "Aegis Lance Relayer"
+  },
+  "Items.SealWeapon92.Tooltip": {
+    "zh": "左键：四阶段轨道光矛打击（走廊预警 -> 天穹裂隙开启 -> 持续阶梯光柱与地面激波 -> 冷却余烬）\n右键：剪刀双光矛阵列，从左右两侧向中心夹击并触发中央压力环爆\n遵循减闪安全上限，不破坏地形",
+    "en": "Left-click: 4-beat staged orbital lance convergence (corridor warning -> sky rift tear -> sustained stepped column & shock collar -> cooling bed)\nRight-click: Scissoring Twin Lances sweeping inward from both flanks to collide in a center shock blast\nRespects Reduce Flashes; never modifies tiles"
+  },
+  "Items.SealWeapon93.DisplayName": {
+    "zh": "旋风拂晓灭绝信标炮",
+    "en": "Cyclonic Dawn Superweapon"
+  },
+  "Items.SealWeapon93.Tooltip": {
+    "zh": "左键：投射四阶段延迟旋风超级武器信标（锚定预警 -> 天穹钻探 -> 三轮错峰日冕火柱喷发 -> 冷却余烬场）\n右键：若信标正在倒计时则立刻零耗魔紧急过载引爆；否则发射延迟爆裂的太阳光矛标枪\n严格限制同时激活数量与闪光强度，绝不破坏世界地形或城镇",
+    "en": "Left-click: Launches a 4-stage delayed Cyclonic Superweapon beacon (perimeter warning -> atmospheric bore -> staggered solar eruption pillars -> cooling ember field)\nRight-click: Instantly triggers Emergency Overdrive (0 mana) if a beacon is arming; otherwise fires a delayed Solar Lance Spear\nVisual-safe capped effects; zero tile or town destruction"
+  },
+  "Buffs.OrdnanceBraceBuff.DisplayName": {
+    "zh": "重炮装甲支架",
+    "en": "Armored Firing Brace"
+  },
+  "Buffs.OrdnanceBraceBuff.Description": {
+    "zh": "免疫击退，防御 +10，减伤 +8%，远程伤害 +10%，移速略微降低",
+    "en": "Knockback immunity, +10 defense, +8% damage reduction, +10% ranged damage, slightly reduced move speed"
+  },
+  "Buffs.OrdnanceVentedBuff.DisplayName": {
+    "zh": "热能排泄涌流",
+    "en": "Thermal Vent Surge"
+  },
+  "Buffs.OrdnanceVentedBuff.Description": {
+    "zh": "魔法伤害 +14%，移动速度 +14%，魔力回复与线圈冷却大幅提升",
+    "en": "+14% magic damage, +14% move speed, accelerated mana regeneration and coil cooling"
+  },
+  "Buffs.OrdnanceGravCrushBuff.DisplayName": {
+    "zh": "引力碾压",
+    "en": "Graviton Crush"
+  },
+  "Buffs.OrdnanceGravCrushBuff.Description": {
+    "zh": "受到强重力场挤压，防御降低 14 点且移动受阻",
+    "en": "Crushed by intense gravity, losing 14 defense and slowed"
+  },
+  "Projectiles.OrdnanceBlastProj.DisplayName": {
+    "zh": "重型军械爆裂",
+    "en": "Heavy Ordnance Blast"
+  },
+  "Projectiles.OrdnanceRocketProj.DisplayName": {
+    "zh": "堡垒肩扛火箭",
+    "en": "Bastion Rocket"
+  },
+  "Projectiles.OrdnanceShrapnelProj.DisplayName": {
+    "zh": "空爆破片",
+    "en": "Airburst Shrapnel"
+  },
+  "Projectiles.OrdnanceAutocannonProj.DisplayName": {
+    "zh": "重机炮弹丸",
+    "en": "Heavy Autocannon Shell"
+  },
+  "Projectiles.OrdnanceMortarProj.DisplayName": {
+    "zh": "震地迫击炮弹",
+    "en": "Earthshaker Mortar Shell"
+  },
+  "Projectiles.OrdnanceMortarFlareProj.DisplayName": {
+    "zh": "滚进炮击标定弹",
+    "en": "Rolling Barrage Flare"
+  },
+  "Projectiles.OrdnanceClusterCarrierProj.DisplayName": {
+    "zh": "集束母弹",
+    "en": "Cluster Carrier Rocket"
+  },
+  "Projectiles.OrdnanceClusterBombletProj.DisplayName": {
+    "zh": "集束子雷",
+    "en": "Cluster Bomblet"
+  },
+  "Projectiles.OrdnanceMicroMissileProj.DisplayName": {
+    "zh": "低空微导火箭",
+    "en": "Guided Micro-Missile"
+  },
+  "Projectiles.OrdnanceSentryProj.DisplayName": {
+    "zh": "狼蛛自动重炮台",
+    "en": "Tarantula Heavy Sentry"
+  },
+  "Projectiles.OrdnanceLascannonProj.DisplayName": {
+    "zh": "重型激光炮束",
+    "en": "Heavy Lascannon Beam"
+  },
+  "Projectiles.OrdnanceLascannonFocusProj.DisplayName": {
+    "zh": "激光汇聚准星",
+    "en": "Lascannon Convergence Lock"
+  },
+  "Projectiles.OrdnanceChargeProj.DisplayName": {
+    "zh": "重炮蓄力控制器",
+    "en": "Heavy Cannon Charge"
+  },
+  "Projectiles.OrdnanceRailSlugProj.DisplayName": {
+    "zh": "超高速磁轨穿甲弹",
+    "en": "Hypervelocity Rail Sabot"
+  },
+  "Projectiles.OrdnanceGravWellProj.DisplayName": {
+    "zh": "奇点引力井",
+    "en": "Singularity Gravity Well"
+  },
+  "Projectiles.OrdnancePlasmaSiegeProj.DisplayName": {
+    "zh": "日怒等离子攻城弹",
+    "en": "Sunfury Plasma Shell"
+  },
+  "Projectiles.OrdnanceThermalPoolProj.DisplayName": {
+    "zh": "等离子余烬区",
+    "en": "Plasma Ember Pool"
+  },
+  "Projectiles.OrdnanceVentArcProj.DisplayName": {
+    "zh": "热能排泄弧波",
+    "en": "Thermal Vent Arc"
+  },
+  "Projectiles.OrdnanceBarrageBeaconProj.DisplayName": {
+    "zh": "舰队宏炮信标",
+    "en": "Macro-Barrage Beacon"
+  },
+  "Projectiles.OrdnanceMacroShellProj.DisplayName": {
+    "zh": "轨道宏炮弹",
+    "en": "Orbital Macro-Shell"
+  },
+  "Projectiles.OrdnanceOrbitalLanceProj.DisplayName": {
+    "zh": "圣盾轨道光矛",
+    "en": "Aegis Orbital Lance"
+  },
+  "Projectiles.OrdnanceCyclonicProj.DisplayName": {
+    "zh": "旋风灭绝信标",
+    "en": "Cyclonic Dawn Beacon"
+  },
+  "Projectiles.OrdnanceSolarSpearProj.DisplayName": {
+    "zh": "延迟太阳光矛",
+    "en": "Delayed Solar Spear"
+  }
+}

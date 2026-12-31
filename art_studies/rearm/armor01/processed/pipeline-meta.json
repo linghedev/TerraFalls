@@ -1,0 +1,360 @@
+{
+  "target": "asset",
+  "mode": "single",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/linghe/project/terraria/art_studies/rearm/armor01/raw/00-08.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 3,
+  "cols": 3,
+  "cell_size": 418,
+  "fit_scale": 0.92,
+  "trim_border": 0,
+  "edge_clean_depth": 3,
+  "align": "bottom",
+  "shared_scale": true,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "suit-1",
+    "suit-2",
+    "suit-3",
+    "suit-4",
+    "suit-5",
+    "suit-6",
+    "suit-7",
+    "suit-8",
+    "suit-9"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        418,
+        418
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 61983,
+      "selected_component_bbox": [
+        88,
+        38,
+        321,
+        385
+      ],
+      "crop_bbox": [
+        88,
+        38,
+        321,
+        385
+      ],
+      "edge_touch": false,
+      "output_size": [
+        235,
+        350
+      ],
+      "paste_position": [
+        91,
+        52
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        418,
+        0,
+        836,
+        418
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 59499,
+      "selected_component_bbox": [
+        56,
+        30,
+        314,
+        385
+      ],
+      "crop_bbox": [
+        56,
+        30,
+        314,
+        385
+      ],
+      "edge_touch": false,
+      "output_size": [
+        260,
+        358
+      ],
+      "paste_position": [
+        79,
+        44
+      ]
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        836,
+        0,
+        1254,
+        418
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 60981,
+      "selected_component_bbox": [
+        70,
+        28,
+        311,
+        385
+      ],
+      "crop_bbox": [
+        70,
+        28,
+        311,
+        385
+      ],
+      "edge_touch": false,
+      "output_size": [
+        243,
+        360
+      ],
+      "paste_position": [
+        87,
+        42
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        418,
+        418,
+        836
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 68218,
+      "selected_component_bbox": [
+        79,
+        31,
+        331,
+        385
+      ],
+      "crop_bbox": [
+        79,
+        31,
+        331,
+        385
+      ],
+      "edge_touch": false,
+      "output_size": [
+        254,
+        357
+      ],
+      "paste_position": [
+        82,
+        45
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        418,
+        418,
+        836,
+        836
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 64643,
+      "selected_component_bbox": [
+        67,
+        4,
+        316,
+        385
+      ],
+      "crop_bbox": [
+        67,
+        4,
+        316,
+        385
+      ],
+      "edge_touch": false,
+      "output_size": [
+        251,
+        384
+      ],
+      "paste_position": [
+        83,
+        18
+      ]
+    },
+    {
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        836,
+        418,
+        1254,
+        836
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 63478,
+      "selected_component_bbox": [
+        69,
+        38,
+        312,
+        385
+      ],
+      "crop_bbox": [
+        69,
+        38,
+        312,
+        385
+      ],
+      "edge_touch": false,
+      "output_size": [
+        245,
+        350
+      ],
+      "paste_position": [
+        86,
+        52
+      ]
+    },
+    {
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        836,
+        418,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 67518,
+      "selected_component_bbox": [
+        78,
+        9,
+        325,
+        388
+      ],
+      "crop_bbox": [
+        78,
+        9,
+        325,
+        388
+      ],
+      "edge_touch": false,
+      "output_size": [
+        249,
+        382
+      ],
+      "paste_position": [
+        84,
+        20
+      ]
+    },
+    {
+      "grid": [
+        2,
+        1
+      ],
+      "source_box": [
+        418,
+        836,
+        836,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 66772,
+      "selected_component_bbox": [
+        75,
+        11,
+        321,
+        388
+      ],
+      "crop_bbox": [
+        75,
+        11,
+        321,
+        388
+      ],
+      "edge_touch": false,
+      "output_size": [
+        248,
+        380
+      ],
+      "paste_position": [
+        85,
+        22
+      ]
+    },
+    {
+      "grid": [
+        2,
+        2
+      ],
+      "source_box": [
+        836,
+        836,
+        1254,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 62417,
+      "selected_component_bbox": [
+        61,
+        38,
+        307,
+        388
+      ],
+      "crop_bbox": [
+        61,
+        38,
+        307,
+        388
+      ],
+      "edge_touch": false,
+      "output_size": [
+        248,
+        353
+      ],
+      "paste_position": [
+        85,
+        49
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

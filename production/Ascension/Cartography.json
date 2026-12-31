@@ -1,0 +1,22 @@
+{
+  "Ascension.Cartography.BastionHover": {
+    "zh": "{0}\n势力试炼 {1}/{2} · {3}",
+    "en": "{0}\nLocal Seals {1}/{2} · {3}"
+  },
+  "Ascension.Cartography.BastionHoverSky": {
+    "zh": "{0}（空堡）\n势力试炼 {1}/{2} · {3}",
+    "en": "{0} (Sky Vault)\nLocal Seals {1}/{2} · {3}"
+  },
+  "Ascension.Cartography.LandmarkCleared": {
+    "zh": "地标已通关",
+    "en": "Landmark Cleared"
+  },
+  "Ascension.Cartography.LandmarkUncleared": {
+    "zh": "地标未通关",
+    "en": "Landmark Uncleared"
+  },
+  "Ascension.Cartography.DomainBossHover": {
+    "zh": "{0} · {1}",
+    "en": "{0} · {1}"
+  }
+}

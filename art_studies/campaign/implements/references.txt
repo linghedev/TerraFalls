@@ -1,0 +1,2 @@
+art_studies/campaign/reference/stand.png
+art_studies/campaign/reference/horrors.png

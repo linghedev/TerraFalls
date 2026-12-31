@@ -1,0 +1,79 @@
+// These grids use the same hand, boot and helmet sockets as armor-grid.json.
+// Every entry is one logical pixel, samples are used without smoothing.
+const schemes={
+  Scout:{
+    colors:{x:'#111725',s:'#253139',b:'#364932',c:'#587243',l:'#93ab5f',a:'#c6d286',
+      m:'#615157',w:'#b9b683',g:'#835035',y:'#d39346',r:'#3a2834',v:'#765739',
+      e:'#39edb6',f:'#d5ff72'},
+    rows:[
+      '....................',
+      '....................',
+      '...........xxxx.....',
+      '..........xllccxx...',
+      '.........xlclcccbx..',
+      '....xx..xlccbbbbbxx.',
+      '...xgxx.xccxxxxxxxx.',
+      '...xybx.xbbxeffxex..',
+      '...xsbxxxxcxssssxx..',
+      '....xxxcccbxmmxssx..',
+      '.....xlccbxxsmmxx...',
+      '....xlcbbxbxxxbbx...',
+      '....xcbbxbccbgymx...',
+      '....xbyyxsbyxgvbx...',
+      '....xxxxccxxbcbbxsx.',
+      '....xggbcbxbbbssxcx.',
+      '....xgxssbxxsxyyxbx.',
+      '...xgxccbbxxgyggxsx.',
+      '...xvxbsbxgsbbbxxx..',
+      '..xvgxssxxgyysbbcxx.',
+      '..xvxxmxxscbxsbcbx..',
+      '..xxx.bcbcbx.xssx...',
+      '.....xbccbx..xbcbx..',
+      '.....xsbbbx..xsbbx..',
+      '.....xsbbbx..xsbxx..',
+      '....xsbbgmmxxxbbmmx.',
+      '....xxxxxxx..xxxxxx.',
+      '....................'
+    ]
+  },
+  Terminator:{
+    colors:{x:'#18131e',s:'#392b42',b:'#6e5253',c:'#b59a74',l:'#e4ce98',a:'#fff2c2',
+      m:'#776b74',w:'#fff1d7',g:'#a1612b',y:'#ffcb52',r:'#580f26',v:'#a32339',
+      e:'#23ace8',f:'#8ffffc'},
+    rows:[
+      '....................',
+      '....................',
+      '.........xxxxxx.....',
+      '...xxxx.xllwwllxx...',
+      '..xyggyxxlcclllccx..',
+      '..xssmbxxcbyyyccccx.',
+      '..xyycbxxbxxxxxxxxx.',
+      '..xssbxxxxsxeffxefx.',
+      '...xxxyylwwxsssssxx.',
+      '...xylwllclxxmxmxmx.',
+      '...xcllcccbxmxmxmxx.',
+      '...xcclbbbxxxxssxxx.',
+      '...xcgyyggbcxgyygxx.',
+      '...xgyvvyggyxgbbgcx.',
+      '...xygvvvgyxxcllxccx',
+      '...xxxyygccxbbbcxclx',
+      '..xvrxbbcgxxsgyyxbex',
+      '..xvrxllccbxyyggxbbx',
+      '.xvvgxccbbxbsbbxxxx.',
+      '.xvrxssbbsxyyycbcxx.',
+      'xvrrxcmxxglbxslclx..',
+      'xxrrxxllwcbx.xygyx..',
+      '..xvxlccclbx.xlclx..',
+      '..xxxyggggbx.xgggx..',
+      '....xbccclcx.xllcxx.',
+      '....xcllmmmxxxccmmmx',
+      '....xxxxxxxx.xxxxxxx',
+      '....................'
+    ]
+  }
+}
+export function variant(key){
+  const {colors,rows:grid}=schemes[key]
+  grid.forEach((s,n)=>{if(s.length!==20)throw Error(key+' '+n+' '+s.length+' '+s)})
+  return {colors,grid}
+}

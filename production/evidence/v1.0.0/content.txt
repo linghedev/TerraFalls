@@ -1,0 +1,3 @@
+PASS  469 matched English and Chinese keys, 60 item names, 26 NPC names.
+PASS  132 binary-alpha PNGs on the 2px grid. 231 frames on 28 vertical sheets.
+PASS  35 PCM effects and 4 Vorbis tracks.

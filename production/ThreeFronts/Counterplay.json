@@ -1,0 +1,58 @@
+{
+  "Keybinds.PowerParry.DisplayName": {
+    "zh": "动力甲精确格挡",
+    "en": "Power Armor Precision Parry"
+  },
+  "Keybinds.VectorEvade.DisplayName": {
+    "zh": "动力甲八向矢量闪避",
+    "en": "Power Armor 8-Way Vector Evade"
+  },
+  "Counterplay.HudTitleAstartes": {
+    "zh": "动力甲反制",
+    "en": "COUNTERPLAY"
+  },
+  "Counterplay.HudTitleTerminator": {
+    "zh": "终结者反制",
+    "en": "TERM COUNTER"
+  },
+  "Counterplay.GuardBroken": {
+    "zh": "破防受创",
+    "en": "OPEN"
+  },
+  "Counterplay.RiposteShort": {
+    "zh": "近战反击!",
+    "en": "RIPOSTE!"
+  },
+  "Counterplay.Locked": {
+    "zh": "受限",
+    "en": "LOCK"
+  },
+  "Counterplay.Ready": {
+    "zh": "就绪",
+    "en": "READY"
+  },
+  "Counterplay.RiposteWindow": {
+    "zh": "反击窗口 {0:0.0}s",
+    "en": "RIPOSTE {0:0.0}s"
+  },
+  "Counterplay.ParryActive": {
+    "zh": "格挡中",
+    "en": "GUARD"
+  },
+  "Counterplay.ParryWhiff": {
+    "zh": "破防!",
+    "en": "OPEN!"
+  },
+  "Counterplay.ParryName": {
+    "zh": "格挡",
+    "en": "PARRY"
+  },
+  "Counterplay.EvadeActive": {
+    "zh": "闪避中",
+    "en": "EVADE"
+  },
+  "Counterplay.EvadeName": {
+    "zh": "闪避",
+    "en": "EVADE"
+  }
+}

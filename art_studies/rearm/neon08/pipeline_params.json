@@ -1,0 +1,106 @@
+{
+  "batch": "neon08",
+  "range": [94, 109],
+  "count": 16,
+  "generator_tool": "Antigravity built-in image-generator (Nano Banana)",
+  "style_reference": "art_studies/plasma-01/PlasmaGun.png",
+  "layout_guide": {
+    "script": "/Users/linghe/.codex/skills/generate2dsprite/scripts/make_layout_guide.py",
+    "file": "prompts/layout-2x2-wide.png",
+    "rows": 2,
+    "cols": 2,
+    "cell_width": 688,
+    "cell_height": 384,
+    "safe_margin_x": 58,
+    "safe_margin_y": 44,
+    "aspect_ratio": "16:9"
+  },
+  "generate2dsprite_process": {
+    "script": "/Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py process",
+    "common_flags": {
+      "target": "asset",
+      "mode": "sheet",
+      "rows": 2,
+      "cols": 2,
+      "cell_size": 512,
+      "label_prefix": "weapon",
+      "fit_scale": 0.92,
+      "align": "center",
+      "component_mode": "largest",
+      "trim_border": 0,
+      "edge_clean_depth": 3,
+      "component_padding": 0,
+      "min_component_area": 20,
+      "edge_touch_margin": 0,
+      "reject_edge_touch": true
+    },
+    "packs": [
+      {
+        "pack": "pack01_blades",
+        "raw_jpg": "raw/pack01_blades_raw.jpg",
+        "raw_png": "raw/pack01_blades_raw.png",
+        "prompt_file": "prompts/pack01_blades.txt",
+        "threshold": 95,
+        "edge_threshold": 145,
+        "slots": [94, 95, 96, 97]
+      },
+      {
+        "pack": "pack02_heavy_staves",
+        "raw_jpg": "raw/pack02_heavy_staves_raw.jpg",
+        "raw_png": "raw/pack02_heavy_staves_raw.png",
+        "prompt_file": "prompts/pack02_heavy_staves.txt",
+        "threshold": 95,
+        "edge_threshold": 145,
+        "slots": [98, 99, 107, 106]
+      },
+      {
+        "pack": "pack03_imperial_guns",
+        "raw_jpg": "raw/pack03_imperial_guns_raw.jpg",
+        "raw_png": "raw/pack03_imperial_guns_raw.png",
+        "prompt_file": "prompts/pack03_imperial_guns.txt",
+        "threshold": 95,
+        "edge_threshold": 145,
+        "slots": [100, 101, 102, 104]
+      },
+      {
+        "pack": "pack04_exotic_guns",
+        "raw_jpg": "raw/pack04_exotic_guns_raw.jpg",
+        "raw_png": "raw/pack04_exotic_guns_raw.png",
+        "prompt_file": "prompts/pack04_exotic_guns.txt",
+        "threshold": 85,
+        "edge_threshold": 130,
+        "slots": [103, 105, 108, 109]
+      }
+    ]
+  },
+  "pixel_grid_calibration": {
+    "pitch": 2,
+    "outline_ink_rgb": [20, 18, 34],
+    "safe_margin_logical_cells": 1,
+    "binary_alpha": [0, 255],
+    "method": "Interior-first deterministic binning from generate2dsprite raw-sheet-clean.png crops, focal-accent-preserving MEDIANCUT palette quantization (10-16 colors), closed 4-connected deep-indigo outer keyline with source-negative-space preservation, targeted feature preservation (chainsaw teeth, plasma coil ribs, melta vents, lasgun emitter), exact 2x2 nearest-neighbor export.",
+    "per_weapon_specs": [
+      {"index": 94,  "key": "Chainsword",    "interior_lw": 30, "y_stretch": 1.30, "max_colors": 14, "cov_thresh": 0.30},
+      {"index": 95,  "key": "Eviscerator",   "interior_lw": 33, "y_stretch": 1.24, "max_colors": 15, "cov_thresh": 0.30},
+      {"index": 96,  "key": "PowerSword",    "interior_lw": 31, "y_stretch": 1.20, "max_colors": 14, "cov_thresh": 0.30},
+      {"index": 97,  "key": "Chainaxe",      "interior_lw": 30, "y_stretch": 1.05, "max_colors": 15, "cov_thresh": 0.30},
+      {"index": 98,  "key": "ThunderHammer", "interior_lw": 30, "y_stretch": 1.04, "max_colors": 15, "cov_thresh": 0.30},
+      {"index": 99,  "key": "StormLance",    "interior_lw": 33, "y_stretch": 1.44, "max_colors": 15, "cov_thresh": 0.28},
+      {"index": 100, "key": "Bolter",        "interior_lw": 27, "y_stretch": 1.02, "max_colors": 15, "cov_thresh": 0.34},
+      {"index": 101, "key": "Lasgun",        "interior_lw": 31, "y_stretch": 1.14, "max_colors": 14, "cov_thresh": 0.30},
+      {"index": 102, "key": "PlasmaGun",     "interior_lw": 31, "y_stretch": 1.02, "max_colors": 16, "cov_thresh": 0.34},
+      {"index": 103, "key": "GaussFlayer",   "interior_lw": 32, "y_stretch": 1.16, "max_colors": 15, "cov_thresh": 0.28},
+      {"index": 104, "key": "Meltagun",      "interior_lw": 30, "y_stretch": 1.04, "max_colors": 15, "cov_thresh": 0.34},
+      {"index": 105, "key": "SonicBlaster",  "interior_lw": 31, "y_stretch": 1.02, "max_colors": 15, "cov_thresh": 0.34},
+      {"index": 106, "key": "WarpStaff",     "interior_lw": 33, "y_stretch": 1.44, "max_colors": 15, "cov_thresh": 0.28},
+      {"index": 107, "key": "OathGlaive",    "interior_lw": 33, "y_stretch": 1.28, "max_colors": 15, "cov_thresh": 0.28},
+      {"index": 108, "key": "VigilPrism",    "interior_lw": 32, "y_stretch": 1.24, "max_colors": 15, "cov_thresh": 0.28},
+      {"index": 109, "key": "BroodMortar",   "interior_lw": 31, "y_stretch": 1.02, "max_colors": 16, "cov_thresh": 0.34}
+    ]
+  },
+  "strict_inspection": {
+    "command": "python3 /Users/linghe/.codex/skills/terraria-sprite-workflow/scripts/inspect_sprite.py final/NNN.png --pitch 2 --strict",
+    "report_file": "qc/inspect_report.json",
+    "all_passed": true
+  }
+}

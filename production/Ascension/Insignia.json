@@ -1,0 +1,350 @@
+{
+  "Ascension.Insignia.Title": {
+    "zh": "徽记军械",
+    "en": "Faction Insignia Arsenal"
+  },
+  "Ascension.Insignia.SealTag": {
+    "zh": "势力试炼专属徽记武装（父系统授勋与重整）",
+    "en": "Faction Trial Signature Armament (Granted & Refitted via Trial)"
+  },
+  "Ascension.Insignia.ModeLine": {
+    "zh": "当前特种弹药：{0}",
+    "en": "Active Special-Issue Round: {0}"
+  },
+  "Ascension.Insignia.Braced": {
+    "zh": "攻城支架已就绪：炮弹伤害 +18%、初速提升",
+    "en": "Siege Entrenched: +18% shell damage & velocity"
+  },
+  "Ascension.Insignia.AmmoHellfire": {
+    "zh": "狱火燃烧弹",
+    "en": "Hellfire Incendiary"
+  },
+  "Ascension.Insignia.AmmoKraken": {
+    "zh": "海怪穿甲弹",
+    "en": "Kraken Armor-Piercing"
+  },
+  "Ascension.Insignia.AmmoVengeance": {
+    "zh": "复仇爆裂弹",
+    "en": "Vengeance Blast"
+  },
+  "Ascension.Insignia.AmmoDragonfire": {
+    "zh": "龙焰贯穿弹",
+    "en": "Dragonfire Piercing"
+  },
+  "Projectiles.InsigniaBladeProj.DisplayName": {
+    "zh": "徽记战刃",
+    "en": "Insignia Warblade"
+  },
+  "Projectiles.InsigniaBoltProj.DisplayName": {
+    "zh": "徽记弹药",
+    "en": "Insignia Munition"
+  },
+  "Projectiles.InsigniaBeamProj.DisplayName": {
+    "zh": "徽记光束",
+    "en": "Insignia Lance Beam"
+  },
+  "Projectiles.InsigniaFieldProj.DisplayName": {
+    "zh": "徽记战术场域",
+    "en": "Insignia Tactical Field"
+  },
+  "Projectiles.InsigniaWingProj.DisplayName": {
+    "zh": "徽记战术体",
+    "en": "Insignia Tactical Unit"
+  },
+  "Buffs.InsigniaVowBuff.DisplayName": {
+    "zh": "远征誓言战旗",
+    "en": "Crusade Vow Banner"
+  },
+  "Buffs.InsigniaVowBuff.Description": {
+    "zh": "战旗光环内近战伤害 +12% 且免疫击退，偶次斩击释放双圣光弧",
+    "en": "+12% melee damage and knockback immunity; every second swing unleashes twin zeal arcs"
+  },
+  "Buffs.InsigniaMiasmaBuff.DisplayName": {
+    "zh": "瘟疫瘴气庇护",
+    "en": "Miasma Trench Resilience"
+  },
+  "Buffs.InsigniaMiasmaBuff.Description": {
+    "zh": "瘴气内防御 +8 且免疫中毒与剧毒，穿过云雾的枯萎弹会被强化",
+    "en": "+8 defense and immunity to Poison/Venom; blight globs passing through the cloud grow super-infected"
+  },
+  "Buffs.InsigniaHexBuff.DisplayName": {
+    "zh": "暗祈诅咒",
+    "en": "Dark Litany Hex"
+  },
+  "Buffs.InsigniaHexBuff.Description": {
+    "zh": "持续灼烧生命，在暗祈法阵终末被引爆造成高额伤害并回复法力",
+    "en": "Drains life over time and detonates violently at the climax of a Dark Litany ritual"
+  },
+  "Items.SealWeapon00.DisplayName": {
+    "zh": "卡利班等离子大剑炮",
+    "en": "Caliban Plasma-Brand"
+  },
+  "Items.SealWeapon00.Tooltip": {
+    "zh": "左键：发射穿透 1 次的稳定翠绿等离子弹，命中积蓄电容（上限 4 层）\n右键：倾泻全部电容发射贯穿等离子歼灭光束，沿途留下 2 枚延迟爆裂离子球",
+    "en": "Left-click: Fires piercing emerald plasma bolts that build Plasma Capacitor stacks (max 4)\nRight-click: Expends stacks to unleash an Annihilator Plasma Lance leaving 2 delayed unstable orbs"
+  },
+  "Items.SealWeapon01.DisplayName": {
+    "zh": "巧高里斯风暴长刀",
+    "en": "Chogoris Storm-Glaive"
+  },
+  "Items.SealWeapon01.Tooltip": {
+    "zh": "左键：高速三段弯刀连斩\n右键：风暴疾驰冲锋，沿途唤出 3 道雷柱并使随后 2.5 秒内的斩击附带风暴电弧波",
+    "en": "Left-click: High-tempo three-hit curved sabre combo\nRight-click: Gale Rush dash leaving 3 lightning pillars and empowering swings with storm arcs for 2.5s"
+  },
+  "Items.SealWeapon02.DisplayName": {
+    "zh": "芬里斯霜牙战斧",
+    "en": "Fenris Frostfang Axe"
+  },
+  "Items.SealWeapon02.Tooltip": {
+    "zh": "左键：重型寒霜劈砍，施加霜火并积蓄猎嚎层数（上限 3 层）\n右键：掷出回旋符文战斧并释放 1-3 头跃地幽灵霜狼，咬击霜火目标触发碎冰增伤",
+    "en": "Left-click: Heavy frost-cleave inflicting Frostburn and stacking Hunt Howl (max 3)\nRight-click: Hurls the returning axe and unleashes 1-3 bounding spectral frost-wolves that shatter Frostburn"
+  },
+  "Items.SealWeapon03.DisplayName": {
+    "zh": "泰拉壁垒盾锤",
+    "en": "Phalanx Bastion-Maul"
+  },
+  "Items.SealWeapon03.Tooltip": {
+    "zh": "左键：高击退重锤猛击；消耗充能释放金色壁垒冲击波\n右键：架起持续 3.5 秒的黄金壁垒屏障，拦截常规敌方弹幕并为战锤充能（上限 3 层）",
+    "en": "Left-click: High-knockback bastion slam; spends shield charge to fire a golden shock-cannon wave\nRight-click: Raises a 3.5s golden Bastion Barrier that intercepts hostile shots and charges the maul (max 3)"
+  },
+  "Items.SealWeapon04.DisplayName": {
+    "zh": "圣血羽翼长剑",
+    "en": "Sanguinary Pinion-Blade"
+  },
+  "Items.SealWeapon04.Tooltip": {
+    "zh": "左键：三段赤金剑舞，空中命中可获得短暂滞空浮力\n右键：圣血天降，向光标俯冲重砸引爆炽焰冲击波并获得 3 秒攻速提升",
+    "en": "Left-click: Graceful three-hit encarmine combo granting aerial hang-time on midair hits\nRight-click: Angelic Descent dive-slam erupting in a crimson shockwave and 3s attack speed surge"
+  },
+  "Items.SealWeapon05.DisplayName": {
+    "zh": "美杜莎伺服重炮",
+    "en": "Medusa Servo-Breech"
+  },
+  "Items.SealWeapon05.Tooltip": {
+    "zh": "左键：发射穿甲仿生弹丸标记伺服集火目标；靠近己方炮台开火可使其超频 2.5 秒\n右键：消耗 12 法力在光标处部署悬浮蛇发伺服炮台（最多 2-3 座）自动集火标记敌人",
+    "en": "Left-click: Fires armor-shredding bionic slugs that mark Servo Focus; firing near turrets overclocks them for 2.5s\nRight-click: Spends 12 mana to deploy hovering Gorgon Servo-Turrets (max 2-3) focusing marked foes"
+  },
+  "Items.SealWeapon06.DisplayName": {
+    "zh": "马库拉格法典复合爆弹枪",
+    "en": "Macragge Codex Bolter"
+  },
+  "Items.SealWeapon06.Tooltip": {
+    "zh": "消耗子弹，30% 概率不消耗弹药\n左键：双发精准爆弹点射，叠加战术锁定（上限 3 层）\n右键：发射三联装下挂战术齐射在目标处汇聚，对满锁目标触发额外破甲与增伤",
+    "en": "Uses bullets with 30% ammo conservation\nLeft-click: Crisp two-round bolt burst stacking Tactical Lock (max 3)\nRight-click: Triangulated 3-shell underbarrel volley dealing bonus AP damage against 3-stack locked foes"
+  },
+  "Items.SealWeapon07.DisplayName": {
+    "zh": "诺克图恩火龙战锤",
+    "en": "Nocturne Drake-Hammer"
+  },
+  "Items.SealWeapon07.Tooltip": {
+    "zh": "左键：熔岩铁砧重锤并溅射熔渣余烬，击中熔岩烙印目标触发 +35% 碎裂伤害\n右键：向前方地形连续引爆 4 道火山喷泉，炙烤敌人并施加熔岩烙印",
+    "en": "Left-click: Molten anvil slam splashing slag embers; shatters Magma Branded foes for +35% damage\nRight-click: Erupts 4 cascading volcanic magma geysers along terrain, inflicting Magma Brand"
+  },
+  "Items.SealWeapon08.DisplayName": {
+    "zh": "拯救者影袭闪电爪",
+    "en": "Deliverance Shadow-Claws"
+  },
+  "Items.SealWeapon08.Tooltip": {
+    "zh": "左键：高速交替剪刃连爪，附带高穿甲与流血\n右键：暗影瞬步闪现至光标安全落点并留下紫电爪痕走廊，随后 2 秒内首次左键必定暴击",
+    "en": "Left-click: Rapid alternating scissor-claw flurries with high armor penetration and bleed\nRight-click: Shadowstep blink leaving a violet claw corridor; next primary strike within 2s is a guaranteed crit"
+  },
+  "Items.SealWeapon09.DisplayName": {
+    "zh": "禁卫谐音音波炮",
+    "en": "Palatine Sonic-Harp"
+  },
+  "Items.SealWeapon09.Tooltip": {
+    "zh": "左键：发射穿透扩散谐音环，减速非首领目标并附加音波回响\n右键：释放三道不谐和狂潮扇面音波，引爆带有音波回响的敌人造成额外伤害",
+    "en": "Left-click: Emits widening piercing sonic rings that slow non-bosses and tag Sonic Echo\nRight-click: Unleashes a 3-wave Cacophony Crescendo fan detonating Sonic Echo targets"
+  },
+  "Items.SealWeapon10.DisplayName": {
+    "zh": "奥林匹亚攻城迫击炮",
+    "en": "Olympia Siege-Mortar"
+  },
+  "Items.SealWeapon10.Tooltip": {
+    "zh": "站立静止 0.6 秒进入攻城架设状态，炮弹伤害 +18% 且弹速提升\n左键：抛射破甲破片榴弹，命中炸裂为 3 枚破片\n右键：发射 4 发递进式抛物线徐进弹幕（不破坏地形）",
+    "en": "Stand still 0.6s to Siege Entrench (+18% shell damage & speed)\nLeft-click: Lobs armor-cracking shrapnel shells splitting into 3 fragments\nRight-click: Fires a rolling 4-shell parabolic artillery curtain (no tile damage)"
+  },
+  "Items.SealWeapon11.DisplayName": {
+    "zh": "诺斯特拉莫恐虐镰戟",
+    "en": "Nostramo Terror-Glaive"
+  },
+  "Items.SealWeapon11.Tooltip": {
+    "zh": "左键：宽幅锯齿镰戟横扫，命中恐惧标记敌人时向周围最多 3 个目标连锁高压蓝电\n右键：释放三道恐惧尖啸波削弱并标记敌人，同时向后纵跃脱离险境",
+    "en": "Left-click: Wide serrated chainglaive sweep that chains lightning to 3 nearby foes on Terror-marked hits\nRight-click: Emits a 3-wave terror shriek marking and weakening enemies while vaulting back"
+  },
+  "Items.SealWeapon12.DisplayName": {
+    "zh": "努凯里亚屠夫双锯斧",
+    "en": "Nuceria Butcher-Axes"
+  },
+  "Items.SealWeapon12.Tooltip": {
+    "zh": "左键：双锯斧狂斩叠加血怒层数（上限 5 层，低生命时积蓄更快），越砍越快\n右键：消耗全部血怒释放旋转锯刃冲锋旋风，沿途甩出血色斩弧",
+    "en": "Left-click: Relentless dual chainaxe chops stacking Blood Frenzy (max 5, faster when wounded) for rising speed\nRight-click: Spends Frenzy stacks for a spinning Chain-Cyclone dash throwing blood arcs"
+  },
+  "Items.SealWeapon13.DisplayName": {
+    "zh": "巴巴鲁斯瘟疫香炉镰",
+    "en": "Barbarus Plague-Censer"
+  },
+  "Items.SealWeapon13.Tooltip": {
+    "zh": "左键：投出爆裂成腐蚀酸液的枯萎毒团；穿过己方瘴气云会增幅为超感染巨团\n右键：部署持续 7 秒的瘟疫瘴气云（最多 2 处），身处云内防御 +8 并免疫毒素",
+    "en": "Left-click: Casts blight globs bursting into acid drops; passing through Miasma Clouds super-infects them\nRight-click: Deploys lingering Miasma Trench clouds (max 2, 7s) granting +8 defense & poison immunity inside"
+  },
+  "Items.SealWeapon14.DisplayName": {
+    "zh": "普罗斯佩罗星界镰杖",
+    "en": "Prospero Astral-Khopesh"
+  },
+  "Items.SealWeapon14.Tooltip": {
+    "zh": "左键：发射追踪星屑弹，同时在周身具现悬浮灵能镰刃（上限 4 把）\n右键：御剑齐射，命令所有悬浮灵能镰刃高速锁定并贯穿光标处的敌人",
+    "en": "Left-click: Fires homing kinetic star-shards while manifesting up to 4 hovering phantom khopesh blades\nRight-click: Commands all hovering khopesh blades to lock on and skewer the cursor target"
+  },
+  "Items.SealWeapon15.DisplayName": {
+    "zh": "克托尼亚矛尖利爪",
+    "en": "Cthonia Speartip-Talon"
+  },
+  "Items.SealWeapon15.Tooltip": {
+    "zh": "左键：高穿甲战爪突刺与上挑连击\n右键：矛尖斩首突进，贯穿敌阵并对生命低于 40% 的目标造成 +38% 处决伤害，附赠 3 秒先锋暴击增益",
+    "en": "Left-click: Brutal high-AP talon thrust and uppercut combo\nRight-click: Speartip Decapitation piercing lunge dealing +38% execute damage below 40% HP & 3s +15% crit"
+  },
+  "Items.SealWeapon16.DisplayName": {
+    "zh": "科尔基斯暗祈权杖",
+    "en": "Colchis Litany-Crozius"
+  },
+  "Items.SealWeapon16.Tooltip": {
+    "zh": "左键：发射双螺旋暗语符文弹，施加持续灼烧的「暗祈诅咒」\n右键：在光标处铭刻持续 3.5 秒的暗祈法阵（上限 1 座），终末引爆阵内受诅咒目标并返还 15 法力",
+    "en": "Left-click: Fires twin spiraling dark-script bolts inflicting Dark Litany Hex\nRight-click: Etches a 3.5s Dark Litany ritual circle that detonates Hexed foes at climax and restores 15 mana"
+  },
+  "Items.SealWeapon17.DisplayName": {
+    "zh": "九头蛇镜像狙击卡宾",
+    "en": "Hydra Mirror-Carbine"
+  },
+  "Items.SealWeapon17.Tooltip": {
+    "zh": "消耗子弹，35% 概率不消耗弹药\n左键：高速消音精准狙击弹，同时触发所有己方全息替身同步射击破甲电磁弹\n右键：后撤规避并在原地留下全息狙击替身（最多 2 个，持续 5.5 秒，不消耗子弹）",
+    "en": "Uses bullets with 35% ammo conservation\nLeft-click: Suppressed precision sniper round that triggers active Holo-Decoys to fire synced EMP tracers\nRight-click: Evades backward leaving a Holo-Sniper Decoy (max 2, 5.5s, free of ammo)"
+  },
+  "Items.SealWeapon18.DisplayName": {
+    "zh": "永恒远征圣剑",
+    "en": "Eternal Crusader-Blade"
+  },
+  "Items.SealWeapon18.Tooltip": {
+    "zh": "左键：宽幅祝圣大剑横扫并挥出金色热忱剑弧\n右键：在脚下插下持续 8 秒的远征誓言战旗，光环内近战伤害 +12%、免击退且偶次斩击释放双圣光弧",
+    "en": "Left-click: Consecrated broadsword sweeps launching golden zeal-arcs\nRight-click: Plants an 8s Crusade Vow Banner (+12% melee damage, KB immunity, twin cross-slash every 2nd swing)"
+  },
+  "Items.SealWeapon19.DisplayName": {
+    "zh": "泰坦复仇灵能戟",
+    "en": "Titan Nemesis-Halberd"
+  },
+  "Items.SealWeapon19.Tooltip": {
+    "zh": "左键：灵能长戟劈斩并释放银蓝冲击新月（对混沌、恶魔与首领伤害 +25%）\n右键：净化圣盾双环爆发，驱散常见负面减益、震退敌群，命中真实敌人返还 18 法力",
+    "en": "Left-click: Force-halberd cleave launching silver-cyan crescents (+25% damage vs Chaos, Daemons & Bosses)\nRight-click: Purifying Aegis double sanctic nova cleansing common debuffs and refunding 18 mana on hit"
+  },
+  "Items.SealWeapon20.DisplayName": {
+    "zh": "守望要塞特种爆弹枪",
+    "en": "Watch-Fortress Stalker"
+  },
+  "Items.SealWeapon20.Tooltip": {
+    "zh": "消耗子弹，30% 概率不消耗弹药，对异形与首领伤害 +20%\n左键：轮换发射四种特种弹药（狱火燃烧 -> 海怪高穿甲 -> 复仇爆裂 -> 龙焰贯穿）\n右键：锁定当前弹种并倾泻三连发精准猎杀齐射",
+    "en": "Uses bullets (30% save); +20% damage vs Xenos & Bosses\nLeft-click: Cycles 4 Special-Issue rounds (Hellfire -> Kraken AP -> Vengeance Blast -> Dragonfire Pierce)\nRight-click: Locks the active round type and fires a precision 3-round Kill-Team salvo"
+  },
+  "Items.SealWeapon21.DisplayName": {
+    "zh": "掠夺者裂隙魔爪",
+    "en": "Despoiler Rift-Talon"
+  },
+  "Items.SealWeapon21.Tooltip": {
+    "zh": "左键：亚空间魔刃横扫，消耗裂隙充能额外挥出裂隙斩波\n右键：在光标处撕开斜向亚空间裂隙，聚拢非首领敌人后剧烈内爆并为武器充能",
+    "en": "Left-click: Warp-rending greatsword cleaves; spends Rift charges to unleash a Rift Wave\nRight-click: Tears open a diagonal Warp Rift pulling non-boss foes inward before violently imploding"
+  },
+  "Items.SealWeapon22.DisplayName": {
+    "zh": "奥雷利亚秘典法杖",
+    "en": "Aurelia Relic-Scepter"
+  },
+  "Items.SealWeapon22.Tooltip": {
+    "zh": "左键：发射追踪灵能窥视弹，以「预知」标记目标\n右键：召唤 3 道错峰汇聚的琥珀遗物光束轰击预知目标或光标区，无视 40 防御并返还 8 法力",
+    "en": "Left-click: Fires homing psychic scry bolts marking enemies as Foreseen\nRight-click: Calls 3 staggered convergent Relic Beams onto Foreseen foes/cursor (ignores 40 def & refunds 8 mana)"
+  },
+  "Items.SealWeapon23.DisplayName": {
+    "zh": "外暗虚空鲨锯斧",
+    "en": "Outer-Dark Jaw-Saw"
+  },
+  "Items.SealWeapon23.Tooltip": {
+    "zh": "左键：凶猛锯齿咬斩，施加深度链锯流血\n右键：深渊潜袭，隐入虚空雾气高速突进并以幽灵鲨颚噬咬处决低血目标（<35% 血量增伤 42% 并缩减冷却）",
+    "en": "Left-click: Ferocious serrated cleaves inflicting heavy Chainsword Rend\nRight-click: Abyssal Ambush void-mist lunge snapping spectral shark-jaws (+42% execute below 35% HP & CD refund)"
+  },
+  "Items.SealWeapon24.DisplayName": {
+    "zh": "卡迪亚齐射机炮",
+    "en": "Cadia Volley-Autocannon"
+  },
+  "Items.SealWeapon24.Tooltip": {
+    "zh": "消耗子弹，35% 概率不消耗弹药\n左键：沉稳有力的重型步兵机炮连射\n右键：向光标处发射绿色信号弹，短暂呼啸预警后召唤 3 发重型蜥蜴式炮击覆盖落点（不消耗子弹）",
+    "en": "Uses bullets with 35% ammo conservation\nLeft-click: Heavy rhythmic infantry autocannon fire\nRight-click: Fires an Artillery Flare calling a 3-shell Basilisk bombardment after a brief warning (no ammo cost)"
+  },
+  "Items.SealWeapon25.DisplayName": {
+    "zh": "禁军金甲守护长戟",
+    "en": "Auramite Guardian-Spear"
+  },
+  "Items.SealWeapon25.Tooltip": {
+    "zh": "左键：疾速三段黄金长戟技法（横扫 -> 雷霆突刺 -> 圣弧收尾）\n右键：由戟身双管爆弹膛瞬发三连黄金爆弹并激活「神盾战技」，随后 2.5 秒内挥砍加速且终结技附带金弧波",
+    "en": "Left-click: Blindingly fast 3-hit golden glaive flurry (sweep -> lightning thrust -> crescent)\nRight-click: Instant integrated 3-round auramite bolter salvo activating Aegis Kata (+18% speed & wave finisher)"
+  },
+  "Items.SealWeapon26.DisplayName": {
+    "zh": "圣所圣焰焚炉戟",
+    "en": "Sanctum Brazier-Flamer"
+  },
+  "Items.SealWeapon26.Tooltip": {
+    "zh": "左键：喷射可控的祝圣金焰火流，持续焚烧积蓄信仰层数（上限 4 层）\n右键：施行信仰奇迹，在光标处升起巍峨圣焰光柱（满层附带圣焰环爆），并触发安全冷却的微幅治疗",
+    "en": "Left-click: Projects a controllable stream of sanctified fire building Faith stacks (max 4)\nRight-click: Act of Faith Miracle Flame Pillar (nova at 3+ Faith) with a safe internal-CD heal pulse"
+  },
+  "Items.SealWeapon27.DisplayName": {
+    "zh": "铸造世界电弧步枪",
+    "en": "Forge-World Galvanic Arc-Rifle"
+  },
+  "Items.SealWeapon27.Tooltip": {
+    "zh": "左键：高速电磁弹丸命中后向最多 2 名邻近敌人跳跃电弧\n右键：部署悬浮黄铜伺服线圈塔（上限 1 座，持续 7 秒），向塔附近射击可向塔周敌群群发电弧脉冲",
+    "en": "Left-click: Hyper-velocity galvanic slugs that chain lightning to 2 nearby foes\nRight-click: Deploys a Brass Servo-Coil Pylon (7s); firing near it chains amplified arcs to enemies around the pylon"
+  },
+  "Items.SealWeapon28.DisplayName": {
+    "zh": "神机烈阳重炮",
+    "en": "God-Engine Sunfury Carbine"
+  },
+  "Items.SealWeapon28.Tooltip": {
+    "zh": "左键：发射高穿甲过热热熔炮弹，命中引发猛烈熔渣爆破\n右键：0.55 秒激光预警后倾泻贯屏「火山光束」，造成毁灭性贯穿打击（不破坏地形）",
+    "en": "Left-click: Heavy armor-cracking thermal shells detonating in fiery slag blasts\nRight-click: 0.55s seismic warning laser followed by a screen-spanning Volcano Lance (no tile damage)"
+  },
+  "Items.SealWeapon29.DisplayName": {
+    "zh": "八芒星混沌裂魂剑",
+    "en": "Eightfold Daemon-Reaver"
+  },
+  "Items.SealWeapon29.Tooltip": {
+    "zh": "左键：轮转四神相位挥斩并释放对应魔弹（鲜血流血 -> 瘟疫咒火 -> 万变影焰 -> 欢愉灵液）\n右键：在光标处展开旋转八芒星魔阵，交替喷射四色混沌魔弹",
+    "en": "Left-click: Sweeps cycling four Ruinous aspects (Blood bleed -> Plague flame -> Change shadow -> Excess ichor)\nRight-click: Summons a rotating Eightfold Chaos Star field firing alternating four-aspect daemon bolts"
+  },
+  "Items.SealWeapon30.DisplayName": {
+    "zh": "虫巢突触毒鞭",
+    "en": "Synapse Venom-Lash"
+  },
+  "Items.SealWeapon30.Tooltip": {
+    "zh": "左键：长距离生物毒鞭抽击并喷洒酸刺，施加「突触猎物」（+8 召唤标记伤害）与剧毒\n右键：消耗 10 法力放出 2 只追踪撕裂者孢子（上限 4 只），优先围猎突触标记目标",
+    "en": "Left-click: Long bio-whip snap & acid spray tagging Synapse Prey (+8 summon tag damage) and Venom\nRight-click: Spends 10 mana to launch 2 seeker Ripper Spores (max 4) hounding Synapse-tagged targets"
+  },
+  "Items.SealWeapon31.DisplayName": {
+    "zh": "王朝高斯战镰",
+    "en": "Dynasty Gauss-Warscythe"
+  },
+  "Items.SealWeapon31.Tooltip": {
+    "zh": "左键：高穿甲翠绿超相位战镰横扫；若方尖碑在场则同步拉出贯穿敌阵的高斯连线光束\n右键：在光标处悬置翠绿高斯牵引方尖碑（上限 1 座，持续 6 秒）构建交叉切割火网",
+    "en": "Left-click: High-AP emerald hyperphase warscythe cleave; triggers a cross-cutting Gauss Beam from active Obelisk\nRight-click: Drops a hovering Gauss Tether Obelisk (6s) turning every swing into a cutting gauss grid"
+  },
+  "Items.SealWeapon32.DisplayName": {
+    "zh": "俺寻思改装砍炮",
+    "en": "Waaagh! Kustom Choppa-Blasta"
+  },
+  "Items.SealWeapon32.Tooltip": {
+    "zh": "消耗子弹，40% 概率不消耗弹药\n左键：狂暴大散射废铁弹雨，概率夹带多段反弹的废铁螺母\n右键：Waaagh! 火箭冲锋，点火前冲挥舞巨型红漆砍刀刺刀并齐射螺旋狂飙废铁火箭（不消耗子弹）",
+    "en": "Uses bullets with 40% ammo conservation\nLeft-click: Roaring scrap-slug dakka storm with occasional bouncing scrap-nuts\nRight-click: Waaagh! Rokkit Charge lunging with the choppa bayonet while firing a wild spiralling scrap-rokkit"
+  },
+  "Items.SealWeapon33.DisplayName": {
+    "zh": "蓝甲轨道无人机卡宾",
+    "en": "Sept Rail-Drone Carbine"
+  },
+  "Items.SealWeapon33.Tooltip": {
+    "zh": "左键：双发湛蓝脉冲弹，命中目标施加「光学标记」（+14% 召唤伤害与 +10 穿甲）\n右键：消耗 14 法力部署最多 2 架盘式护航无人机；2 架就绪时右键同步齐射三联装高能轨道光束轰击标记目标",
+    "en": "Left-click: Twin azure pulse-bolts applying Markerlight (+14% summon damage & +10 AP)\nRight-click: Spends 14 mana to deploy up to 2 orbiting Disc Drones; with 2 active, fires a synced triple Rail-Beam"
+  }
+}

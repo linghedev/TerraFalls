@@ -1,0 +1,426 @@
+{
+  "Ascension.Outriders.Title": {
+    "zh": "边疆机械战线",
+    "en": "Outriders Mechanized Fronts"
+  },
+  "Ascension.Outriders.EventOrcTitle": {
+    "zh": "废铁狂潮 · 车队冲锋",
+    "en": "Scrap Stampede · Convoy Horde"
+  },
+  "Ascension.Outriders.EventAzureTitle": {
+    "zh": "蓝色合围 · 无人机与喷射战甲",
+    "en": "Azure Convergence · Drones & Jet Suits"
+  },
+  "Ascension.Outriders.EventMachineTitle": {
+    "zh": "炮阵装配 · 机械军团与重炮组装",
+    "en": "Forge Battery · Artillery Assembly"
+  },
+  "Ascension.Outriders.StatusReady": {
+    "zh": "边疆战线待命：可发起废铁狂潮、蓝色合围或炮阵装配。",
+    "en": "Outriders ready: launch Scrap Stampede, Azure Convergence, or Forge Battery."
+  },
+  "Ascension.Outriders.StatusOrcReady": {
+    "zh": "未通关：击退废铁战车与冲锋集群，夺取载具残骸。",
+    "en": "Ready: repel scrap trucks and rush packs to salvage vehicle parts."
+  },
+  "Ascension.Outriders.StatusOrcCleared": {
+    "zh": "已攻克（可重复刷取废铁合金与战车核心）。",
+    "en": "Cleared (replayable for Scrap Alloy and Rig Cores)."
+  },
+  "Ascension.Outriders.StatusOrcActive": {
+    "zh": "第 {0}/3 波：消灭废铁集群 ({1}/{2})",
+    "en": "Wave {0}/3: Defeat Ironscrap Horde ({1}/{2})"
+  },
+  "Ascension.Outriders.StatusAzureReady": {
+    "zh": "未通关：击破无人机联动网与蔚蓝喷射战甲。",
+    "en": "Ready: break tactical drone linkage and defeat Azure Jet Suits."
+  },
+  "Ascension.Outriders.StatusAzureCleared": {
+    "zh": "已攻克（可重复刷取蔚蓝光学核心与喷射矩阵）。",
+    "en": "Cleared (replayable for Azure Optics and Jet Harness Cores)."
+  },
+  "Ascension.Outriders.StatusAzureActive": {
+    "zh": "第 {0}/3 波：瓦解蔚蓝突击编队 ({1}/{2})",
+    "en": "Wave {0}/3: Break Azure Strike Cadre ({1}/{2})"
+  },
+  "Ascension.Outriders.StatusMachineReady": {
+    "zh": "未通关：抵御机械军团并完成三阶段重炮组装。",
+    "en": "Ready: defend the rig from machine minions and assemble the siege cannon."
+  },
+  "Ascension.Outriders.StatusMachineCleared": {
+    "zh": "已攻克（可重复刷取齿轮装甲板与火炮核心）。",
+    "en": "Cleared (replayable for Cogplates and Artillery Cores)."
+  },
+  "Ascension.Outriders.StatusMachineActive": {
+    "zh": "组装进度 {0}% · 炮台完整度 {1}%",
+    "en": "Assembly {0}% · Rig Integrity {1}%"
+  },
+  "Ascension.Outriders.StatusMachineFinale": {
+    "zh": "重炮就绪！击毁机械重型统领 · 完整度 {0}%",
+    "en": "Artillery Armed! Destroy Siege Commander · Integrity {0}%"
+  },
+  "Ascension.Outriders.Busy": {
+    "zh": "当前已有大型战事或首领战进行中，请先结束当前战斗。",
+    "en": "Another major battle or boss is already active."
+  },
+  "Ascension.Outriders.NotEligible": {
+    "zh": "当前角色状态无法开启正式战役（请退出练习/调试模式并保持存活）。",
+    "en": "Player is not eligible to start an official battle (must be alive and non-practice)."
+  },
+  "Ascension.Outriders.Cooling": {
+    "zh": "战场整备中，请在 {0} 秒后重新开战。",
+    "en": "Field refitting in progress. Try again in {0}s."
+  },
+  "Ascension.Outriders.NeedSurface": {
+    "zh": "请在地表开阔区域发起机械化战线。",
+    "en": "Move to an open surface area to start mechanized warfare."
+  },
+  "Ascension.Outriders.NeedOpenGround": {
+    "zh": "当前位置地形过于狭窄或缺少立足点，请移步开阔平坦地表。",
+    "en": "Area is too cramped or lacks solid ground flanks. Move to open surface ground."
+  },
+  "Ascension.Outriders.NoActiveEvent": {
+    "zh": "当前没有进行中的边疆机械战线。",
+    "en": "No Outriders warfare event is currently active."
+  },
+  "Ascension.Outriders.TooFar": {
+    "zh": "距离战场核心过远，请返回交战区域。",
+    "en": "Too far from the battleground perimeter."
+  },
+  "Ascension.Outriders.Aborted": {
+    "zh": "边疆机械战线已主动撤离，所有敌方单位与弹幕已清理。",
+    "en": "Outriders event safely withdrawn. All hostile units and ordnance cleared."
+  },
+  "Ascension.Outriders.StartOrc": {
+    "zh": "引擎轰鸣！废铁车队与狂暴冲锋步兵正从两翼扑来！",
+    "en": "Engines roar! Ironscrap war-trucks and rush packs are closing from the flanks!"
+  },
+  "Ascension.Outriders.StartAzure": {
+    "zh": "空域告警！蔚蓝无人机群建立联动火网，喷射战甲切入战区！",
+    "en": "Airspace alert! Azure tactical drones establish fire-linkage as Jet Suits descend!"
+  },
+  "Ascension.Outriders.StartMachine": {
+    "zh": "铸炮台已部署！驻守焊接区并收集弹药电池，在机械军团围攻下完成重炮组装！",
+    "en": "Artillery Rig deployed! Weld inside the zone and gather Ordnance Cells against the Machine Legion!"
+  },
+  "Ascension.Outriders.WaveOrc": {
+    "zh": "废铁狂潮第 {0}/3 波逼近！目标消灭：{1} 单位。",
+    "en": "Ironscrap Wave {0}/3 incoming! Quota: {1} hostiles."
+  },
+  "Ascension.Outriders.WaveAzure": {
+    "zh": "蓝色合围第 {0}/3 波切入！优先击毁联动无人机，目标：{1}。",
+    "en": "Azure Wave {0}/3 inbound! Break linked drones first. Quota: {1}."
+  },
+  "Ascension.Outriders.BeginAssembly": {
+    "zh": "第一阶段基座展开！靠近炮台焊接或拾取机械掉落的弹药电池推进组装。",
+    "en": "Stage 1 Chassis deployed! Stand in the zone to weld or grab dropped Ordnance Cells."
+  },
+  "Ascension.Outriders.StageOneDone": {
+    "zh": "重炮一阶段完工！二阶段炮膛与电容就绪，已启动自动防卫并解锁引导齐射（按战场交互键或星图「战场交互」）。",
+    "en": "Stage 1 complete — Breech online! Auto-defense active and Fire-for-Effect unlocked (Field Action key or Interact)."
+  },
+  "Ascension.Outriders.StageTwoDone": {
+    "zh": "重炮二阶段完工！三阶段双轨炮管抬升，冲刺至 100% 启动最终决战！",
+    "en": "Stage 2 complete — Siege Barrel mounted! Push to 100% for the final salvo!"
+  },
+  "Ascension.Outriders.ArtilleryComplete": {
+    "zh": "重炮组装完成 100%！全力齐射已开启，击毁机械重型攻城统领！",
+    "en": "Artillery Assembly 100%! Full barrage online—destroy the Siege Automaton Commander!"
+  },
+  "Ascension.Outriders.RigDestroyed": {
+    "zh": "重炮组装台被机械军团摧毁，战线失守！",
+    "en": "The Artillery Assembly Rig was destroyed! Operation failed."
+  },
+  "Ascension.Outriders.CellLoaded": {
+    "zh": "装填弹药电池！重炮组装进度升至 {0}%。",
+    "en": "Ordnance Cell loaded! Assembly reached {0}%."
+  },
+  "Ascension.Outriders.SalvoFired": {
+    "zh": "重炮已按标定坐标实施覆盖齐射！",
+    "en": "Siege Artillery firing calibrated salvo on target!"
+  },
+  "Ascension.Outriders.ManualWeld": {
+    "zh": "紧急校准焊接生效！组装进度 {0}%。",
+    "en": "Emergency calibration weld applied! Assembly at {0}%."
+  },
+  "Ascension.Outriders.NeedStageOne": {
+    "zh": "组装进度 {0}%，需达到 34% 后方可呼叫炮击引导（靠近炮台可加速焊接）。",
+    "en": "Assembly at {0}%. Reach 34% to unlock Fire-for-Effect (stand near rig to weld)."
+  },
+  "Ascension.Outriders.SalvoCooling": {
+    "zh": "重炮炮膛装填中，还需 {0} 秒。",
+    "en": "Artillery breech reloading ({0}s remaining)."
+  },
+  "Ascension.Outriders.StatusReport": {
+    "zh": "当前战况：{0}",
+    "en": "Status: {0}"
+  },
+  "Ascension.Outriders.Withdrawn": {
+    "zh": "参战人员全部撤离或倒下，边疆机械战线已重置。",
+    "en": "All defenders left or fell. Outriders encounter cleared."
+  },
+  "Ascension.Outriders.TimeExpired": {
+    "zh": "战线超时，敌军撤离战场。",
+    "en": "Battle timer expired. Hostile forces withdrew."
+  },
+  "Ascension.Outriders.WinOrc": {
+    "zh": "废铁狂潮被彻底粉碎！战车残骸与合金已分发给参战者。",
+    "en": "Scrap Stampede shattered! Vehicle cores and salvage distributed to defenders."
+  },
+  "Ascension.Outriders.WinAzure": {
+    "zh": "蓝色合围已被击溃！喷射战甲矩阵与光学组件已回收。",
+    "en": "Azure Convergence broken! Jet Suit matrices and optics salvaged."
+  },
+  "Ascension.Outriders.WinMachine": {
+    "zh": "炮阵装配胜利完成！机械攻城统领被重炮轰碎，火炮核心已交付！",
+    "en": "Forge Battery complete! Siege Commander demolished and Artillery Cores awarded!"
+  },
+  "Ascension.Outriders.RewardGranted": {
+    "zh": "已回收势力战利品与机甲/载具核心，可在铁砧或帝国铸造台制造可操控机械！",
+    "en": "Faction salvage & machine core acquired! Craft operable machines at an Anvil or Imperial Forge."
+  },
+  "Ascension.Outriders.NoMountSpace": {
+    "zh": "当前空间不足以展开载具或战甲，请移至开阔地面。",
+    "en": "Not enough clearance to deploy this machine here."
+  },
+  "Ascension.Outriders.AbilityCooling": {
+    "zh": "战术模组冷却中，还需 {0} 秒。",
+    "en": "Tactical system recharging ({0}s)."
+  },
+  "Ascension.Outriders.NeedBattery": {
+    "zh": "请先左键部署重型攻城炮台，再右键呼叫覆盖炮击。",
+    "en": "Left-click to deploy your Siege Artillery Battery before calling a barrage."
+  },
+  "Ascension.Outriders.HudRally": {
+    "zh": "敌方编队即将切入，准备迎战...",
+    "en": "Hostile formation inbound—brace for contact..."
+  },
+  "Ascension.Outriders.HudWon": {
+    "zh": "战役胜利！战利品已回收。",
+    "en": "Victory! Faction salvage secured."
+  },
+  "Ascension.Outriders.HudLost": {
+    "zh": "战线已中止，战场安全清理中。",
+    "en": "Encounter ended. Clearing battlefield."
+  },
+  "Ascension.Outriders.HudReturn": {
+    "zh": "返回战区 {0} {1}格 ({2}秒后撤离)",
+    "en": "Return {0} {1} tiles ({2}s to withdraw)"
+  },
+  "Ascension.Outriders.HudOrcObj": {
+    "zh": "第 {0}/3 波 · 击毁 {1}/{2}",
+    "en": "Wave {0}/3 · Defeated {1}/{2}"
+  },
+  "Ascension.Outriders.HudAzureObj": {
+    "zh": "第 {0}/3 波 · 击毁 {1}/{2} · 联动无人机 {3}",
+    "en": "Wave {0}/3 · {1}/{2} · Linked Drones: {3}"
+  },
+  "Ascension.Outriders.HudMachineObj": {
+    "zh": "组装 {0}% · 完整度 {1}%（靠近焊接/拾取电池）",
+    "en": "Assembly {0}% · Rig {1}% (Weld / Grab Cells)"
+  },
+  "Ascension.Outriders.HudSalvoReady": {
+    "zh": "组装 {0}% · 完整度 {1}% · 炮击就绪（按战场交互键）",
+    "en": "Assembly {0}% · Rig {1}% · Salvo Ready"
+  },
+  "Ascension.Outriders.HudMachineFinale": {
+    "zh": "重炮就绪！消灭重型攻城统领 · 完整度 {0}%",
+    "en": "Armed! Destroy Siege Commander · Rig {0}%"
+  },
+  "Ascension.Outriders.HudScrapRig": {
+    "zh": "废铁冲撞战车",
+    "en": "Scrap Ram-Truck"
+  },
+  "Ascension.Outriders.HudTurboReady": {
+    "zh": "右键：涡轮冲撞就绪",
+    "en": "RMB: Turbo Surge Ready"
+  },
+  "Ascension.Outriders.HudTurboCool": {
+    "zh": "涡轮冷却：{0}秒",
+    "en": "Turbo Cooling: {0}s"
+  },
+  "Ascension.Outriders.HudJetSuit": {
+    "zh": "蔚蓝喷射战甲",
+    "en": "Azure Jet Suit"
+  },
+  "Ascension.Outriders.HudDashReady": {
+    "zh": "右键：矢量突进导弹就绪",
+    "en": "RMB: Vector Dash Ready"
+  },
+  "Ascension.Outriders.HudDashCool": {
+    "zh": "突进冷却：{0}秒",
+    "en": "Dash Cooling: {0}s"
+  },
+  "Items.OutridersScrapAlloy.DisplayName": {
+    "zh": "废铁铆接合金",
+    "en": "Riveted Scrap Alloy"
+  },
+  "Items.OutridersScrapAlloy.Tooltip": {
+    "zh": "从废铁战车与冲锋步兵残骸拆解的厚重金属板\n用于锻造可驾驶的废铁冲撞战车",
+    "en": "Heavy bolted scrap plating salvaged from Ironscrap vehicles and raiders\nUsed to craft the drivable Scrap Ram-Truck"
+  },
+  "Items.OutridersRigCore.DisplayName": {
+    "zh": "战车涡轮核心",
+    "en": "Scrap Rig Engine Core"
+  },
+  "Items.OutridersRigCore.Tooltip": {
+    "zh": "咆哮不止的双缸涡轮增压引擎\n可在铁砧或铸造台打造废铁冲撞战车钥匙",
+    "en": "A roaring twin-cylinder scrap turbo engine\nCraft the Scrap Ram-Truck Key at an Anvil or Imperial Forge"
+  },
+  "Items.OutridersAzureOptic.DisplayName": {
+    "zh": "蔚蓝联动光芯",
+    "en": "Azure Markerlink Optic"
+  },
+  "Items.OutridersAzureOptic.Tooltip": {
+    "zh": "来自蔚蓝无人机与射手的精密陶瓷传感器\n用于锻造蔚蓝喷射战甲信标",
+    "en": "Precision ceramic sensor core salvaged from Azure drones and marksmen\nUsed to craft the Azure Jet Suit Beacon"
+  },
+  "Items.OutridersJetHarnessCore.DisplayName": {
+    "zh": "矢量喷射矩阵",
+    "en": "Vector Jet Matrix"
+  },
+  "Items.OutridersJetHarnessCore.Tooltip": {
+    "zh": "轻量化双翼矢量推进核心\n可在铁砧或铸造台打造蔚蓝喷射战甲信标",
+    "en": "Lightweight twin-vane vector thruster matrix\nCraft the Azure Jet Suit Beacon at an Anvil or Imperial Forge"
+  },
+  "Items.OutridersCogPlate.DisplayName": {
+    "zh": "铸炉齿轮装甲板",
+    "en": "Forge-Stamped Cogplate"
+  },
+  "Items.OutridersCogPlate.Tooltip": {
+    "zh": "机械军团制式黄铜齿轮护板\n用于组装便携式重型攻城火炮",
+    "en": "Brass-alloy cog armor salvaged from Machine Legion automatons\nUsed to craft the Siege Artillery Beacon"
+  },
+  "Items.OutridersArtilleryCore.DisplayName": {
+    "zh": "攻城重炮核心",
+    "en": "Siege Artillery Core"
+  },
+  "Items.OutridersArtilleryCore.Tooltip": {
+    "zh": "高能双轨炮膛电容核心\n可在铁砧或铸造台打造重型攻城火炮信标",
+    "en": "High-capacity twin-rail artillery breech core\nCraft the Siege Artillery Beacon at an Anvil or Imperial Forge"
+  },
+  "Items.OutridersScrapRigKey.DisplayName": {
+    "zh": "废铁冲撞战车钥匙",
+    "en": "Scrap Ram-Truck Key"
+  },
+  "Items.OutridersScrapRigKey.Tooltip": {
+    "zh": "未驾驶时左键：部署并驾驶武装废铁冲撞战车（按坐骑键下车）\n驾驶时高速行驶自动以尖刺撞角碾压敌人，+18 防御与击退免疫\n驾驶时左键：齐射车顶双联废铁防空炮\n驾驶时右键：涡轮冲撞爆发（3.5秒冷却）",
+    "en": "On foot LMB: Deploy & drive the armed Scrap Ram-Truck (Mount key to dismount)\nWhile driving: High-speed front spiked plow auto-rams foes, +18 defense & knockback immunity\nMounted LMB: Fire roof-mounted Twin Scrap-Flak Cannon\nMounted RMB: Turbo Ram Surge burst (3.5s cooldown)"
+  },
+  "Items.OutridersJetSuitBeacon.DisplayName": {
+    "zh": "蔚蓝喷射战甲信标",
+    "en": "Azure Jet Combat Suit Beacon"
+  },
+  "Items.OutridersJetSuitBeacon.Tooltip": {
+    "zh": "未驾驶时左键：着装蔚蓝喷射战甲并展开 2 台联动无人机（按坐骑键解除）\n空中长按跳跃键进行矢量悬停喷射，+16 防御且免疫摔落\n驾驶时左键：双联脉冲磁轨炮，联动无人机同步集火标记目标\n驾驶时右键：矢量喷射突进并齐射 4 枚追踪微导弹（3秒冷却）",
+    "en": "On foot LMB: Deploy Azure Jet Combat Suit + 2 Linked Tactical Drones (Mount key to exit)\nHold Jump mid-air for vector jet hover, +16 defense & no fall damage\nMounted LMB: Twin Pulse-Rail Cannon with synchronized convergent drone fire\nMounted RMB: Vector Jet-Dash + 4x homing micro-missile salvo (3s cooldown)"
+  },
+  "Items.OutridersArtilleryBeacon.DisplayName": {
+    "zh": "重型攻城火炮信标",
+    "en": "Siege Artillery Battery Beacon"
+  },
+  "Items.OutridersArtilleryBeacon.Tooltip": {
+    "zh": "左键：在光标附近平整地面部署自律重型攻城火炮与 2 台近防伺服机\n炮台自动抛射高爆穿甲重炮轰击远处敌军\n右键：标定光标坐标，呼叫 3 发超载覆盖炮击齐射（4秒冷却）",
+    "en": "LMB: Deploy an autonomous Siege Artillery Battery + 2 defense servos on solid ground near cursor\nAutomatically lobs high-arc armor-piercing explosive shells at enemies\nRMB: Paint target at cursor for an immediate 3-shell Overcharged Barrage (4s cooldown)"
+  },
+  "NPCs.OutridersScrapRunner.DisplayName": {
+    "zh": "废铁冲锋掠袭兵",
+    "en": "Ironscrap Rush Raider"
+  },
+  "NPCs.OutridersScrapSkirmisher.DisplayName": {
+    "zh": "废铁防空炮手",
+    "en": "Ironscrap Flak Skirmisher"
+  },
+  "NPCs.OutridersScrapTruck.DisplayName": {
+    "zh": "废铁冲撞战车",
+    "en": "Ironscrap Battle-Truck"
+  },
+  "NPCs.OutridersAzureDrone.DisplayName": {
+    "zh": "蔚蓝联动无人机",
+    "en": "Azure Markerlink Drone"
+  },
+  "NPCs.OutridersAzureMarksman.DisplayName": {
+    "zh": "蔚蓝脉冲射手",
+    "en": "Azure Pulse Marksman"
+  },
+  "NPCs.OutridersAzureSuit.DisplayName": {
+    "zh": "蔚蓝喷射战甲",
+    "en": "Azure Jet Combat Suit"
+  },
+  "NPCs.OutridersServoSkitter.DisplayName": {
+    "zh": "黄铜伺服破坏蛛",
+    "en": "Brass Servo-Skitter"
+  },
+  "NPCs.OutridersCoilWalker.DisplayName": {
+    "zh": "电弧线圈步行兵",
+    "en": "Voltaic Coil-Walker"
+  },
+  "NPCs.OutridersSiegeAutomaton.DisplayName": {
+    "zh": "重型攻城自动机",
+    "en": "Siege Automaton Hulk"
+  },
+  "Projectiles.OutridersEnemyShotProj.DisplayName": {
+    "zh": "边疆敌军弹药",
+    "en": "Outriders Hostile Ordnance"
+  },
+  "Projectiles.OutridersRigFlakProj.DisplayName": {
+    "zh": "废铁防空爆弹",
+    "en": "Scrap-Flak Shell"
+  },
+  "Projectiles.OutridersRigRamProj.DisplayName": {
+    "zh": "尖刺撞角冲击",
+    "en": "Spiked Plow Ram"
+  },
+  "Projectiles.OutridersSuitRailProj.DisplayName": {
+    "zh": "蔚蓝脉冲磁轨束",
+    "en": "Azure Pulse-Rail Bolt"
+  },
+  "Projectiles.OutridersSuitMissileProj.DisplayName": {
+    "zh": "蔚蓝追踪微导弹",
+    "en": "Azure Micro-Missile"
+  },
+  "Projectiles.OutridersAllyDroneProj.DisplayName": {
+    "zh": "协同战术无人机",
+    "en": "Linked Tactical Drone"
+  },
+  "Projectiles.OutridersAllyArtilleryProj.DisplayName": {
+    "zh": "自律重型攻城炮",
+    "en": "Siege Artillery Battery"
+  },
+  "Projectiles.OutridersArtilleryShellProj.DisplayName": {
+    "zh": "攻城高爆炮弹",
+    "en": "Siege Artillery Shell"
+  },
+  "Projectiles.OutridersArtilleryBlastProj.DisplayName": {
+    "zh": "攻城炮震爆冲击",
+    "en": "Siege Artillery Shockwave"
+  },
+  "Projectiles.OutridersAllyServoProj.DisplayName": {
+    "zh": "炮台近防伺服机",
+    "en": "Battery Defense Servo"
+  },
+  "Buffs.OutridersScrapRigBuff.DisplayName": {
+    "zh": "废铁冲撞战车",
+    "en": "Scrap Ram-Truck"
+  },
+  "Buffs.OutridersScrapRigBuff.Description": {
+    "zh": "正驾驶武装废铁战车：+18 防御、高速冲撞、可发射车顶双联防空炮",
+    "en": "Piloting the Scrap Ram-Truck: +18 defense, high-speed plow ramming, twin flak cannon"
+  },
+  "Buffs.OutridersJetSuitBuff.DisplayName": {
+    "zh": "蔚蓝喷射战甲",
+    "en": "Azure Jet Combat Suit"
+  },
+  "Buffs.OutridersJetSuitBuff.Description": {
+    "zh": "正驾驶蔚蓝喷射战甲：矢量悬停喷射、+16 防御、2 台联动战术无人机护航",
+    "en": "Piloting the Azure Jet Combat Suit: vector hover flight, +16 defense, 2 linked tactical drones"
+  },
+  "Buffs.OutridersArtilleryBuff.DisplayName": {
+    "zh": "重型攻城炮阵",
+    "en": "Siege Artillery Online"
+  },
+  "Buffs.OutridersArtilleryBuff.Description": {
+    "zh": "自律重型攻城火炮已在战场部署并待命齐射",
+    "en": "Autonomous Siege Artillery Battery deployed and ready for Fire-for-Effect"
+  }
+}

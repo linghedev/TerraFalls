@@ -1,0 +1,79 @@
+Chunky 2D pixel art character modeling sheet for a Terraria-style gothic sci-fi side-scrolling action game.
+EXACTLY 3 columns by 3 rows (3x3 grid) of NINE isolated full-body heavy power-armored warriors on a 100% continuous solid flat brilliant magenta (#FF00FF) background.
+ABSOLUTE LAYOUT RULES:
+- Background is 100% flat solid #FF00FF magenta everywhere with zero gradients, zero lighting tint, zero shadows, zero floor, zero pedestals.
+- NO borders, NO dividing lines, NO grid boxes, NO frames, NO text, NO numbers, NO labels, NO watermarks anywhere.
+- Every single warrior fits completely inside the central 68% safe area of its invisible 3x3 cell with generous flat magenta padding on all four sides. Nothing touches or crosses cell boundaries.
+- IDENTICAL visual scale, IDENTICAL head-to-boot height, IDENTICAL eye-level right-facing stance, and aligned flat feet baseline across all 9 cells.
+
+SHARED POSE, PROPORTIONS & PIXEL STYLE (ALL 9 SUITS):
+- Pose: Empty-handed calm braced standing idle stance, eye-level side profile facing RIGHT with a slight three-quarter turn (about 70 degrees, showing a sliver of front chest plate while clearly facing RIGHT). Both armored gauntlets relaxed at sides; NO weapons, NO shields, NO magic FX, NO glowing halos or light spill outside the armor.
+- Proportions: Compact chunky heroic Terraria sprite proportions, overall width-to-height ratio around 0.70. Oversized readable helmet (~30% of total height), broad heavy armored torso and bold pauldrons (~40% of height), sturdy armored greaves and boots (~30% of height).
+- Clear silhouette seams: Crisp dark indigo-black dividing seams separating helmet/neck/shoulders, distinct waistline belt seam, and clear split between legs. Front boot planted slightly forward to the right and rear boot stepped slightly back to the left, with a clean visible flat magenta gap between the two legs/boots. Avoid wide wings, tall spindly antennas, or long cloaks that cover the legs.
+- Pixel rendering: Crisp chunky Terraria pixel art aesthetic with industrial gothic metallic volume. Clean stair-stepped hard pixel edges, closed dark indigo-black outer keyline around each silhouette, overhead top-down lighting, big clean flat planes of shadow/midtone/highlight metal and sparse sharp specular edge pixels, narrow bright glowing eye-visor slits. NO anti-aliasing, NO smooth painterly shading, NO noisy high-frequency texture, NO surface grime speckle, NO outer glow.
+- Original designs only: Create original anonymous gothic sci-fi armor silhouettes with distinct helmets, pauldrons, and chest plates; do not copy copyrighted logos, emblems, or insignias.
+
+EXACT 3x3 GRID CONTENTS (left to right, top to bottom):
+
+ROW 1, COL 1 (Suit 09 — Violet Duelist Plate):
+- Palette: Deep royal imperial plum-violet armor (distinctly deep violet, never neon magenta), warm burnished gold trim, bright rose-pink glowing narrow eye slit enclosed inside dark metal visor recess.
+- Helmet: Sleek tapered aristocratic duelist helm with a compact sweeping sculpted crest plume curving cleanly back from the crown.
+- Pauldrons: Sculpted fluted wing-ridge aristocratic shoulder guards with scalloped warm gold trim.
+- Chest & Waist: Ornate fluted purple cuirass with curved gold rib bands, sleek gold-buckled waist belt, tiny tucked violet back-sash staying clear of the legs.
+- Legs: Sleek tapered violet greaves with gold knee trims and pointed armored boots.
+
+ROW 1, COL 2 (Suit 10 — Siege Hazard Heavy Plate):
+- Palette: Cold forged gunmetal siege steel grey armor, bold industrial yellow-and-black diagonal hazard warning stripes, bright forge-orange glowing eye slit.
+- Helmet: Heavy boxy flat-topped industrial siege greathelm with vertical iron grate face-bars over a recessed glowing orange visor and two tiny stubby iron side-bolts at the brow.
+- Pauldrons: Extra-massive blocky reinforced fortress pauldrons with bold diagonal yellow-and-black hazard stripes and bolted iron rims with small stubby top spikes.
+- Chest & Waist: Extra-broad sloped siege-fortress torso with a hazard-striped heavy belt and chunky iron reactor backpack behind the shoulders.
+- Legs: Extra-thick blocky riveted gunmetal greaves and heavy trench sabatons with yellow-black knee bands.
+
+ROW 1, COL 3 (Suit 11 — Midnight Terror Plate):
+- Palette: Deep midnight indigo-blue armor, dark blood-crimson jagged trim, icy electric-blue glowing narrow eye slit.
+- Helmet: Angular grim terror helm with compact swept-back crimson-edged bat-ear wing fins on the helmet sides (kept compact inside cell) and ribbed skull-like faceplate.
+- Pauldrons: Sharp angular barbed midnight-blue pauldrons with crimson pointed scalloped borders and short dark steel barbs.
+- Chest & Waist: Spiked angular midnight-blue breastplate with crimson chest ribs, notched dark waist belt, short dark tattered mantle tucked closely behind upper back away from legs.
+- Legs: Jagged midnight-blue greaves with crimson knee spikes and clawed armored boots.
+
+ROW 2, COL 1 (Suit 12 — Crimson Twin-Crest Plate):
+- Palette: Deep dried-blood crimson red armor, thick burnished battle-brass trim, fiery bright orange-yellow glowing eye slit.
+- Helmet: Aggressive brutal helm crowned with twin flared vertical brass crest-ears framing the top (compact height matching the row) and a snarling grated brass breather jaw.
+- Pauldrons: Heavy rounded-spiked crimson berserker pauldrons with thick notched brass edges and short bronze studs.
+- Chest & Waist: Broad fierce crimson chestplate crossed by chunky diagonal brass chains and heavy brass waist belt, compact chained iron rack on back.
+- Legs: Sturdy forward-braced crimson greaves with brass knee plates and heavy clawed boots.
+
+ROW 2, COL 2 (Suit 13 — Corroded Plague Heavy Plate):
+- Palette: Weathered sickly olive-moss green heavy armor, tarnished dull antique bronze trim, bright toxic acid-lime glowing eye lens.
+- Helmet: Heavy domed gas-mask respirator helm with a single thick central rusted-bone horn rising from the forehead (compact height) and chunky tubular breather snout.
+- Pauldrons: Extra-bulky bulbous corroded olive-green dome pauldrons with thick oxidized bronze rims and heavy rivets.
+- Chest & Waist: Broad barrel-chested ribbed heavy industrial torso with tarnished bronze belly bands and a compact pressurized cylindrical tank pack on upper back.
+- Legs: Extra-chunky heavy weathered olive-green greaves and massive bronze-rimmed stomping sabatons.
+
+ROW 2, COL 3 (Suit 14 — Cerulean Pharaoh Plate):
+- Palette: Rich arcane cerulean lapis-teal blue armor, gleaming pharaonic gold trim, brilliant glowing cyan narrow eye slit and small cyan chest gem.
+- Helmet: Distinctive regal flat-topped stepped pharaonic headdress crown with clean alternating blue-and-gold horizontal stripes (kept compact to match group height) and solemn geometric faceguard.
+- Pauldrons: Layered beveled ceremonial cerulean pauldrons with thick stepped geometric gold borders.
+- Chest & Waist: Ornate blue-and-gold ceremonial cuirass with a tiny glowing cyan jewel at chest center, neat short gold-trimmed front waist tabard that keeps both legs and boot gap clearly visible, compact golden curved collar-disc behind neck.
+- Legs: Crisp cerulean armored greaves with vertical gold shin trims and angular armored boots.
+
+ROW 3, COL 1 (Suit 15 — Sea-Green Warlord Heavy Plate):
+- Palette: Deep jade sea-green heavy armor, rich antique imperial gold trim, bright seafoam-mint glowing eye slit.
+- Helmet: Commanding angular heavy warlord helm topped by a compact sweeping black topknot crest bound in a gold ring, armored cheek-guards with gold edging.
+- Pauldrons: Wide imposing multi-layered cataphract-style sea-green heavy pauldrons with thick gold rims, short dark ridge spikes, and a dark collar mantle.
+- Chest & Waist: Broad faceted spearhead-plate heavy sea-green chest armor with a bold vertical gold chest ridge and armored waist tasset straps.
+- Legs: Massive sea-green heavy assault greaves with gold knee trims and broad heavy sabatons.
+
+ROW 3, COL 2 (Suit 16 — Burgundy Horned Covenant Plate):
+- Palette: Dark wine-burgundy armor, cold forged iron-silver grey trim with small cream parchment scroll accents, bright hot coral-red glowing eye slit inside dark recessed visor.
+- Helmet: Zealot horned crown helm with two curved cold-iron horns sweeping upward and slightly back from the brow (compact height) and iron-rimmed dark burgundy faceguard.
+- Pauldrons: Pointed dark burgundy gothic pauldrons edged in cold iron-silver studded trim, with a small cream oath-ribbon tag on the near shoulder rim.
+- Chest & Waist: Burgundy covenant chestplate with forged iron rib trim, compact dark iron-and-parchment waist belt flap staying above the boot split, compact iron reliquary pack on back.
+- Legs: Dark burgundy heavy greaves with cold iron shin bands and solid dark armored boots.
+
+ROW 3, COL 3 (Suit 17 — Teal Serpent-Scale Plate):
+- Palette: Metallic turquoise-teal armor, bright cool chrome-silver trim, razor-thin bright aqua-emerald glowing eye slit.
+- Helmet: Sleek streamlined covert-ops helm with a low swept-back serrated serpent-fin crest ridge along the crown and smooth angular silver-trimmed faceguard.
+- Pauldrons: Sleek overlapping stepped scale-plate teal pauldrons with crisp bright silver trim edges and distinct layered silhouette.
+- Chest & Waist: Streamlined segmented tactical teal breastplate with bright silver collar and chest chevron, sleek utility waist belt, compact dark teal scaled short shoulder-mantle tucked behind upper back.
+- Legs: Agile streamlined metallic teal greaves with bright silver knee caps and sleek armored boots.

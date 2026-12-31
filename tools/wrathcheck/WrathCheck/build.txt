@@ -1,0 +1,5 @@
+displayName = Emperor's Wrath - Isolated QA Probe
+author = Local QA
+version = 1.0
+modReferences = Warhammer40kMod
+buildIgnore = *.csproj, bin/*, obj/*

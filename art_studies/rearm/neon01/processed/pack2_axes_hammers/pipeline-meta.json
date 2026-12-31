@@ -1,0 +1,175 @@
+{
+  "target": "asset",
+  "mode": "sheet",
+  "prompt": "",
+  "role": "",
+  "input": "art_studies/rearm/neon01/raw/pack2_axes_hammers.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 512,
+  "fit_scale": 0.92,
+  "trim_border": 0,
+  "edge_clean_depth": 2,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "pack2-1",
+    "pack2-2",
+    "pack2-3",
+    "pack2-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        672,
+        378
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 56638,
+      "selected_component_bbox": [
+        56,
+        42,
+        609,
+        343
+      ],
+      "crop_bbox": [
+        56,
+        42,
+        609,
+        343
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        256
+      ],
+      "paste_position": [
+        20,
+        128
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        672,
+        0,
+        1344,
+        378
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 74684,
+      "selected_component_bbox": [
+        56,
+        49,
+        609,
+        336
+      ],
+      "crop_bbox": [
+        56,
+        49,
+        609,
+        336
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        244
+      ],
+      "paste_position": [
+        20,
+        134
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        378,
+        672,
+        756
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 56141,
+      "selected_component_bbox": [
+        56,
+        42,
+        616,
+        336
+      ],
+      "crop_bbox": [
+        56,
+        42,
+        616,
+        336
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        247
+      ],
+      "paste_position": [
+        20,
+        132
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        672,
+        378,
+        1344,
+        756
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 76182,
+      "selected_component_bbox": [
+        42,
+        49,
+        630,
+        336
+      ],
+      "crop_bbox": [
+        42,
+        49,
+        630,
+        336
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        229
+      ],
+      "paste_position": [
+        20,
+        141
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

@@ -1,0 +1,442 @@
+{
+  "Items.WatchLanternCharm.DisplayName": {
+    "zh": "守望提灯挂饰",
+    "en": "Watch Lantern Charm"
+  },
+  "Items.WatchLanternCharm.Tooltip": {
+    "zh": "灯卫授予的黑钟城区信物\n+4 防御与持续生命恢复，并在黑暗中散发温暖提灯光\n身处城镇居民、友军或守望战局附近时额外 +4 防御与 6% 减伤",
+    "en": "Blackbell Ward keepsake gifted by the Lamp-Warden\n+4 defense, steady life regeneration, and warm sanctuary light\nGrants an extra +4 defense and 6% damage reduction near town allies or during Watch"
+  },
+  "Items.WatchBastionSignet.DisplayName": {
+    "zh": "街垒守军印戒",
+    "en": "Watch Bastion Signet"
+  },
+  "Items.WatchBastionSignet.Tooltip": {
+    "zh": "守望中士授予的防线徽记\n+6 防御与 +8% 暴击率，立足地面或楼层时免疫击退\n承受重击时激发「守望坚志」（6秒冷却）",
+    "en": "Street-line crest awarded by the Watch-Sergeant\n+6 defense and +8% critical strike chance; immune to knockback while grounded\nTaking a heavy hit triggers Watch Resolve (6s cooldown)"
+  },
+  "Items.WatchSignalHorn.DisplayName": {
+    "zh": "钟区守望号角",
+    "en": "Watch Signal Horn"
+  },
+  "Items.WatchSignalHorn.Tooltip": {
+    "zh": "黑钟城区守望战役的实战指令号角\n左键：战中召集附近居民，或加固最近街垒并呼唤齐射\n右键：战中立即展开提灯庇护穹顶或圣盾护墙抵御震爆\n战外使用：查看黑钟城区双线战史与指引",
+    "en": "Tactical field horn for Blackbell Ward\nLeft-click in battle: rally nearby residents or reinforce nearest barricade & call volley\nRight-click in battle: raise Shelter Dome or Aegis Ward against Bomb Shock\nOutside battle: view Blackbell Ward chronicle and guidance"
+  },
+  "NPCs.WatchShockBomb.DisplayName": {
+    "zh": "亚空间震爆弹",
+    "en": "Warp-Shock Bomb"
+  },
+  "Projectiles.WatchShockWave.DisplayName": {
+    "zh": "亚空间震荡波",
+    "en": "Warp-Shock Wave"
+  },
+  "Projectiles.WatchRiftBolt.DisplayName": {
+    "zh": "裂隙破口弹",
+    "en": "Breach Rift Bolt"
+  },
+  "Buffs.WatchResolve.DisplayName": {
+    "zh": "守望坚志",
+    "en": "Watch Resolve"
+  },
+  "Buffs.WatchResolve.Description": {
+    "zh": "+8 防御，+10% 伤害，+15% 移速与额外生命恢复",
+    "en": "+8 defense, +10% damage, +15% movement speed, and increased life regeneration"
+  },
+  "Ascension.Watch.Title": {
+    "zh": "黑钟守望",
+    "en": "Blackbell Watch"
+  },
+  "Ascension.Watch.TitleRescue": {
+    "zh": "黑钟守望 · 灯火疏散",
+    "en": "Watch · Carry the Light"
+  },
+  "Ascension.Watch.TitleHold": {
+    "zh": "黑钟守望 · 守住街垒",
+    "en": "Watch · Hold the Barricade"
+  },
+  "Ascension.Watch.UnknownAction": {
+    "zh": "未知的守望指令。",
+    "en": "Unknown Watch command."
+  },
+  "Ascension.Watch.InvalidBranch": {
+    "zh": "请指定路线：灯火疏散 (0) 或守住街垒 (1)。",
+    "en": "Choose a route: Carry the Light (0) or Hold the Barricade (1)."
+  },
+  "Ascension.Watch.NotClean": {
+    "zh": "当前角色状态不可开启正式守望战役（需存活且关闭练习/调试保护）。",
+    "en": "Character is not eligible to begin Watch (must be alive with practice/debug aids off)."
+  },
+  "Ascension.Watch.Busy": {
+    "zh": "另一场大型战役或首领战正在进行，请先完成或撤出。",
+    "en": "Another major battle or boss encounter is already active."
+  },
+  "Ascension.Watch.NeedCity": {
+    "zh": "请前往黑钟城区附近再拉响守望警报。",
+    "en": "Move near Blackbell Ward before sounding the Watch alarm."
+  },
+  "Ascension.Watch.NotActive": {
+    "zh": "当前没有进行中的黑钟守望战役。",
+    "en": "No Watch encounter is currently active."
+  },
+  "Ascension.Watch.TooFar": {
+    "zh": "距离黑钟城区战线过远，请返回街区范围。",
+    "en": "Too far from Blackbell Ward. Return to the street zone."
+  },
+  "Ascension.Watch.Canceled": {
+    "zh": "黑钟守望已安全撤收，街区建筑完好无损。",
+    "en": "Blackbell Watch withdrawn cleanly. City buildings remain intact."
+  },
+  "Ascension.Watch.CannotSkip": {
+    "zh": "仅可在入场风暴阶段跳过前奏。",
+    "en": "The entry storm can only be skipped during the opening storm phase."
+  },
+  "Ascension.Watch.SkipReplayOnly": {
+    "zh": "首次游玩此路线无法跳过入场风暴；通关后重玩可用「再战快进」跳过。",
+    "en": "First-time runs play the full entry storm; replays unlock Skip Intro."
+  },
+  "Ascension.Watch.ReplaySkipHint": {
+    "zh": "重玩提示：可在战区星图点击「再战快进」直接跳过入场风暴。",
+    "en": "Replay tip: use Skip Intro in the War Atlas to skip past the entry storm."
+  },
+  "Ascension.Watch.SignalCooling": {
+    "zh": "战场信号冷却中（还剩 {0} 秒）。",
+    "en": "Field signal recharging ({0}s remaining)."
+  },
+  "Ascension.Watch.StartRescue": {
+    "zh": "紫电撕裂黑钟城区上空！灯卫高举庇护提灯，三名市民困于各层街巷——冲入风暴，护送他们返回庇护穹厅！",
+    "en": "Violet lightning tears over Blackbell Ward! The Lamp-Warden raises the sanctuary lantern—three residents are trapped across the tiers!"
+  },
+  "Ascension.Watch.StartLastStand": {
+    "zh": "裂隙在黑钟城区双翼破口！守望中士、工兵下士与重机枪手就位街垒——守住十字街防线！",
+    "en": "Breach fissures split Blackbell Ward's flanks! The Watch-Sergeant, Sapper-Corporal, and Heavy Gunner lock the barricades—hold the street line!"
+  },
+  "Ascension.Watch.CallbackChapterA": {
+    "zh": "灯卫与守军认出了你——曾在「亚空间降临」击碎巨眼之镜的守望者！提灯与军旗泛起棱镜微光。",
+    "en": "The city watch recognizes you—the prism-bearer who shattered the sky eye in Vigil! Lantern and banner catch a prism glint."
+  },
+  "Ascension.Watch.CallbackRift": {
+    "zh": "守望中士喊道：“亚空间战线才刚稳住，如今裂隙直扑城区——别让它们踩碎这条街！”",
+    "en": "Watch-Sergeant: \"We barely held the Rift front, and now they breach the streets—hold this ground!\""
+  },
+  "Ascension.Watch.CallbackSuited": {
+    "zh": "守望中士敬礼：“动力甲战士到位！弟兄们，街区不会陷落！”",
+    "en": "Watch-Sergeant salutes: \"Power-armored reinforcement on the line! Hold fast, everyone!\""
+  },
+  "Ascension.Watch.WardLanternUp": {
+    "zh": "灯卫展开「提灯庇护穹顶」！冲入金色光穹即可抵御震爆。",
+    "en": "The Lamp-Warden raises the Sanctuary Shelter Dome! Step inside the golden ward before bomb shock."
+  },
+  "Ascension.Watch.WardAegisUp": {
+    "zh": "守望中士立起「圣盾街垒护墙」！进入金色护区即可格挡震爆。",
+    "en": "The Watch-Sergeant raises the Aegis Shield Wall! Step inside the golden ward to block bomb shock."
+  },
+  "Ascension.Watch.RalliedCount": {
+    "zh": "已召集并鼓舞 {0} 名受困市民，顺着你的路线向庇护穹厅撤离！",
+    "en": "Rallied and steadied {0} resident(s) to move toward the Sanctuary Vault!"
+  },
+  "Ascension.Watch.AggroDrawn": {
+    "zh": "号角吸引周围混沌袭击者的仇恨，为市民争取撤离空隙！",
+    "en": "Your signal draws nearby Chaos attackers off the residents!"
+  },
+  "Ascension.Watch.BarricadeBoosted": {
+    "zh": "街垒迅速加固，守军同步倾泻压制火力！",
+    "en": "Nearest barricade reinforced and garrison fires a synchronized volley!"
+  },
+  "Ascension.Watch.VolleyOrdered": {
+    "zh": "守军全员响应信号，向突破口齐射！",
+    "en": "Garrison answers your signal with a coordinated street volley!"
+  },
+  "Ascension.Watch.BombIncoming": {
+    "zh": "高危预警：亚空间震爆弹正在坠落！趁引信归零前击毁拦截，或退入金色庇护区！",
+    "en": "ALERT: Warp-Shock Bomb inbound! Destroy it to intercept before detonation, or enter the golden Shelter Zone!"
+  },
+  "Ascension.Watch.GrantedLantern": {
+    "zh": "灯卫将「守望提灯挂饰」郑重交到你手中。",
+    "en": "The Lamp-Warden entrusts you with the Watch Lantern Charm."
+  },
+  "Ascension.Watch.GrantedSignet": {
+    "zh": "守望中士将「街垒守军印戒」别在你的甲襟上。",
+    "en": "The Watch-Sergeant awards you the Watch Bastion Signet."
+  },
+  "Ascension.Watch.KeepsakeAlreadyOwned": {
+    "zh": "当前角色已领取本世界对应的守望信物。",
+    "en": "This character has already claimed the earned Watch keepsakes in this world."
+  },
+  "Ascension.Watch.TwinCompleteWithA": {
+    "zh": "【双线守望圆满】穹顶巨眼已碎、城中市民获救、街垒未破——黑钟城区钟声再次回荡全境！",
+    "en": "[Twin Vigil Complete] Sky eye shattered, residents saved, streets unbroken—Blackbell Ward's bells ring clear!"
+  },
+  "Ascension.Watch.TwinCompleteBeforeA": {
+    "zh": "【双线守望圆满】灯火疏散与守住街垒皆已铸成战史！抬头望去，亚空间巨眼仍在云端酝酿（可迎战正式章节「亚空间降临」）。",
+    "en": "[Twin Vigil Complete] Both Carry the Light and Hold the Barricade are written in the chronicle! Above the spires, the sky eye of Vigil still gathers."
+  },
+  "Ascension.Watch.InviteHoldReplay": {
+    "zh": "另一条支线尚未见证：可随时在战区星图开启「守住街垒」，改写十字街防线的命运！",
+    "en": "Another route awaits: launch Hold the Barricade in the War Atlas to defend the Blackbell barricades!"
+  },
+  "Ascension.Watch.InviteRescueReplay": {
+    "zh": "另一条支线尚未见证：可随时在战区星图开启「灯火疏散」，搜救黑钟城区各层受困市民！",
+    "en": "Another route awaits: launch Carry the Light in the War Atlas to escort Blackbell Ward's trapped residents!"
+  },
+  "Ascension.Watch.ChronicleNone": {
+    "zh": "【黑钟战史】灯火疏散：未完成 | 守住街垒：未完成（最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。在黑钟城区附近从星图任选其一开战。",
+    "en": "[Watch Chronicle] Carry the Light: Pending | Hold the Barricade: Pending (Best Saved {0}/3 · Intercepts {1} · Guard Rank {2}). Start either route near Blackbell Ward."
+  },
+  "Ascension.Watch.ChronicleRescueOnly": {
+    "zh": "【黑钟战史】灯火疏散：已获胜 | 守住街垒：待重玩（最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。可开启「守住街垒」补完双线结局。",
+    "en": "[Watch Chronicle] Carry the Light: Cleared | Hold the Barricade: Unplayed (Best Saved {0}/3 · Intercepts {1} · Guard Rank {2}). Play Hold the Barricade to complete both routes."
+  },
+  "Ascension.Watch.ChronicleHoldOnly": {
+    "zh": "【黑钟战史】灯火疏散：待重玩 | 守住街垒：已获胜（最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。可开启「灯火疏散」营救城区市民。",
+    "en": "[Watch Chronicle] Carry the Light: Unplayed | Hold the Barricade: Cleared (Best Saved {0}/3 · Intercepts {1} · Guard Rank {2}). Play Carry the Light to rescue the residents."
+  },
+  "Ascension.Watch.ChronicleBoth": {
+    "zh": "【黑钟战史】双线圆满（灯火疏散与守住街垒皆已获胜！最佳获救 {0}/3 · 拦截 {1} · 卫队阶位 {2}）。两条路线均可随时重玩并跳过前奏。",
+    "en": "[Watch Chronicle] Twin Vigil Complete! Both routes cleared (Best Saved {0}/3 · Intercepts {1} · Guard Rank {2}). Both remain replayable with Skip Intro."
+  },
+  "Ascension.Watch.ChronicleChapterADone": {
+    "zh": "亚空间降临联动：你已击退穹顶万变魔君，城中守军与灯卫均铭记此役。",
+    "en": "Vigil link: You already broke the sky eye—both Lamp-Warden and Watch-Sergeant remember."
+  },
+  "Ascension.Watch.ChronicleChapterAPending": {
+    "zh": "亚空间降临前瞻：城墙外的亚空间风暴正指向正式章节「亚空间降临」，此役信物可助你迎战。",
+    "en": "Vigil link: The storm above foreshadows the formal Vigil chapter; Watch keepsakes carry cleanly into it."
+  },
+  "Ascension.Watch.StatusGoCity": {
+    "zh": "前往黑钟城区开启守望行动",
+    "en": "Travel to Blackbell Ward to begin the Watch"
+  },
+  "Ascension.Watch.StatusIdleBoth": {
+    "zh": "黑钟城区待命：灯火疏散 / 守住街垒",
+    "en": "Blackbell Ward ready: Carry the Light / Hold the Barricade"
+  },
+  "Ascension.Watch.StatusIdleTryHold": {
+    "zh": "灯火疏散已成！可开启「守住街垒」补完双线",
+    "en": "Carry the Light cleared! Play Hold the Barricade for the other route"
+  },
+  "Ascension.Watch.StatusIdleTryRescue": {
+    "zh": "守住街垒已成！可开启「灯火疏散」营救市民",
+    "en": "Hold the Barricade cleared! Play Carry the Light to rescue residents"
+  },
+  "Ascension.Watch.StatusIdleTwinDone": {
+    "zh": "双线守望圆满（两条路线均可重玩并使用「再战快进」）",
+    "en": "Twin Vigil complete (both routes replayable with Skip Intro)"
+  },
+  "Ascension.Watch.StatusBranch0Ready": {
+    "zh": "灯火疏散：跟随灯卫跨楼层搜救 3 名市民至庇护穹厅",
+    "en": "Carry the Light: Escort 3 multi-floor residents to the Sanctuary Vault"
+  },
+  "Ascension.Watch.StatusBranch0Replay": {
+    "zh": "灯火疏散（重玩）：跨楼层护送市民 · 可用「再战快进」",
+    "en": "Carry the Light (Replay): Escort trapped residents · Skip Intro unlocked"
+  },
+  "Ascension.Watch.StatusBranch1Ready": {
+    "zh": "守住街垒：与守望中士、工兵和重机枪手死守双翼街垒",
+    "en": "Hold the Barricade: Hold West & East barricades with the city garrison"
+  },
+  "Ascension.Watch.StatusBranch1Replay": {
+    "zh": "守住街垒（重玩）：死守双翼街垒 · 可用「再战快进」",
+    "en": "Hold the Barricade (Replay): Hold the street barricades · Skip Intro unlocked"
+  },
+  "Ascension.Watch.StatusEntryRescue": {
+    "zh": "风暴破口！就位准备搜救各层受困市民",
+    "en": "Breach storm incoming! Prepare to reach trapped residents"
+  },
+  "Ascension.Watch.StatusEntryHold": {
+    "zh": "风暴破口！就位准备协同守军守住街垒",
+    "en": "Breach storm incoming! Take position along the street barricades"
+  },
+  "Ascension.Watch.StatusRescueProgress": {
+    "zh": "护送市民至穹厅 {0}/{1} · 击退破口 {2}/{3}",
+    "en": "Escort to Vault {0}/{1} · Breach kills {2}/{3}"
+  },
+  "Ascension.Watch.StatusHoldProgress": {
+    "zh": "肃清攻势 {0}/{1} · 西垒 {2}% / 东垒 {3}%",
+    "en": "Hold line {0}/{1} · West {2}% / East {3}%"
+  },
+  "Ascension.Watch.StatusBombAlert": {
+    "zh": "震爆倒计时 {0}s！击毁拦截({1}) 或进金穹庇护({2})",
+    "en": "BOMB SHOCK {0}s! Destroy to intercept ({1}) or enter Gold Shelter ({2})"
+  },
+  "Ascension.Watch.StatusShockCycle": {
+    "zh": "震爆波次 {0}/{1} · 拦截 {2} · 庇护 {3}",
+    "en": "Bomb-Shock Wave {0}/{1} · Intercepts {2} · Sheltered {3}"
+  },
+  "Ascension.Watch.StatusChampion": {
+    "zh": "终局破口首领现身！击倒并封锁街道（拦截 {0} · 庇护 {1}）",
+    "en": "Defeat the Breach Champion to seal the street! (Intercepts {0} · Sheltered {1})"
+  },
+  "Ascension.Watch.StatusWon": {
+    "zh": "黑钟守望告捷！街区完好如初",
+    "en": "Watch Victory! Blackbell Ward stands"
+  },
+  "Ascension.Watch.StatusLost": {
+    "zh": "战线撤收，整备后可随时再战",
+    "en": "Line pulled back—regroup and try again"
+  },
+  "Ascension.Watch.HudReturn": {
+    "zh": "返回城区 {0} {1}格（{2}秒后撤离）",
+    "en": "Return to city {0} {1}t (withdraw in {2}s)"
+  },
+  "Ascension.Watch.HudCountersRescue": {
+    "zh": "获救 {0}/{1}   |   拦截 {2}   |   庇护 {3}",
+    "en": "Saved {0}/{1}   |   Intercepts {2}   |   Sheltered {3}"
+  },
+  "Ascension.Watch.HudCountersHold": {
+    "zh": "击退 {0}/{1}   |   拦截 {2}   |   庇护 {3}",
+    "en": "Kills {0}/{1}   |   Intercepts {2}   |   Sheltered {3}"
+  },
+  "Ascension.Watch.HudTryHold": {
+    "zh": "下一步：可开启「守住街垒」体验守军防线",
+    "en": "Next: play Hold the Barricade for the garrison route"
+  },
+  "Ascension.Watch.HudTryRescue": {
+    "zh": "下一步：可开启「灯火疏散」体验市民搜救",
+    "en": "Next: play Carry the Light for the evacuation route"
+  },
+  "Ascension.Watch.HudTwinDone": {
+    "zh": "双线皆已镌刻战史 · 可随时重玩并跳过入场风暴",
+    "en": "Both routes etched in chronicle · replayable with Skip Intro"
+  },
+  "Ascension.Watch.HudRetry": {
+    "zh": "建筑未损 · 整备后可随时重新开启守望",
+    "en": "Buildings intact · restart either route whenever ready"
+  },
+  "Ascension.Watch.OutcomeTitle.None": {
+    "zh": "黑钟守望",
+    "en": "Blackbell Watch"
+  },
+  "Ascension.Watch.OutcomeLine.None": {
+    "zh": "战线已收束。",
+    "en": "Encounter concluded."
+  },
+  "Ascension.Watch.OutcomeTitle.PerfectRescue": {
+    "zh": "全员生还 · 提灯长明",
+    "en": "ALL SOULS SAVED · HEARTH UNBROKEN"
+  },
+  "Ascension.Watch.OutcomeLine.PerfectRescue": {
+    "zh": "三名市民全数抵返庇护穹厅（获救 {0}/3 · 拦截 {1} · 庇护 {2}）",
+    "en": "All three residents reached the Sanctuary Vault ({0}/3 saved · {1} intercepts · {2} sheltered)"
+  },
+  "Ascension.Watch.OutcomeTitle.CostlyRescue": {
+    "zh": "惨胜疏散 · 孤灯守夜",
+    "en": "COSTLY EVACUATION · VIGIL KEPT"
+  },
+  "Ascension.Watch.OutcomeLine.CostlyRescue": {
+    "zh": "幸存市民已护入穹厅，灯卫为失散者留下一盏长明灯（获救 {0}/3 · 拦截 {1} · 庇护 {2}）",
+    "en": "Survivors reached the Vault as the Lamp-Warden keeps vigil ({0}/3 saved · {1} intercepts · {2} sheltered)"
+  },
+  "Ascension.Watch.OutcomeTitle.UnbrokenLine": {
+    "zh": "街垒不破 · 钟声重鸣",
+    "en": "UNBROKEN LINE · BELLS RING CLEAR"
+  },
+  "Ascension.Watch.OutcomeLine.UnbrokenLine": {
+    "zh": "东西双垒巍然屹立，守望中士与全队在十字街高举军旗（拦截 {1} · 庇护 {2}）",
+    "en": "Both barricades held firm as the garrison raises the banner ({1} intercepts · {2} sheltered)"
+  },
+  "Ascension.Watch.OutcomeTitle.BloodyHold": {
+    "zh": "残垒血战 · 寸步未退",
+    "en": "BLOODY HOLD · NO STEP BACK"
+  },
+  "Ascension.Watch.OutcomeLine.BloodyHold": {
+    "zh": "一翼街垒崩毁，但守军凭最后防线硬生生顶住了破口（拦截 {1} · 庇护 {2}）",
+    "en": "One flank broke, yet the garrison held the final steps to the end ({1} intercepts · {2} sheltered)"
+  },
+  "Ascension.Watch.OutcomeTitle.Retreat": {
+    "zh": "防线撤收 · 暂避锋芒",
+    "en": "TACTICAL WITHDRAWAL"
+  },
+  "Ascension.Watch.OutcomeLine.Retreat": {
+    "zh": "守军与灯卫有序撤离，实景建筑丝毫无损（拦截 {1} · 庇护 {2}）",
+    "en": "Watch pulled back cleanly with zero damage to city buildings ({1} intercepts · {2} sheltered)"
+  },
+  "Ascension.Watch.Beat.StormBreaks": {
+    "zh": "灯卫：“钟楼风声变了——紫雾正压向黑钟城区！”",
+    "en": "Lamp-Warden: \"The spire wind shifted—violet fog is pressing into Blackbell Ward!\""
+  },
+  "Ascension.Watch.Beat.RescueOrder": {
+    "zh": "灯卫：“铸钟学徒、炉火看守与档案员还在各层楼廊！快带他们回穹厅！”",
+    "en": "Lamp-Warden: \"Apprentice, Hearth-Keeper, and Archivist are trapped across the floors—bring them to the Vault!\""
+  },
+  "Ascension.Watch.Beat.DefenseOrder": {
+    "zh": "守望中士：“工兵守西垒，机枪压东道！靠近受损街垒就能一起抢修！”",
+    "en": "Watch-Sergeant: \"Sapper on West, Heavy Gunner on East! Stand by a damaged barricade to help repair it!\""
+  },
+  "Ascension.Watch.Beat.ChapterACallback": {
+    "zh": "守望中士：“是击碎穹顶巨眼的战士！今天这条街绝不会落入亚空间！”",
+    "en": "Watch-Sergeant: \"The warrior who broke the sky eye is here! This street will not fall!\""
+  },
+  "Ascension.Watch.Beat.SuitCallback": {
+    "zh": "灯卫：“重甲护卫到场，跟着提灯光走！”",
+    "en": "Lamp-Warden: \"Armored champion on deck—follow the lantern light!\""
+  },
+  "Ascension.Watch.Beat.ResidentRallied": {
+    "zh": "受困市民：“谢谢你！我紧跟你回庇护穹厅！”",
+    "en": "Resident: \"Thank the Throne! I'm right behind you to the Vault!\""
+  },
+  "Ascension.Watch.Beat.ResidentSheltered": {
+    "zh": "灯卫：“又一位市民安全进入穹厅！（已救 {0}/3）”",
+    "en": "Lamp-Warden: \"Another resident safe inside the Vault! ({0}/3 saved)\""
+  },
+  "Ascension.Watch.Beat.ResidentDowned": {
+    "zh": "灯卫：“有市民倒地了！18秒内靠近扶起他们！”",
+    "en": "Lamp-Warden: \"A resident is down! Reach them within 18 seconds to pull them up!\""
+  },
+  "Ascension.Watch.Beat.ResidentRevived": {
+    "zh": "受困市民：“我能走了——继续往穹厅冲！”",
+    "en": "Resident: \"I'm back on my feet—lead on to the Vault!\""
+  },
+  "Ascension.Watch.Beat.ResidentLost": {
+    "zh": "灯卫：“……我们迟了一步。保住还活着的人！”",
+    "en": "Lamp-Warden: \"...We were too late for one. Protect those still breathing!\""
+  },
+  "Ascension.Watch.Beat.BarricadeReinforced": {
+    "zh": "工兵下士：“铁钉铆死了！街垒撑得住！”",
+    "en": "Sapper-Corporal: \"Plating bolted tight! The barricade will hold!\""
+  },
+  "Ascension.Watch.Beat.BarricadeBreached": {
+    "zh": "守望中士：“一翼街垒失守！所有人向幸存防线收缩！”",
+    "en": "Watch-Sergeant: \"One barricade is down! Tighten on the surviving flank!\""
+  },
+  "Ascension.Watch.Beat.BombInbound": {
+    "zh": "警报：“亚空间震爆弹下坠！集中火力拦截，或进金色庇护区！”",
+    "en": "Alert: \"Warp-Shock Bomb dropping! Focus fire to intercept, or get inside the golden Shelter!\""
+  },
+  "Ascension.Watch.Beat.BombIntercepted": {
+    "zh": "反制成功！震爆弹在空中瓦解并反噬敌群！（累计拦截 {1}）",
+    "en": "INTERCEPTED! Bomb backlash slams nearby raiders! ({1} total intercepts)"
+  },
+  "Ascension.Watch.Beat.BombSheltered": {
+    "zh": "庇护护穹硬抗震荡波！全员零伤反击！（累计庇护 {2}）",
+    "en": "SHELTER HELD! Golden ward deflected the bomb shock! ({2} total sheltered)"
+  },
+  "Ascension.Watch.Beat.BombShockHit": {
+    "zh": "震荡波扫过街面！下次务必提前拦截或躲进金色庇护区！",
+    "en": "Shockwave swept the street! Intercept the bomb or enter the golden Shelter next wave!"
+  },
+  "Ascension.Watch.Beat.ChampionBreach": {
+    "zh": "守望中士：“破口领队跨出来了！放倒它就能彻底封死街区！”",
+    "en": "Watch-Sergeant: \"Breach Champion stepping through! Drop it to seal the street!\""
+  },
+  "Ascension.Watch.Beat.OutcomePerfectRescue": {
+    "zh": "灯卫高举长明灯：“一个都没落下——钟区记住了今晚！”",
+    "en": "Lamp-Warden raises the lantern: \"Not a single soul left behind—the quarter remembers tonight!\""
+  },
+  "Ascension.Watch.Beat.OutcomeCostlyRescue": {
+    "zh": "灯卫低首：“活下来的人会替失散者守住炉火（获救 {0}/3）。”",
+    "en": "Lamp-Warden bows: \"The living will keep the hearth for those we lost ({0}/3 saved).\""
+  },
+  "Ascension.Watch.Beat.OutcomeUnbrokenLine": {
+    "zh": "守望中士插下战旗：“双垒未破！告诉穹顶上的怪物，这座城还没倒！”",
+    "en": "Watch-Sergeant plants the standard: \"Both barricades stand! Tell the sky horror this city still holds!\""
+  },
+  "Ascension.Watch.Beat.OutcomeBloodyHold": {
+    "zh": "守望中士拭去灰烟：“虽然折了一面墙，但最后一步我们没退！”",
+    "en": "Watch-Sergeant wipes soot: \"We lost a flank, not the street—not one step back!\""
+  },
+  "Ascension.Watch.Beat.OutcomeRetreat": {
+    "zh": "守望中士：“先撤回安全区，重整旗鼓再来！”",
+    "en": "Watch-Sergeant: \"Pull back cleanly—regroup and strike again!\""
+  }
+}

@@ -1,0 +1,4 @@
+displayName = Warhammer 40K - Terra Falls (泰拉沦陷)
+author = Linghe
+version = 2.0.1
+buildIgnore = *.csproj, *.user, obj/*, bin/*, .vs/*, *.py

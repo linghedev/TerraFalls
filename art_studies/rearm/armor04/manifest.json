@@ -1,0 +1,537 @@
+{
+  "batch": "armor04",
+  "suit_range": [
+    26,
+    33
+  ],
+  "generator": {
+    "model": "Built-in Nano Banana image generator (via image-generator tool)",
+    "aspect_ratio": "16:9",
+    "raw_sheet_png": "raw/raw-sheet.png",
+    "raw_sheet_original": "raw/raw-sheet-original.jpg",
+    "layout_guide": "references/2x4-layout-guide.png",
+    "prompt_file": "prompt.txt",
+    "index_file": "index.json"
+  },
+  "generate2dsprite_process": {
+    "output_dir": "processed",
+    "command": "python3 /Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py process --input raw/raw-sheet.png --output-dir processed --target asset --mode single --rows 2 --cols 4 --cell-size 384 --label-prefix suit --fit-scale 0.88 --align bottom --shared-scale --component-mode largest --threshold 100 --edge-threshold 150 --trim-border 0 --edge-clean-depth 3 --component-padding 0 --min-component-area 1 --edge-touch-margin 0 --prompt-file prompt.txt",
+    "edge_touch_frames": [],
+    "pipeline_meta": "processed/pipeline-meta.json"
+  },
+  "postprocess_script": "scripts/build_armor04.py",
+  "review_sheets": [
+    "review/clean-contact.png",
+    "review/compare-1x-4x-silhouette.png",
+    "review/lineup-1x-4x.png"
+  ],
+  "final_spec": {
+    "canvas": [
+      48,
+      56
+    ],
+    "logical_grid": [
+      24,
+      28
+    ],
+    "pitch": 2,
+    "feet_bottom_y": 54,
+    "last_pixel_y": 53,
+    "visible_height_range": [
+      46,
+      50
+    ],
+    "facing": "right",
+    "pose": "empty-handed static standing idle (~70deg right-facing 3/4)"
+  },
+  "suits": [
+    {
+      "suit_id": 26,
+      "code": "26",
+      "key": "SistersOfBattle",
+      "label_zh": "战斗修女",
+      "archetype": "Sacred Flame Battle Nun",
+      "grid_slot": {
+        "index": 0,
+        "row": 0,
+        "col": 0
+      },
+      "palette": {
+        "primary": "#2A222E",
+        "trim": "#E8E0CA",
+        "visor": "#FF9436"
+      },
+      "silhouette_notes": "Pointed gothic visor helm with short ivory crest ridge, slender corseted torso, rounded ivory-trimmed pauldrons, split short ivory waist tabard, slim dark greaves",
+      "clean_png": "clean/26.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        100,
+        25,
+        284,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 112,
+        "waist_y": 229,
+        "ankle_y": 330,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/26.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        10,
+        6,
+        38,
+        54
+      ],
+      "final_visible_size": [
+        28,
+        48
+      ],
+      "final_colors": 12,
+      "final_landmarks": {
+        "neck_y": 18,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    },
+    {
+      "suit_id": 27,
+      "code": "27",
+      "key": "Mechanicus",
+      "label_zh": "机械神教",
+      "archetype": "Cybernetic Forge Acolyte",
+      "grid_slot": {
+        "index": 1,
+        "row": 0,
+        "col": 1
+      },
+      "palette": {
+        "primary": "#A82428",
+        "trim": "#CAA04A",
+        "visor": "#5CF2CA"
+      },
+      "silhouette_notes": "Peaked crimson cowl hood over metallic bionic respirator mask, bolted brass shoulder plates, ribbed piped chest, compact tucked back servo-clamps, hydraulic piston legs",
+      "clean_png": "clean/27.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        87,
+        25,
+        296,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 112,
+        "waist_y": 229,
+        "ankle_y": 330,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/27.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        8,
+        6,
+        40,
+        54
+      ],
+      "final_visible_size": [
+        32,
+        48
+      ],
+      "final_colors": 11,
+      "final_landmarks": {
+        "neck_y": 18,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    },
+    {
+      "suit_id": 28,
+      "code": "28",
+      "key": "TitanLegion",
+      "label_zh": "泰坦军团",
+      "archetype": "Bastion God-Engine Heavy Suit",
+      "grid_slot": {
+        "index": 2,
+        "row": 0,
+        "col": 2
+      },
+      "palette": {
+        "primary": "#344866",
+        "trim": "#E0B444",
+        "visor": "#58DAFF"
+      },
+      "silhouette_notes": "Broadest heavy fortress silhouette, crenellated castle-battlement crown helm, massive boxy bunker pauldrons, raised carapace collar, reactor chest grille, hydraulic block sabatons",
+      "clean_png": "clean/28.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        66,
+        25,
+        318,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 98,
+        "waist_y": 229,
+        "ankle_y": 330,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/28.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        6,
+        6,
+        42,
+        54
+      ],
+      "final_visible_size": [
+        36,
+        48
+      ],
+      "final_colors": 9,
+      "final_landmarks": {
+        "neck_y": 16,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    },
+    {
+      "suit_id": 29,
+      "code": "29",
+      "key": "ChaosUndivided",
+      "label_zh": "混沌联军",
+      "archetype": "Horned Rift Warhost Plate",
+      "grid_slot": {
+        "index": 3,
+        "row": 0,
+        "col": 3
+      },
+      "palette": {
+        "primary": "#2C1E38",
+        "trim": "#C89438",
+        "visor": "#D8B4FF"
+      },
+      "silhouette_notes": "Angular horned helm with twin upward-curving dark brass horns, barbed jagged spiked pauldrons, ribbed spiked breastplate, compact spiked vent pack, clawed boots",
+      "clean_png": "clean/29.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        79,
+        12,
+        305,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 113,
+        "waist_y": 229,
+        "ankle_y": 331,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/29.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        6,
+        4,
+        40,
+        54
+      ],
+      "final_visible_size": [
+        34,
+        50
+      ],
+      "final_colors": 10,
+      "final_landmarks": {
+        "neck_y": 18,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    },
+    {
+      "suit_id": 30,
+      "code": "30",
+      "key": "TyranidHive",
+      "label_zh": "泰伦虫巢",
+      "archetype": "Bio-Chitin Hive Carapace",
+      "grid_slot": {
+        "index": 4,
+        "row": 1,
+        "col": 0
+      },
+      "palette": {
+        "primary": "#602A7A",
+        "trim": "#E0D2AE",
+        "visor": "#A8F444"
+      },
+      "silhouette_notes": "Swept-back crested insectoid bone-and-chitin head with mandibles, overlapping organic carapace shoulders, dorsal bio-vent chimneys, rib-like bone chest plates, predatory digitigrade taloned legs",
+      "clean_png": "clean/30.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        80,
+        17,
+        303,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 131,
+        "waist_y": 231,
+        "ankle_y": 331,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/30.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        6,
+        4,
+        40,
+        54
+      ],
+      "final_visible_size": [
+        34,
+        50
+      ],
+      "final_colors": 10,
+      "final_landmarks": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    },
+    {
+      "suit_id": 31,
+      "code": "31",
+      "key": "NecronTomb",
+      "label_zh": "太空死灵",
+      "archetype": "Ancient Tomb Living-Metal Automaton",
+      "grid_slot": {
+        "index": 5,
+        "row": 1,
+        "col": 1
+      },
+      "palette": {
+        "primary": "#2C3838",
+        "trim": "#D2AA48",
+        "visor": "#38FF7A"
+      },
+      "silhouette_notes": "Angular geometric pharaonic death-mask with flat stepped gold crown crest, sharp trapezoidal metal shoulders, skeletal metallic ribcage chest with green core bar, lean skeletal piston legs",
+      "clean_png": "clean/31.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        92,
+        19,
+        291,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 108,
+        "waist_y": 226,
+        "ankle_y": 330,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/31.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        8,
+        6,
+        38,
+        54
+      ],
+      "final_visible_size": [
+        30,
+        48
+      ],
+      "final_colors": 11,
+      "final_landmarks": {
+        "neck_y": 18,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    },
+    {
+      "suit_id": 32,
+      "code": "32",
+      "key": "OrkWaaagh",
+      "label_zh": "兽人废铁",
+      "archetype": "Heavy Riveted Scrap-Iron Plate",
+      "grid_slot": {
+        "index": 6,
+        "row": 1,
+        "col": 2
+      },
+      "palette": {
+        "primary": "#5E564A",
+        "trim": "#4E8E36",
+        "visor": "#FF7C28"
+      },
+      "silhouette_notes": "Chunky bucket iron-jaw grate helm with stubby bolted horns, oversized asymmetrical mismatched riveted pauldrons with green warpaint, welded checker chest, stubby exhaust stack, thick stompa boots",
+      "clean_png": "clean/32.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        63,
+        22,
+        320,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 110,
+        "waist_y": 227,
+        "ankle_y": 330,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/32.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        6,
+        6,
+        42,
+        54
+      ],
+      "final_visible_size": [
+        36,
+        48
+      ],
+      "final_colors": 12,
+      "final_landmarks": {
+        "neck_y": 18,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    },
+    {
+      "suit_id": 33,
+      "code": "33",
+      "key": "TauEmpire",
+      "label_zh": "钛帝国",
+      "archetype": "Sleek Azure High-Tech Battlesuit",
+      "grid_slot": {
+        "index": 7,
+        "row": 1,
+        "col": 3
+      },
+      "palette": {
+        "primary": "#2C72AC",
+        "trim": "#E6EEF4",
+        "visor": "#48F2FF"
+      },
+      "silhouette_notes": "Sleek geometric white-and-azure sensor helm with compact upright side fin and cyan optic lens, large flat rectangular shield pauldron, streamlined ceramic chest, compact twin jet-fins, angular reverse-jointed mecha legs",
+      "clean_png": "clean/33.png",
+      "clean_size": [
+        384,
+        384
+      ],
+      "clean_bbox": [
+        83,
+        28,
+        301,
+        374
+      ],
+      "clean_landmarks": {
+        "neck_y": 114,
+        "waist_y": 230,
+        "ankle_y": 331,
+        "feet_bottom_y": 374,
+        "last_pixel_y": 373
+      },
+      "final_png": "final/33.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_bbox": [
+        8,
+        6,
+        40,
+        54
+      ],
+      "final_visible_size": [
+        32,
+        48
+      ],
+      "final_colors": 11,
+      "final_landmarks": {
+        "neck_y": 18,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "feet_bottom_y": 54,
+        "last_pixel_y": 53
+      },
+      "pixel_grid_strict_2x2": true,
+      "binary_alpha": true
+    }
+  ]
+}

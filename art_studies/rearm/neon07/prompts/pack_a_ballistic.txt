@@ -1,0 +1,27 @@
+Produce a 2x2 wide-cell 2D pixel-art weapon sprite pack (4 distinct heavy sci-fi military ordnance weapons in 2 rows of 2 wide horizontal cells, 16:9 landscape aspect ratio) for a Terraria-style side-scrolling action game.
+
+Visual style reference: match the chunky, bold pixel-art craftsmanship of PlasmaGun.png — crisp large uniform square pixels (designed at roughly 30 to 36 logical pixels wide per weapon, shown cleanly upscaled), strict 1-pixel blackish-indigo (#0E0F18) closed outer keyline around every silhouette, 3-step top-lit metallic shading (dark blue-grey shadow, mid metal, bright pearl-steel top bevel highlight), rich industrial armor enamel, warm burnished brass fittings, selective bright accent lights, about 12 to 16 flat colors per weapon. No gradients, no soft anti-aliasing, no glow halos, no dithering, no micro-noise, no existing IP logos or insignia.
+
+Layout reference: use 2x2-wide-layout-guide.png ONLY to understand the 2 rows by 2 columns of equal wide invisible horizontal slots, centering, spacing, and generous safe padding on all four sides of each weapon. Do NOT reproduce any guide boxes, blue rectangles, dashed crosshairs, borders, lines, frames, text, numbers, or white background.
+
+CRITICAL ORIENTATION & CONTAINMENT:
+- Every weapon is a pure orthographic flat 2D side profile, strictly horizontal, pointing directly RIGHT (+X).
+- Grips, stocks, and controls are on the left; heavy muzzles and barrels face directly RIGHT (never angled upward).
+- Static standalone items only: NO hands, NO characters, NO muzzle flash, NO smoke, NO projectiles, NO drop shadows, NO UI, NO text or labels.
+- Every weapon fits comfortably within the central 70% of its invisible wide cell, with generous uninterrupted solid #FF00FF magenta margin on all four sides. No part may cross or touch any cell boundary.
+
+THE 4 WEAPONS (distinct heavy silhouettes, strong structural and material contrast):
+
+1. TOP-LEFT CELL (Bastion Shoulder Missile Launcher):
+A long, heavy shoulder-fired anti-armor rocket tube pointing RIGHT. From left to right: a chunky flared dark gunmetal rear backblast venturi exhaust cone with a tiny warm orange inner rim; a long thick olive-drab armored cylindrical launch tube with top-lit olive highlights; a boxy steel dorsal rangefinder optic pod perched on the upper left-center with a crisp crimson lens; a thick raked charcoal pistol grip, open trigger space, and forward stub handgrip underneath on the left-center; two bold hazard-yellow caution bands wrapped around the front half of the olive tube; and at far right a MASSIVE flared stepped steel bell muzzle with thick heavy outer rim and dark bore lip.
+
+2. TOP-RIGHT CELL (Reaper Twin Heavy Autocannon):
+A brutal, elongated twin-linked rotary heavy autocannon pointing RIGHT. On the left: a chunky angular dark-steel armored receiver with a bold raised carry-handle loop on top (creating a clear open window of magenta negative space under the handle) and a heavy rear grip-stock; hanging prominently below the center-left receiver is a HUGE cylindrical ribbed burnished-brass ammunition drum; extending far RIGHT are TWO thick parallel heavy gunmetal barrels spaced slightly apart with dark square cooling-jacket perforations along both barrels, clamped by a steel collar, terminating at far right in massive oversized twin toothed crimson-red heated muzzle brakes.
+
+3. BOTTOM-LEFT CELL (Earthshaker Siege Mortar):
+A stubby, ultra-thick, massively wide-bore heavy siege mortar pointing RIGHT (noticeably shorter and much fatter than the rocket tube and autocannon). At far left: a hefty burnished-brass rear breech-lock block with a glowing amber-orange furnace core slit; underneath on the left: an angled dark-steel mechanical recoil spade, heavy rear grip, and curved brass elevation gear arc; forming the main body: an enormously thick, ribbed dark-iron mortar cylinder with crisp top-lit steel bevels; culminating at far right in a GIANT wide flared burnished-brass muzzle collar — the thickest heavy siege bore of the set.
+
+4. BOTTOM-RIGHT CELL (Whirlwind Cluster Missile Pod):
+A bold, compact-tall boxy hexagonal armored multi-missile pod launcher pointing RIGHT (distinctly taller and boxier silhouette). Underneath on the left: a heavy dark-steel shoulder cradle and angled pistol grip with open trigger space; rising from the top-left rear: a short sturdy steel telemetry antenna rod with a tiny glowing cyan tip; main body: a massive armored charcoal-steel launch pod box wrapped with two bold hazard-yellow caution stripes and warm brass corner latches; at its wide open right face: a recessed dark 3-tier launch bay clearly displaying THREE chunky stacked fiery-orange and cream-tipped missile warhead noses protruding slightly RIGHT.
+
+BACKGROUND: 100% solid uniform flat bright magenta #FF00FF everywhere outside the four weapons. Pure flat chroma-key #FF00FF, zero gradients, zero grid lines, zero borders, zero text.

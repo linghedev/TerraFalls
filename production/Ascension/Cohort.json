@@ -1,0 +1,278 @@
+{
+  "Ascension.Cohort.Title": {
+    "zh": "武装集群",
+    "en": "Warband Cohort"
+  },
+  "Ascension.Cohort.NeedSlots": {
+    "zh": "至少需要 {0} 个仆从上限栏位才能部署该重型单位。",
+    "en": "Requires at least {0} max minion slots to deploy this heavy unit."
+  },
+  "Ascension.Cohort.StatusReady": {
+    "zh": "当前部署：{0} · 右键战术指令已就绪",
+    "en": "Deployed: {0} · Right-click tactical order ready"
+  },
+  "Ascension.Cohort.StatusCooldown": {
+    "zh": "当前部署：{0} · 战术指令冷却：{1} 秒",
+    "en": "Deployed: {0} · Tactical order cooldown: {1}s"
+  },
+  "Items.SealWeapon70.DisplayName": {
+    "zh": "铁颅伺服仪",
+    "en": "Servo-Cranium Relay"
+  },
+  "Items.SealWeapon70.Tooltip": {
+    "zh": "召唤一枚悬浮的铁颅伺服体，占用 1 个仆从栏位，持续发射激光脉冲\n右键指令「探照齐射」：所有伺服体锁定光标并齐射穿透光束（冷却 3.5 秒）",
+    "en": "Summons a hovering iron servitor-skull (1 minion slot) that fires crisp las-pulses\nRight-click order 'Searchlight Sweep': all skulls lock onto the cursor and fire synchronized piercing beams (3.5s cooldown)"
+  },
+  "Items.SealWeapon71.DisplayName": {
+    "zh": "黄铜三足哨炮",
+    "en": "Tripod Autocannon Beacon"
+  },
+  "Items.SealWeapon71.Tooltip": {
+    "zh": "在地面部署一座黄铜三足哨炮，占用 1 个哨兵栏位，倾泻双联实弹连射\n右键指令「超频压制扇扫」：所有哨炮向光标方向倾泻 5 发高击退扇形连射（冷却 4.5 秒）",
+    "en": "Deploys a grounded brass tripod autocannon (1 sentry slot) firing twin kinetic bursts\nRight-click order 'Suppressor Fan': all tripods unleash a rapid 5-round high-knockback fan burst toward the cursor (4.5s cooldown)"
+  },
+  "Items.SealWeapon72.DisplayName": {
+    "zh": "甲壳撕裂诱囊",
+    "en": "Ripper Swarm Pheromone"
+  },
+  "Items.SealWeapon72.Tooltip": {
+    "zh": "召唤一只高速扑击的甲壳撕裂幼体，仅占 0.5 个仆从栏位，撕咬并施加中毒\n右键指令「信息素狂跃」：全体幼体向光标标记区高速合围飞扑，造成 1.45 倍伤害并施加剧毒（冷却 4 秒）",
+    "en": "Summons a leaping chitin ripper-mite (0.5 minion slots) that pounces on foes and inflicts Poisoned\nRight-click order 'Pheromone Frenzy Leap': all mites launch a converging high-speed pounce through the cursor for 1.45x damage and Venom (4s cooldown)"
+  },
+  "Items.SealWeapon73.DisplayName": {
+    "zh": "苍蓝护盾浮机",
+    "en": "Aegis Disc Controller"
+  },
+  "Items.SealWeapon73.Tooltip": {
+    "zh": "召唤一台苍蓝护盾浮机，占用 1 个仆从栏位，环绕护卫并连射脉冲弹\n右键指令「联防脉冲壁」：浮机集结于光标侧释放震退冲击波，并赋予自身 3 秒 +8 防御与 5% 减伤（冷却 6 秒）",
+    "en": "Summons an azure shield-drone (1 minion slot) that orbits defensively and fires pulse-carbine bolts\nRight-click order 'Interlocking Barrier Pulse': drones form a shield arc emitting a knockback shockwall and grant +8 defense & 5% DR for 3s (6s cooldown)"
+  },
+  "Items.SealWeapon74.DisplayName": {
+    "zh": "圣焰铜炉塔",
+    "en": "Sanctified Brazier Standard"
+  },
+  "Items.SealWeapon74.Tooltip": {
+    "zh": "在地面竖起一座圣焰铜炉塔，占用 1 个哨兵栏位，向敌人扫射穿透狱火波\n右键指令「圣焰冲霄」：所有铜炉塔与光标处同步喷发直冲天际的圣焰火柱（冷却 5 秒）",
+    "en": "Anchors a sanctum brazier spire (1 sentry slot) sweeping piercing hellfire arcs across enemies\nRight-click order 'Consecrated Pillar': all spires and the cursor erupt with towering columns of consecrated fire (5s cooldown)"
+  },
+  "Items.SealWeapon75.DisplayName": {
+    "zh": "翠金甲虫构装",
+    "en": "Crypt Scarab Matrix"
+  },
+  "Items.SealWeapon75.Tooltip": {
+    "zh": "召唤一只高速折返突刺的翠金甲虫构装，占用 1 个仆从栏位，附带 14 穿甲并概率施加灵液\n右键指令「相位高斯聚焦」：全体甲虫瞬移成阵环绕光标，齐射穿透高斯聚焦射线（冷却 5 秒）",
+    "en": "Summons an emerald scarab construct (1 minion slot) that darts through foes with 14 armor penetration and intermittent Ichor\nRight-click order 'Phase-Shift Gauss Convergence': all scarabs blink into a ring around the cursor and fire converging piercing gauss lances (5s cooldown)"
+  },
+  "Items.SealWeapon76.DisplayName": {
+    "zh": "废铁旋翼调度器",
+    "en": "Scrap Rotor Squawkbox"
+  },
+  "Items.SealWeapon76.Tooltip": {
+    "zh": "召唤一架低空盘旋的废铁旋翼机，占用 1 个仆从栏位，扫射曳光弹并周期投掷弹跳土雷\n右键指令「俯冲轰炸编队」：全体旋翼机高速掠过光标上空，抛洒连片弹跳废铁炸弹（冷却 5.5 秒）",
+    "en": "Summons a circling scrap deff-kopter (1 minion slot) that strafes foes and periodically drops bouncing scrap bombs\nRight-click order 'Dive-Bombing Run': all kopters scream across the cursor line carpeting the area with bouncing scrap bombs (5.5s cooldown)"
+  },
+  "Items.SealWeapon77.DisplayName": {
+    "zh": "苍穹截击浮翼",
+    "en": "Markerlight Wing Array"
+  },
+  "Items.SealWeapon77.Tooltip": {
+    "zh": "召唤一架高速压弯的苍穹截击浮翼，占用 1 个仆从栏位，激光标定目标并双联齐射离子弹\n右键指令「导引飞弹齐射」：所有浮翼标定光标并齐射成对曲弧追踪微导弹（冷却 5 秒）",
+    "en": "Summons a banking vox-wing interceptor (1 minion slot) that paints targets with a markerlight and fires twin ion bolts\nRight-click order 'Guided Seeker Salvo': all wings lock onto the cursor and launch curving pairs of homing seeker micro-missiles (5s cooldown)"
+  },
+  "Items.SealWeapon78.DisplayName": {
+    "zh": "弧光特斯拉塔",
+    "en": "Voltaic Conduit Spire"
+  },
+  "Items.SealWeapon78.Tooltip": {
+    "zh": "部署一座弧光特斯拉塔，占用 1 个哨兵栏位，释放可弹跳 3 次的链式闪电并自动与邻近电塔相连\n右键指令「超荷链式放电」：所有电塔向光标倾泻高压电弧，并同步点燃塔间全部高压连线（冷却 5.5 秒）",
+    "en": "Deploys a grounded arc-coil tesla spire (1 sentry slot) zapping up to 3 enemies with chain lightning and linking to nearby spires\nRight-click order 'Supercharge Chain Discharge': all spires blast the cursor and energize every spire-to-spire tether (5.5s cooldown)"
+  },
+  "Items.SealWeapon79.DisplayName": {
+    "zh": "亚空间折镜灵仆",
+    "en": "Refracted Tether Grimoire"
+  },
+  "Items.SealWeapon79.Tooltip": {
+    "zh": "召唤一只几何瞬移的折镜灵仆，占用 1 个仆从栏位，齐射三联暗影焰追踪碎弹\n右键指令「万花筒折跃齐射」：所有灵仆瞬间折跃为环阵，向光标中心交错穿透折射光束（冷却 5 秒）",
+    "en": "Summons a teleporting warp-glass familiar (1 minion slot) firing splitting Shadowflame shard triads\nRight-click order 'Kaleidoscope Crossfire Blink': all familiars blink into a symmetrical prism halo and fire intersecting refraction beams through the cursor (5s cooldown)"
+  },
+  "Items.SealWeapon80.DisplayName": {
+    "zh": "攻城自动机兵",
+    "en": "Automaton Maniple Cortex"
+  },
+  "Items.SealWeapon80.Tooltip": {
+    "zh": "召唤一台重型双足攻城自动机兵，占用 2 个仆从栏位，以 18 穿甲转管机炮推进并践踏敌阵\n右键指令「攻城全弹齐射」：所有机兵架稳底盘，齐射肩部破甲导弹与过载热束（冷却 6.5 秒）",
+    "en": "Summons a heavy bipedal siege-strider automaton (2 minion slots) advancing with 18-AP rotary cannon fire and crushing stomps\nRight-click order 'Siege Barrage Protocol': all automatons brace chassis to unleash shoulder siege-rockets and rotary overdrive beams (6.5s cooldown)"
+  },
+  "Items.SealWeapon81.DisplayName": {
+    "zh": "金辉轨道中继碑",
+    "en": "Sovereign Relay Obelisk"
+  },
+  "Items.SealWeapon81.Tooltip": {
+    "zh": "在空中悬停部署一座金辉轨道中继碑，占用 1 个哨兵栏位，扫射 24 穿甲烈阳穿透光矛\n右键指令「轨道三角光矛」：所有中继碑三角标定光标，短暂锁定后引落毁天灭地的轨道光矛（最多联动 4 座增强威力，冷却 7 秒）",
+    "en": "Deploys a hovering aurelian relay monolith in mid-air (1 sentry slot) sweeping 24-AP piercing solar lances\nRight-click order 'Orbital Triangulation Lance': all monoliths triangulate the cursor to call down a towering orbital golden lance (scales with up to 4 relays, 7s cooldown)"
+  },
+  "Buffs.CohortBuff70.DisplayName": {
+    "zh": "铁颅伺服编队",
+    "en": "Servo-Cranium Squad"
+  },
+  "Buffs.CohortBuff70.Description": {
+    "zh": "铁颅伺服体正在环绕警戒并响应探照齐射指令",
+    "en": "Iron servitor-skulls are escorting you and awaiting Searchlight Sweep"
+  },
+  "Buffs.CohortBuff71.DisplayName": {
+    "zh": "三足哨炮阵地",
+    "en": "Tripod Autocannon Array"
+  },
+  "Buffs.CohortBuff71.Description": {
+    "zh": "黄铜三足哨炮已部署就位；取消增益可立即撤收所有哨炮",
+    "en": "Brass tripod autocannons are deployed; cancel buff to dismiss all"
+  },
+  "Buffs.CohortBuff72.DisplayName": {
+    "zh": "甲壳撕裂虫群",
+    "en": "Ripper-Mite Brood"
+  },
+  "Buffs.CohortBuff72.Description": {
+    "zh": "甲壳撕裂幼体成群结队跟随猎杀目标",
+    "en": "Chitin ripper-mites are hunting alongside you in a pack"
+  },
+  "Buffs.CohortBuff73.DisplayName": {
+    "zh": "苍蓝护盾浮机群",
+    "en": "Azure Shield-Drones"
+  },
+  "Buffs.CohortBuff73.Description": {
+    "zh": "苍蓝护盾浮机正在环绕护卫，可随时展开联防脉冲壁",
+    "en": "Azure shield-drones are orbiting you, ready to project a barrier pulse"
+  },
+  "Buffs.CohortBuff74.DisplayName": {
+    "zh": "圣焰铜炉阵线",
+    "en": "Sanctum Brazier Line"
+  },
+  "Buffs.CohortBuff74.Description": {
+    "zh": "圣焰铜炉塔正在灼烧来敌；取消增益可立即撤收",
+    "en": "Sanctum brazier pylons are burning foes; cancel buff to dismiss all"
+  },
+  "Buffs.CohortBuff75.DisplayName": {
+    "zh": "翠金甲虫矩阵",
+    "en": "Emerald Scarab Matrix"
+  },
+  "Buffs.CohortBuff75.Description": {
+    "zh": "翠金甲虫构装已连入矩阵，随时执行相位高斯聚焦",
+    "en": "Emerald scarab constructs are linked for Phase-Shift Gauss Convergence"
+  },
+  "Buffs.CohortBuff76.DisplayName": {
+    "zh": "废铁旋翼中队",
+    "en": "Scrap Rotor Wing"
+  },
+  "Buffs.CohortBuff76.Description": {
+    "zh": "废铁旋翼机正在高空盘旋待命俯冲轰炸",
+    "en": "Scrap deff-kopters are circling overhead awaiting a dive-bombing run"
+  },
+  "Buffs.CohortBuff77.DisplayName": {
+    "zh": "苍穹截击中队",
+    "en": "Vox-Wing Squadron"
+  },
+  "Buffs.CohortBuff77.Description": {
+    "zh": "苍穹截击浮翼正在高速巡航并标定敌军目标",
+    "en": "Vox-wing interceptors are banking overhead with active markerlights"
+  },
+  "Buffs.CohortBuff78.DisplayName": {
+    "zh": "弧光高压电网",
+    "en": "Voltaic Conduit Grid"
+  },
+  "Buffs.CohortBuff78.Description": {
+    "zh": "弧光特斯拉塔已并网通电；取消增益可立即撤收",
+    "en": "Arc-coil tesla spires are live and linked; cancel buff to dismiss all"
+  },
+  "Buffs.CohortBuff79.DisplayName": {
+    "zh": "折镜灵仆星环",
+    "en": "Warp-Glass Conclave"
+  },
+  "Buffs.CohortBuff79.Description": {
+    "zh": "亚空间折镜灵仆正在跃迁织网",
+    "en": "Warp-glass familiars are phasing around you for crossfire convergence"
+  },
+  "Buffs.CohortBuff80.DisplayName": {
+    "zh": "攻城机兵连队",
+    "en": "Siege-Strider Maniple"
+  },
+  "Buffs.CohortBuff80.Description": {
+    "zh": "重型攻城自动机兵正在推进并待命全弹齐射",
+    "en": "Automaton siege-striders are advancing under your command"
+  },
+  "Buffs.CohortBuff81.DisplayName": {
+    "zh": "金辉轨道中继网",
+    "en": "Aurelian Relay Network"
+  },
+  "Buffs.CohortBuff81.Description": {
+    "zh": "金辉轨道中继碑已悬停校准轨道光矛；取消增益可立即撤收",
+    "en": "Aurelian relay monoliths are locked to orbit; cancel buff to dismiss all"
+  },
+  "Buffs.CohortWardBuff.DisplayName": {
+    "zh": "联防脉冲护壁",
+    "en": "Cohort Aegis Ward"
+  },
+  "Buffs.CohortWardBuff.Description": {
+    "zh": "防御力 +8，伤害减免 +5%",
+    "en": "+8 defense and 5% damage reduction"
+  },
+  "Projectiles.CohortUnit70.DisplayName": {
+    "zh": "铁颅伺服体",
+    "en": "Iron Servitor-Skull"
+  },
+  "Projectiles.CohortUnit71.DisplayName": {
+    "zh": "黄铜三足哨炮",
+    "en": "Brass Tarantula Tripod"
+  },
+  "Projectiles.CohortUnit72.DisplayName": {
+    "zh": "甲壳撕裂幼体",
+    "en": "Chitin Ripper-Mite"
+  },
+  "Projectiles.CohortUnit73.DisplayName": {
+    "zh": "苍蓝护盾浮机",
+    "en": "Azure Shield-Drone"
+  },
+  "Projectiles.CohortUnit74.DisplayName": {
+    "zh": "圣焰铜炉塔",
+    "en": "Sanctum Brazier Pylon"
+  },
+  "Projectiles.CohortUnit75.DisplayName": {
+    "zh": "翠金甲虫构装",
+    "en": "Emerald Scarab Construct"
+  },
+  "Projectiles.CohortUnit76.DisplayName": {
+    "zh": "废铁旋翼机",
+    "en": "Scrap Deff-Kopter"
+  },
+  "Projectiles.CohortUnit77.DisplayName": {
+    "zh": "苍穹截击浮翼",
+    "en": "Vox-Wing Interceptor"
+  },
+  "Projectiles.CohortUnit78.DisplayName": {
+    "zh": "弧光特斯拉塔",
+    "en": "Arc-Coil Tesla Spire"
+  },
+  "Projectiles.CohortUnit79.DisplayName": {
+    "zh": "折镜灵仆",
+    "en": "Warp-Glass Familiar"
+  },
+  "Projectiles.CohortUnit80.DisplayName": {
+    "zh": "攻城自动机兵",
+    "en": "Automaton Siege-Strider"
+  },
+  "Projectiles.CohortUnit81.DisplayName": {
+    "zh": "金辉轨道中继碑",
+    "en": "Aurelian Relay Monolith"
+  },
+  "Projectiles.CohortBoltProj.DisplayName": {
+    "zh": "集群火力弹",
+    "en": "Cohort Munition"
+  },
+  "Projectiles.CohortBeamProj.DisplayName": {
+    "zh": "集群光束",
+    "en": "Cohort Lance Beam"
+  },
+  "Projectiles.CohortBlastProj.DisplayName": {
+    "zh": "集群冲击波",
+    "en": "Cohort Tactical Detonation"
+  }
+}

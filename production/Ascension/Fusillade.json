@@ -1,0 +1,250 @@
+{
+  "Ascension.Fusillade.Title": {
+    "zh": "齐射军械库",
+    "en": "Fusillade Arsenal"
+  },
+  "Ascension.Fusillade.Status.Ready": {
+    "zh": "副射击已就绪",
+    "en": "Alt-Fire Ready"
+  },
+  "Ascension.Fusillade.Status.Cooldown": {
+    "zh": "副射击冷却：{0} 秒",
+    "en": "Alt-Fire Cooldown: {0}s"
+  },
+  "Ascension.Fusillade.Status.Sight": {
+    "zh": "压制瞄准层数：{0}/{1}（右键榴弹消耗强化）",
+    "en": "Suppressive Sight: {0}/{1} (boosts right-click frag)"
+  },
+  "Ascension.Fusillade.Status.Pylons": {
+    "zh": "已部署接地桩：{0}/{1}",
+    "en": "Active Ground-Rod Pylons: {0}/{1}"
+  },
+  "Ascension.Fusillade.Status.Heat": {
+    "zh": "枪管热量：{0}%（达到 20% 可右键泄热穿甲炮）",
+    "en": "Barrel Heat: {0}% (Right-click Vent Burst at 20%+)"
+  },
+  "Ascension.Fusillade.Status.AnchorLive": {
+    "zh": "奇点锚点运行中：穿过它的引力波将超载增幅",
+    "en": "Singularity Anchor active: Graviton Waves passing through overcharge"
+  },
+  "Ascension.Fusillade.Status.AnchorIdle": {
+    "zh": "右键部署奇点锚点，牵引敌人并增幅引力波",
+    "en": "Right-click to deploy a Singularity Anchor that pulls foes and boosts waves"
+  },
+  "Ascension.Fusillade.Status.Rail": {
+    "zh": "导轨电容充能：{0}/{1}（右键消耗释放攻城光矛）",
+    "en": "Capacitor Banks: {0}/{1} (consumed by right-click Siege Lance)"
+  },
+  "Items.SealWeapon46.DisplayName": {
+    "zh": "战壕自动步枪",
+    "en": "Trench Autogun"
+  },
+  "Items.SealWeapon46.Tooltip": {
+    "zh": "左键：稳定曳光弹连射，命中叠加最多 3 层「压制瞄准」\n右键：下挂破片榴弹，消耗压制层数扩大爆破半径并增加破片（1.5 秒冷却）",
+    "en": "Left-click: Controlled tracer rifle fire; hits build up to 3 Suppressive Sight stacks\nRight-click: Underbarrel frag grenade consuming Sight stacks for wider blast and extra shrapnel (1.5s cooldown)"
+  },
+  "Items.SealWeapon47.DisplayName": {
+    "zh": "破门战斗霰弹枪",
+    "en": "Breacher Combat Shotgun"
+  },
+  "Items.SealWeapon47.Tooltip": {
+    "zh": "左键：5 发钢针霰弹齐射，近距伤害提升 25% 并施加「破片撕甲」\n右键：发射穿甲独头弹并借后坐力向后跃退；命中破片撕甲目标触发碎甲暴击（0.9 秒冷却）",
+    "en": "Left-click: 5-pellet flechette salvo with +25% close-range damage, marking targets with Buckshot Shred\nRight-click: Piercing sabot slug with backward recoil boost; shatters Shredded foes for bonus crit damage (0.9s cooldown)"
+  },
+  "Items.SealWeapon48.DisplayName": {
+    "zh": "圣炉喷火器",
+    "en": "Censer Pyre-Flamer"
+  },
+  "Items.SealWeapon48.Tooltip": {
+    "zh": "左键：加压燃油火流，穿透敌人并附着「燃油浸润」（33% 概率不消耗凝胶）\n右键：发射引燃信号弹，瞬间引爆范围内所有燃油浸润目标（1.1 秒冷却，不耗弹）",
+    "en": "Left-click: Pressurized promethium stream that pierces and coats enemies in Fuel Soak (33% chance not to consume gel)\nRight-click: Ignition flare canister that flash-detonates all Fuel-Soaked foes nearby (1.1s cooldown, no ammo)"
+  },
+  "Items.SealWeapon49.DisplayName": {
+    "zh": "守望长管激光枪",
+    "en": "Vigil Long-Las Rifle"
+  },
+  "Items.SealWeapon49.Tooltip": {
+    "zh": "无需弹药\n左键：瞬发精准赤红激光，命中标记「光学锁定」\n右键：超载电容贯穿光束，引爆光学锁定目标造成额外 60% 暴击重创（1.4 秒冷却）",
+    "en": "Uses no ammo\nLeft-click: Instant precision crimson las-beam that paints targets with Optic Lock\nRight-click: Piercing overload capacitor lance detonating Optic-Locked foes for +60% crit damage (1.4s cooldown)"
+  },
+  "Items.SealWeapon50.DisplayName": {
+    "zh": "双联风暴爆弹枪",
+    "en": "Twin-Linked Storm Carbine"
+  },
+  "Items.SealWeapon50.Tooltip": {
+    "zh": "消耗 .75 爆弹，25% 概率不消耗弹药\n左键：双管交替火箭爆弹压制，附带微型延时引爆\n右键：5 发扇形延时海怪爆弹齐射，嵌入目标后阶梯式连续引爆（2.2 秒冷却）",
+    "en": "Uses .75 Bolt Rounds, 25% chance not to consume ammo\nLeft-click: Alternating twin-barrel gyrojet fire with compact mass detonation\nRight-click: 5-bolt fan sweep of delayed-fuse Kraken micro-charges that detonate in cascade (2.2s cooldown)"
+  },
+  "Items.SealWeapon51.DisplayName": {
+    "zh": "尖塔毒针步枪",
+    "en": "Spire Needle Carbine"
+  },
+  "Items.SealWeapon51.Tooltip": {
+    "zh": "33% 概率不消耗子弹\n左键：高速低后坐晶毒细针，在目标体内嵌入最多 6 层毒针并施加剧毒\n右键：发射催化引爆镖，一次性引爆全部毒针并向四周溅射追踪毒刺（1 秒冷却）",
+    "en": "33% chance not to consume bullets\nLeft-click: Whisper-recoil crystal toxin needles embedding up to 6 stacks and inflicting Venom\nRight-click: Catalyst dart triggering Bio-Rupture across all stacks and spraying homing toxic splinters (1s cooldown)"
+  },
+  "Items.SealWeapon52.DisplayName": {
+    "zh": "电磁电弧卡宾枪",
+    "en": "Galvanic Arc Carbine"
+  },
+  "Items.SealWeapon52.Tooltip": {
+    "zh": "无需弹药\n左键：高压电弧弹，命中向附近敌人跳电并激活沿途接地桩电网络\n右键：发射铜芯接地桩（最多 2 根），钉入地形或敌人成为高压联锁中继（1.6 秒冷却）",
+    "en": "Uses no ammo\nLeft-click: High-voltage galvanic bolt that chains lightning and energizes Ground-Rod Pylons\nRight-click: Fires a copper Ground-Rod Pylon (max 2) that anchors into tiles or foes as a live arc relay (1.6s cooldown)"
+  },
+  "Items.SealWeapon53.DisplayName": {
+    "zh": "旋转突击机炮",
+    "en": "Rotary Assault Cannon"
+  },
+  "Items.SealWeapon53.Tooltip": {
+    "zh": "50% 概率不消耗子弹\n左键：六管机炮持续预热加速，每 3 发打出曳光穿甲弹并累积枪管热量\n右键：热量达到 20% 时泄压喷射，发射随热量大幅增伤的贫铀穿甲核弹（1.2 秒冷却，不耗弹）",
+    "en": "50% chance not to consume bullets\nLeft-click: 6-barrel gatling that spools up fire rate, fires tracer every 3rd round, and builds Barrel Heat\nRight-click: At 20%+ heat, vents superheated steam and fires a piercing depleted-core shell scaled by vented heat (1.2s cooldown, no ammo)"
+  },
+  "Items.SealWeapon54.DisplayName": {
+    "zh": "热能射线长炮",
+    "en": "Thermal Ray Culverin"
+  },
+  "Items.SealWeapon54.Tooltip": {
+    "zh": "无需弹药\n左键：炽红热能爆燃射线，穿透目标并叠加最多 6 层「热能失稳」\n右键：磁压坍缩脉冲，引爆目标热能层数触发连锁热爆并向周围扩散层数（1.5 秒冷却）",
+    "en": "Uses no ammo\nLeft-click: Searing Deflagration Ray piercing foes and stacking up to 6 Thermal Instability\nRight-click: Magnetic collapse pulse detonating stored Instability in a chain-spreading thermal nova (1.5s cooldown)"
+  },
+  "Items.SealWeapon55.DisplayName": {
+    "zh": "脉冲加速卡宾枪",
+    "en": "Pulse Accelerator Carbine"
+  },
+  "Items.SealWeapon55.Tooltip": {
+    "zh": "40% 概率不消耗子弹\n左键：双轨蔚蓝脉冲弹，自动拐弯追击被「标定激光」锁定的敌人并获得伤害与暴击加成\n右键：发射标定激光锁定最多 3 名目标并发射微型追踪镖；击杀锁定目标额外释放双追踪镖（1.3 秒冷却，不耗弹）",
+    "en": "40% chance not to consume bullets\nLeft-click: Twin-rail azure pulse bolts that curve onto Markerlight-Locked foes with bonus damage and crit\nRight-click: Markerlight laser painting up to 3 targets and launching micro-seekers; kills on Marked foes release twin seekers (1.3s cooldown, no ammo)"
+  },
+  "Items.SealWeapon56.DisplayName": {
+    "zh": "引力通量炮",
+    "en": "Graviton Flux Cannon"
+  },
+  "Items.SealWeapon56.Tooltip": {
+    "zh": "无需弹药\n左键：引力脉冲波，对高防御目标附加碎甲重压伤害并施加「重压减速」\n右键：发射悬停「奇点锚点」（最多 1 枚），牵引附近常规敌人并使穿过的引力波超载扩大（2.4 秒冷却）",
+    "en": "Uses no ammo\nLeft-click: Graviton Wave dealing defense-scaled armor-crush bonus damage and Heavy Gravity drag\nRight-click: Launches a hovering Singularity Anchor (max 1) that pulls non-boss foes and supercharges Graviton Waves passing through it (2.4s cooldown)"
+  },
+  "Items.SealWeapon57.DisplayName": {
+    "zh": "双轨攻城狙击炮",
+    "en": "Twin-Rail Siege Marksman"
+  },
+  "Items.SealWeapon57.Tooltip": {
+    "zh": "左键：超音速钨芯导轨弹，穿透 4 名目标并留下音爆激波，命中为电容充能（最多 3 格）\n右键：消耗全部电容释放双轨攻城电离光廊，电容量越高威力、宽度与破甲越恐怖（2 秒冷却）",
+    "en": "Left-click: Hyper-velocity tungsten rail dart piercing 4 foes with Mach rings; hits charge up to 3 Capacitor Banks\nRight-click: Consumes Capacitor Banks to unleash a colossal ionized twin-rail corridor scaled by charge (2s cooldown)"
+  },
+  "Projectiles.FusilladeTracerProj.DisplayName": {
+    "zh": "战壕曳光弹",
+    "en": "Trench Tracer Round"
+  },
+  "Projectiles.FusilladeFragGrenadeProj.DisplayName": {
+    "zh": "下挂破片榴弹",
+    "en": "Underbarrel Frag Grenade"
+  },
+  "Projectiles.FusilladeShrapnelProj.DisplayName": {
+    "zh": "破片弹片",
+    "en": "Frag Shrapnel"
+  },
+  "Projectiles.FusilladeBuckshotProj.DisplayName": {
+    "zh": "破门钢针霰弹",
+    "en": "Breacher Flechette"
+  },
+  "Projectiles.FusilladeBreacherSlugProj.DisplayName": {
+    "zh": "破门穿甲独头弹",
+    "en": "Breacher Sabot Slug"
+  },
+  "Projectiles.FusilladeFlameJetProj.DisplayName": {
+    "zh": "圣炉燃油火流",
+    "en": "Promethium Flame Jet"
+  },
+  "Projectiles.FusilladeFlareCanisterProj.DisplayName": {
+    "zh": "引燃信号弹",
+    "en": "Ignition Flare Canister"
+  },
+  "Projectiles.FusilladeFlashBlastProj.DisplayName": {
+    "zh": "燃油闪爆",
+    "en": "Promethium Flash Blast"
+  },
+  "Projectiles.FusilladeLongLasBeamProj.DisplayName": {
+    "zh": "长管激光束",
+    "en": "Long-Las Beam"
+  },
+  "Projectiles.FusilladeStormBoltProj.DisplayName": {
+    "zh": "双联风暴爆弹",
+    "en": "Storm Gyrojet Bolt"
+  },
+  "Projectiles.FusilladeStormBlastProj.DisplayName": {
+    "zh": "海怪连锁爆破",
+    "en": "Kraken Micro-Detonation"
+  },
+  "Projectiles.FusilladeNeedleProj.DisplayName": {
+    "zh": "晶毒细针",
+    "en": "Crystal Toxin Needle"
+  },
+  "Projectiles.FusilladeCatalystDartProj.DisplayName": {
+    "zh": "催化引爆镖",
+    "en": "Catalyst Detonator Dart"
+  },
+  "Projectiles.FusilladeBioSplinterProj.DisplayName": {
+    "zh": "剧毒追踪刺",
+    "en": "Bio-Rupture Splinter"
+  },
+  "Projectiles.FusilladeArcBoltProj.DisplayName": {
+    "zh": "电磁电弧弹",
+    "en": "Galvanic Arc Bolt"
+  },
+  "Projectiles.FusilladeArcPylonProj.DisplayName": {
+    "zh": "铜芯接地桩",
+    "en": "Ground-Rod Pylon"
+  },
+  "Projectiles.FusilladeArcLinkProj.DisplayName": {
+    "zh": "高压联锁电弧",
+    "en": "Galvanic Arc Link"
+  },
+  "Projectiles.FusilladeRotaryRoundProj.DisplayName": {
+    "zh": "旋转机炮弹",
+    "en": "Rotary Cannon Round"
+  },
+  "Projectiles.FusilladeDepletedCoreProj.DisplayName": {
+    "zh": "贫铀穿甲核弹",
+    "en": "Depleted-Core Shell"
+  },
+  "Projectiles.FusilladeThermalRayProj.DisplayName": {
+    "zh": "爆燃热能射线",
+    "en": "Deflagration Ray"
+  },
+  "Projectiles.FusilladeCollapsePulseProj.DisplayName": {
+    "zh": "磁压坍缩脉冲",
+    "en": "Deflagration Collapse Pulse"
+  },
+  "Projectiles.FusilladeThermalNovaProj.DisplayName": {
+    "zh": "热能连锁新星",
+    "en": "Thermal Instability Nova"
+  },
+  "Projectiles.FusilladePulseBoltProj.DisplayName": {
+    "zh": "蔚蓝脉冲弹",
+    "en": "Azure Pulse Bolt"
+  },
+  "Projectiles.FusilladeMarkerBeamProj.DisplayName": {
+    "zh": "标定激光束",
+    "en": "Markerlight Beam"
+  },
+  "Projectiles.FusilladeMicroSeekerProj.DisplayName": {
+    "zh": "微型追踪镖",
+    "en": "Micro-Seeker Dart"
+  },
+  "Projectiles.FusilladeGravitonWaveProj.DisplayName": {
+    "zh": "引力通量波",
+    "en": "Graviton Wave"
+  },
+  "Projectiles.FusilladeSingularityOrbProj.DisplayName": {
+    "zh": "奇点锚点",
+    "en": "Singularity Anchor"
+  },
+  "Projectiles.FusilladeRailSlugProj.DisplayName": {
+    "zh": "超音速导轨弹",
+    "en": "Hyper-Velocity Rail Slug"
+  },
+  "Projectiles.FusilladeSiegeLanceProj.DisplayName": {
+    "zh": "双轨攻城光廊",
+    "en": "Siege Overdrive Lance"
+  }
+}

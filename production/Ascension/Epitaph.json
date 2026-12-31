@@ -1,0 +1,294 @@
+{
+  "Ascension.Epitaph.Title": {
+    "zh": "共鸣圣殿 · 复苏王座",
+    "en": "Echo Sanctuary & Throne of Return"
+  },
+  "Ascension.Epitaph.SonicTitle": {
+    "zh": "共鸣圣殿",
+    "en": "Echo Sanctuary"
+  },
+  "Ascension.Epitaph.TombTitle": {
+    "zh": "复苏王座",
+    "en": "Throne of Return"
+  },
+  "Ascension.Epitaph.GateRift": {
+    "zh": "需先守住裂隙防线",
+    "en": "Clear the Rift Front first"
+  },
+  "Ascension.Epitaph.GateDynasty": {
+    "zh": "需先守住墓朝防线",
+    "en": "Clear the Dynasty Front first"
+  },
+  "Ascension.Epitaph.StatusReady": {
+    "zh": "可开启 · 需地表开阔处",
+    "en": "Ready · Open surface required"
+  },
+  "Ascension.Epitaph.StatusCleared": {
+    "zh": "已通关 · 开场可用「再战快进」跳过",
+    "en": "Cleared · Use Skip Intro on rematch"
+  },
+  "Ascension.Epitaph.StatusOtherActive": {
+    "zh": "另一座战区进行中",
+    "en": "Other arena active"
+  },
+  "Ascension.Epitaph.StatusIntro": {
+    "zh": "序幕演出中",
+    "en": "Intro unfolding"
+  },
+  "Ascension.Epitaph.StatusIntroSkip": {
+    "zh": "序幕中 · 星图「再战快进」可跳过",
+    "en": "Intro · Use Skip Intro in War Atlas"
+  },
+  "Ascension.Epitaph.StatusDuel": {
+    "zh": "交战中 · 阶段 {0}/3",
+    "en": "Duel · Stage {0}/3"
+  },
+  "Ascension.Epitaph.StatusSonicUlt": {
+    "zh": "共鸣律动 · 踩阵或击钟反制！",
+    "en": "Resonance rhythm · Step on pad or strike bell!"
+  },
+  "Ascension.Epitaph.StatusTombUlt": {
+    "zh": "空间门开启 · 摧毁或贴近过载！",
+    "en": "Spatial gates open · Destroy or overload!"
+  },
+  "Ascension.Epitaph.StatusBreach": {
+    "zh": "破防僵直 · 集火输出！",
+    "en": "Breached · Press the attack!"
+  },
+  "Ascension.Epitaph.StatusVictory": {
+    "zh": "战区肃清 · 场景复原中",
+    "en": "Arena cleared · Restoring"
+  },
+  "Ascension.Epitaph.StatusRetreat": {
+    "zh": "战区撤离中",
+    "en": "Withdrawing from arena"
+  },
+  "Ascension.Epitaph.NotEligible": {
+    "zh": "请关闭演练或测试保护后再开启正式战区。",
+    "en": "Disable practice or test aids before starting a formal arena."
+  },
+  "Ascension.Epitaph.Busy": {
+    "zh": "当前已有大型事件或首领战进行中。",
+    "en": "Another major event or boss battle is already active."
+  },
+  "Ascension.Epitaph.NeedRift": {
+    "zh": "需先守住裂隙防线，方可开启「共鸣圣殿」。",
+    "en": "Defend the Rift Front first to unlock Echo Sanctuary."
+  },
+  "Ascension.Epitaph.NeedDynasty": {
+    "zh": "需先守住墓朝防线，方可开启「复苏王座」。",
+    "en": "Defend the Dynasty Front first to unlock Throne of Return."
+  },
+  "Ascension.Epitaph.NeedOpenSite": {
+    "zh": "请站在开阔的地表平地（两侧留出立柱空间）再开启战区。",
+    "en": "Stand on an open surface with clear ground on both flanks to begin."
+  },
+  "Ascension.Epitaph.SkipHint": {
+    "zh": "提示：已通关本战区，序幕期间可在战区星图点击「再战快进」直入决战。",
+    "en": "Tip: Already cleared — use Skip Intro in the War Atlas during the intro to jump straight to battle."
+  },
+  "Ascension.Epitaph.IntroFirstTime": {
+    "zh": "首次挑战需完整观看开场序幕；通关后可使用星图「再战快进」跳过。",
+    "en": "First clear plays the full intro; Skip Intro unlocks after victory."
+  },
+  "Ascension.Epitaph.IntroSkipped": {
+    "zh": "序幕已跳过，首领直接降临！",
+    "en": "Intro skipped — the commander enters immediately!"
+  },
+  "Ascension.Epitaph.SonicIntro": {
+    "zh": "共鸣圣殿的玫瑰窗在暮空展开，失真圣咏正撕裂穹顶……",
+    "en": "Echo Sanctuary's rose-window unfurls overhead as discordant chords fracture the dusk..."
+  },
+  "Ascension.Epitaph.TombIntro": {
+    "zh": "翡翠极光垂落大地，复苏王座的方尖碑与巨碑在相位扫描中苏醒……",
+    "en": "Emerald auroras descend as the Throne of Return's obelisks and monolith phase into reality..."
+  },
+  "Ascension.Epitaph.SonicDuelStart": {
+    "zh": "守密魔君降临共鸣圣殿！留意地面共鸣节拍环与浮空圣钟。",
+    "en": "The Keeper of Secrets descends upon Echo Sanctuary! Watch the floor rhythm pads and choir bells."
+  },
+  "Ascension.Epitaph.TombDuelStart": {
+    "zh": "太空死灵领主踏出相位门！留意空间门塔与复苏协议。",
+    "en": "The Necron Overlord emerges from the phase pillar! Watch for Spatial Gates and Reanimation."
+  },
+  "Ascension.Epitaph.SonicCollapse": {
+    "zh": "第二阶段：圣殿崩塌！双翼音柱断裂，共鸣律动提速至三拍！",
+    "en": "Stage II: Temple Collapse! Flank acoustic columns shear apart as resonance accelerates to 3 beats!"
+  },
+  "Ascension.Epitaph.TombCollapse": {
+    "zh": "第二阶段：王座裂解！方尖碑悬空分裂，双空间门协议上线！",
+    "en": "Stage II: Throne Fracture! Obelisks split into hovering monoliths — dual Spatial Gates online!"
+  },
+  "Ascension.Epitaph.SonicFinale": {
+    "zh": "第三阶段：终末渐强！玫瑰穹顶彻底撕裂，把握破防窗口！",
+    "en": "Stage III: Crescendo Finale! The rose vault splits wide — seize every counter-breach!"
+  },
+  "Ascension.Epitaph.TombFinale": {
+    "zh": "第三阶段：永恒协议！天空巨碑核心解封，截断全部空间门！",
+    "en": "Stage III: Protocol Eternity! The sky tesseract unlocks — sever every Spatial Gate!"
+  },
+  "Ascension.Epitaph.SonicUltWarn": {
+    "zh": "共鸣律动起奏！在金青窗口踩入亮起圆阵或击打浮空圣钟！",
+    "en": "Resonance rhythm begins! Step into the lit floor ring or strike the Choir Bell on the gold-cyan snap!"
+  },
+  "Ascension.Epitaph.SonicBreach": {
+    "zh": "失谐反震！守密魔君陷入破防僵直！",
+    "en": "Dissonance Breach! The Keeper of Secrets is staggered and exposed!"
+  },
+  "Ascension.Epitaph.SonicCrescendo": {
+    "zh": "渐强冲击爆发！注意跃闪扩张音浪！",
+    "en": "Crescendo shockwave unleashed! Evade the expanding resonance waves!"
+  },
+  "Ascension.Epitaph.TombUltWarn": {
+    "zh": "空间门已展开！在复苏完成前击毁门塔或贴近过载！",
+    "en": "Spatial Gates opened! Destroy the pylons or stand close to overload them before Reanimation completes!"
+  },
+  "Ascension.Epitaph.TombBreach": {
+    "zh": "相位坍缩！复苏协议被逆转，领主陷入破防僵直！",
+    "en": "Phase Collapse! Reanimation inverted — the Necron Overlord is staggered and exposed!"
+  },
+  "Ascension.Epitaph.TombReanimate": {
+    "zh": "复苏协议生效！空间门倾泻高斯弹幕并修复领主躯体！",
+    "en": "Reanimation Protocol completed! Spatial Gates unleash gauss fire and mend the Overlord!"
+  },
+  "Ascension.Epitaph.SonicVictory": {
+    "zh": "共鸣圣殿肃清！守密魔君化为寂静金尘，获赠回响圣竖琴。",
+    "en": "Echo Sanctuary cleared! The Keeper dissolves into silent gold dust — Resonant Siren-Lyre awarded."
+  },
+  "Ascension.Epitaph.TombVictory": {
+    "zh": "复苏王座肃清！领主被巨碑召回封存，获赠墓界相位镰。",
+    "en": "Throne of Return cleared! The Overlord is recalled into the sealed monolith — Phase-Gate Warscythe awarded."
+  },
+  "Ascension.Epitaph.Retreat": {
+    "zh": "战区内已无参战者，战区投影正在撤离消散。",
+    "en": "No defenders remain in the arena — the arena projection withdraws."
+  },
+  "Ascension.Epitaph.HudSonicIntro": {
+    "zh": "玫瑰穹顶展开 · 守密魔君即将降临",
+    "en": "Rose vault unfurling · Keeper approaching"
+  },
+  "Ascension.Epitaph.HudTombIntro": {
+    "zh": "巨碑相位锁定 · 死灵领主即将步出",
+    "en": "Monolith locking phase · Overlord emerging"
+  },
+  "Ascension.Epitaph.HudIntroSkip": {
+    "zh": "序幕中 · 星图「再战快进」可跳过",
+    "en": "Intro · Use Skip Intro in War Atlas"
+  },
+  "Ascension.Epitaph.HudSonicDuel": {
+    "zh": "阶段 {0}/3 · 压低首领生命，准备共鸣反制",
+    "en": "Stage {0}/3 · Pressure boss & prepare rhythm counter"
+  },
+  "Ascension.Epitaph.HudTombDuel": {
+    "zh": "阶段 {0}/3 · 摧毁复苏球，截断空间门",
+    "en": "Stage {0}/3 · Watch Reanimation Orb & Spatial Gates"
+  },
+  "Ascension.Epitaph.HudSonicCollapse": {
+    "zh": "圣殿坍塌中 · 音柱断裂！",
+    "en": "Temple collapsing · Columns shearing!"
+  },
+  "Ascension.Epitaph.HudTombCollapse": {
+    "zh": "王座裂解中 · 方尖碑悬空！",
+    "en": "Throne fracturing · Obelisks levitating!"
+  },
+  "Ascension.Epitaph.HudSonicBeat": {
+    "zh": "共鸣第 {0}/{1} 拍（已反制 {2}）· 靠近亮起阵环",
+    "en": "Beat {0}/{1} ({2} countered) · Move to lit floor pad"
+  },
+  "Ascension.Epitaph.HudSonicSnap": {
+    "zh": "就是现在！第 {0}/{1} 拍 · 踩环或击打圣钟！（{2}）",
+    "en": "NOW! Beat {0}/{1} · Step in ring or hit Bell! ({2})"
+  },
+  "Ascension.Epitaph.HudTombGates": {
+    "zh": "空间门反制（{0}/{1}）· 击毁门塔或贴近过载！",
+    "en": "Spatial Gates ({0}/{1}) · Destroy or stand near to overload!"
+  },
+  "Ascension.Epitaph.HudBreach": {
+    "zh": "破防僵直 {0:0.0}秒 · 伤害提升 70%！",
+    "en": "BREACHED {0:0.0}s · +70% incoming damage!"
+  },
+  "Ascension.Epitaph.HudSonicWon": {
+    "zh": "共鸣圣殿已净化 · 玫瑰穹顶正在复原",
+    "en": "Echo Sanctuary purified · Rose vault restoring"
+  },
+  "Ascension.Epitaph.HudTombWon": {
+    "zh": "复苏王座已封印 · 巨碑正在闭合",
+    "en": "Throne of Return sealed · Monolith closing"
+  },
+  "Ascension.Epitaph.HudLost": {
+    "zh": "战区投影消散中",
+    "en": "Arena projection fading"
+  },
+  "Ascension.Epitaph.HudRejoin": {
+    "zh": "返回战区 {0}（距 {1} 格）",
+    "en": "Rejoin arena {0} ({1} tiles)"
+  },
+  "Ascension.Epitaph.HudReturn": {
+    "zh": "请返回战区 {0}（{1} 格 · {2}秒后撤离）",
+    "en": "Return to arena {0} ({1} tiles · {2}s left)"
+  },
+  "Items.EpitaphSirenLyre.DisplayName": {
+    "zh": "回响圣竖琴",
+    "en": "Resonant Siren-Lyre"
+  },
+  "Items.EpitaphSirenLyre.Tooltip": {
+    "zh": "共鸣圣殿战利品\n左键：以三拍律动释放穿透声波，第三拍迸发强化金色渐强浪并附加减速与暗影焰\n右键：在光标处部署浮空调音锚；声波穿过锚点时触发立体共鸣爆发并赋予律动加速",
+    "en": "Echo Sanctuary Trophy\nLeft-click: Fires piercing harmonic waves on a 3-beat cadence; every 3rd cast erupts as an amplified golden crest\nRight-click: Deploys a floating Tuning Anchor; firing waves through it triggers a stereo echo pulse and grants Cadence"
+  },
+  "Items.EpitaphPhaseScythe.DisplayName": {
+    "zh": "墓界相位镰",
+    "en": "Phase-Gate Warscythe"
+  },
+  "Items.EpitaphPhaseScythe.Tooltip": {
+    "zh": "复苏王座战利品\n左键：挥出穿墙高穿甲的翡翠相位镰弧；若场上存在相位门，同步触发门体交叉射线\n右键：在光标处撕开空间相位门，立即向自身轴线贯射高伤维度高斯光束并赋予律动加速",
+    "en": "Throne of Return Trophy\nLeft-click: Sweeps a wall-piercing emerald phase-reaper arc; fires a synced crossfire beam if a Rift Gate is active\nRight-click: Tears open a Spatial Rift Gate at the cursor, lancing a dimensional gauss beam back along your axis and granting Cadence"
+  },
+  "NPCs.EpitaphChoirNode.DisplayName": {
+    "zh": "共鸣圣钟",
+    "en": "Resonant Choir Bell"
+  },
+  "NPCs.EpitaphTombGate.DisplayName": {
+    "zh": "空间相位门塔",
+    "en": "Spatial Phase Gate"
+  },
+  "Projectiles.EpitaphResonanceWave.DisplayName": {
+    "zh": "共鸣音浪",
+    "en": "Resonance Wave"
+  },
+  "Projectiles.EpitaphGateBeam.DisplayName": {
+    "zh": "相位高斯射线",
+    "en": "Phase Gauss Beam"
+  },
+  "Projectiles.EpitaphChoirWave.DisplayName": {
+    "zh": "圣咏声弧",
+    "en": "Siren Choir Wave"
+  },
+  "Projectiles.EpitaphTuningAnchor.DisplayName": {
+    "zh": "浮空调音锚",
+    "en": "Acoustic Tuning Anchor"
+  },
+  "Projectiles.EpitaphEchoPulse.DisplayName": {
+    "zh": "立体共鸣爆发",
+    "en": "Harmonic Echo Pulse"
+  },
+  "Projectiles.EpitaphPhaseSlash.DisplayName": {
+    "zh": "相位镰弧",
+    "en": "Phase-Reaper Slash"
+  },
+  "Projectiles.EpitaphRiftGateProj.DisplayName": {
+    "zh": "空间裂隙门",
+    "en": "Spatial Rift Gate"
+  },
+  "Projectiles.EpitaphRiftLanceProj.DisplayName": {
+    "zh": "维度高斯枪束",
+    "en": "Dimensional Gauss Lance"
+  },
+  "Buffs.EpitaphCadenceBuff.DisplayName": {
+    "zh": "律动共振",
+    "en": "Harmonic Cadence"
+  },
+  "Buffs.EpitaphCadenceBuff.Description": {
+    "zh": "移动速度提高 14%，近战与魔法暴击率提高 8%",
+    "en": "+14% movement speed and +8% melee & magic critical strike chance"
+  }
+}

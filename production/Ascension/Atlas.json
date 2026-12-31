@@ -1,0 +1,130 @@
+{
+  "Ascension.Atlas.Title": {
+    "zh": "泰拉沦陷 · 战区星图",
+    "en": "TERRA FALLS · WAR ATLAS"
+  },
+  "Ascension.Atlas.Progress": {
+    "zh": "战绩 {0}/{1}",
+    "en": "Cleared {0}/{1}"
+  },
+  "Ascension.Atlas.EmptyShort": {
+    "zh": "空卷",
+    "en": "Empty"
+  },
+  "Ascension.Atlas.FilterAll": {
+    "zh": "全部 {0}",
+    "en": "All {0}"
+  },
+  "Ascension.Atlas.FilterPending": {
+    "zh": "未竟 {0}",
+    "en": "Open {0}"
+  },
+  "Ascension.Atlas.FilterDone": {
+    "zh": "已成 {0}",
+    "en": "Done {0}"
+  },
+  "Ascension.Atlas.NoRecords": {
+    "zh": "此卷尚无记录",
+    "en": "No records in this archive."
+  },
+  "Ascension.Atlas.NoMatches": {
+    "zh": "当前筛选无条目",
+    "en": "No records match filter."
+  },
+  "Ascension.Atlas.PageRange": {
+    "zh": "{0}/{1} · {2}-{3}",
+    "en": "{0}/{1} · {2}-{3}"
+  },
+  "Ascension.Atlas.SelectPrompt": {
+    "zh": "在星图左侧选择一项。",
+    "en": "Choose an entry on the left of the War Atlas."
+  },
+  "Ascension.Atlas.StatusCleared": {
+    "zh": "已达成",
+    "en": "CLEARED"
+  },
+  "Ascension.Atlas.StatusActive": {
+    "zh": "进行中",
+    "en": "ACTIVE"
+  },
+  "Ascension.Atlas.DirectiveMet": {
+    "zh": "战果已录",
+    "en": "DIRECTIVE MET"
+  },
+  "Ascension.Atlas.DirectiveOpen": {
+    "zh": "当前目标",
+    "en": "OBJECTIVE"
+  },
+  "Ascension.Atlas.StatDamage": {
+    "zh": "{0} 伤害",
+    "en": "{0} DMG"
+  },
+  "Ascension.Atlas.StatDefense": {
+    "zh": "{0} 防御",
+    "en": "{0} DEF"
+  },
+  "Ascension.Atlas.StatAccessory": {
+    "zh": "饰品",
+    "en": "Accessory"
+  },
+  "Ascension.Atlas.BattleActive": {
+    "zh": "战局进行中",
+    "en": "BATTLE ACTIVE"
+  },
+  "Ascension.Atlas.CloseHint": {
+    "zh": "[Esc] / [{0}] 关闭",
+    "en": "[Esc] / [{0}] Close"
+  },
+  "Ascension.Atlas.LockedHint": {
+    "zh": "条件未满：{0}",
+    "en": "Locked: {0}"
+  },
+  "Ascension.Atlas.InspectItem": {
+    "zh": "检视装备：{0}",
+    "en": "Inspecting: {0}"
+  },
+  "Ascension.Atlas.GamepadLegend": {
+    "zh": "LB/RB 切换分页  ·  十字键选择  ·  A 确认  ·  B 返回",
+    "en": "LB/RB Tabs  ·  D-Pad Navigate  ·  A Confirm  ·  B Back"
+  },
+  "Ascension.Atlas.FactionLegend": {
+    "zh": "↑↓/滚轮翻页  ·  Tab 切页  ·  Enter 执令  ·  [{0}] 战技  ·  [{1}] 典籍",
+    "en": "Arrows/Wheel Browse  ·  Tab Switch  ·  Enter Act  ·  [{0}] Art  ·  [{1}] Codex"
+  },
+  "Ascension.Atlas.KeyboardLegend": {
+    "zh": "↑↓ 选择  ·  PgUp/PgDn 或滚轮翻页  ·  Tab 切换分页  ·  →/Enter 执行命令",
+    "en": "Up/Down Select  ·  PgUp/PgDn or Wheel Page  ·  Tab Switch  ·  Right/Enter Act"
+  },
+  "Ascension.Atlas.RelicPreview": {
+    "zh": "预览装备",
+    "en": "Preview equipment"
+  },
+  "Ascension.Atlas.ActionDeploy": {
+    "zh": "执行操作并关闭星图",
+    "en": "Perform action and close the War Atlas"
+  },
+  "Ascension.Atlas.ActionReady": {
+    "zh": "点击立即执行",
+    "en": "Click or press Enter to execute"
+  },
+  "Ascension.Atlas.ActionLocked": {
+    "zh": "尚未满足前置条件",
+    "en": "Requirement not yet met"
+  },
+  "Ascension.Atlas.RankCleared": {
+    "zh": "试炼阶位 III · 已授勋",
+    "en": "Trial Rank III · Cleared"
+  },
+  "Ascension.Atlas.RankTrial": {
+    "zh": "试炼阶位 II · 试炼就绪",
+    "en": "Trial Rank II · Trial Ready"
+  },
+  "Ascension.Atlas.RankAccepted": {
+    "zh": "试炼阶位 I · 已接纳",
+    "en": "Trial Rank I · Accepted"
+  },
+  "Ascension.Atlas.RankNew": {
+    "zh": "试炼阶位 0 · 尚未授勋",
+    "en": "Trial Rank 0 · Unpledged"
+  }
+}

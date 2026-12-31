@@ -1,0 +1,202 @@
+{
+  "Ascension.Edge.Title": {
+    "zh": "锋刃军械库",
+    "en": "Edge Melee Arsenal"
+  },
+  "Ascension.Edge.KineticReady": {
+    "zh": "蓄能就绪：下一次左键瞬发满蓄破门重击",
+    "en": "Kinetic Ready: Next left-click triggers an instant full-power smash"
+  },
+  "Ascension.Edge.RiposteReady": {
+    "zh": "反刺就绪：下一次左键发动突进必爆反击刺",
+    "en": "Riposte Ready: Next left-click lunges in a guaranteed-crit counter thrust"
+  },
+  "Ascension.Edge.PikeMomentumMax": {
+    "zh": "枪势已满（3/3）：空中右键下刺范围与冲击最大化",
+    "en": "Momentum Full (3/3): Airborne right-click plunge reaches maximum blast radius"
+  },
+  "Ascension.Edge.HookExecutionReady": {
+    "zh": "钩索锁定：下一次左键斩出屠夫处决重劈",
+    "en": "Hook Latched: Next left-click executes Butcher's Execution Cleave"
+  },
+  "Ascension.Edge.AegisSupercharged": {
+    "zh": "圣盾超载：下一次突刺或盾击冲锋释放金色冲击锥",
+    "en": "Aegis Supercharged: Next thrust or shield-charge unleashes a golden shock-cone"
+  },
+  "Ascension.Edge.SolarCounterReady": {
+    "zh": "旭日反震就绪：下一次左键直出强化铁砧劈裂",
+    "en": "Solar Counter Ready: Next left-click unleashes an empowered Anvil Splitter"
+  },
+  "Ascension.Edge.VoidVerdictReady": {
+    "zh": "冠冕裁决就绪：下一次左键斩出强化君王裂隙斩",
+    "en": "Crown Verdict Ready: Next left-click delivers an empowered Sovereign Cleave"
+  },
+  "Buffs.EdgeExposedBuff.DisplayName": {
+    "zh": "破绽暴露",
+    "en": "Exposed"
+  },
+  "Buffs.EdgeExposedBuff.Description": {
+    "zh": "受到的近战伤害提高 16%，会被先锋战壕短刃的突刺处决",
+    "en": "Takes 16% more melee damage and can be executed by Vanguard Trench Dirk thrusts"
+  },
+  "Buffs.EdgeSunderBuff.DisplayName": {
+    "zh": "熔甲碎裂",
+    "en": "Armor Sunder"
+  },
+  "Buffs.EdgeSunderBuff.Description": {
+    "zh": "护甲被高温击穿，承受额外穿甲伤害并持续灼烧",
+    "en": "Armor cracked under heat, taking extra armor penetration and searing burn"
+  },
+  "Buffs.EdgeDoomBuff.DisplayName": {
+    "zh": "裂隙裁决",
+    "en": "Rift Fracture"
+  },
+  "Buffs.EdgeDoomBuff.Description": {
+    "zh": "空间裂痕缠身，持续流失生命并在重击下引爆虚空交叉裂隙",
+    "en": "Bound by spatial fractures; bleeds life and detonates under heavy Sovereign strikes"
+  },
+  "Projectiles.EdgeSwingProj.DisplayName": {
+    "zh": "锋刃斩击",
+    "en": "Edge Slash"
+  },
+  "Projectiles.EdgeChargeProj.DisplayName": {
+    "zh": "蓄力战技",
+    "en": "Charged Strike"
+  },
+  "Projectiles.EdgeGuardProj.DisplayName": {
+    "zh": "架势格挡",
+    "en": "Guard Stance"
+  },
+  "Projectiles.EdgePlungeProj.DisplayName": {
+    "zh": "空中下刺",
+    "en": "Aerial Plunge"
+  },
+  "Projectiles.EdgeFlailProj.DisplayName": {
+    "zh": "熔炉链锤头",
+    "en": "Furnace Flail Head"
+  },
+  "Projectiles.EdgeThrownDirkProj.DisplayName": {
+    "zh": "战壕投刃",
+    "en": "Thrown Trench Dirk"
+  },
+  "Projectiles.EdgeHookProj.DisplayName": {
+    "zh": "锯齿铁钩",
+    "en": "Serrated Chain-Hook"
+  },
+  "Projectiles.EdgeGaleBladeProj.DisplayName": {
+    "zh": "剪风翼刃",
+    "en": "Gale Scissor Blade"
+  },
+  "Projectiles.EdgePhaseRingProj.DisplayName": {
+    "zh": "相位回旋镰环",
+    "en": "Phase Reaping Ring"
+  },
+  "Projectiles.EdgeTempestBoltProj.DisplayName": {
+    "zh": "雷暴居合裂闪",
+    "en": "Tempest Flash-Cut"
+  },
+  "Projectiles.EdgeVoidRiftProj.DisplayName": {
+    "zh": "虚空裂隙斩波",
+    "en": "Void Rift Wave"
+  },
+  "Projectiles.EdgeImpactProj.DisplayName": {
+    "zh": "近战冲击波",
+    "en": "Melee Shockwave"
+  },
+  "Items.SealWeapon34.DisplayName": {
+    "zh": "先锋战壕短刃",
+    "en": "Vanguard Trench Dirk"
+  },
+  "Items.SealWeapon34.Tooltip": {
+    "zh": "左键：三段快节奏刺斩连击（迅刺、反手挑割、前冲突刺）\n右键：后撤佯步并掷出穿透投刃，标记目标「破绽暴露」\n第三段突刺命中「破绽暴露」目标必暴击并造成 1.6 倍交叉斩爆发",
+    "en": "Left-click: Rapid 3-hit stitch combo (flick jab, rising cross-cut, lunge stab)\nRight-click: Feint backstep while flinging a piercing dirk that marks foes Exposed\nLanding the 3rd-hit lunge stab on an Exposed target guarantees a 1.6x crit cross-cut burst"
+  },
+  "Items.SealWeapon35.DisplayName": {
+    "zh": "堡垒破门重槌",
+    "en": "Bastion Breacher Maul"
+  },
+  "Items.SealWeapon35.Tooltip": {
+    "zh": "按住左键蓄力并松开砸下，随蓄力扩大碎地冲击并施加「熔甲碎裂」\n按住右键举槌格挡（正面减伤 55% 并抗击退），松开释放破门撞击\n格挡敌方攻击可瞬间充能满蓄，使下一次左键无需等待直接重砸",
+    "en": "Hold left-click to charge an overhead siege smash that cracks ground and inflicts Armor Sunder\nHold right-click to brace in front guard (55% damage reduction, knockback resist); release for a Breacher Ram\nBlocking an enemy attack instantly primes Full Kinetic for an immediate full-power follow-up smash"
+  },
+  "Items.SealWeapon36.DisplayName": {
+    "zh": "决斗军刀圆盾",
+    "en": "Duelist Sabre-Buckler"
+  },
+  "Items.SealWeapon36.Tooltip": {
+    "zh": "左键：三拍流畅击剑连段（斜削、上挑、长距突刺）\n右键：16 帧精准圆盾招架，无伤化解敌方攻击并击碎前方小型弹幕\n招架成功后触发「反刺就绪」，下一次左键疾驰突刺必暴击并爆发青色交叉斩",
+    "en": "Left-click: Flowing 3-beat fencing combo (diagonal cut, rising sweep, lunging thrust)\nRight-click: 16-tick precision buckler parry that negates enemy attacks and shatters small frontal shots\nSuccessful parries arm Riposte Ready, turning your next left-click into a guaranteed-crit cyan counter lunge"
+  },
+  "Items.SealWeapon37.DisplayName": {
+    "zh": "战壕长柄戟",
+    "en": "Trench Pike-Halberd"
+  },
+  "Items.SealWeapon37.Tooltip": {
+    "zh": "左键：宽幅横斩与长距直刺交替；戟尖甜点区命中造成 1.45 倍伤害并积攒「枪势」（最高 3 层）\n地面右键：撑杆向前上方高跃，免疫本段坠落伤害\n空中右键：斜向长枪俯冲下刺，消耗全部「枪势」引爆大范围猩红震地坑",
+    "en": "Left-click: Alternates wide halberd cleave and long pike thrust; tip sweetspot hits deal 1.45x damage and build Momentum (up to 3)\nGrounded right-click: Vaults forward and upward using the polearm\nAirborne right-click: Diagonal spear-plunge consuming Momentum for an expanded crimson ground shockwave"
+  },
+  "Items.SealWeapon38.DisplayName": {
+    "zh": "锯齿钩刃砍刀",
+    "en": "Serrated Hook-Cleaver"
+  },
+  "Items.SealWeapon38.Tooltip": {
+    "zh": "左键：沉重劈砍与反手上钩连招，施加「链锯撕裂」流血\n右键：射出铁链钩刃，命中轻型敌人直接拉拽至身前，命中首领或重型目标则将自身高速牵引贴近\n钩索命中后短时间内按左键，升级为「屠夫处决重劈」并引爆灼热血裂冲击",
+    "en": "Left-click: Heavy downward chop and upward hook-tear applying Chainsword Rend\nRight-click: Casts a tethered iron hook that pulls light foes in or zips you toward heavy foes and bosses\nLeft-clicking shortly after a hook latch unleashes Butcher's Execution Cleave with a cinder rupture burst"
+  },
+  "Items.SealWeapon39.DisplayName": {
+    "zh": "女武神双翼刃",
+    "en": "Valkyrie Wing-Glaives"
+  },
+  "Items.SealWeapon39.Tooltip": {
+    "zh": "左键：高速双翼交错连斩；滞空时化作 360° 双翼旋斩（+18% 伤害），命中敌人可借力微悬停（每次起跳最多 3 次）\n地面右键：旋风升龙斩将自身送入空中并劈出青风冲击\n空中右键：朝瞄准方向掷出双道交叉弧线的「剪风翼刃」",
+    "en": "Left-click: Rapid twin-blade arcs; while airborne transforms into 360° whirls (+18% damage) with up to 3 hit-hover lifts per jump\nGrounded right-click: Rising Gale Uppercut launching you airborne with a wind burst\nAirborne right-click: Launches Twin Scissor Wind-Blades converging downrange"
+  },
+  "Items.SealWeapon40.DisplayName": {
+    "zh": "神盾塔枪",
+    "en": "Aegis Tower-Lance"
+  },
+  "Items.SealWeapon40.Tooltip": {
+    "zh": "左键：盾护冲锋直刺，移动速度越快伤害越高（最高 +35%）\n按住右键：架起圣金塔盾（减伤 65%、免疫击退、拦截前方小型弹幕）；举盾时按左键立即发动盾击反冲\n塔盾承受敌方攻击后进入「圣盾超载」，下一次反冲释放宽幅圣金冲击锥",
+    "en": "Left-click: Shielded jousting thrusts gaining up to +35% bonus damage from forward momentum\nHold right-click: Raises the Tower-Bulwark (65% damage reduction, knockback immunity, shot deflection); press left-click while guarding to Counter-Charge\nAbsorbing an enemy hit supercharges the shield boss, adding a golden shock-cone to your next charge"
+  },
+  "Items.SealWeapon41.DisplayName": {
+    "zh": "相位收割巨镰",
+    "en": "Phase-Scythe Reaver"
+  },
+  "Items.SealWeapon41.Tooltip": {
+    "zh": "左键：蓄势慢起后骤然闪斩的相位弧线，并在 14 帧后于原弧线触发高穿甲「相位回响斩」\n右键：向前相位闪烁突进并在原地留下旋转翠绿「回旋镰环」，短暂悬停后高速飞回切割沿途敌人",
+    "en": "Left-click: Delayed-snap scythe arcs that carve a high-penetration emerald Phase Echo along the same path 14 ticks later\nRight-click: Phase-Steps forward leaving a spinning emerald Reaping Ring that hovers briefly then boomerangs back"
+  },
+  "Items.SealWeapon42.DisplayName": {
+    "zh": "熔炉链锤",
+    "en": "Furnace Chain-Flail"
+  },
+  "Items.SealWeapon42.Tooltip": {
+    "zh": "按住左键：在身周高速旋舞链锤积攒「熔炉热量」；松开后沿弧线狠甩而出，撞击敌人或墙体引爆熔渣\n链锤旋转或飞行中按右键：触发「热能泄压」，引爆全部热量造成大范围熔渣爆发并施加「熔甲碎裂」，同时将链锤疾速拉回\n未甩出时按右键可直接快速直抛链锤",
+    "en": "Hold left-click: Spins the spiked furnace head around you building Heat; release to hurl a heavy Meteor Whip-Slam that erupts on impact\nRight-click while spinning or mid-flight: Triggers Thermic Vent, detonating stored Heat in a molten slag blast (Armor Sunder) and snapping the chain back\nRight-click while idle: Fires a quick direct whip-launch"
+  },
+  "Items.SealWeapon43.DisplayName": {
+    "zh": "雷暴薙刀",
+    "en": "Tempest Naginata"
+  },
+  "Items.SealWeapon43.Tooltip": {
+    "zh": "左键：四拍雷暴演武（挑斩、横扫、下劈、第四拍突刺并发射贯穿分叉雷矢）\n按住右键：进入居合收刀架势（自带雷暴招架窗口），导雷环亮起鸣响瞬间松开或招架成功，斩出贯穿 26 格并连锁三段雷爆的「零延迟裂空斩」",
+    "en": "Left-click: 4-beat Tempest Kata (rising cut, wide sweep, cleave, beat-4 piercing thrust firing a forked lightning bolt)\nHold right-click: Enters Iai Flash-Draw stance (includes a Tempest Parry window); release on the bright ring chime or parry a hit for a 26-tile Zero-Delay Storm Sever with 3 thunder bursts"
+  },
+  "Items.SealWeapon44.DisplayName": {
+    "zh": "旭日铁砧巨剑",
+    "en": "Sun-Anvil Greatsword"
+  },
+  "Items.SealWeapon44.Tooltip": {
+    "zh": "左键：三段震地巨剑连击（挑空上撩、广域横扫、顶峰停顿蓄光后轰落的「铁砧劈裂」并喷发旭日火柱），施加「熔甲碎裂」\n地面右键：以巨剑插地构筑旭日壁垒（减伤 60%），受击时在攻击者脚下引爆旭日火柱并强化下一次劈裂\n空中右键：剑尖朝下发动「流星铁砧坠落」砸出巨型烈阳喷泉",
+    "en": "Left-click: Colossal 3-hit Earthshaker combo (lifting heft, wide cleave, zenith-telegraphed Anvil Splitter erupting a Solar Geyser) inflicting Armor Sunder\nGrounded right-click: Plants the blade into a Solar Guard-Stance (60% DR); blocking an attack erupts a Solar Geyser beneath the attacker and empowers your next cleave\nAirborne right-click: Plunges blade-first in a Meteor Anvil Drop"
+  },
+  "Items.SealWeapon45.DisplayName": {
+    "zh": "虚空冠冕处刑刃",
+    "en": "Void-Crowned Executioner"
+  },
+  "Items.SealWeapon45.Tooltip": {
+    "zh": "左键：三阶君王处刑连斩，第三段「君王裂隙斩」投射贯穿虚空弯月波并施加「裂隙裁决」，命中已受裁决者引爆交叉虚空裂隙\n右键：展开 18 帧「虚空镜障」化解攻击并反闪至敌侧降下冠冕裁决；镜障冷却期间按右键可发射远程「虚空系锚枪」远程引爆裂隙",
+    "en": "Left-click: 3-stage Sovereign Reap ending in a Sovereign Cleave that projects a piercing Void Rift Wave and inflicts Rift Fracture, detonating marked targets\nRight-click: Opens an 18-tick Void Mirror Ward that negates hits, blinks across the attacker, and triggers Crown Verdict; pressing right-click while Ward cools down fires a ranged Void Tether Execution Lance"
+  }
+}

@@ -1,0 +1,70 @@
+Chunky 2D Terraria-style pixel art character armor sprite sheet for an original gothic sci-fi side-scrolling action game, 16:9 wide canvas, arranged in an exact invisible grid of 4 columns by 2 rows (8 isolated full-body standing armor suits).
+
+Use the layout guide image as a layout-only reference for the exact 4 columns by 2 rows slot count, equal invisible frame cells, centering, aligned bottom footline, and generous safe padding. Do NOT reproduce any guide boxes, safe-area rectangles, center crosshairs, borders, grid lines, labels, or white background.
+Use the compact blue armored pixel sprite reference solely for chunky Terraria side-scroller proportions (~0.7 width-to-height stocky build: helmet ~30% height, torso ~40%, legs and boots ~30%), eye-level side-right facing pose, stepped hard pixel clusters, and crisp dark outline readability. Do NOT copy its blue armor design, symbols, or cape.
+
+GLOBAL STYLE & STRICT RULES:
+- Background is 100% solid flat brilliant magenta (#FF00FF) everywhere with zero gradients, zero ground shadows, zero pedestals, zero grid lines, zero borders, zero text, zero numbers, and zero UI.
+- Do NOT use pure magenta on any character or glow.
+- Authentic chunky Terraria pixel art with crisp stepped square pixel clusters, bold closed dark indigo-black outer outline, top-down lighting, clean broad metallic light/mid/shadow planes, and small selective bright edge glints. NO smooth digital painting, NO airbrushing, NO anti-aliasing blur, NO noisy microtexture, NO giant bloom halos, NO floating particles or FX.
+- Every single one of the 8 characters is a FULL-BODY standing warrior in the EXACT SAME POSE: eye-level side-right view (facing RIGHT with a slight 3/4 turn showing a bit of chest and the near shoulder), completely EMPTY-HANDED with both armored hands relaxed at sides, NO weapons, NO shields, NO bases, NO detached effects.
+- Feet planted flat on the same horizontal ground line in every cell, with two staggered boots (front foot slightly forward, back foot behind) and a clear visible gap between the legs.
+- Clear dark anatomical separation lines between helmet/collar, shoulders, waistline/belt, and greaves/boots. Thin bright glowing visor slit or goggles on every helmet. Compact backpacks and short tucked mantles only—no oversized wings, no excessively tall antennas, and no long capes covering the legs.
+- Strictly original gothic sci-fi armor silhouettes with NO trademarked IP emblems, NO eagles, NO crosses, NO stars, and NO text on armor.
+- Every character fits entirely inside the central ~68% safe area of its own invisible cell with generous flat #FF00FF magenta margin on all four sides. Nothing touches or crosses any cell edge. Keep consistent overall visual height across all 8 cells while clearly contrasting armor bulk classes (bulky heavy dread-plate vs standard power armor vs slimmer human flak trooper).
+
+ROW 1 (TOP ROW, LEFT TO RIGHT — 4 SUITS):
+
+CELL (Row 1, Col 1) — Suit 18 (Obsidian Crusader Knight, Standard Power Armor Bulk):
+- Helmet: Flat-topped cylindrical bucket greathelm in matte charcoal-black steel with a narrow vertical T-shaped visor faceplate, squared armored jaw, and a thin glowing WARM GOLD eye slit.
+- Shoulders & Torso: Broad rounded black-edged pauldrons with crisp bone-white center panels; matte charcoal-black cuirass overlaid with a clean bone-white monastic cloth chest tabard and dark iron waist chain; compact angular charcoal power pack on back with a short tucked dark hem behind the shoulders.
+- Legs & Boots: Charcoal-black segmented greaves with a narrow white tabard strip between the staggered black armored boots, dark knee joints.
+- Palette: Matte charcoal-black (#22242E), crisp bone-white (#E8EAF0), warm gold visor & tiny trim (#FFD866).
+
+CELL (Row 1, Col 2) — Suit 19 (Silver Aegis Heavy Paladin, Heavy Bulky Terminator Class):
+- Volume: Visibly heavier, wider, blockier heavy-plate silhouette with elevated collar bulk and thicker limbs than standard suits.
+- Helmet: Angular faceted knightly brushed-silver visor helmet recessed inside a tall boxy armored steel psychic cowl/hood rising cleanly over the crown, with a razor-thin glowing ICY CYAN eye slit.
+- Shoulders & Torso: Massive tall squared layered silver-steel pauldrons trimmed in antique gold; thick ornate silver chest cuirass with bold geometric gold band trim and a tiny icy cyan chest gem; compact heavy boxed relic pack behind the high armored collar.
+- Legs & Boots: Heavy wide brushed-silver greaves with gold-trimmed knee plates and thick blocky steel sabaton boots.
+- Palette: Cold brushed silver-steel (#A0B0C6), antique gold trim (#E4BC56), glowing icy cyan eyes (#80E4FF).
+
+CELL (Row 1, Col 3) — Suit 20 (Silver-Arm Tactical Hunter, Standard Tactical Power Armor):
+- Helmet: Sleek angular matte gunmetal-black tactical helmet with a boxy right-side rangefinder targeter housing over the brow and a thin glowing CRIMSON RED optical eye slit, plus a tiny short compact comm stub on the rear helmet rim.
+- Shoulders & Torso: Distinct asymmetric silhouette—the near/foreground pauldron and arm are gleaming forged BRIGHT SILVER with dark armored ribbing, while the torso and far shoulder are matte gunmetal-black tactical plate with a clean segmented chest rig and tiny red chest indicator dot; compact matte-black tactical sensor pack on back.
+- Legs & Boots: Sleek matte gunmetal-black armored greaves with dark grey articulated knee pads, thin silver ankle cuffs, and sturdy black tactical boots.
+- Palette: Matte gunmetal-black (#222630), forged bright silver near arm/shoulder (#CAD2DE), glowing crimson red optic (#F24844).
+
+CELL (Row 1, Col 4) — Suit 21 (Obsidian Tusked Despoiler, Heavy Bulky Terminator Class):
+- Volume: Broadest, heaviest menacing dread-plate silhouette with thick armored shoulders, hunched heavy collar, and stout clawed legs.
+- Helmet: Brutal heavy obsidian-black helmet with a harsh arched brow ridge, twin short curved bone-gold side tusks jutting forward from the lower cheeks, and a fierce thin glowing ELECTRIC AMETHYST-VIOLET eye slit (distinct purple-violet, NOT magenta).
+- Shoulders & Torso: Colossal obsidian-black pauldrons framed in thick weathered burnished-gold barbed trim with short compact metal shoulder studs/spikes; heavy dark ribbed chest armor with bold burnished-gold chevron ribs and a small glowing lavender-violet core crystal; heavy dark exhaust pack with compact short spikes on back.
+- Legs & Boots: Thick obsidian-black heavy greaves banded in burnished gold with short clawed metallic boot toes.
+- Palette: Deep obsidian-slate black (#1E1C26), weathered burnished gold trim (#DCAE3E), glowing amethyst-violet visor (#A678FF).
+
+ROW 2 (BOTTOM ROW, LEFT TO RIGHT — 4 SUITS):
+
+CELL (Row 2, Col 1) — Suit 22 (Crimson Reliquary Scholar, Standard Power Armor Bulk):
+- Helmet: Classic rounded-crest deep oxblood-crimson power helmet framed behind by a distinct curved high arched psychic collar/gorget around the back of the head, with a glowing WARM AMBER-GOLD eye slit.
+- Shoulders & Torso: Deep maroon-crimson power armor contrasted by signature warm PARCHMENT-CREAM rounded pauldron fields edged in dark bronze, a narrow cream parchment relic tabard down the front of the crimson chest, and a compact bronze-trimmed backpack with a tiny warm amber lantern clasp.
+- Legs & Boots: Deep maroon-crimson armored greaves with warm cream knee trim accents and sturdy dark crimson-iron boots.
+- Palette: Deep oxblood-crimson (#8A1E26), warm parchment-cream (#DED0AA), glowing warm amber-gold eyes (#FFBE5C).
+
+CELL (Row 2, Col 2) — Suit 23 (Grey Finned Void Raider, Standard-Heavy Raw Industrial Bulk):
+- Helmet: Predatory forward-angled cold slate-grey helmet topped with a sharp swept-back metallic DORSAL SHARK-FIN CREST, a pale bone-white jagged ventilator mouthplate, and a narrow glowing SEAFOAM-TEAL eye slit.
+- Shoulders & Torso: Heavy utilitarian slate-grey pauldrons covered in bold raised round iron bonding studs (riveted metal domes); raw industrial banded grey chest plate with pale bone-white edge stripes and dark metallic harness straps; compact grey backpack with ridged dorsal vent fins.
+- Legs & Boots: Riveted cold slate-grey heavy greaves with pale bone knee plates and dark jagged clawed armored boots.
+- Palette: Cold slate shark-grey (#626E78), weathered pale bone-white (#D8DCE2), glowing seafoam-teal eyes (#72E6E4).
+
+CELL (Row 2, Col 3) — Suit 24 (Olive Flak Shock Trooper, Slimmer Human Military Bulk):
+- Volume: VISIBLY SLIMMER, leaner human soldier build—noticeably narrower shoulders, smaller compact torso, leaner arms and legs than all the massive power-armored suits; NO giant power-armor pauldrons and NO oversized reactor backpack.
+- Helmet: Wide-brimmed flared military olive-green combat steel helmet (trooper pot dome) fitted with prominent rectangular glowing RED-ORANGE tactical visor goggles and a compact dark grey lower rebreather mask.
+- Shoulders & Torso: Compact small olive-green curved flak shoulder pads over khaki-tan cloth fatigues; segmented olive-drab chest flak vest with dark brown leather ammo pouch belt; compact boxy olive field vox-radio pack on back with one thin short vertical rod.
+- Legs & Boots: Khaki-tan military combat trousers with olive strapped knee pads tucked into sturdy dark olive-brown laced army boots (clear gap between legs, same ground line).
+- Palette: Military olive drab (#4A603E), khaki-tan fatigues (#C6B484), glowing red-orange goggles (#FF5444).
+
+CELL (Row 2, Col 4) — Suit 25 (Radiant Gold Praetorian Guardian, Towering Heavy Royal Auramite Class):
+- Volume: Grand, regal heavy auramite armor silhouette—broad sculpted shoulders, majestic tall armored profile, and heavy ornate boots matching the heavy tier.
+- Helmet: Unmistakable tall CONICAL POINTED golden guardian helmet topped with a bold swept-back ROYAL CRIMSON horsehair crest plume curving cleanly behind the point, ornate golden faceplate, and a crisp glowing AZURE-CYAN eye slit.
+- Shoulders & Torso: Tall sculpted tiered burnished-gold pauldrons with royal crimson bevel inlays; richly embossed golden breastplate with a small bright cyan gem centerpiece and crimson waist tasset accent; short compact royal crimson mantle tucked neatly behind the upper back without obscuring the legs.
+- Legs & Boots: Sculpted burnished-gold greaves with bold pointed golden knee crests, crimson strap accents, and heavy regal golden sabaton boots.
+- Palette: Radiant burnished imperial gold (#E4B638), rich royal crimson (#B8222A), glowing bright azure-cyan eyes (#7EEAFF).

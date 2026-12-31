@@ -1,0 +1,274 @@
+{
+  "Ascension.Velvet.Title": {
+    "zh": "紫庭终曲",
+    "en": "Violet Cathedral"
+  },
+  "Ascension.Velvet.StatusLocked": {
+    "zh": "需先通关「共鸣圣殿」",
+    "en": "Clear Echo Sanctuary first"
+  },
+  "Ascension.Velvet.StatusReady": {
+    "zh": "就绪：在地表开阔处挑战紫庭终曲",
+    "en": "Ready: Challenge the Violet Cathedral under open sky"
+  },
+  "Ascension.Velvet.StatusCleared": {
+    "zh": "已通关 · 开场可用「再战快进」跳过",
+    "en": "Cleared · Use Skip Intro on rematch"
+  },
+  "Ascension.Velvet.StatusIntro": {
+    "zh": "序幕 · 观察脉冲光环与青金安全缺口",
+    "en": "Overture · Watch pulse rings & safe gaps"
+  },
+  "Ascension.Velvet.StatusIntroSkip": {
+    "zh": "序幕中 · 星图「再战快进」可跳过",
+    "en": "Overture · Use Skip Intro in War Atlas"
+  },
+  "Ascension.Velvet.StatusP1": {
+    "zh": "1/4 · 闪避处决轨迹，步入脉冲安全缺口",
+    "en": "1/4 · Dodge traces & step through safe gaps"
+  },
+  "Ascension.Velvet.StatusP2": {
+    "zh": "2/4 · 躲入断管穹龛，击碎共鸣管核",
+    "en": "2/4 · Use alcoves & break resonator cores"
+  },
+  "Ascension.Velvet.StatusP3": {
+    "zh": "3/4 · 穿梭活体玫瑰窗裂隙与天穹光柱",
+    "en": "3/4 · Weave glass rifts & sky lances"
+  },
+  "Ascension.Velvet.StatusP4Seals": {
+    "zh": "4/4 · 充能静默信标破印 {0}/{1}（{2}s）",
+    "en": "4/4 · Charge beacons for seals {0}/{1} ({2}s)"
+  },
+  "Ascension.Velvet.StatusP4Finish": {
+    "zh": "4/4 · 玫瑰窗已碎，终结无面咏者！",
+    "en": "4/4 · Rose shattered — finish the Cantor!"
+  },
+  "Ascension.Velvet.StatusWon": {
+    "zh": "终曲：圣殿幻景消散，天穹复明",
+    "en": "Coda: The Velvet Nave dissolves and sky restores"
+  },
+  "Ascension.Velvet.StatusLost": {
+    "zh": "撤离：弦律崩断，幻殿退散",
+    "en": "Withdrawn: The chord breaks and the nave recedes"
+  },
+  "Ascension.Velvet.Start": {
+    "zh": "无声五线刻入暮空——丝绒圣殿在开阔天穹下展开！",
+    "en": "Silent staves etch the twilight sky — the Velvet Nave unfolds!"
+  },
+  "Ascension.Velvet.SkipHint": {
+    "zh": "提示：你已通关此战，开场期间可在战区星图点击「再战快进」直入一阶段。",
+    "en": "Tip: Prior clear — use Skip Intro in the War Atlas to jump straight to Phase I."
+  },
+  "Ascension.Velvet.IntroSkipped": {
+    "zh": "跳过开场演出，直面丝绒无面咏者！",
+    "en": "Entrance skipped — engaging the Faceless Cantor!"
+  },
+  "Ascension.Velvet.IntroTeach": {
+    "zh": "第一道无伤节拍波展开：青金亮弧即为安全缺口。",
+    "en": "Visual pulse check: the glowing mint-gold arcs mark the safe gaps."
+  },
+  "Ascension.Velvet.AlreadyActive": {
+    "zh": "丝绒圣殿战役已在进行中。",
+    "en": "The Velvet Nave encounter is already active."
+  },
+  "Ascension.Velvet.NeedGate": {
+    "zh": "需先通关「共鸣圣殿」，方可挑战紫庭终曲。",
+    "en": "Clear Echo Sanctuary before challenging the Violet Cathedral."
+  },
+  "Ascension.Velvet.NeedClean": {
+    "zh": "请先关闭测试或无敌保护状态后再开启正式挑战。",
+    "en": "Disable practice or debug protection before starting the Velvet Nave."
+  },
+  "Ascension.Velvet.Busy": {
+    "zh": "当前已有其他大型战役或首领战进行中，请先结束它。",
+    "en": "Another major battle or boss encounter is currently active."
+  },
+  "Ascension.Velvet.NeedOpenSky": {
+    "zh": "请在地表开阔且远离世界边缘的位置开启丝绒圣殿。",
+    "en": "Start the Velvet Nave on open surface ground away from the world edges."
+  },
+  "Ascension.Velvet.FocusInactive": {
+    "zh": "当前未处于丝绒圣殿有效战区内。",
+    "en": "No active Velvet Nave encounter within range."
+  },
+  "Ascension.Velvet.FocusCooling": {
+    "zh": "静默聚焦冷却中（剩余 {0} 秒）。",
+    "en": "Null-Focus is recharging ({0}s remaining)."
+  },
+  "Ascension.Velvet.FocusBeacon": {
+    "zh": "静默聚焦注入信标：充能大幅跃升！",
+    "en": "Null-Focus channeled into the Silencer Beacon!"
+  },
+  "Ascension.Velvet.FocusResonator": {
+    "zh": "聚焦震裂了共鸣管核！",
+    "en": "Null-Focus cracked the Resonator Core!"
+  },
+  "Ascension.Velvet.FocusSight": {
+    "zh": "视觉律动增幅：脉冲缺口与处决轨迹高亮显示 3 秒。",
+    "en": "Acoustic Sight active: safe gaps and traces highlighted for 3s."
+  },
+  "Ascension.Velvet.HostOnlyWithdraw": {
+    "zh": "发起者仍在战区时仅限其撤离；若发起者不在场，在场队友可直接撤离。",
+    "en": "Only the initiator can withdraw while in the arena; if absent, an active teammate in range may withdraw."
+  },
+  "Ascension.Velvet.Withdrawn": {
+    "zh": "已主动撤离丝绒圣殿。",
+    "en": "Voluntarily withdrew from the Velvet Nave."
+  },
+  "Ascension.Velvet.Phase2Start": {
+    "zh": "第二阶段：圣殿巨型管风琴裂解崩塌！留意两侧安全穹龛与共鸣管核。",
+    "en": "Phase II: The cathedral organ splits and collapses! Use the safe alcoves and break Resonator Cores."
+  },
+  "Ascension.Velvet.ResonatorSpawn": {
+    "zh": "共鸣管核降临侧翼——击碎它可打断合唱震波并使咏者失衡！",
+    "en": "A Resonator Core descended — shatter it to cancel the choir wave and stagger the Cantor!"
+  },
+  "Ascension.Velvet.ResonatorBroken": {
+    "zh": "共鸣管核粉碎！合唱震波中止，无面咏者短暂失衡！",
+    "en": "Resonator Core shattered! Choir wave canceled and the Cantor is staggered!"
+  },
+  "Ascension.Velvet.Phase3Start": {
+    "zh": "第三阶段：天穹巨型活体玫瑰窗绽放，现实沿彩绘裂隙被斩开！",
+    "en": "Phase III: A sky-sized Living Rose Window blooms, sundering reality along stained-glass faults!"
+  },
+  "Ascension.Velvet.Phase4Start": {
+    "zh": "第四阶段：终末休止倒计时启动！活体玫瑰窗正在汇聚湮灭终章！",
+    "en": "Phase IV: The Final Cadence countdown has begun! The Living Rose Window charges annihilation!"
+  },
+  "Ascension.Velvet.LanceArrive": {
+    "zh": "友军【静默长枪阵列】突破紫幕增援！占领金色信标或击碎枷锁以破除三道玫瑰封印！",
+    "en": "Allied Silencer Lance has breached the sky! Hold the golden beacons or shatter shackles to break 3 Rose Seals!"
+  },
+  "Ascension.Velvet.BeaconDeployed": {
+    "zh": "静默信标已空投（封印 {0}/{1}）：站入金色力场或击碎环绕枷锁加速充能！",
+    "en": "Silencer Beacon deployed (Seal {0}/{1}): stand in the gold ring or destroy its orbiting shackle!"
+  },
+  "Ascension.Velvet.ShackleBroken": {
+    "zh": "谐振枷锁击碎，静默信标充能骤增！",
+    "en": "Harmonic Shackle shattered — Silencer Beacon charge surged!"
+  },
+  "Ascension.Velvet.SealBroken": {
+    "zh": "静默长枪击碎第 {0}/{1} 道玫瑰封印！倒计时延缓，咏者受创失衡！",
+    "en": "Silencer Lance shattered Rose Seal {0}/{1}! Countdown pushed back and Cantor staggered!"
+  },
+  "Ascension.Velvet.GrandStrike": {
+    "zh": "终极静默贯天！活体玫瑰窗碎裂，湮灭倒计时终止，咏者护盾瓦解！",
+    "en": "Grand Silencer Strike! The Living Rose Window shatters, annihilation halted, and the Cantor's aegis breaks!"
+  },
+  "Ascension.Velvet.CountdownWarn": {
+    "zh": "警告：终末休止仅剩 {0} 秒！快为静默信标充能！",
+    "en": "Warning: {0}s until Final Cadence annihilation! Charge the Silencer Beacon!"
+  },
+  "Ascension.Velvet.AnnihilatedDeath": {
+    "zh": "{0} 被活体玫瑰窗的终末休止震碎了现实。",
+    "en": "{0} was undone by the Living Rose Window's Final Cadence."
+  },
+  "Ascension.Velvet.FailCountdown": {
+    "zh": "终末休止降临，丝绒圣殿吞没了战区。",
+    "en": "The Final Cadence fell — the Velvet Nave overwhelms the arena."
+  },
+  "Ascension.Velvet.FailWithdraw": {
+    "zh": "战区已无守卫者，丝绒圣殿幻影悄然退去。",
+    "en": "No defenders remain in range — the Velvet Nave withdraws cleanly."
+  },
+  "Ascension.Velvet.Victory": {
+    "zh": "丝绒无面咏者已归于寂静！友军静默长枪致意返航，战利品【静默丝绒音叉】已授予参战者。",
+    "en": "The Faceless Cantor falls silent! The Silencer Lance salutes and awards the Silencer's Velvet Diapason."
+  },
+  "Ascension.Velvet.VictoryTainted": {
+    "zh": "演练击破完成（当前含调试或练习保护，不计入通关记录与圣遗物奖励）。",
+    "en": "Practice clear finished (debug/practice mode active — clear credit and relic withheld)."
+  },
+  "Ascension.Velvet.HudReturn": {
+    "zh": "返回圣殿 {0} {1}格（{2}s 后撤离）",
+    "en": "Return to Nave {0} {1} tiles ({2}s)"
+  },
+  "Ascension.Velvet.HudSeals": {
+    "zh": "玫瑰封印破除：{0}/{1}（站入金色信标 / 击碎枷锁）",
+    "en": "Rose Seals Broken: {0}/{1} (Hold gold beacon / break shackle)"
+  },
+  "Items.VelvetSilencerDiapason.DisplayName": {
+    "zh": "静默丝绒音叉",
+    "en": "Silencer's Velvet Diapason"
+  },
+  "Items.VelvetSilencerDiapason.Tooltip": {
+    "zh": "+8 防御，+14% 全伤害，+10% 暴击率，+16% 移速与机动加速度\n免疫沉默与混乱\n寂静节拍：每第 4 次命中或踩中环绕视觉节拍点时，在目标身后织出延迟斩裂的紫金处决轨迹\n静默护佑：单次承受 ≥15% 最大生命伤害时触发 2.5 秒韵律护盾并反击两枚静默金刃（冷却 10 秒）",
+    "en": "+8 defense, +14% all damage, +10% crit chance, +16% movement speed & acceleration\nImmunity to Silenced and Confused\nSilent Cadence: Every 4th hit or striking on the orbiting visual beat weaves a delayed executioner trace behind the target\nNull-Grace Ward: Taking >=15% max HP triggers 2.5s of Velvet Cadence and fires 2 homing silencer shards (10s cooldown)"
+  },
+  "NPCs.VelvetCantorNpc.DisplayName": {
+    "zh": "丝绒无面咏者",
+    "en": "Faceless Cantor of the Velvet Nave"
+  },
+  "NPCs.VelvetResonatorNpc.DisplayName": {
+    "zh": "圣殿共鸣管核",
+    "en": "Cathedral Resonator Core"
+  },
+  "NPCs.VelvetShackleNpc.DisplayName": {
+    "zh": "玫瑰谐振枷锁",
+    "en": "Harmonic Rose Shackle"
+  },
+  "Bestiary.VelvetCantorNpc": {
+    "zh": "无面、无声、仅以视觉韵律丈量生死的丝绒圣殿最终化身。其高速处决轨迹与穹顶活体玫瑰窗共同将战区织为致命乐章。",
+    "en": "A faceless violet temple avatar that measures combat in pure visual cadence, weaving high-speed executioner traces beneath a sky-sized living rose window."
+  },
+  "Bestiary.VelvetResonatorNpc": {
+    "zh": "从崩塌管风琴中坠落的共鸣核心。击碎它可打断圣殿合唱震波并使无面咏者失衡。",
+    "en": "A resonant brass organ core dropped from the collapsing cathedral pipes. Shattering it cancels the choir wave and staggers the Cantor."
+  },
+  "Bestiary.VelvetShackleNpc": {
+    "zh": "缠绕在友军静默信标周围的活体玫瑰枷锁。击破它可大幅加速静默长枪充能。",
+    "en": "A crystalline harmonic lock orbiting the allied Silencer Beacon. Destroying it rapidly surges beacon charge."
+  },
+  "Projectiles.VelvetTraceProj.DisplayName": {
+    "zh": "处决轨迹弦",
+    "en": "Executioner Trace"
+  },
+  "Projectiles.VelvetPulseWaveProj.DisplayName": {
+    "zh": "丝绒节拍脉冲",
+    "en": "Velvet Pulse Wave"
+  },
+  "Projectiles.VelvetOrganPipeProj.DisplayName": {
+    "zh": "崩塌管风琴柱",
+    "en": "Collapsing Organ Pipe"
+  },
+  "Projectiles.VelvetSunderProj.DisplayName": {
+    "zh": "现实裂隙",
+    "en": "Reality Sunder Fault"
+  },
+  "Projectiles.VelvetRoseBeamProj.DisplayName": {
+    "zh": "玫瑰天穹光枪",
+    "en": "Rose Sky-Lance"
+  },
+  "Projectiles.VelvetCrescentProj.DisplayName": {
+    "zh": "五线谐振月刃",
+    "en": "Stave Crescent"
+  },
+  "Projectiles.VelvetLanceSpearProj.DisplayName": {
+    "zh": "友军静默长枪",
+    "en": "Allied Silencer Lance"
+  },
+  "Projectiles.VelvetRelicTraceProj.DisplayName": {
+    "zh": "音叉处决轨迹",
+    "en": "Diapason Executioner Trace"
+  },
+  "Projectiles.VelvetRelicShardProj.DisplayName": {
+    "zh": "静默反击金刃",
+    "en": "Silencer Shard"
+  },
+  "Buffs.VelvetCadenceBuff.DisplayName": {
+    "zh": "静默韵律",
+    "en": "Velvet Cadence"
+  },
+  "Buffs.VelvetCadenceBuff.Description": {
+    "zh": "+18% 伤害减免，+25% 移动速度，+12% 暴击率",
+    "en": "+18% damage reduction, +25% movement speed, +12% critical strike chance"
+  },
+  "Buffs.VelvetInStepBuff.DisplayName": {
+    "zh": "踏入节拍",
+    "en": "In-Step Cadence"
+  },
+  "Buffs.VelvetInStepBuff.Description": {
+    "zh": "精准穿越视觉脉冲安全缺口：+12% 全伤害与移动速度",
+    "en": "Cleanly passed through a pulse safe gap: +12% damage and movement speed"
+  }
+}

@@ -1,0 +1,43 @@
+Produce one 2x2 wide-cell pixel-art weapon prop pack containing 4 completely distinct, original sci-fi military firearms for a 2D side-scrolling action game, arranged in EXACTLY 2 rows by 2 columns of equal wide horizontal cells (16:9 landscape aspect ratio).
+
+Use the two reference images:
+1) Use art_studies/plasma-01/raw.png as the STYLE AND MATERIAL REFERENCE ONLY: match its exact chunky low-resolution 2D arcade pixel-art density (as if each weapon is ~30 to 36 logical pixels wide, upscaled with large uniform crisp square pixels), thick 1-logical-pixel dark blackish-indigo outer and structural keyline, deep blue-black shadows, 3-step top-lit metallic bevel highlights (dark steel / mid gunmetal / bright pearl-silver top rim), selective warm brass/gold clasps, and crisp glowing energy/sight pinpoints, using ~12 to 16 flat colors per weapon. Do NOT copy the plasma gun silhouette or any existing IP logos or insignia.
+2) Use art_studies/rearm/neon04/guides/2x2-wide-guide.png as a LAYOUT-ONLY REFERENCE to understand the 2 rows x 2 columns of wide horizontal invisible slots, generous centering, spacing, and safe padding. Do NOT draw any boxes, rectangles, dashed lines, crosshairs, labels, numbers, borders, or grey guide background.
+
+ABSOLUTE GLOBAL RULES:
+- Background is 100% uniform SOLID flat bright magenta (#FF00FF) chroma key everywhere, zero gradients, zero drop shadows, zero magenta inside any weapon.
+- Every weapon is a STATIC, standalone, strictly horizontal orthographic pure side-view profile facing DIRECTLY RIGHT (+X muzzle on the right, buttstock/grip on the left). Never angled, never diagonal, never isometric, never pointing up.
+- NO muzzle flash, NO flames, NO laser beams, NO smoke, NO glow halos, NO floating detached sparks, NO hands, NO text, NO numbers, NO UI, NO cell borders or divider lines.
+- Each of the 4 weapons must sit comfortably centered inside the central 70% safe zone of its own invisible cell with generous solid magenta margin on all four sides. Nothing may touch or cross cell boundaries.
+- CRITICAL: Each weapon must have a COMPLETELY DIFFERENT silhouette, stock shape, grip/trigger negative space, receiver body, magazine/tank/pump feature, and barrel/muzzle contour. NO palette swaps or shared base body.
+- Crisp flat pixel blocks only: NO gradients, NO anti-aliasing, NO dithering, NO painterly brushwork, NO blurry edges, NO tiny noisy microdetail.
+
+CELL ASSIGNMENTS (read left-to-right, top-to-bottom):
+
+TOP-LEFT CELL (Weapon 1 - Trench Autogun):
+A classic industrial trench assault rifle with underbarrel grenade launcher. Proportions ~2.4:1 wide.
+- Left: sloped warm dark-walnut wooden buttstock with a brass buttplate; raked dark wooden pistol grip with a clear open rectangular trigger-guard negative space underneath.
+- Center: stepped gunmetal-steel receiver with 3 tiny bright amber-gold sight dots along the top rail; a distinct curved forward-swept dark iron box magazine descending below the receiver ahead of the trigger guard.
+- Right: slender upper steel rifle barrel ending in a slotted muzzle brake, with a shorter, thicker burnished-bronze cylindrical underbarrel grenade launcher tube slung underneath the forend (creating a stepped double-barrel front profile).
+- Palette: deep indigo keyline, walnut brown wood, dark-to-pearl gunmetal steel, warm bronze/brass tube & buttplate, 3 tiny amber-gold optic dots.
+
+TOP-RIGHT CELL (Weapon 2 - Breacher Combat Shotgun):
+A stocky, brutal close-quarters combat shotgun. Proportions ~2.2:1 wide.
+- Left: short stubby downturned charcoal breacher stock flowing into a thick vertical pistol grip with a tight, bold arched trigger cutout; NO hanging magazine underneath.
+- Center: tall, heavy boxy dark-steel shotgun receiver accented with a bold crimson-red upper casing stripe and a small bright orange-amber side shell port.
+- Right: wide bright-silver perforated steel heat-shield upper barrel with dark rectangular vent slots, paired with a bulky ribbed crimson-red pump-action forend underneath; ends at far right in a tall, chunky crenellated toothed breacher muzzle crown wider vertically than the barrel.
+- Palette: deep indigo keyline, charcoal-slate stock, dark steel & bright titanium heat shield, rich crimson lacquer stripe & pump forend, glowing amber shell port & front bead.
+
+BOTTOM-LEFT CELL (Weapon 3 - Censer Pyre-Flamer):
+A heavy cathedral-industrial pressurized promethium flamer (STATIC weapon only, NO active flame jet). Proportions ~2.1:1 wide.
+- Left: compact dark-iron braced rear shoulder frame with a thin rear pistol grip and wide open curved trigger loop.
+- Center: stepped tarnished-bronze cathedral-ribbed manifold body with a small glowing amber round pressure dial and top carry ridge; directly underneath the body hangs a LARGE, unmistakable horizontal cylindrical crimson-rust pressurized fuel canister strapped by two bright steel clamp bands (giving a heavy rounded underbelly silhouette).
+- Right: dark blackened-iron emitter pipe widening abruptly into a tall flared bell-shaped perforated bronze brazier muzzle shroud, with a small static curved brass pilot-igniter beak underneath the muzzle lip (metal beak only, NO fire or smoke).
+- Palette: deep indigo keyline, dark umber/warm bronze/pale gold manifold, deep crimson-rust fuel tank, blackened steel pipe, bright amber gauge & brass igniter beak.
+
+BOTTOM-RIGHT CELL (Weapon 4 - Vigil Long-Las Sniper Rifle):
+An ultra-long, sleek marksman laser rifle, noticeably longer and slimmer than the other three. Proportions ~2.8:1 wide.
+- Left: hollow skeletal thumbhole marksman stock (with an enclosed magenta negative-space cutout inside the stock!) and slender angled grip with crisp trigger guard.
+- Center: slim olive-slate military receiver with a compact slanted tarnished-brass power cell tucked underneath; ABOVE the receiver sits a long elevated dark-steel sniper scope mounted on two distinct short riser struts (leaving a clean horizontal magenta gap between the scope and receiver), with a bright ruby-crimson lens at the front right of the scope.
+- Right: very long, pencil-thin steel-and-olive rifle barrel with a slim horizontal folded bipod bar tucked underneath, terminating at far right in a tapered flared slotted flash-suppressor cone with a tiny crimson focal aperture dot.
+- Palette: deep indigo keyline, tactical dark olive-slate chassis & pale sage-steel top bevels, tarnished brass power cell, charcoal scope & stock, bright ruby-crimson scope lens & muzzle dot.

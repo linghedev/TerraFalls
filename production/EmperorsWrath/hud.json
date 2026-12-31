@@ -1,0 +1,58 @@
+{
+  "TacticalHud.Donning": {
+    "zh": "甲胄锁合",
+    "en": "ARMOR LOCK"
+  },
+  "TacticalHud.Dash": {
+    "zh": "冲刺",
+    "en": "DASH"
+  },
+  "TacticalHud.Dive": {
+    "zh": "俯冲",
+    "en": "DIVE"
+  },
+  "TacticalHud.Halo": {
+    "zh": "光环",
+    "en": "HALO"
+  },
+  "TacticalHud.LowFuel": {
+    "zh": "低能",
+    "en": "LOW"
+  },
+  "TacticalHud.DashHint": {
+    "zh": "双击方向",
+    "en": "2x L/R"
+  },
+  "TacticalHud.DiveHint": {
+    "zh": "下+跳",
+    "en": "DN+JMP"
+  },
+  "TacticalHud.ChainRev": {
+    "zh": "链锯转速",
+    "en": "CHAIN REV"
+  },
+  "TacticalHud.ChainWarm": {
+    "zh": "引擎升温",
+    "en": "HEATED"
+  },
+  "TacticalHud.ChainRedline": {
+    "zh": "红温过载",
+    "en": "REDLINE"
+  },
+  "TacticalHud.ChainRipper": {
+    "zh": "撕裂终结 [左键]",
+    "en": "RIPPER [LMB]"
+  },
+  "TacticalHud.HammerSurge": {
+    "zh": "雷霆跃击",
+    "en": "THUNDER SURGE"
+  },
+  "TacticalHud.HammerReady": {
+    "zh": "就绪 [右键]",
+    "en": "READY [RMB]"
+  },
+  "TacticalHud.PlasmaOverheat": {
+    "zh": "过热熔毁 {0}s",
+    "en": "OVERHEAT {0}s"
+  }
+}

@@ -1,0 +1,58 @@
+10 fresh char Emberfall max=100 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1 xyz={X:33592 Y:4672} spawn=2099,292 world=4200
+240 phase=0 x=-28.55 y=1.00 life=100 anim=0 vx=-3.08 vy=0.00 cursor=-69/-23 aim=0/0 stone=0 tile=3 f=3 held=铜短剑
+480 phase=0 x=-72.96 y=4.00 life=100 anim=0 vx=-2.88 vy=0.00 cursor=-113/-20 aim=0/0 stone=0 tile=3 f=3 held=铜短剑
+543 walk phase=0 x=-83.31 y=4.00 life=100 anim=0 vx=-0.10 vy=0.00 cursor=-124/-20 aim=0/0 stone=0 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1
+544 DIG phase=1 x=-83.31 y=4.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/-20 aim=-85/3 stone=0
+665 DIG phase=1 x=-83.31 y=4.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/4 aim=-83/4 stone=0
+720 phase=1 x=-83.31 y=5.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-82/5 aim=-82/5 stone=0 tile=3 f=3 held=铜镐
+786 DIG phase=1 x=-83.31 y=5.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-83/5 aim=-83/5 stone=0
+907 DIG phase=1 x=-83.31 y=6.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/6 aim=-83/6 stone=0
+960 phase=1 x=-83.31 y=7.00 life=100 anim=3 vx=0.00 vy=0.00 cursor=-82/7 aim=-82/7 stone=0 tile=3 f=3 held=铜镐
+1028 DIG phase=1 x=-83.31 y=7.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-83/7 aim=-83/7 stone=0
+1149 DIG phase=1 x=-83.31 y=8.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/8 aim=-83/8 stone=0
+1200 phase=1 x=-83.31 y=9.00 life=100 anim=5 vx=0.00 vy=0.00 cursor=-82/9 aim=-82/9 stone=0 tile=3 f=3 held=铜镐
+1270 DIG phase=1 x=-83.31 y=9.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-83/9 aim=-83/9 stone=0
+1391 DIG phase=1 x=-83.31 y=10.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/10 aim=-83/10 stone=0
+1440 phase=1 x=-83.31 y=11.00 life=100 anim=7 vx=0.00 vy=0.00 cursor=-82/11 aim=-82/11 stone=0 tile=3 f=3 held=铜镐
+1512 DIG phase=1 x=-83.31 y=11.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-83/11 aim=-83/11 stone=0
+1633 DIG phase=1 x=-83.31 y=12.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/12 aim=-83/12 stone=0
+1680 phase=1 x=-83.31 y=13.00 life=100 anim=9 vx=0.00 vy=0.00 cursor=-82/13 aim=-82/13 stone=0 tile=3 f=3 held=铜镐
+1754 DIG phase=1 x=-83.31 y=13.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-83/13 aim=-83/13 stone=1
+1875 DIG phase=1 x=-83.31 y=14.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-84/14 aim=-84/14 stone=3
+1920 phase=1 x=-83.31 y=14.00 life=100 anim=11 vx=0.00 vy=0.00 cursor=-83/14 aim=-83/14 stone=4 tile=3 f=3 held=铜镐
+1996 DIG phase=1 x=-83.31 y=15.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-85/15 aim=-85/15 stone=5
+2117 DIG phase=1 x=-83.31 y=15.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/15 aim=-83/15 stone=7
+2160 phase=1 x=-83.31 y=16.00 life=100 anim=13 vx=0.00 vy=0.00 cursor=-85/16 aim=-85/16 stone=8 tile=3 f=3 held=铜镐
+2238 DIG phase=1 x=-83.31 y=16.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-84/16 aim=-84/16 stone=9
+2359 DIG phase=1 x=-83.31 y=17.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-82/17 aim=-82/17 stone=11
+2400 phase=1 x=-83.31 y=17.00 life=100 anim=15 vx=0.00 vy=0.00 cursor=-84/17 aim=-84/17 stone=12 tile=3 f=3 held=铜镐
+2480 DIG phase=1 x=-83.31 y=18.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-85/18 aim=-85/18 stone=14
+2601 DIG phase=1 x=-83.31 y=18.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/18 aim=-83/18 stone=17
+2640 phase=1 x=-83.31 y=19.00 life=100 anim=17 vx=0.00 vy=0.00 cursor=-85/19 aim=-85/19 stone=18 tile=3 f=3 held=铜镐
+2722 DIG phase=1 x=-83.31 y=19.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-84/19 aim=-84/19 stone=19
+2843 DIG phase=1 x=-83.31 y=20.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-82/20 aim=-82/20 stone=21
+2880 phase=1 x=-83.31 y=20.00 life=100 anim=19 vx=0.00 vy=0.00 cursor=-84/20 aim=-84/20 stone=22 tile=3 f=3 held=铜镐
+2964 DIG phase=1 x=-83.31 y=21.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-85/21 aim=-85/21 stone=23
+3085 DIG phase=1 x=-83.31 y=21.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-83/21 aim=-83/21 stone=24
+3120 phase=1 x=-83.31 y=22.00 life=100 anim=21 vx=0.00 vy=0.00 cursor=-85/22 aim=-85/22 stone=25 tile=3 f=3 held=铜镐
+3206 DIG phase=1 x=-83.31 y=22.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-83/22 aim=-83/22 stone=26
+3327 DIG phase=1 x=-83.31 y=23.00 life=100 anim=12 vx=0.00 vy=0.00 cursor=-84/23 aim=-84/23 stone=28
+3360 phase=1 x=-83.31 y=23.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-83/23 aim=-83/23 stone=28 tile=3 f=3 held=铜镐
+3448 DIG phase=1 x=-83.31 y=24.00 life=100 anim=1 vx=0.00 vy=0.00 cursor=-84/24 aim=-84/24 stone=29
+3564 cave phase=1 x=-83.31 y=46.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/22 aim=-82/26 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31
+3589 Chest open phase=2 x=-83.31 y=46.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/22 aim=-82/26 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31
+3600 phase=3 x=-83.31 y=46.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/22 aim=-82/26 stone=31 tile=3 f=3 held=铜镐
+3619 Loot phase=3 x=-83.31 y=46.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-124/22 aim=-82/26 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*3,木材*58,火把*15,雷达*1,银币*25
+3645 Recall phase=4 x=0.50 y=0.00 life=100 anim=20 vx=0.00 vy=0.00 cursor=-124/22 aim=-83/44 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,木材*58,火把*15,雷达*1,银币*25
+3690 CRAFT 工作台 held=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,工作台*1,木材*48,火把*15,雷达*1,银币*25
+3690 Workshop phase=5 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-83/44 stone=31 inv=铜短剑*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,工作台*1,木材*48,火把*15,雷达*1,银币*25
+3706 Placed phase=6 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=2/-1 stone=31 inv=铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*31,铅锭*10,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*15,雷达*1,银币*25
+3731 CRAFT 帝国铸造台 held=帝国铸造台*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*11,雷达*1,银币*25
+3731 Forge phase=7 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=2/-1 stone=16 inv=帝国铸造台*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*11,雷达*1,银币*25
+3748 Placed phase=8 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-2/-1 stone=16 inv=铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*48,火把*11,雷达*1,银币*25
+3774 CRAFT 泰拉战地手册 held=泰拉战地手册*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*43,火把*10,雷达*1,银币*25
+3774 stock 泰拉战地手册*1,铜镐*1,铜斧*1,泰拉战地手册*1,土块*34,粘土块*19,石块*16,弱效治疗药水*5,回忆药水*2,铜短剑*1,木材*43,火把*10,雷达*1,银币*25
+3840 phase=9 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-2/-1 stone=16 tile=18 f=699 held=泰拉战地手册
+3943 After crafting: tiles=6 adj=True furnaces=True anvils=True books=2 count=1/2
+3943 complete phase=9 x=0.50 y=0.00 life=100 anim=0 vx=0.00 vy=0.00 cursor=-40/-24 aim=-2/-1 stone=16 hp=100 forge=True
+{"passed":true,"reason":"Fresh terrain, natural lead, copper pickaxe, return, workshop and forge","ticks":3943}

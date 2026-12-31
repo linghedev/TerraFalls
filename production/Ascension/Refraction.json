@@ -1,0 +1,318 @@
+{
+  "Ascension.Refraction.Title": {
+    "zh": "折光星盘",
+    "en": "Shattered Astrolabe"
+  },
+  "Ascension.Refraction.RecipeCondition": {
+    "zh": "击败折光终相后解锁",
+    "en": "Unlocked after defeating the Apex of Refraction"
+  },
+  "Ascension.Refraction.Status.Locked": {
+    "zh": "需先完成正式章节「亚空间降临」",
+    "en": "Clear formal Vigil (The Warp Descends) first"
+  },
+  "Ascension.Refraction.Status.Ready": {
+    "zh": "就绪：于开阔地表挑战折光星盘",
+    "en": "Ready: Challenge the Shattered Astrolabe under open sky"
+  },
+  "Ascension.Refraction.Status.Cleared": {
+    "zh": "已通关 · 开场可用「再战快进」跳过",
+    "en": "Cleared · Use Skip Intro on rematch"
+  },
+  "Ascension.Refraction.Status.Intro": {
+    "zh": "折光天穹裂开——准备迎战",
+    "en": "Crystal sky fracturing — prepare for arrival"
+  },
+  "Ascension.Refraction.Status.Phase1": {
+    "zh": "一阶·镜影决斗：预判折光弹道并击碎棱镜节点",
+    "en": "Phase I · Mirror Duel: read folded lances & shatter Fold Nodes"
+  },
+  "Ascension.Refraction.Status.Phase2": {
+    "zh": "二阶·负空间：躲入负空间缺口并击碎反转枢石",
+    "en": "Phase II · Negative Space: shelter in cutouts & break the Keystone"
+  },
+  "Ascension.Refraction.Status.Phase2Inverted": {
+    "zh": "二阶·空间反转：棱镜晶格已破，集中输出",
+    "en": "Phase II · Inverted: crystal lattice shattered — press the attack"
+  },
+  "Ascension.Refraction.Status.Phase3": {
+    "zh": "三阶·碎裂星仪：借棱镜锚点折返天降星矛",
+    "en": "Phase III · Fractured Astrolabe: bend sky beams through Prism Anchors"
+  },
+  "Ascension.Refraction.Status.Phase4": {
+    "zh": "四阶 · 护核未破　靠近棱镜塔充能（{0}/3）　剩余 {1} 秒",
+    "en": "IV · Shielded core · Stand by a pylon ({0}/3) · {1}s left"
+  },
+  "Ascension.Refraction.Status.Phase4Burn": {
+    "zh": "四阶·轨道反制已命中：全力终结折光终相",
+    "en": "Phase IV · Counter-Convergence landed: finish the Avatar"
+  },
+  "Ascension.Refraction.Status.Won": {
+    "zh": "折光终相已碎，星仪正在消散",
+    "en": "Apex shattered — crystal sky dissolving"
+  },
+  "Ascension.Refraction.Status.Lost": {
+    "zh": "折光神域正在撤离并复原",
+    "en": "Refraction domain withdrawing and restoring"
+  },
+  "Ascension.Refraction.NeedVigil": {
+    "zh": "需先完成正式章节「亚空间降临」，方可挑战折光星盘。",
+    "en": "Complete a formal Vigil (The Warp Descends) before challenging the Shattered Astrolabe."
+  },
+  "Ascension.Refraction.Busy": {
+    "zh": "当前已有重大战役或首领战在进行中，请结束后再开启折光神域。",
+    "en": "Another major battle or event is active; finish it before invoking Refraction."
+  },
+  "Ascension.Refraction.NotClean": {
+    "zh": "请先关闭测试或演习辅助再挑战折光终相。",
+    "en": "Disable practice or debug aids before challenging the Apex of Refraction."
+  },
+  "Ascension.Refraction.BadSite": {
+    "zh": "请在开阔地表空地上发起折光神域挑战。",
+    "en": "Invoke Refraction on open surface ground beneath the sky."
+  },
+  "Ascension.Refraction.AlreadyActive": {
+    "zh": "折光神域已展开。",
+    "en": "The Domain of Refraction is already active."
+  },
+  "Ascension.Refraction.AnnounceIntro": {
+    "zh": "天穹如镜面般裂开，折光神域正在具现！",
+    "en": "The sky fractures like cut glass — the Domain of Refraction unfolds!"
+  },
+  "Ascension.Refraction.SkipHint": {
+    "zh": "提示：你已通关此战，开场期间可在战区星图点击「再战快进」跳过演出。",
+    "en": "Tip: Previously cleared — use Skip Intro in the War Atlas to skip the entrance."
+  },
+  "Ascension.Refraction.IntroSkipped": {
+    "zh": "跳过开场折射，折光终相即刻降临！",
+    "en": "Entrance skipped — the Apex of Refraction manifests immediately!"
+  },
+  "Ascension.Refraction.Phase1Start": {
+    "zh": "【一阶·镜影决斗】观察真身金标与折光弹道，击碎棱镜节点破防！",
+    "en": "[Phase I · Mirror Duel] Track the gilded true blink, read folded trajectories, and shatter Fold Nodes!"
+  },
+  "Ascension.Refraction.Phase2Start": {
+    "zh": "【二阶·负空间分裂】晶塔错位！躲入青白负空间缺口，击碎反转枢石！",
+    "en": "[Phase II · Negative Space] Landmarks split! Shelter inside the mint-chalk cutouts and shatter the Keystone!"
+  },
+  "Ascension.Refraction.Phase3Start": {
+    "zh": "【三阶·碎裂星仪】巨型星仪横越天穹！躲避星矛，将星仪锁定光束引入棱镜锚点折返！",
+    "en": "[Phase III · Fractured Astrolabe] The giant cosmic astrolabe crosses the sky! Bend its focused sky beam through a Prism Anchor!"
+  },
+  "Ascension.Refraction.Phase4Start": {
+    "zh": "护核已闭合！清除干扰晶簇，给三座棱镜塔充能，引导轨道齐射破盾。",
+    "en": "Core shielded! Break the disruptors and charge all three pylons for an orbital strike."
+  },
+  "Ascension.Refraction.NodeBreach": {
+    "zh": "棱镜节点崩解！折射冲击重创折光终相！",
+    "en": "Fold Node shattered — refracted shock exposes the Avatar!"
+  },
+  "Ascension.Refraction.SpaceInverted": {
+    "zh": "负空间反转成功！正空间晶格粉碎，折光终相暴露破绽！",
+    "en": "Negative space inverted! Positive lattice shattered — Avatar exposed!"
+  },
+  "Ascension.Refraction.LanceReflected": {
+    "zh": "星仪光束经棱镜锚点折返，直接命中折光终相并震停星仪！",
+    "en": "Astrolabe beam bent through the Prism Anchor — Avatar breached and Astrolabe staggered!"
+  },
+  "Ascension.Refraction.RelayCounterFire": {
+    "zh": "3/3 棱镜塔充能完成！盟军轨道中继齐射，击溃湮灭倒计时！",
+    "en": "3/3 Relay Lock! Allied Orbital Prism Relay fires — Annihilation Countdown averted!"
+  },
+  "Ascension.Refraction.CountdownRearmed": {
+    "zh": "碎裂星仪重新校准，新一轮湮灭倒计时开始！",
+    "en": "The Fractured Astrolabe realigns — a new annihilation countdown begins!"
+  },
+  "Ascension.Refraction.AnnihilationDetonate": {
+    "zh": "星仪归零！棱镜湮灭冲击横扫战场！",
+    "en": "Countdown reached zero — Prism Annihilation detonates across the arena!"
+  },
+  "Ascension.Refraction.DeathAnnihilation": {
+    "zh": "{0} 在碎裂星仪的棱镜湮灭中化作折射光尘。",
+    "en": "{0} was unmade by the Fractured Astrolabe's Prism Annihilation."
+  },
+  "Ascension.Refraction.Victory": {
+    "zh": "折光终相彻底崩解，碎裂星仪归于静谧星海！战利品「折光星仪冠」已授予参战者。",
+    "en": "The Apex of Refraction shatters and the cosmic astrolabe dissolves! Astrolabe's Diadem awarded."
+  },
+  "Ascension.Refraction.Withdrawn": {
+    "zh": "参战者撤离战区，折光神域无损消散。",
+    "en": "Defenders withdrew — the Domain of Refraction dissolves without harming the world."
+  },
+  "Ascension.Refraction.WithdrawRequested": {
+    "zh": "已请求撤离折光神域。",
+    "en": "Withdrawal from the Domain of Refraction requested."
+  },
+  "Ascension.Refraction.FocusCooldown": {
+    "zh": "折光聚焦冷却中（剩余 {0} 秒）。",
+    "en": "Prism Focus cooling down ({0}s remaining)."
+  },
+  "Ascension.Refraction.FocusIdle": {
+    "zh": "折光聚焦仅可在折光神域交战期间使用。",
+    "en": "Prism Focus is only available during active Refraction combat."
+  },
+  "Ascension.Refraction.FocusNoTarget": {
+    "zh": "附近没有可聚焦的棱镜节点、锚点或轨道中继塔。",
+    "en": "No nearby Fold Node, Prism Anchor, or Allied Pylon in focus range."
+  },
+  "Ascension.Refraction.FocusShatter": {
+    "zh": "折光聚焦击碎了附近的晶核节点！",
+    "en": "Prism Focus struck the nearby crystal node!"
+  },
+  "Ascension.Refraction.FocusBend": {
+    "zh": "折光聚焦提前将星仪光束牵引至棱镜锚点！",
+    "en": "Prism Focus bent the Astrolabe lock directly onto the Prism Anchor!"
+  },
+  "Ascension.Refraction.FocusRelay": {
+    "zh": "向 {0} 号盟军棱镜塔注入聚焦能量（当前 {1}%）！",
+    "en": "Channeled focus surge into Allied Pylon #{0} ({1}%)!"
+  },
+  "Ascension.Refraction.Banner.Intro": {
+    "zh": "折光神域 · 终相降临",
+    "en": "DOMAIN OF REFRACTION · ARRIVAL"
+  },
+  "Ascension.Refraction.Banner.Phase2": {
+    "zh": "二阶 · 负空间分裂",
+    "en": "PHASE II · NEGATIVE SPACE SPLIT"
+  },
+  "Ascension.Refraction.Banner.Phase3": {
+    "zh": "三阶 · 碎裂星仪降临",
+    "en": "PHASE III · FRACTURED ASTROLABE"
+  },
+  "Ascension.Refraction.Banner.Phase4": {
+    "zh": "四阶 · 盟军轨道棱镜中继",
+    "en": "PHASE IV · ALLIED ORBITAL RELAY"
+  },
+  "Ascension.Refraction.Banner.Won": {
+    "zh": "终相已碎 · 星穹复明",
+    "en": "APEX SHATTERED · SKY RESTORED"
+  },
+  "Ascension.Refraction.Banner.Lost": {
+    "zh": "折光退散 · 战区复原",
+    "en": "DOMAIN DISSOLVED · ARENA RESTORED"
+  },
+  "Ascension.Refraction.PhaseTag.Idle": {
+    "zh": "待命",
+    "en": "Idle"
+  },
+  "Ascension.Refraction.PhaseTag.Intro": {
+    "zh": "降临",
+    "en": "Arrival"
+  },
+  "Ascension.Refraction.PhaseTag.Phase1": {
+    "zh": "1/4",
+    "en": "1/4"
+  },
+  "Ascension.Refraction.PhaseTag.Phase2": {
+    "zh": "2/4",
+    "en": "2/4"
+  },
+  "Ascension.Refraction.PhaseTag.Phase3": {
+    "zh": "3/4",
+    "en": "3/4"
+  },
+  "Ascension.Refraction.PhaseTag.Phase4": {
+    "zh": "4/4",
+    "en": "4/4"
+  },
+  "Ascension.Refraction.PhaseTag.OutroWon": {
+    "zh": "凯旋",
+    "en": "Victory"
+  },
+  "Ascension.Refraction.PhaseTag.OutroLost": {
+    "zh": "撤离",
+    "en": "Withdrawn"
+  },
+  "Ascension.Refraction.Hud.Intro": {
+    "zh": "晶体穹顶展开中——占据有利位置",
+    "en": "Crystal dome unfolding — take position"
+  },
+  "Ascension.Refraction.Hud.Phase1": {
+    "zh": "躲避镜影瞬移与折光弹道 · 击碎棱镜节点破防",
+    "en": "Read mirror blinks & folded rays · Shatter Fold Nodes"
+  },
+  "Ascension.Refraction.Hud.Phase2": {
+    "zh": "进入青白负空间缺口避险 · 击碎反转枢石",
+    "en": "Shelter in mint-chalk cutouts · Shatter the Keystone"
+  },
+  "Ascension.Refraction.Hud.Phase2Inverted": {
+    "zh": "空间已反转 · 晶格暂停，全力输出",
+    "en": "Space inverted · Lattice broken, press the attack"
+  },
+  "Ascension.Refraction.Hud.Phase3": {
+    "zh": "躲避星仪天降星矛 · 留意棱镜锚点",
+    "en": "Evade Astrolabe lances · Watch the Prism Anchors"
+  },
+  "Ascension.Refraction.Hud.Phase3Beam": {
+    "zh": "星仪光束锁定中！将光柱引入棱镜锚点折返！",
+    "en": "Sky beam locking! Guide it onto a Prism Anchor to reflect!"
+  },
+  "Ascension.Refraction.Hud.Phase4": {
+    "zh": "靠近棱镜塔充能（{0}/3） · 清除干扰晶簇，齐射破盾",
+    "en": "Charge the pylons ({0}/3) · Clear disruptors to break the ward"
+  },
+  "Ascension.Refraction.Hud.Phase4Burn": {
+    "zh": "轨道中继齐射压制！抓住窗口终结折光终相",
+    "en": "Orbital Counter-Convergence active! Finish the Avatar!"
+  },
+  "Ascension.Refraction.Hud.Breach": {
+    "zh": "折射破防窗口（{0:0.0} 秒）· 伤害大幅提升！",
+    "en": "Refraction Breach ({0:0.0}s) · Amplified damage window!"
+  },
+  "Ascension.Refraction.Hud.Return": {
+    "zh": "返回折光战区 {0} {1} 格（{2} 秒后撤离）",
+    "en": "Return to arena {0} {1} tiles ({2}s to withdrawal)"
+  },
+  "Ascension.Refraction.Hud.Won": {
+    "zh": "折光神域已平息，星海恢复清明",
+    "en": "Crystal space restored to quiet starlight"
+  },
+  "Ascension.Refraction.Hud.Lost": {
+    "zh": "折光神域已收束消散",
+    "en": "Refraction domain dissipating cleanly"
+  },
+  "Items.RefractionLens.DisplayName": {
+    "zh": "折光星仪冠",
+    "en": "Astrolabe's Diadem"
+  },
+  "Items.RefractionLens.Tooltip": {
+    "zh": "全职业伤害 +10%，暴击率 +6%，移速 +12% 并提升跳跃机动\n折光神盾（14 秒冷却）：承受重击时折射 35% 伤害，发射 3 道折光反击星矛并获得 2.5 秒相位清明\n折光暴击回响（1.2 秒冷却）：暴击时从侧翼镜点折返一道晶体星矛追击目标",
+    "en": "+10% damage, +6% critical strike chance, +12% movement speed & jump boost\nRefraction Aegis (14s CD): Refracts 35% of heavy hits into 3 folded counter lances and 2.5s Phase Clarity\nFolded Critical Echo (1.2s CD): Critical hits refract a flank crystal lance back into the target"
+  },
+  "NPCs.RefractionAvatar.DisplayName": {
+    "zh": "折光终相",
+    "en": "Apex of Refraction"
+  },
+  "NPCs.RefractionPrismNodeNpc.DisplayName": {
+    "zh": "折光晶核",
+    "en": "Refraction Crystal Node"
+  },
+  "Projectiles.RefractionFoldedLanceProj.DisplayName": {
+    "zh": "折光星矛",
+    "en": "Folded Prism Lance"
+  },
+  "Projectiles.RefractionSkyLanceProj.DisplayName": {
+    "zh": "天穹星仪矛",
+    "en": "Astrolabe Sky Lance"
+  },
+  "Projectiles.RefractionMirrorSlashProj.DisplayName": {
+    "zh": "镜影斩波",
+    "en": "Mirror Crescent"
+  },
+  "Projectiles.RefractionNegSweepProj.DisplayName": {
+    "zh": "正空间晶格射线",
+    "en": "Positive Lattice Sweep"
+  },
+  "Projectiles.RefractionEchoBoltProj.DisplayName": {
+    "zh": "折光回响矛",
+    "en": "Refracted Echo Lance"
+  },
+  "Buffs.RefractionAegisBuff.DisplayName": {
+    "zh": "相位清明",
+    "en": "Phase Clarity"
+  },
+  "Buffs.RefractionAegisBuff.Description": {
+    "zh": "移动速度 +15%，免疫击退",
+    "en": "+15% movement speed and knockback immunity"
+  }
+}

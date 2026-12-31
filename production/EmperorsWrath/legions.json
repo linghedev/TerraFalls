@@ -1,0 +1,714 @@
+{
+  "Keybinds.LegionArt.DisplayName": {
+    "zh": "激活军团战技",
+    "en": "Activate Legion Tactical Art"
+  },
+  "Keybinds.LegionCodex.DisplayName": {
+    "zh": "开关军团战技选择界面",
+    "en": "Toggle Legion Doctrine Codex"
+  },
+  "Projectiles.DoctrineShockwaveProj.DisplayName": {
+    "zh": "军团战技冲击波",
+    "en": "Legion Tactical Shockwave"
+  },
+  "Projectiles.DoctrineLanceProj.DisplayName": {
+    "zh": "军团战技光矛",
+    "en": "Legion Tactical Lance"
+  },
+  "Projectiles.DoctrineBladeProj.DisplayName": {
+    "zh": "军团战技刃影",
+    "en": "Legion Tactical Blade"
+  },
+  "Projectiles.DoctrineZoneProj.DisplayName": {
+    "zh": "军团战技力场",
+    "en": "Legion Tactical Field"
+  },
+  "Doctrines.UI.Title": {
+    "zh": "阿斯塔特军团战技典籍",
+    "en": "Astartes Legion Doctrines"
+  },
+  "Doctrines.UI.FilterAll": {
+    "zh": "全部(24)",
+    "en": "All (24)"
+  },
+  "Doctrines.UI.FilterLoyalist": {
+    "zh": "忠诚",
+    "en": "Loyalist"
+  },
+  "Doctrines.UI.FilterTraitor": {
+    "zh": "叛乱",
+    "en": "Traitor"
+  },
+  "Doctrines.UI.FilterChapter": {
+    "zh": "战团",
+    "en": "Chapters"
+  },
+  "Doctrines.UI.Equip": {
+    "zh": "启用该军团战技",
+    "en": "Equip Doctrine"
+  },
+  "Doctrines.UI.Equipped": {
+    "zh": "当前已装备",
+    "en": "Equipped"
+  },
+  "Doctrines.UI.Locked": {
+    "zh": "尚未解锁",
+    "en": "Locked"
+  },
+  "Doctrines.UI.Ready": {
+    "zh": "就绪",
+    "en": "READY"
+  },
+  "Doctrines.UI.Active": {
+    "zh": "生效",
+    "en": "ACTIVE"
+  },
+  "Doctrines.UI.NeedArmor": {
+    "zh": "需穿齐动力甲或终结者套激活",
+    "en": "Equip full Power or Terminator Armor"
+  },
+  "Doctrines.UI.ArmorAstartes": {
+    "zh": "动力甲已连接 · 战技就绪",
+    "en": "Power Armor Online · Doctrines Ready"
+  },
+  "Doctrines.UI.ArmorTerminator": {
+    "zh": "终结者甲增幅 · 威能+22% 冷却-8%",
+    "en": "Terminator Empowered · +22% Power -8% CD"
+  },
+  "Doctrines.UI.Rank": {
+    "zh": "战技阶位 {0}/3",
+    "en": "Mastery Rank {0}/3"
+  },
+  "Doctrines.UI.RankMax": {
+    "zh": "战技阶位 III · 满阶精通",
+    "en": "Mastery Rank III · Mastered"
+  },
+  "Doctrines.UI.CooldownStat": {
+    "zh": "冷却 {0:0.0}秒",
+    "en": "CD {0:0.0}s"
+  },
+  "Doctrines.UI.PowerStat": {
+    "zh": "威能 {0}",
+    "en": "Power {0}"
+  },
+  "Doctrines.UI.UnlockHeader": {
+    "zh": "解锁条件",
+    "en": "Unlock Condition"
+  },
+  "Doctrines.UI.Rank3Header": {
+    "zh": "三阶强化",
+    "en": "Rank III Upgrade"
+  },
+  "Doctrines.UI.DebugUnlock": {
+    "zh": "试用全部",
+    "en": "Try All"
+  },
+  "Doctrines.UI.DebugResetCd": {
+    "zh": "清冷却",
+    "en": "Reset CD"
+  },
+  "Doctrines.UI.DebugRankMax": {
+    "zh": "满阶",
+    "en": "Rank III"
+  },
+  "Doctrines.UI.DebugCast": {
+    "zh": "试放",
+    "en": "Test Cast"
+  },
+  "Doctrines.UI.HintKeys": {
+    "zh": "[{0}] 释放战技  ·  [{1}] 军团选择",
+    "en": "[{0}] Cast Art  ·  [{1}] Legion Codex"
+  },
+  "Doctrines.HUD.NoArmor": {
+    "zh": "需动力甲",
+    "en": "Need Armor"
+  },
+  "Doctrines.Msg.NeedArmor": {
+    "zh": "[军团战技] 穿齐阿斯塔特动力甲或终结者套后方可激活战技。",
+    "en": "[Legion] Equip a full Astartes Power Armor or Terminator set to activate doctrines."
+  },
+  "Doctrines.Msg.ProvingGround": {
+    "zh": "[军团战技] 靶场演练期间已屏蔽军团战技，避免干扰测试目标。",
+    "en": "[Legion] Legion arts are paused during Proving Ground drills."
+  },
+  "Doctrines.Msg.Locked": {
+    "zh": "[军团战技] 尚未解锁 {0}。",
+    "en": "[Legion] {0} is not unlocked yet."
+  },
+  "Doctrines.Msg.Switched": {
+    "zh": "[军团战技] 已切换至 {0} · {1}。",
+    "en": "[Legion] Doctrine switched to {0} · {1}."
+  },
+  "Doctrines.Msg.Unlocked": {
+    "zh": "[军团战技] 已解锁新军团：{0}！",
+    "en": "[Legion] New Legion Doctrine unlocked: {0}!"
+  },
+  "Doctrines.Msg.RankUp": {
+    "zh": "[军团战技] {0} 精通晋升至阶位 {1}！",
+    "en": "[Legion] {0} Mastery advanced to Rank {1}!"
+  },
+  "Doctrines.Msg.Cooling": {
+    "zh": "[军团战技] 战技整备中，还需 {0:0.0} 秒。",
+    "en": "[Legion] Doctrine recharging: {0:0.0}s remaining."
+  },
+  "Doctrines.Msg.WalkerBusy": {
+    "zh": "[军团战技] 机甲驾驶中无法施放步兵军团战技。",
+    "en": "[Legion] Cannot cast infantry Legion arts while piloting a Walker."
+  },
+  "Doctrines.Msg.SingleOnly": {
+    "zh": "[军团战技] 调试指令仅限单人模式使用。",
+    "en": "[Legion] Debug commands are single-player only."
+  },
+  "Doctrines.Msg.DebugUnlockOn": {
+    "zh": "[军团战技] 已开始试用全部 24 支军团。试用期间不积累精通经验，在典籍中可随时结束。",
+    "en": "[Legion] Trying all 24 Legions. Mastery is paused until you end the trial in the Codex."
+  },
+  "Doctrines.Msg.DebugUnlockOff": {
+    "zh": "[军团战技] 单人调试：已恢复正常进度解锁判定。",
+    "en": "[Legion] Single-player debug: restored normal progression unlocks."
+  },
+  "Doctrines.Msg.DebugResetCd": {
+    "zh": "[军团战技] 单人调试：战技冷却已重置。",
+    "en": "[Legion] Single-player debug: tactical art cooldown reset."
+  },
+  "Doctrines.Allegiance.Loyalist": {
+    "zh": "忠诚派初创军团",
+    "en": "Loyalist First Founding"
+  },
+  "Doctrines.Allegiance.Traitor": {
+    "zh": "叛乱军团",
+    "en": "Traitor Legion"
+  },
+  "Doctrines.Allegiance.Chapter": {
+    "zh": "精英战团与黑军团",
+    "en": "Chapter / Special Order"
+  },
+  "Doctrines.Archetype.Mobility": {
+    "zh": "空袭突进",
+    "en": "Aerial / Blitz"
+  },
+  "Doctrines.Archetype.AreaDenial": {
+    "zh": "阵地封路",
+    "en": "Area Denial"
+  },
+  "Doctrines.Archetype.Bastion": {
+    "zh": "壁垒反制",
+    "en": "Bastion"
+  },
+  "Doctrines.Archetype.Psychic": {
+    "zh": "灵能幻刃",
+    "en": "Psychic"
+  },
+  "Doctrines.Archetype.Precision": {
+    "zh": "精准齐射",
+    "en": "Precision"
+  },
+  "Doctrines.Archetype.Ferocity": {
+    "zh": "狂战狩猎",
+    "en": "Ferocity"
+  },
+  "Doctrines.Archetype.Disruption": {
+    "zh": "恐吓扰乱",
+    "en": "Disruption"
+  },
+  "Doctrines.Archetype.Vanguard": {
+    "zh": "诡计斩首",
+    "en": "Vanguard"
+  },
+  "Doctrines.Unlock.Starter": {
+    "zh": "初始可用 · 穿齐动力甲即可启用",
+    "en": "Starter Doctrine · Equip Power Armor"
+  },
+  "Doctrines.Unlock.AnyFrontOrSkeletron": {
+    "zh": "赢得任意防线防守，或击败骷髅王",
+    "en": "Win any Defence Front, or defeat Skeletron"
+  },
+  "Doctrines.Unlock.AnyFrontOrEarlyBoss": {
+    "zh": "赢得任意防线防守，或击败克苏鲁之眼/邪恶首领",
+    "en": "Win any Defence Front, or defeat Eye/Evil Boss"
+  },
+  "Doctrines.Unlock.DynastyOrMech": {
+    "zh": "守住死灵王朝防线，或击败骷髅王/任一机械首领",
+    "en": "Win Dynasty Defence, or defeat Skeletron/Mech Boss"
+  },
+  "Doctrines.Unlock.HiveOrEvilBoss": {
+    "zh": "守住虫巢突袭防线，或击败邪恶首领",
+    "en": "Win Hive Defence, or defeat an Evil Boss"
+  },
+  "Doctrines.Unlock.AnyFrontOrHardmode": {
+    "zh": "赢得任意防线防守，或进入困难模式",
+    "en": "Win any Defence Front, or enter Hardmode"
+  },
+  "Doctrines.Unlock.HiveOrQueenBee": {
+    "zh": "守住虫巢突袭防线，或击败蜂王/进入困难模式",
+    "en": "Win Hive Defence, or defeat Queen Bee / Hardmode"
+  },
+  "Doctrines.Unlock.BloodOrRift": {
+    "zh": "击败嗜血狂魔，或守住亚空间裂隙防线",
+    "en": "Defeat Bloodthirster, or win Rift Defence"
+  },
+  "Doctrines.Unlock.PlagueOrRift": {
+    "zh": "击败大不净者，或守住亚空间裂隙防线",
+    "en": "Defeat Great Unclean One, or win Rift Defence"
+  },
+  "Doctrines.Unlock.ChangeOrRift": {
+    "zh": "击败万变魔君，或守住亚空间裂隙防线",
+    "en": "Defeat Lord of Change, or win Rift Defence"
+  },
+  "Doctrines.Unlock.SecretsOrRift": {
+    "zh": "击败守密者，或守住亚空间裂隙防线",
+    "en": "Defeat Keeper of Secrets, or win Rift Defence"
+  },
+  "Doctrines.Unlock.DynastyOrRiftOrMech": {
+    "zh": "守住死灵王朝或亚空间裂隙防线，或击败机械首领",
+    "en": "Win Dynasty/Rift Defence, or defeat any Mech Boss"
+  },
+  "Doctrines.Unlock.RiftOrSkeletron": {
+    "zh": "守住亚空间裂隙防线，或同时击败克眼与骷髅王",
+    "en": "Win Rift Defence, or defeat Eye & Skeletron"
+  },
+  "Doctrines.Unlock.RiftOrTwoBosses": {
+    "zh": "守住亚空间裂隙防线，或击败 2 位泰拉沦陷首领",
+    "en": "Win Rift Defence, or defeat 2 Crusade Bosses"
+  },
+  "Doctrines.Unlock.TwoFrontsOrTwoBosses": {
+    "zh": "守住 2 条防线，或击败 2 位泰拉沦陷首领",
+    "en": "Win 2 Defence Fronts, or defeat 2 Crusade Bosses"
+  },
+  "Doctrines.Unlock.ThreeBossesOrAllFronts": {
+    "zh": "击败 3 位泰拉沦陷首领，或守住全部 3 条防线",
+    "en": "Defeat 3 Crusade Bosses, or win all 3 Fronts"
+  },
+  "Doctrines.Unlock.FourBossesOrComplete": {
+    "zh": "击败 4 位泰拉沦陷首领，或完成全部 9 项战役战绩",
+    "en": "Defeat 4 Crusade Bosses, or complete all 9 records"
+  },
+  "Doctrines.Unlock.AnyDaemonBossOrHardmodeFronts": {
+    "zh": "击败任意混沌大魔首领，或困难模式守住 2 条防线",
+    "en": "Defeat any Daemon Boss, or Hardmode + 2 Fronts"
+  },
+  "Doctrines.Unlock.XenosBoss": {
+    "zh": "击败泰伦暴君或太空死灵霸主",
+    "en": "Defeat Hive Tyrant or Necron Overlord"
+  },
+  "Doctrines.Legions.DarkAngels.Name": {
+    "zh": "暗黑天使",
+    "en": "Dark Angels"
+  },
+  "Doctrines.Legions.DarkAngels.Art": {
+    "zh": "死翼等离子湮灭",
+    "en": "Plasma Annihilator"
+  },
+  "Doctrines.Legions.DarkAngels.Summary": {
+    "zh": "立即排散 35 点等离子热量，向前发射高穿甲翠绿过载等离子巨矛，并在弹道沿线留下 3 枚延迟引爆的不稳定等离子球。",
+    "en": "Vents 35 plasma heat and fires an armor-piercing emerald plasma lance, leaving 3 delayed unstable plasma orbs along its path."
+  },
+  "Doctrines.Legions.DarkAngels.Rank3": {
+    "zh": "延迟等离子球增至 4 枚，全段威能 +25%，冷却 -16%。",
+    "en": "Leaves 4 unstable plasma orbs with +25% power and -16% cooldown."
+  },
+  "Doctrines.Legions.WhiteScars.Name": {
+    "zh": "白色伤疤",
+    "en": "White Scars"
+  },
+  "Doctrines.Legions.WhiteScars.Art": {
+    "zh": "雷霆疾风突骑",
+    "en": "Stormseer Gale Rush"
+  },
+  "Doctrines.Legions.WhiteScars.Summary": {
+    "zh": "高速水平突进并获得短暂无敌与疾风加速，沿途连续召唤 3 道落雷光柱劈落路径并施加感电。",
+    "en": "Surges horizontally with brief immunity and gale tailwind, calling 3 sky-lightning pillars along your wake that electrify foes."
+  },
+  "Doctrines.Legions.WhiteScars.Rank3": {
+    "zh": "突进更快且召唤 4 道落雷光柱，冷却大幅缩短。",
+    "en": "Faster surge with 4 sky-lightning pillars and reduced cooldown."
+  },
+  "Doctrines.Legions.SpaceWolves.Name": {
+    "zh": "太空野狼",
+    "en": "Space Wolves"
+  },
+  "Doctrines.Legions.SpaceWolves.Art": {
+    "zh": "芬里斯霜狼猎杀",
+    "en": "Fenrisian Frost Hunt"
+  },
+  "Doctrines.Legions.SpaceWolves.Summary": {
+    "zh": "战吼突跃并获得移速与攻速加成，放出的 3 道灵体冰霜狼牙沿地形弹跳追猎敌人并造成深度霜火灼烧。",
+    "en": "Howls and lunges with haste, unleashing 3 bounding spectral frost-wolf fangs that leap across terrain and inflict Frostburn."
+  },
+  "Doctrines.Legions.SpaceWolves.Rank3": {
+    "zh": "释放 4 道灵体霜狼牙，威能与穿甲同步提升。",
+    "en": "Unleashes 4 spectral frost-wolf fangs with higher armor penetration."
+  },
+  "Doctrines.Legions.ImperialFists.Name": {
+    "zh": "帝国之拳",
+    "en": "Imperial Fists"
+  },
+  "Doctrines.Legions.ImperialFists.Art": {
+    "zh": "铁拳金城壁垒",
+    "en": "Phalanx Bastion"
+  },
+  "Doctrines.Legions.ImperialFists.Summary": {
+    "zh": "立起随身金光壁垒 4.5 秒：防御 +24、免击退，主动拦截击碎来袭敌方弹幕，结束时将吸收能量化为震退冲击波引爆。",
+    "en": "Raises a golden aegis wall for 4.5s (+24 defense, knockback immunity) that intercepts hostile shots and detonates on expiry."
+  },
+  "Doctrines.Legions.ImperialFists.Rank3": {
+    "zh": "拦截盾面更大、拦截上限提至 16 发，反震波范围扩大。",
+    "en": "Wider shield arc absorbing up to 16 projectiles with a larger repulsor blast."
+  },
+  "Doctrines.Legions.BloodAngels.Name": {
+    "zh": "圣血天使",
+    "en": "Blood Angels"
+  },
+  "Doctrines.Legions.BloodAngels.Art": {
+    "zh": "红渴圣翼俯冲",
+    "en": "Sanguinary Descent"
+  },
+  "Doctrines.Legions.BloodAngels.Summary": {
+    "zh": "展开金红圣翼腾空，随即向光标方向高速俯冲砸地，引发大范围圣血震波、撕裂流血，按命中数回复生命并强化近战。",
+    "en": "Leaps aloft on crimson-gold wings then dives toward your cursor, slamming down in a healing shockwave with melee haste."
+  },
+  "Doctrines.Legions.BloodAngels.Rank3": {
+    "zh": "俯冲震波范围 +16%，生命汲取上限提升至 42。",
+    "en": "+16% shockwave radius and increased healing cap up to 42 HP."
+  },
+  "Doctrines.Legions.IronHands.Name": {
+    "zh": "钢铁之手",
+    "en": "Iron Hands"
+  },
+  "Doctrines.Legions.IronHands.Art": {
+    "zh": "美杜莎铁躯超载",
+    "en": "Gorgon Servo-Aegis"
+  },
+  "Doctrines.Legions.IronHands.Summary": {
+    "zh": "启动义体超载 4.5 秒（20% 减伤、+10 防御、免击退），并展开双侧伺服炮台自动索敌连射高穿甲脉冲。",
+    "en": "Overclocks bionics for 4.5s (+20% endurance, +10 defense, no knockback) while twin orbiting servo-turrets auto-fire at enemies."
+  },
+  "Doctrines.Legions.IronHands.Rank3": {
+    "zh": "双伺服炮台射速加快，单发威能与穿甲增强。",
+    "en": "Faster servo-turret fire cadence with stronger piercing rounds."
+  },
+  "Doctrines.Legions.Ultramarines.Name": {
+    "zh": "极限战士",
+    "en": "Ultramarines"
+  },
+  "Doctrines.Legions.Ultramarines.Art": {
+    "zh": "马库拉格战术齐射",
+    "en": "Codex Tactical Volley"
+  },
+  "Doctrines.Legions.Ultramarines.Summary": {
+    "zh": "激活圣典姿态 5 秒（全伤害 +14%、暴击 +10%、移速提升），同时向光标点倾泻中央破甲光束与两侧交叉汇聚火力。",
+    "en": "Activates Codex stance for 5s (+14% damage, +10% crit) while firing a central lance and converging flanking crossfire at cursor."
+  },
+  "Doctrines.Legions.Ultramarines.Rank3": {
+    "zh": "侧翼汇聚火力增加至双排共 4 束，聚焦火力更猛。",
+    "en": "Adds a second converging flank pair (5 total volley lanes)."
+  },
+  "Doctrines.Legions.Salamanders.Name": {
+    "zh": "火蜥蜴",
+    "en": "Salamanders"
+  },
+  "Doctrines.Legions.Salamanders.Art": {
+    "zh": "夜曲熔火封路",
+    "en": "Nocturne Magma Wall"
+  },
+  "Doctrines.Legions.Salamanders.Summary": {
+    "zh": "获得熔炉抗火护体并沿地面依次喷发 5 道持续火山火柱封锁通道，持续灼烧踏入敌军并施加涂油与烈焰。",
+    "en": "Grants fire-forged resilience and erupts 5 sequential volcanic geysers along the ground, sealing lanes with oil and hellfire."
+  },
+  "Doctrines.Legions.Salamanders.Rank3": {
+    "zh": "火柱延伸至 6 道，持续威能与冷却全面优化。",
+    "en": "Extends the magma wall to 6 volcanic geysers with higher damage."
+  },
+  "Doctrines.Legions.RavenGuard.Name": {
+    "zh": "暗鸦守卫",
+    "en": "Raven Guard"
+  },
+  "Doctrines.Legions.RavenGuard.Art": {
+    "zh": "影步闪击",
+    "en": "Shadowstep Blitz"
+  },
+  "Doctrines.Legions.RavenGuard.Summary": {
+    "zh": "沿无阻挡直线瞬步穿影并降低仇恨，双闪电爪斩碎整条位移走廊（必定暴击、高穿甲并附带流血）。",
+    "en": "Phase-blinks through shadows along a clear path, dropping aggro while twin lightning claws rend every enemy in the corridor with guaranteed crits."
+  },
+  "Doctrines.Legions.RavenGuard.Rank3": {
+    "zh": "影步最大闪距扩至 420 像素，斩击穿甲与伤害大增。",
+    "en": "Extends shadowstep range to 420px with stronger corridor rend."
+  },
+  "Doctrines.Legions.EmperorsChildren.Name": {
+    "zh": "帝皇之子",
+    "en": "Emperor's Children"
+  },
+  "Doctrines.Legions.EmperorsChildren.Art": {
+    "zh": "完美音爆华彩",
+    "en": "Cacophony Crescendo"
+  },
+  "Doctrines.Legions.EmperorsChildren.Summary": {
+    "zh": "进入完美节拍（攻速 +16%、移速 +15%），向光标连续扫出 3 道逐渐扩宽递增的谐波音浪，削甲并震晕非首领。",
+    "en": "Enters Perfectionist Tempo (+16% attack speed, +15% speed) and sweeps 3 widening harmonic sonic waves that shred armor and disorient foes."
+  },
+  "Doctrines.Legions.EmperorsChildren.Rank3": {
+    "zh": "三段音爆威能 +25%、穿甲 +8，冷却更短。",
+    "en": "+25% sonic crescendo damage, +8 armor penetration, faster cooldown."
+  },
+  "Doctrines.Legions.IronWarriors.Name": {
+    "zh": "钢铁勇士",
+    "en": "Iron Warriors"
+  },
+  "Doctrines.Legions.IronWarriors.Art": {
+    "zh": "铁血攻城弹幕",
+    "en": "Siege Breaker Barrage"
+  },
+  "Doctrines.Legions.IronWarriors.Summary": {
+    "zh": "锁定光标走廊，高抛齐射 6 枚重型攻城迫击炮弹覆盖轰炸，落地引发阶梯爆破震波并施加灵液削甲。",
+    "en": "Lobs 6 arcing heavy siege mortar shells into the target corridor, detonating in terraced shockwaves that strip armor with Ichor."
+  },
+  "Doctrines.Legions.IronWarriors.Rank3": {
+    "zh": "炮击齐射提升至 8 枚重型炮弹，轰炸覆盖面更广。",
+    "en": "Increases the artillery barrage to 8 heavy mortar shells."
+  },
+  "Doctrines.Legions.NightLords.Name": {
+    "zh": "午夜领主",
+    "en": "Night Lords"
+  },
+  "Doctrines.Legions.NightLords.Art": {
+    "zh": "诺斯特拉莫恐惧伏击",
+    "en": "Nostraman Terror Ambush"
+  },
+  "Doctrines.Legions.NightLords.Summary": {
+    "zh": "暗影突跃切入并释放恐惧尖啸与 3 段连锁午夜雷电，施加「恐惧标记」（受击增伤 25%、非首领接触伤害降低 15%）。",
+    "en": "Leaps in with a fear shriek and 3 chain lightning arcs, applying Terror Mark (+25% damage taken, -15% contact damage on non-bosses)."
+  },
+  "Doctrines.Legions.NightLords.Rank3": {
+    "zh": "连锁午夜雷电增至 4 段，恐惧尖啸波范围扩大。",
+    "en": "Chains midnight lightning to 4 targets with a wider fear shriek."
+  },
+  "Doctrines.Legions.WorldEaters.Name": {
+    "zh": "吞世者",
+    "en": "World Eaters"
+  },
+  "Doctrines.Legions.WorldEaters.Art": {
+    "zh": "屠夫之钉狂怒连斩",
+    "en": "Butcher's Nails Rampage"
+  },
+  "Doctrines.Legions.WorldEaters.Summary": {
+    "zh": "激怒进入 5 秒血怒（残血时伤害最高 +35%、击杀回血），并向前突进连续挥出 3 段链锯旋风斩撕裂敌人。",
+    "en": "Enters 5s Blood Frenzy (up to +35% damage at low HP, heals on kill) while surging forward with 3 crimson chain-cleave waves."
+  },
+  "Doctrines.Legions.WorldEaters.Rank3": {
+    "zh": "三段连斩范围扩大 16%，血怒击杀回血上限提高。",
+    "en": "+16% cleave radius and higher frenzy kill-heal cap."
+  },
+  "Doctrines.Legions.DeathGuard.Name": {
+    "zh": "死亡守卫",
+    "en": "Death Guard"
+  },
+  "Doctrines.Legions.DeathGuard.Art": {
+    "zh": "疫病瘴雾阵线",
+    "en": "Plague Miasma Trench"
+  },
+  "Doctrines.Legions.DeathGuard.Summary": {
+    "zh": "向前方地面铺设 3 片扩张疫病瘴云持续毒蚀敌军，同时赋予自身 5.5 秒「恶心坚韧」（减伤 +18% 与生命再生）。",
+    "en": "Deploys 3 expanding toxic censer clouds along the ground that inflict Venom while granting Disgustingly Resilient (+18% endurance, regen)."
+  },
+  "Doctrines.Legions.DeathGuard.Rank3": {
+    "zh": "瘴云扩展至 4 片且单云半径扩大，持久控场更强。",
+    "en": "Deploys 4 larger plague miasma clouds for wider lane denial."
+  },
+  "Doctrines.Legions.ThousandSons.Name": {
+    "zh": "千子",
+    "en": "Thousand Sons"
+  },
+  "Doctrines.Legions.ThousandSons.Art": {
+    "zh": "千子万变幻刃阵",
+    "en": "Kinesis Phantom Blades"
+  },
+  "Doctrines.Legions.ThousandSons.Summary": {
+    "zh": "在周身凝成 6 柄悬浮灵能弯刀星阵，短暂蓄势后依次弧线追踪飞射穿刺目标并点燃暗影烈焰。",
+    "en": "Conjures 6 hovering psychic khopesh blades in a star ring that wind up and launch sequentially as curved homing Shadowflame blades."
+  },
+  "Doctrines.Legions.ThousandSons.Rank3": {
+    "zh": "灵能幻刃增至 8 柄，追踪爆发与穿甲显著增强。",
+    "en": "Conjures 8 homing psychic khopesh blades with boosted damage."
+  },
+  "Doctrines.Legions.SonsOfHorus.Name": {
+    "zh": "荷鲁斯之子",
+    "en": "Sons of Horus"
+  },
+  "Doctrines.Legions.SonsOfHorus.Art": {
+    "zh": "矛头斩首突击",
+    "en": "Speartip Decapitation"
+  },
+  "Doctrines.Legions.SonsOfHorus.Summary": {
+    "zh": "向前突刺并射出贯穿海绿金芒矛头冲击楔，对首领与高血量强敌造成 +35% 斩首额外伤害，并获战帅势能增益。",
+    "en": "Vaults forward launching a piercing sea-green speartip wedge dealing +35% decapitation damage to bosses and elites, plus Warmaster buff."
+  },
+  "Doctrines.Legions.SonsOfHorus.Rank3": {
+    "zh": "矛头高穿甲 +8、威能 +25%，斩首突击冷却缩短。",
+    "en": "+25% speartip power, +8 armor penetration, faster cooldown."
+  },
+  "Doctrines.Legions.WordBearers.Name": {
+    "zh": "怀言者",
+    "en": "Word Bearers"
+  },
+  "Doctrines.Legions.WordBearers.Art": {
+    "zh": "黑暗使徒焚咒阵",
+    "en": "Dark Litany Rite"
+  },
+  "Doctrines.Legions.WordBearers.Summary": {
+    "zh": "在光标处铭刻八芒混沌焚咒阵持续灼烧敌军；被咒印标记的敌人在阵亡时会引发一次黑暗契约殉爆。",
+    "en": "Inscribes a burning Chaos-Star ritual circle at cursor that pulses warp fire; marked foes explode in a Dark Pact detonation on death."
+  },
+  "Doctrines.Legions.WordBearers.Rank3": {
+    "zh": "法阵半径扩大，诅咒殉爆威能与穿甲同步增强。",
+    "en": "Larger ritual circle radius with stronger Dark Pact explosions."
+  },
+  "Doctrines.Legions.AlphaLegion.Name": {
+    "zh": "阿尔法军团",
+    "en": "Alpha Legion"
+  },
+  "Doctrines.Legions.AlphaLegion.Art": {
+    "zh": "九头蛇镜像诡计",
+    "en": "Hydra Mirror Gambit"
+  },
+  "Doctrines.Legions.AlphaLegion.Summary": {
+    "zh": "灵巧后撤闪避并在原位留下 2 名全息九头蛇干员，持续向视野内敌军协同狙击并在消散时触发震荡脉冲。",
+    "en": "Evades backward while leaving 2 holographic operatives that fire synchronized snipe beams at enemies and detonate in an EMP pulse."
+  },
+  "Doctrines.Legions.AlphaLegion.Rank3": {
+    "zh": "全息干员增至 3 名且狙击频率加快。",
+    "en": "Deploys 3 holographic sniper operatives with faster fire cadence."
+  },
+  "Doctrines.Legions.BlackTemplars.Name": {
+    "zh": "黑色圣堂",
+    "en": "Black Templars"
+  },
+  "Doctrines.Legions.BlackTemplars.Art": {
+    "zh": "绝不退缩圣誓",
+    "en": "Crusader's Vow"
+  },
+  "Doctrines.Legions.BlackTemplars.Summary": {
+    "zh": "立下 5 秒圣誓（全伤 +22%、移速 +15%、免击退与混乱），立刻横扫圣剑光弧，并令接下来 3 次攻击追加圣剑剑气。",
+    "en": "Swears a 5s vow (+22% damage, +15% speed, unbreakable) with a broadsword wave; your next 3 attacks unleash bonus holy cleave arcs."
+  },
+  "Doctrines.Legions.BlackTemplars.Rank3": {
+    "zh": "追加圣剑剑气充能增至 4 次，剑气范围扩大。",
+    "en": "Grants 4 zealous bonus cleave charges with wider arc reach."
+  },
+  "Doctrines.Legions.GreyKnights.Name": {
+    "zh": "灰骑士",
+    "en": "Grey Knights"
+  },
+  "Doctrines.Legions.GreyKnights.Art": {
+    "zh": "泰坦净化圣焰",
+    "en": "Purifying Aegis Nova"
+  },
+  "Doctrines.Legions.GreyKnights.Summary": {
+    "zh": "净化自身燃烧/毒素/流血等减益并获得银光护体，同时爆出双环圣焰新星与 4 道复仇力场矛，对混沌/恶魔/首领增伤 +40%。",
+    "en": "Cleanses common debuffs, grants Nemesis Ward, and unleashes a double sanctic nova plus 4 force lances (+40% vs Chaos/Daemons/Bosses)."
+  },
+  "Doctrines.Legions.GreyKnights.Rank3": {
+    "zh": "复仇力场矛增至 6 道，双环圣焰新星半径 +16%。",
+    "en": "Fires 6 radial Nemesis force lances and expands the sanctic nova."
+  },
+  "Doctrines.Legions.Deathwatch.Name": {
+    "zh": "死亡守望",
+    "en": "Deathwatch"
+  },
+  "Doctrines.Legions.Deathwatch.Art": {
+    "zh": "异形猎手特化弹药",
+    "en": "Special Issue Kill-Team"
+  },
+  "Doctrines.Legions.Deathwatch.Summary": {
+    "zh": "向光标速射 4 发特化弹药（地狱火剧毒、海妖高穿甲、龙息爆燃、复仇雷爆），对异形（虫巢/死灵）与首领增伤 +30%。",
+    "en": "Fires 4 Special-Issue rounds (Hellfire venom, Kraken high-AP, Dragonfire burst, Vengeance shock) dealing +30% vs Xenos and Bosses."
+  },
+  "Doctrines.Legions.Deathwatch.Rank3": {
+    "zh": "特化连射增至 5 发，穿甲与威能显著提升。",
+    "en": "Fires a 5-round Special-Issue salvo with higher armor penetration."
+  },
+  "Doctrines.Legions.BlackLegion.Name": {
+    "zh": "黑色军团",
+    "en": "Black Legion"
+  },
+  "Doctrines.Legions.BlackLegion.Art": {
+    "zh": "掠夺者混沌裂天斩",
+    "en": "Despoiler Rift Cleave"
+  },
+  "Doctrines.Legions.BlackLegion.Summary": {
+    "zh": "在光标处撕开黑金亚空间裂隙，聚拢周围非首领敌人并向中心汇聚 5 道黑曜魔爪刃，最终坍缩引爆高穿甲深渊奇点。",
+    "en": "Tears a black-gold warp rift at cursor that pulls non-bosses inward, converges 5 obsidian talon blades, and collapses in a singularity burst."
+  },
+  "Doctrines.Legions.BlackLegion.Rank3": {
+    "zh": "汇聚魔爪刃增至 7 道，奇点坍缩半径与破坏力大增。",
+    "en": "Converges 7 obsidian talon blades with a larger singularity collapse."
+  },
+  "Doctrines.Legions.BloodRavens.Name": {
+    "zh": "鲜血鸦",
+    "en": "Blood Ravens"
+  },
+  "Doctrines.Legions.BloodRavens.Art": {
+    "zh": "灵能先知预判",
+    "en": "Librarius Forewarning"
+  },
+  "Doctrines.Legions.BloodRavens.Summary": {
+    "zh": "扫出智库先知波为范围内敌人挂上 6 秒「预判标记」（受击 +18% 伤害与 +20% 暴击率），并立即向 3 个最高血量目标降下精确圣遗光柱。",
+    "en": "Sweeps a scry wave marking foes for 6s (+18% damage taken, +20% crit) and immediately drops 3 precision relic beams onto top-HP foes."
+  },
+  "Doctrines.Legions.BloodRavens.Rank3": {
+    "zh": "精准圣遗光柱增至 4 道，先知扫描覆盖面更广。",
+    "en": "Drops 4 precision relic beams and widens the scry wave."
+  },
+  "Doctrines.Legions.Carcharodons.Name": {
+    "zh": "鲨人战团",
+    "en": "Carcharodons"
+  },
+  "Doctrines.Legions.Carcharodons.Art": {
+    "zh": "虚空暗鲨突袭",
+    "en": "Void Shark Ambush"
+  },
+  "Doctrines.Legions.Carcharodons.Summary": {
+    "zh": "无声潜入虚空突袭至目标身前并合拢锯齿虚空巨颚撕咬，施加深度流血；对生命低于 45% 的目标触发必定暴击且伤害 +50%。",
+    "en": "Silently lunges through the void and snaps crushing serrated jaws shut with bleed; executes targets below 45% HP with +50% crit damage."
+  },
+  "Doctrines.Legions.Carcharodons.Rank3": {
+    "zh": "巨颚咬合范围 +16%，斩杀威能与穿甲再度提升。",
+    "en": "+16% void-jaws snap radius with stronger execution power."
+  },
+  "Doctrines.UI.EndTrial": {
+    "zh": "结束试用",
+    "en": "End Trial"
+  },
+  "Doctrines.UI.Trial": {
+    "zh": "试用中",
+    "en": "Trial"
+  },
+  "Doctrines.UI.SuitNone": {
+    "zh": "未穿甲",
+    "en": "No armor"
+  },
+  "Doctrines.UI.SuitTerminator": {
+    "zh": "终结者",
+    "en": "Terminator"
+  },
+  "Doctrines.UI.SuitAstartes": {
+    "zh": "阿斯塔特",
+    "en": "Astartes"
+  },
+  "Doctrines.Msg.Status": {
+    "zh": "[{0}] {1} · {2}  |  {3} 阶（{4} 经验）  |  已开放 {5}/24  |  {6}  |  冷却 {7:0.0} 秒",
+    "en": "[{0}] {1} · {2}  |  Rank {3}/3 ({4} XP)  |  Available {5}/24  |  {6}  |  CD {7:0.0}s"
+  },
+  "Doctrines.UI.Drill": {
+    "zh": "靶场演练中 · 战技暂停",
+    "en": "Drill in progress · Arts paused"
+  },
+  "Doctrines.UI.Walker": {
+    "zh": "离开机甲后可施放战技",
+    "en": "Exit the Walker to use Arts"
+  },
+  "Doctrines.UI.Disabled": {
+    "zh": "战技暂不可用",
+    "en": "Arts unavailable"
+  }
+}

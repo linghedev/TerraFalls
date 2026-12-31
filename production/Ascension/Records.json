@@ -1,0 +1,102 @@
+{
+  "Bestiary.ApothecaryAstralWarden": {
+    "zh": "守住共鸣点。守卫逼近时，阵地比追杀它更重要。",
+    "en": "Hold the resonance points. Chasing the warden leaves the rite exposed."
+  },
+  "Bestiary.ApothecaryWarpConduit": {
+    "zh": "裂隙通过导管扰乱觉醒仪式。",
+    "en": "Each conduit channels interference into the awakening rite."
+  },
+  "Bestiary.ApothecaryWarpEcho": {
+    "zh": "失控的念头在护圈外聚成一团。",
+    "en": "A stray thought gathers weight beyond the circle."
+  },
+  "Bestiary.BroodheartIncubator": {
+    "zh": "茧壁越亮，破壳越近。热能灼烧可延缓孵化。",
+    "en": "The brighter the membrane, the closer the hatch. Cauterize to buy time."
+  },
+  "Bestiary.BroodheartMatriarch": {
+    "zh": "母兽与卵囊共享神经。切断明亮的连线，甲壳下就会露出弱点。",
+    "en": "The matriarch shares a nervous system with the eggs. Sever the glowing link to expose her core."
+  },
+  "Bestiary.EnvoysEmissary": {
+    "zh": "各地驻有联络人。抵达据点后可以向他们领取任务。",
+    "en": "An envoy at each post carries the local field orders."
+  },
+  "Bestiary.EpitaphChoirNode": {
+    "zh": "光环勾勒出声浪的节拍。波峰之间有一条路。",
+    "en": "Its halo reveals the cadence. There is a path between crests."
+  },
+  "Bestiary.EpitaphTombGate": {
+    "zh": "王陵守卫从这里取回丢失的身体。",
+    "en": "The sentries draw replacement bodies through this gate."
+  },
+  "Bestiary.OutridersAzureDrone": {
+    "zh": "青色连线校准友军的火力。先击落它可以扰乱瞄准。",
+    "en": "The cyan link corrects allied fire. Destroy the drone to spoil their aim."
+  },
+  "Bestiary.OutridersAzureMarksman": {
+    "zh": "一道细线掠过护甲，紧接着就是狙击弹。",
+    "en": "A thin line brushes your armor a moment before the shot."
+  },
+  "Bestiary.OutridersAzureSuit": {
+    "zh": "喷射背包让战甲在两次齐射间不断换位。",
+    "en": "Jet nozzles reposition the suit between volleys."
+  },
+  "Bestiary.OutridersCoilWalker": {
+    "zh": "线圈逐次点亮，放电前会有短暂的停顿。",
+    "en": "The coils light one after another. Watch for the pause before discharge."
+  },
+  "Bestiary.OutridersScrapRunner": {
+    "zh": "以废铁为盾，紧跟卡车冲入刚刚撞开的缺口。",
+    "en": "Shielded by scrap, they pour through the breach behind a truck."
+  },
+  "Bestiary.OutridersScrapSkirmisher": {
+    "zh": "它总在车队侧翼寻找射击角度。",
+    "en": "A flanker searching for an angle past the convoy."
+  },
+  "Bestiary.OutridersScrapTruck": {
+    "zh": "引擎升温，铲刃放低，下一刻整条街都是它的跑道。",
+    "en": "The engine warms and the plow drops. In a moment the whole street becomes a runway."
+  },
+  "Bestiary.OutridersServoSkitter": {
+    "zh": "维修指令早已损坏，拆卸功能却仍旧完好。",
+    "en": "Its repair routine failed years ago. Dismantling still works."
+  },
+  "Bestiary.OutridersSiegeAutomaton": {
+    "zh": "它沉重的步伐正朝装配架而来。",
+    "en": "Its ponderous gait carries it straight toward the gantry."
+  },
+  "Bestiary.PortentsAnomalyNpc": {
+    "zh": "预兆成形后，周围的怪物也会被卷进战场。",
+    "en": "Once an omen takes shape, nearby creatures are drawn into battle."
+  },
+  "Bestiary.PortentsNodeNpc": {
+    "zh": "污染通过这个节点向四周蔓延。",
+    "en": "Contamination spreads outward from this node."
+  },
+  "Bestiary.RefractionAvatar": {
+    "zh": "星盘内有数十道影子，只有一条轨迹通向真实的核心。",
+    "en": "The astrolabe casts dozens of shadows. Only one path reaches the core."
+  },
+  "Bestiary.RefractionPrismNodeNpc": {
+    "zh": "来自远方的光束在这里折转。",
+    "en": "The distant beam turns where it strikes this prism."
+  },
+  "Bestiary.ScourgeCounterNode": {
+    "zh": "战场的裂口也给守军留下了反制的机会。",
+    "en": "The fracture in the battlefield gives the defenders a chance to counter."
+  },
+  "Bestiary.TrialsFoeNpc": {
+    "zh": "教官按当地战法布置的对手。",
+    "en": "An adversary trained in the post's own doctrine."
+  },
+  "Bestiary.TrialsObjectiveNpc": {
+    "zh": "试炼中的目标会在下一阶段改变用途。",
+    "en": "Its purpose changes as the trial advances."
+  },
+  "Bestiary.WatchShockBomb": {
+    "zh": "街垒挡不住冲击波。趁引信还在燃烧时拦截它。",
+    "en": "The barricade cannot stop its shock wave. Intercept it while the fuse burns."
+  }
+}

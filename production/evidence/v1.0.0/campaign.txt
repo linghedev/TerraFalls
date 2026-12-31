@@ -1,0 +1,484 @@
+Classic journey, in checkpoint order. Defended / defeated are bit masks.
+Retries from the last checkpoint follow tyrant1 and rot1. Additional checks follow archiverc.
+
+[seed2]
+8 ADVENTURE expedition Ember at {X:51240 Y:5280} stats 100/100 mode=0 hard=False book=True progress=0/0 stage=Idle
+8 STOCK 28 vanilla types only
+24 LOOT 铜短剑*1,铜镐*1,铜斧*1,FieldManual*1,木材*120,铅锭*500,石块*50,火把*340,玻璃*80,坠落之星*78,水蜡烛*2,篝火*3,战斗药水*10,箭术药水*4,敏捷药水*10,再生药水*10,铁皮药水*10,赫尔墨斯靴*1,再生手环*1,魔力水晶*9,生命水晶*15,强效治疗药水*30,陨石锭*25,凝胶*80,丛林孢子*10,毒刺*6,狱石锭*60,黑曜石*250,猩红矿锭*180,晶状体*6,丝绸*20,电线*30
+30 CRAFT 工作台 0->1 output=1 using 1 available recipes
+60 CRAFT 帝国铸造台 0->1 output=1 using 1 available recipes
+94 CRAFT 帝国激光枪 0->1 output=1 using 1 available recipes
+94 CRAFT 侦察兵兜帽 0->1 output=1 using 1 available recipes
+94 CRAFT 侦察兵作战服 0->1 output=1 using 1 available recipes
+94 CRAFT 侦察兵绑腿 0->1 output=1 using 1 available recipes
+94 CRAFT 陶钢锭 0->192 output=192 using 96 available recipes
+94 CRAFT 链条 0->30 output=30 using 2 available recipes
+94 CRAFT 阿斯塔特链锯剑 0->1 output=2 using 2 available recipes
+143 CRAFT 阿斯塔特动力头盔 0->1 output=1 using 1 available recipes
+143 CRAFT 阿斯塔特动力胸甲 0->1 output=1 using 1 available recipes
+143 CRAFT 阿斯塔特动力护腿 0->1 output=1 using 1 available recipes
+143 CRAFT 阿斯塔特爆弹枪 0->1 output=1 using 1 available recipes
+143 CRAFT .75 爆弹 0->3750 output=3750 using 75 available recipes
+143 CRAFT 虫巢诱饵 0->1 output=1 using 1 available recipes
+143 CRAFT 双手链锯巨剑·剔骨者 0->1 output=1 using 1 available recipes
+143 CRAFT 动力剑 0->1 output=1 using 1 available recipes
+143 CRAFT 补给空投信标 0->1 output=1 using 1 available recipes
+1065 SAVE stage1 0/0 stage=Idle pos={X:51176 Y:5280} life=400 immunity=False
+1065 saved
+
+[trek2]
+8 ADVENTURE trek Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=0/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=52064 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=0/0 t=0 life=400 ammo=3750
+22 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=True mask=0/0 t=0 life=400 ammo=3750
+1945 PROGRESS Hive Rally wave=1 left=5 integrity=100 dusk=False mask=0/0 t=239 life=400 ammo=3750
+2184 PROGRESS Hive Fighting wave=1 left=5 integrity=100 dusk=False mask=0/0 t=5400 life=400 ammo=3750
+2365 PROGRESS Hive Fighting wave=1 left=5 integrity=97 dusk=False mask=0/0 t=5219 life=392 ammo=3750
+2409 PROGRESS Hive Fighting wave=1 left=4 integrity=97 dusk=False mask=0/0 t=5175 life=364 ammo=3747
+2443 PROGRESS Hive Fighting wave=1 left=3 integrity=97 dusk=False mask=0/0 t=5141 life=360 ammo=3745
+2477 PROGRESS Hive Fighting wave=1 left=1 integrity=97 dusk=False mask=0/0 t=5107 life=351 ammo=3743
+2485 PROGRESS Hive Break wave=2 left=6 integrity=100 dusk=False mask=0/0 t=220 life=348 ammo=3742
+2705 PROGRESS Hive Fighting wave=2 left=6 integrity=100 dusk=False mask=0/0 t=5400 life=381 ammo=3741
+2775 PROGRESS Hive Fighting wave=2 left=5 integrity=100 dusk=False mask=0/0 t=5330 life=384 ammo=3736
+2806 PROGRESS Hive Fighting wave=2 left=4 integrity=100 dusk=False mask=0/0 t=5299 life=386 ammo=3734
+2806 SAVE middle 0/0 stage=Fighting pos={X:51188.758 Y:5280} life=386 immunity=False
+2806 saved
+
+[trek3]
+8 ADVENTURE trek Ember at {X:51176 Y:5280} stats 386/400 mode=0 hard=False book=True progress=0/0 stage=Rally
+8 RELOAD stage=Rally 2 remaining=4 restored=False hp=386 armor=阿斯塔特动力头盔 day=False time=868 cd=0
+8 PROGRESS Hive Rally wave=2 left=4 integrity=100 dusk=False mask=0/0 t=233 life=386 ammo=3734
+241 PROGRESS Hive Fighting wave=2 left=4 integrity=100 dusk=False mask=0/0 t=5299 life=398 ammo=3734
+266 PROGRESS Hive Fighting wave=2 left=3 integrity=100 dusk=False mask=0/0 t=5274 life=399 ammo=3732
+317 PROGRESS Hive Fighting wave=2 left=2 integrity=100 dusk=False mask=0/0 t=5223 life=400 ammo=3729
+344 PROGRESS Hive Fighting wave=2 left=1 integrity=100 dusk=False mask=0/0 t=5196 life=400 ammo=3727
+370 PROGRESS Hive Break wave=3 left=8 integrity=100 dusk=False mask=0/0 t=220 life=400 ammo=3726
+590 PROGRESS Hive Fighting wave=3 left=8 integrity=100 dusk=False mask=0/0 t=5400 life=400 ammo=3726
+661 PROGRESS Hive Fighting wave=3 left=7 integrity=100 dusk=False mask=0/0 t=5329 life=400 ammo=3721
+695 PROGRESS Hive Fighting wave=3 left=6 integrity=100 dusk=False mask=0/0 t=5295 life=400 ammo=3719
+727 PROGRESS Hive Fighting wave=3 left=5 integrity=100 dusk=False mask=0/0 t=5263 life=400 ammo=3717
+805 PROGRESS Hive Fighting wave=3 left=4 integrity=100 dusk=False mask=0/0 t=5185 life=400 ammo=3712
+838 PROGRESS Hive Fighting wave=3 left=3 integrity=100 dusk=False mask=0/0 t=5152 life=393 ammo=3710
+871 PROGRESS Hive Fighting wave=3 left=2 integrity=100 dusk=False mask=0/0 t=5119 life=384 ammo=3708
+888 PROGRESS Hive Fighting wave=3 left=1 integrity=100 dusk=False mask=0/0 t=5102 life=380 ammo=3707
+904 PROGRESS Hive Won wave=3 left=0 integrity=100 dusk=False mask=2/0 t=180 life=378 ammo=3706
+904 WIN life=378 low=378
+1084 PROGRESS None Idle wave=3 left=0 integrity=100 dusk=False mask=2/0 t=0 life=387 ammo=3704
+1432 RETURN Bolter*1,礼物*2,FieldManual*1,木材*110,铅锭*254,火把*170,玻璃*70,坠落之星*72,DropFlare*1,HiveLure*1,链条*8,CeramiteBar*19,水蜡烛*2,Chainsword*1,战斗药水*9,敏捷药水*9,再生药水*9,铁皮药水*9,篝火*3,强效治疗药水*30,陨石锭*25,HiveSynapse*5,TyranidChitin*41,狱石锭*46,黑曜石*142,猩红矿锭*84,晶状体*3,丝绸*6,银币*34,金币*1,铜币*43,电线*25,BoltRound*3703
+1432 CRAFT 陶钢锭 19->69 output=50 using 25 available recipes
+1432 CRAFT 无畏机甲核心 0->1 output=1 using 1 available recipes
+1432 CRAFT 虫巢獠牙 0->1 output=1 using 1 available recipes
+1432 CRAFT 雷翼空袭信标 0->1 output=1 using 1 available recipes
+1432 SAVE hive 2/0 stage=Idle pos={X:51150.53 Y:5280} life=400 immunity=False
+1432 saved
+
+[ranger]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=2/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=2299 cd=1865
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=2/0 t=0 life=400 ammo=3663
+7591 CRAFT 墓穴秘钥 0->1 output=1 using 1 available recipes
+7591 CRAFT 亚空间信标 0->1 output=1 using 1 available recipes
+7591 SAVE woods 2/0 stage=Idle pos={X:51173.02 Y:5280} life=392 immunity=False
+7591 saved
+
+[rift2]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 392/400 mode=0 hard=False book=True progress=2/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=392 armor=阿斯塔特动力头盔 day=False time=9889 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=2/0 t=0 life=392 ammo=3647
+56 PROGRESS Rift Rally wave=1 left=5 integrity=100 dusk=False mask=2/0 t=239 life=394 ammo=3647
+295 PROGRESS Rift Fighting wave=1 left=5 integrity=100 dusk=False mask=2/0 t=5400 life=400 ammo=3647
+295 WAVE 1 life=400 ammo=3647
+310 PROGRESS Rift Fighting wave=1 left=4 integrity=100 dusk=False mask=2/0 t=5385 life=400 ammo=3646
+366 PROGRESS Rift Fighting wave=1 left=3 integrity=100 dusk=False mask=2/0 t=5329 life=400 ammo=3644
+397 PROGRESS Rift Fighting wave=1 left=2 integrity=100 dusk=False mask=2/0 t=5298 life=400 ammo=3642
+437 PROGRESS Rift Fighting wave=1 left=1 integrity=100 dusk=False mask=2/0 t=5258 life=400 ammo=3640
+472 PROGRESS Rift Fighting wave=1 left=0 integrity=100 dusk=False mask=2/0 t=5223 life=400 ammo=3638
+507 PROGRESS Rift Break wave=2 left=6 integrity=100 dusk=False mask=2/0 t=220 life=400 ammo=3636
+727 PROGRESS Rift Fighting wave=2 left=6 integrity=100 dusk=False mask=2/0 t=5400 life=400 ammo=3636
+727 WAVE 2 life=400 ammo=3636
+763 PROGRESS Rift Fighting wave=2 left=5 integrity=100 dusk=False mask=2/0 t=5364 life=400 ammo=3636
+798 PROGRESS Rift Fighting wave=2 left=4 integrity=100 dusk=False mask=2/0 t=5329 life=400 ammo=3636
+838 PROGRESS Rift Fighting wave=2 left=3 integrity=100 dusk=False mask=2/0 t=5289 life=400 ammo=3636
+859 PROGRESS Rift Fighting wave=2 left=2 integrity=100 dusk=False mask=2/0 t=5268 life=400 ammo=3636
+917 PROGRESS Rift Fighting wave=2 left=1 integrity=100 dusk=False mask=2/0 t=5210 life=400 ammo=3636
+955 PROGRESS Rift Fighting wave=2 left=0 integrity=100 dusk=False mask=2/0 t=5172 life=400 ammo=3636
+979 PROGRESS Rift Break wave=3 left=8 integrity=100 dusk=False mask=2/0 t=220 life=400 ammo=3636
+1199 PROGRESS Rift Fighting wave=3 left=8 integrity=100 dusk=False mask=2/0 t=5400 life=400 ammo=3636
+1199 WAVE 3 life=400 ammo=3636
+1245 PROGRESS Rift Fighting wave=3 left=7 integrity=100 dusk=False mask=2/0 t=5354 life=400 ammo=3636
+1308 PROGRESS Rift Fighting wave=3 left=6 integrity=100 dusk=False mask=2/0 t=5291 life=400 ammo=3636
+1326 PROGRESS Rift Fighting wave=3 left=5 integrity=100 dusk=False mask=2/0 t=5273 life=400 ammo=3636
+1396 PROGRESS Rift Fighting wave=3 left=4 integrity=100 dusk=False mask=2/0 t=5203 life=400 ammo=3636
+1397 PROGRESS Rift Fighting wave=3 left=3 integrity=100 dusk=False mask=2/0 t=5202 life=400 ammo=3636
+1424 PROGRESS Rift Fighting wave=3 left=2 integrity=100 dusk=False mask=2/0 t=5175 life=400 ammo=3636
+1455 PROGRESS Rift Fighting wave=3 left=1 integrity=100 dusk=False mask=2/0 t=5144 life=399 ammo=3636
+1502 PROGRESS Rift Won wave=3 left=0 integrity=100 dusk=False mask=3/0 t=180 life=400 ammo=3636
+1502 VICTORY Rift hp=400 min=392 integrity=100
+1682 PROGRESS None Idle wave=3 left=0 integrity=100 dusk=False mask=3/0 t=0 life=400 ammo=3650
+2059 CRAFT 帝国等离子枪 0->1 output=1 using 1 available recipes
+2059 SAVE Rift 3/0 stage=Idle pos={X:51191.492 Y:5280} life=400 immunity=False
+2059 saved
+
+[dynasty2]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=3/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=11947 cd=1836
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=3/0 t=0 life=400 ammo=3673
+1845 PROGRESS Dynasty Rally wave=1 left=5 integrity=100 dusk=False mask=3/0 t=239 life=400 ammo=3669
+2084 PROGRESS Dynasty Fighting wave=1 left=5 integrity=100 dusk=False mask=3/0 t=5400 life=400 ammo=3668
+2084 WAVE 1 life=400 ammo=3668
+2107 PROGRESS Dynasty Fighting wave=1 left=4 integrity=100 dusk=False mask=3/0 t=5377 life=400 ammo=3668
+2233 PROGRESS Dynasty Fighting wave=1 left=3 integrity=100 dusk=False mask=3/0 t=5251 life=400 ammo=3668
+2257 PROGRESS Dynasty Fighting wave=1 left=2 integrity=100 dusk=False mask=3/0 t=5227 life=400 ammo=3667
+2305 PROGRESS Dynasty Break wave=2 left=6 integrity=100 dusk=False mask=3/0 t=220 life=400 ammo=3664
+2525 PROGRESS Dynasty Fighting wave=2 left=6 integrity=100 dusk=False mask=3/0 t=5400 life=400 ammo=3662
+2525 WAVE 2 life=400 ammo=3662
+2565 PROGRESS Dynasty Fighting wave=2 left=5 integrity=100 dusk=False mask=3/0 t=5360 life=400 ammo=3662
+2585 PROGRESS Dynasty Fighting wave=2 left=4 integrity=100 dusk=False mask=3/0 t=5340 life=400 ammo=3662
+2629 PROGRESS Dynasty Fighting wave=2 left=3 integrity=100 dusk=False mask=3/0 t=5296 life=400 ammo=3662
+2685 PROGRESS Dynasty Fighting wave=2 left=2 integrity=100 dusk=False mask=3/0 t=5240 life=400 ammo=3662
+2697 PROGRESS Dynasty Fighting wave=2 left=1 integrity=100 dusk=False mask=3/0 t=5228 life=400 ammo=3662
+2747 PROGRESS Dynasty Break wave=3 left=8 integrity=100 dusk=False mask=3/0 t=220 life=400 ammo=3662
+2967 PROGRESS Dynasty Fighting wave=3 left=8 integrity=100 dusk=False mask=3/0 t=5400 life=400 ammo=3662
+2967 WAVE 3 life=400 ammo=3662
+3002 PROGRESS Dynasty Fighting wave=3 left=7 integrity=100 dusk=False mask=3/0 t=5365 life=400 ammo=3662
+3040 PROGRESS Dynasty Fighting wave=3 left=6 integrity=100 dusk=False mask=3/0 t=5327 life=400 ammo=3662
+3064 PROGRESS Dynasty Fighting wave=3 left=5 integrity=100 dusk=False mask=3/0 t=5303 life=400 ammo=3662
+3104 PROGRESS Dynasty Fighting wave=3 left=4 integrity=100 dusk=False mask=3/0 t=5263 life=400 ammo=3662
+3155 PROGRESS Dynasty Fighting wave=3 left=3 integrity=100 dusk=False mask=3/0 t=5212 life=400 ammo=3662
+3199 PROGRESS Dynasty Fighting wave=3 left=2 integrity=100 dusk=False mask=3/0 t=5168 life=400 ammo=3662
+3239 PROGRESS Dynasty Fighting wave=3 left=1 integrity=100 dusk=False mask=3/0 t=5128 life=400 ammo=3662
+3263 PROGRESS Dynasty Won wave=3 left=0 integrity=100 dusk=False mask=7/0 t=180 life=400 ammo=3662
+3263 VICTORY Dynasty hp=400 min=400 integrity=100
+3443 PROGRESS None Idle wave=3 left=0 integrity=100 dusk=False mask=7/0 t=0 life=400 ammo=3662
+3719 CRAFT 王朝冠冕 0->1 output=1 using 1 available recipes
+3719 CRAFT 轨道打击指示仪 0->1 output=1 using 1 available recipes
+3719 SAVE Dynasty 7/0 stage=Idle pos={X:51191.633 Y:5280} life=400 immunity=False
+3719 saved
+
+[hive2]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=15665 cd=1937
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/0 t=0 life=400 ammo=3661
+1946 PROGRESS Hive Rally wave=1 left=5 integrity=100 dusk=False mask=7/0 t=239 life=400 ammo=3657
+1991 ORBIT mark {X:51544 Y:5272}
+2032 ORBIT mark remaining=439 cooldown=0
+2086 ORBIT confirm at a different cursor
+2122 ORBIT confirmed cooldown=3564 mark=0
+2185 PROGRESS Hive Fighting wave=1 left=5 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3657
+2185 WAVE 1 life=400 ammo=3657
+2206 PROGRESS Hive Fighting wave=1 left=4 integrity=100 dusk=False mask=7/0 t=5379 life=400 ammo=3657
+2216 ORBIT resolved hp=400
+2295 PROGRESS Hive Fighting wave=1 left=3 integrity=100 dusk=False mask=7/0 t=5290 life=400 ammo=3657
+2359 PROGRESS Hive Fighting wave=1 left=2 integrity=100 dusk=False mask=7/0 t=5226 life=400 ammo=3656
+2386 PROGRESS Hive Fighting wave=1 left=1 integrity=100 dusk=False mask=7/0 t=5199 life=400 ammo=3654
+2403 PROGRESS Hive Break wave=2 left=6 integrity=100 dusk=False mask=7/0 t=220 life=400 ammo=3653
+2623 PROGRESS Hive Fighting wave=2 left=6 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3652
+2623 WAVE 2 life=400 ammo=3652
+2804 PROGRESS Hive Fighting wave=2 left=6 integrity=97 dusk=False mask=7/0 t=5219 life=383 ammo=3652
+2852 PROGRESS Hive Fighting wave=2 left=5 integrity=97 dusk=False mask=7/0 t=5171 life=386 ammo=3652
+2854 PROGRESS Hive Fighting wave=2 left=4 integrity=97 dusk=False mask=7/0 t=5169 life=386 ammo=3652
+2859 PROGRESS Hive Fighting wave=2 left=3 integrity=97 dusk=False mask=7/0 t=5164 life=386 ammo=3652
+2865 PROGRESS Hive Fighting wave=2 left=2 integrity=97 dusk=False mask=7/0 t=5158 life=386 ammo=3652
+2870 PROGRESS Hive Fighting wave=2 left=1 integrity=97 dusk=False mask=7/0 t=5153 life=387 ammo=3652
+2874 PROGRESS Hive Break wave=3 left=8 integrity=100 dusk=False mask=7/0 t=220 life=386 ammo=3652
+3094 PROGRESS Hive Fighting wave=3 left=8 integrity=100 dusk=False mask=7/0 t=5400 life=377 ammo=3652
+3094 WAVE 3 life=377 ammo=3652
+3140 PROGRESS Hive Fighting wave=3 left=7 integrity=100 dusk=False mask=7/0 t=5354 life=379 ammo=3652
+3166 PROGRESS Hive Fighting wave=3 left=6 integrity=100 dusk=False mask=7/0 t=5328 life=381 ammo=3652
+3197 PROGRESS Hive Fighting wave=3 left=5 integrity=100 dusk=False mask=7/0 t=5297 life=382 ammo=3652
+3237 PROGRESS Hive Fighting wave=3 left=4 integrity=100 dusk=False mask=7/0 t=5257 life=384 ammo=3652
+3304 PROGRESS Hive Fighting wave=3 left=3 integrity=100 dusk=False mask=7/0 t=5190 life=388 ammo=3652
+3332 PROGRESS Hive Fighting wave=3 left=2 integrity=100 dusk=False mask=7/0 t=5162 life=390 ammo=3652
+3363 PROGRESS Hive Fighting wave=3 left=1 integrity=100 dusk=False mask=7/0 t=5131 life=392 ammo=3652
+3402 PROGRESS Hive Won wave=3 left=0 integrity=100 dusk=False mask=7/0 t=180 life=394 ammo=3652
+3402 VICTORY Hive hp=394 min=370 integrity=100
+3582 PROGRESS None Idle wave=3 left=0 integrity=100 dusk=False mask=7/0 t=0 life=400 ammo=3652
+3925 CRAFT 热熔枪 0->1 output=1 using 1 available recipes
+3925 SAVE Hive 7/0 stage=Idle pos={X:51161.414 Y:5280} life=400 immunity=False
+3925 saved
+
+[dynasty3]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=19589 cd=1870
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/0 t=0 life=400 ammo=3652
+1879 PROGRESS Dynasty Rally wave=1 left=5 integrity=100 dusk=False mask=7/0 t=239 life=400 ammo=3647
+1924 ORBIT mark {X:51544 Y:5272}
+1965 ORBIT mark remaining=439 cooldown=0
+2019 ORBIT confirm at a different cursor
+2055 ORBIT confirmed cooldown=3564 mark=0
+2118 PROGRESS Dynasty Fighting wave=1 left=5 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3646
+2118 WAVE 1 life=400 ammo=3646
+2135 PROGRESS Dynasty Fighting wave=1 left=4 integrity=100 dusk=False mask=7/0 t=5383 life=400 ammo=3646
+2149 ORBIT resolved hp=400
+2231 PROGRESS Dynasty Fighting wave=1 left=3 integrity=100 dusk=False mask=7/0 t=5287 life=400 ammo=3646
+2267 PROGRESS Dynasty Fighting wave=1 left=2 integrity=100 dusk=False mask=7/0 t=5251 life=400 ammo=3646
+2291 PROGRESS Dynasty Fighting wave=1 left=1 integrity=100 dusk=False mask=7/0 t=5227 life=400 ammo=3645
+2332 PROGRESS Dynasty Break wave=2 left=6 integrity=100 dusk=False mask=7/0 t=220 life=400 ammo=3642
+2552 PROGRESS Dynasty Fighting wave=2 left=6 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3642
+2552 WAVE 2 life=400 ammo=3642
+2592 PROGRESS Dynasty Fighting wave=2 left=5 integrity=100 dusk=False mask=7/0 t=5360 life=400 ammo=3642
+2602 PROGRESS Dynasty Fighting wave=2 left=4 integrity=100 dusk=False mask=7/0 t=5350 life=400 ammo=3642
+2668 PROGRESS Dynasty Fighting wave=2 left=3 integrity=100 dusk=False mask=7/0 t=5284 life=400 ammo=3642
+2717 PROGRESS Dynasty Fighting wave=2 left=2 integrity=100 dusk=False mask=7/0 t=5235 life=400 ammo=3642
+2723 PROGRESS Dynasty Fighting wave=2 left=1 integrity=100 dusk=False mask=7/0 t=5229 life=400 ammo=3642
+2763 PROGRESS Dynasty Break wave=3 left=8 integrity=100 dusk=False mask=7/0 t=220 life=400 ammo=3642
+2983 PROGRESS Dynasty Fighting wave=3 left=8 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3642
+2983 WAVE 3 life=400 ammo=3642
+3013 PROGRESS Dynasty Fighting wave=3 left=7 integrity=100 dusk=False mask=7/0 t=5370 life=400 ammo=3642
+3063 PROGRESS Dynasty Fighting wave=3 left=6 integrity=100 dusk=False mask=7/0 t=5320 life=400 ammo=3642
+3083 PROGRESS Dynasty Fighting wave=3 left=5 integrity=100 dusk=False mask=7/0 t=5300 life=400 ammo=3642
+3120 PROGRESS Dynasty Fighting wave=3 left=4 integrity=100 dusk=False mask=7/0 t=5263 life=400 ammo=3642
+3160 PROGRESS Dynasty Fighting wave=3 left=3 integrity=100 dusk=False mask=7/0 t=5223 life=400 ammo=3642
+3215 PROGRESS Dynasty Fighting wave=3 left=2 integrity=100 dusk=False mask=7/0 t=5168 life=400 ammo=3642
+3254 PROGRESS Dynasty Fighting wave=3 left=1 integrity=100 dusk=False mask=7/0 t=5129 life=400 ammo=3642
+3279 PROGRESS Dynasty Won wave=3 left=0 integrity=100 dusk=False mask=7/0 t=180 life=400 ammo=3642
+3279 VICTORY Dynasty hp=400 min=400 integrity=100
+3459 PROGRESS None Idle wave=3 left=0 integrity=100 dusk=False mask=7/0 t=0 life=400 ammo=3641
+3761 SAVE Dynasty 7/0 stage=Idle pos={X:51158.215 Y:5280} life=400 immunity=False
+3761 saved
+
+[rift3]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=23349 cd=1911
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/0 t=0 life=400 ammo=3641
+1920 PROGRESS Rift Rally wave=1 left=5 integrity=100 dusk=False mask=7/0 t=239 life=400 ammo=3638
+1965 ORBIT mark {X:51544 Y:5272}
+2006 ORBIT mark remaining=439 cooldown=0
+2060 ORBIT confirm at a different cursor
+2096 ORBIT confirmed cooldown=3564 mark=0
+2159 PROGRESS Rift Fighting wave=1 left=5 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3638
+2159 WAVE 1 life=400 ammo=3638
+2176 PROGRESS Rift Fighting wave=1 left=4 integrity=100 dusk=False mask=7/0 t=5383 life=400 ammo=3638
+2190 ORBIT resolved hp=400
+2302 PROGRESS Rift Fighting wave=1 left=3 integrity=100 dusk=False mask=7/0 t=5257 life=400 ammo=3638
+2333 PROGRESS Rift Fighting wave=1 left=2 integrity=100 dusk=False mask=7/0 t=5226 life=400 ammo=3637
+2359 PROGRESS Rift Fighting wave=1 left=1 integrity=100 dusk=False mask=7/0 t=5200 life=400 ammo=3635
+2392 PROGRESS Rift Fighting wave=1 left=0 integrity=100 dusk=False mask=7/0 t=5167 life=400 ammo=3633
+2410 PROGRESS Rift Break wave=2 left=6 integrity=100 dusk=False mask=7/0 t=220 life=400 ammo=3632
+2630 PROGRESS Rift Fighting wave=2 left=6 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3632
+2630 WAVE 2 life=400 ammo=3632
+2666 PROGRESS Rift Fighting wave=2 left=5 integrity=100 dusk=False mask=7/0 t=5364 life=400 ammo=3632
+2701 PROGRESS Rift Fighting wave=2 left=4 integrity=100 dusk=False mask=7/0 t=5329 life=400 ammo=3632
+2741 PROGRESS Rift Fighting wave=2 left=3 integrity=100 dusk=False mask=7/0 t=5289 life=400 ammo=3632
+2793 PROGRESS Rift Fighting wave=2 left=2 integrity=100 dusk=False mask=7/0 t=5237 life=400 ammo=3632
+2826 PROGRESS Rift Fighting wave=2 left=1 integrity=100 dusk=False mask=7/0 t=5204 life=400 ammo=3632
+2864 PROGRESS Rift Fighting wave=2 left=0 integrity=100 dusk=False mask=7/0 t=5166 life=400 ammo=3632
+2888 PROGRESS Rift Break wave=3 left=8 integrity=100 dusk=False mask=7/0 t=220 life=400 ammo=3632
+3108 PROGRESS Rift Fighting wave=3 left=8 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3632
+3108 WAVE 3 life=400 ammo=3632
+3165 PROGRESS Rift Fighting wave=3 left=7 integrity=100 dusk=False mask=7/0 t=5343 life=400 ammo=3632
+3252 PROGRESS Rift Fighting wave=3 left=6 integrity=100 dusk=False mask=7/0 t=5256 life=400 ammo=3632
+3265 PROGRESS Rift Fighting wave=3 left=5 integrity=100 dusk=False mask=7/0 t=5243 life=400 ammo=3632
+3306 PROGRESS Rift Fighting wave=3 left=4 integrity=100 dusk=False mask=7/0 t=5202 life=395 ammo=3632
+3350 PROGRESS Rift Fighting wave=3 left=3 integrity=100 dusk=False mask=7/0 t=5158 life=386 ammo=3632
+3374 PROGRESS Rift Fighting wave=3 left=2 integrity=100 dusk=False mask=7/0 t=5134 life=380 ammo=3632
+3400 PROGRESS Rift Fighting wave=3 left=1 integrity=100 dusk=False mask=7/0 t=5108 life=376 ammo=3632
+3433 PROGRESS Rift Won wave=3 left=0 integrity=100 dusk=False mask=7/0 t=180 life=375 ammo=3632
+3433 VICTORY Rift hp=375 min=375 integrity=100
+3613 PROGRESS None Idle wave=3 left=0 integrity=100 dusk=False mask=7/0 t=0 life=395 ammo=3631
+3986 SAVE Rift 7/0 stage=Idle pos={X:51183.453 Y:5280} life=400 immunity=False
+3986 saved
+
+[rift4]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=27334 cd=1840
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/0 t=0 life=400 ammo=3648
+1849 PROGRESS Rift Rally wave=1 left=5 integrity=100 dusk=False mask=7/0 t=239 life=400 ammo=3644
+1894 ORBIT mark {X:51544 Y:5272}
+1935 ORBIT mark remaining=439 cooldown=0
+1989 ORBIT confirm at a different cursor
+2025 ORBIT confirmed cooldown=3564 mark=0
+2088 PROGRESS Rift Fighting wave=1 left=5 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3644
+2088 WAVE 1 life=400 ammo=3644
+2105 PROGRESS Rift Fighting wave=1 left=4 integrity=100 dusk=False mask=7/0 t=5383 life=400 ammo=3644
+2119 ORBIT resolved hp=400
+2207 PROGRESS Rift Fighting wave=1 left=3 integrity=100 dusk=False mask=7/0 t=5281 life=400 ammo=3644
+2262 PROGRESS Rift Fighting wave=1 left=2 integrity=100 dusk=False mask=7/0 t=5226 life=400 ammo=3643
+2272 PROGRESS Rift Fighting wave=1 left=1 integrity=100 dusk=False mask=7/0 t=5216 life=400 ammo=3642
+2306 PROGRESS Rift Break wave=2 left=6 integrity=100 dusk=False mask=7/0 t=220 life=400 ammo=3640
+2526 PROGRESS Rift Fighting wave=2 left=6 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3639
+2526 WAVE 2 life=400 ammo=3639
+2555 PROGRESS Rift Fighting wave=2 left=5 integrity=100 dusk=False mask=7/0 t=5371 life=400 ammo=3639
+2597 PROGRESS Rift Fighting wave=2 left=4 integrity=100 dusk=False mask=7/0 t=5329 life=400 ammo=3639
+2626 PROGRESS Rift Fighting wave=2 left=3 integrity=100 dusk=False mask=7/0 t=5300 life=400 ammo=3639
+2684 PROGRESS Rift Fighting wave=2 left=2 integrity=100 dusk=False mask=7/0 t=5242 life=400 ammo=3639
+2722 PROGRESS Rift Fighting wave=2 left=1 integrity=100 dusk=False mask=7/0 t=5204 life=400 ammo=3639
+2748 PROGRESS Rift Fighting wave=2 left=0 integrity=100 dusk=False mask=7/0 t=5178 life=400 ammo=3639
+2779 PROGRESS Rift Break wave=3 left=8 integrity=100 dusk=False mask=7/0 t=220 life=400 ammo=3639
+2999 PROGRESS Rift Fighting wave=3 left=8 integrity=100 dusk=False mask=7/0 t=5400 life=400 ammo=3654
+2999 WAVE 3 life=400 ammo=3654
+3057 PROGRESS Rift Fighting wave=3 left=7 integrity=100 dusk=False mask=7/0 t=5342 life=400 ammo=3654
+3137 PROGRESS Rift Fighting wave=3 left=6 integrity=100 dusk=False mask=7/0 t=5262 life=400 ammo=3654
+3140 PROGRESS Rift Fighting wave=3 left=5 integrity=100 dusk=False mask=7/0 t=5259 life=400 ammo=3654
+3208 PROGRESS Rift Fighting wave=3 left=4 integrity=100 dusk=False mask=7/0 t=5191 life=395 ammo=3654
+3222 PROGRESS Rift Fighting wave=3 left=3 integrity=100 dusk=False mask=7/0 t=5177 life=395 ammo=3654
+3264 PROGRESS Rift Fighting wave=3 left=2 integrity=100 dusk=False mask=7/0 t=5135 life=391 ammo=3654
+3280 PROGRESS Rift Fighting wave=3 left=1 integrity=100 dusk=False mask=7/0 t=5119 life=391 ammo=3654
+3312 PROGRESS Rift Won wave=3 left=0 integrity=100 dusk=False mask=7/0 t=180 life=388 ammo=3654
+3312 VICTORY Rift hp=388 min=388 integrity=100
+3492 PROGRESS None Idle wave=3 left=0 integrity=100 dusk=False mask=7/0 t=0 life=386 ammo=3654
+3845 SAVE Rift 7/0 stage=Idle pos={X:51192.47 Y:5280} life=400 immunity=False
+3845 saved
+
+[forge1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=31179 cd=1859
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/0 t=0 life=400 ammo=3665
+25 ARMOR AstartesHelmet,AstartesBreastplate,AstartesGreaves,再生手环,赫尔墨斯靴, set=空中再次跳跃可启动喷射背包，免疫摔伤
+25 CRAFT 陶钢锭 48->56 output=8 using 4 available recipes
+25 CRAFT 高斯剥离枪 0->1 output=1 using 1 available recipes
+25 CRAFT 鲜血战印 0->1 output=1 using 1 available recipes
+25 CRAFT 瘟疫香炉 0->1 output=1 using 1 available recipes
+25 CRAFT 万变之眼 0->1 output=1 using 1 available recipes
+25 CRAFT 诱惑宝珠 0->1 output=1 using 1 available recipes
+25 CRAFT 恐虐链锯斧 0->1 output=1 using 1 available recipes
+25 CRAFT 雷霆战锤 0->1 output=1 using 1 available recipes
+25 CRAFT 亚空间火焰法杖 0->1 output=1 using 1 available recipes
+25 CRAFT 噪音音爆枪 0->1 output=1 using 1 available recipes
+71 SAVE forge 7/0 stage=Idle pos={X:51176 Y:5280} life=400 immunity=False
+71 saved
+
+[crown1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=31249 cd=1789
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/0 t=0 life=400 ammo=3665
+3639 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/32 t=0 life=342 ammo=3656
+3639 WIN NecronOverlord hp=342 weakest=327 ammo=3656 mask=32
+3881 LOOT CrownShard before=0 after=3 free=15
+3881 SAVE NecronOverlord 7/32 stage=Idle pos={X:51192.28 Y:5280} life=400 immunity=False
+3881 saved
+
+[crown2]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/32 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=2728 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/32 t=0 life=400 ammo=3656
+1292 DRINK life=256
+1852 WIN NecronOverlord hp=338 weakest=268 ammo=3547 mask=32
+2032 LOOT CrownShard before=3 after=8 free=15
+2032 SAVE NecronOverlord 7/32 stage=Idle pos={X:51168.926 Y:5280} life=400 immunity=False
+2032 saved
+
+[tyrant1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/32 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=4759 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/32 t=0 life=400 ammo=3547
+2407 FALLEN Idle position {X:50923.633 Y:5131.545} boss 1511 inventory=Bolter*1,DreadnoughtCore*1,FieldManual*1,PlasmaGun*1,BroodFang*1,RoyalCrown*1,OrbitalTargeter*1,RunePlate*3,CeramiteBar*44,CrownShard*8,BlightCell*2,SirenPearl*1,NecrodermisShard*40,CeramiteScrap*64,ShiftingEye*1,DynastySigil*4,WarpEssence*46,AirstrikePod*1,PlagueCenser*1,RageCog*1,RiftSeal*11,BloodSigil*1,BoltRound*3547
+
+[tyrant2]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/32 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=4759 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/32 t=0 life=400 ammo=3547
+3692 DRINK life=230
+3743 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/48 t=0 life=368 ammo=3459
+3743 WIN HiveTyrant hp=368 weakest=259 ammo=3459 mask=48
+3923 LOOT TyrantFang before=0 after=5 free=14
+3923 SAVE HiveTyrant 7/48 stage=Idle pos={X:51172.414 Y:5280} life=400 immunity=False
+3923 saved
+
+[pilot1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/48 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=8682 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/48 t=0 life=400 ammo=3458
+25 CRAFT 帝国骑士核心 0->1 output=1 using 1 available recipes
+25 ARMOR AstartesHelmet,AstartesBreastplate,AstartesGreaves,再生手环,赫尔墨斯靴, set=空中再次跳跃可启动喷射背包，免疫摔伤
+71 SAVE knight 7/48 stage=Idle pos={X:51176 Y:5280} life=400 immunity=False
+71 saved
+
+[blood1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/48 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=8752 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/48 t=0 life=400 ammo=3458
+4675 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/49 t=0 life=284 ammo=3458
+4675 WIN Bloodthirster hp=284 weakest=281 ammo=3458 mask=49
+4855 LOOT BloodEmber before=0 after=5 free=13
+4855 SAVE Bloodthirster 7/49 stage=Idle pos={X:51183.477 Y:5280} life=393 immunity=False
+4855 saved
+
+[rot1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 393/400 mode=0 hard=False book=True progress=7/49 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=393 armor=阿斯塔特动力头盔 day=True time=13606 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/49 t=0 life=393 ammo=3458
+929 DRINK life=258
+1930 FALLEN Idle position {X:51454.47 Y:5259} boss 4979 inventory=Bolter*1,DreadnoughtCore*1,FieldManual*1,PlasmaGun*1,BroodFang*1,RoyalCrown*1,OrbitalTargeter*1,RunePlate*3,BloodSigil*1,BloodEmber*5,CeramiteBar*40,CrownShard*7,BlightCell*2,TyrantFang*4,SirenPearl*1,NecrodermisShard*40,CeramiteScrap*64,ShiftingEye*1,DynastySigil*4,WarpEssence*46,PlagueCenser*1,AirstrikePod*1,RageCog*1,RiftSeal*9,KnightCore*1,BoltRound*3343
+
+[rot2]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 393/400 mode=0 hard=False book=True progress=7/49 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=393 armor=阿斯塔特动力头盔 day=True time=13606 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/49 t=0 life=393 ammo=3458
+3168 DRINK life=244
+[... 999 repeated DRINK attempts omitted from rot2 ...]
+4167 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/51 t=0 life=48 ammo=3454
+4167 WIN GreatUncleanOne hp=48 weakest=48 ammo=3454 mask=51
+4168 DRINK life=48
+4347 LOOT RotHeart before=0 after=4 free=12
+4347 SAVE GreatUncleanOne 7/51 stage=Idle pos={X:51182.98 Y:5280} life=334 immunity=False
+4347 saved
+
+[mirror1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 334/400 mode=0 hard=False book=True progress=7/51 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=334 armor=阿斯塔特动力头盔 day=True time=17952 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/51 t=0 life=334 ammo=3452
+4164 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/55 t=0 life=370 ammo=3431
+4164 WIN LordOfChange hp=370 weakest=334 ammo=3431 mask=55
+4391 LOOT PrismEye before=0 after=5 free=10
+4391 SAVE LordOfChange 7/55 stage=Idle pos={X:51159.234 Y:5280} life=400 immunity=False
+4391 saved
+
+[keeper2]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/55 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=22342 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/55 t=0 life=400 ammo=3430
+1820 DRINK life=251->400 cooldown=3600 driving=False count=27->26
+4799 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/63 t=0 life=293 ammo=3323
+4799 WIN KeeperOfSecrets hp=293 weakest=281 ammo=3323 mask=63
+5223 LOOT DiscordPearl before=0 after=3 free=8
+5223 SAVE KeeperOfSecrets 7/63 stage=Idle pos={X:51169.082 Y:5280} life=400 immunity=False
+5223 saved
+
+[finalrc]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=7/63 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=True time=27564 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/63 t=0 life=400 ammo=3318
+25 ARMOR AstartesHelmet,AstartesBreastplate,AstartesGreaves,再生手环,赫尔墨斯靴, set=空中再次跳跃可启动喷射背包，免疫摔伤
+25 CRAFT 泰拉守望者勋章 0->1 output=1 using 1 available recipes
+25 CRAFT 六印风暴长矛 0->1 output=1 using 1 available recipes
+25 CRAFT 终结者重盔 0->1 output=1 using 1 available recipes
+25 CRAFT 终结者重型胸甲 0->1 output=1 using 1 available recipes
+25 CRAFT 终结者动力护腿 0->1 output=1 using 1 available recipes
+53 ARMOR TerminatorHelmet,TerminatorBreastplate,TerminatorGreaves,再生手环,赫尔墨斯靴,VictoryStandard set=铁光环每 15 秒格挡一次可闪避攻击
+53 FINALE full campaign verified maxhp=460 armor=75 mana=240 progress=7/63
+243 KNIGHT pilot=Knight mount=55 defense=103 energy=965
+405 KNIGHT pilot=Knight mount=55 defense=103 energy=330
+570 RETURN mount=-1 refit=1976
+570 SAVE final 7/63 stage=Idle pos={X:51181.43 Y:5280} life=443 immunity=False
+570 saved
+
+[archiverc]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 443/460 mode=0 hard=False book=True progress=7/63 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=443 armor=终结者重盔 day=True time=28133 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/63 t=0 life=443 ammo=3318
+25 ARMOR TerminatorHelmet,TerminatorBreastplate,TerminatorGreaves,再生手环,赫尔墨斯靴,VictoryStandard set=铁光环每 15 秒格挡一次可闪避攻击
+25 FINALE full campaign verified maxhp=460 armor=75 mana=240 progress=7/63
+73 ARCHIVE masks=7/63 ready=True refit=1903
+100 SAVE archive 7/63 stage=Idle pos={X:51176 Y:5280} life=450 immunity=False
+100 saved
+
+[rot3]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 393/400 mode=0 hard=False book=True progress=7/49 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=393 armor=阿斯塔特动力头盔 day=True time=13606 cd=0
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/49 t=0 life=393 ammo=3458
+3144 DRINK life=246->396 cooldown=3600 driving=True count=28->27
+3861 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=7/51 t=0 life=197 ammo=3458
+3861 WIN GreatUncleanOne hp=197 weakest=197 ammo=3458 mask=51
+4041 LOOT RotHeart before=0 after=4 free=11
+4041 SAVE GreatUncleanOne 7/51 stage=Idle pos={X:51171.086 Y:5280} life=317 immunity=False
+4041 saved
+
+[prism1]
+8 ADVENTURE march Ember at {X:51176 Y:5280} stats 400/400 mode=0 hard=False book=True progress=3/0 stage=Idle
+8 RELOAD stage=Idle 0 remaining=0 restored=False hp=400 armor=阿斯塔特动力头盔 day=False time=11947 cd=1836
+8 PROGRESS None Idle wave=0 left=0 integrity=0 dusk=False mask=3/0 t=0 life=400 ammo=3673
+25 ARMOR AstartesHelmet,AstartesBreastplate,AstartesGreaves,再生手环,赫尔墨斯靴, set=空中再次跳跃可启动喷射背包，免疫摔伤
+25 CRAFT 等离子过载核心 0->1 output=1 using 1 available recipes
+71 SAVE prism 3/0 stage=Idle pos={X:51176 Y:5280} life=400 immunity=False
+71 saved

@@ -1,0 +1,19 @@
+泰拉沦陷  ·  2.0.1  四重神域
+
+夜里的钟楼忽然停摆。巨眼越过屋脊，整条街只剩一束光。站到镜面前，等它锁定，再向侧面闪开。
+
+• 按 U 打开战区星图，或输入 /tf。跟随「第一道命令」拜访机械神教联络人。用 J 操作战场机关与反制技能。
+• 前往黑钟城区、圣焰大教堂、机械工厂、地下虫巢和折叠王陵。新世界生成地标，旧世界可在地标页选择补建。
+• 为 34 支势力执行任务、完成试炼，取得专武和整套战甲。武库收录 110 件武器。K 查看 24 支军团的战技、誓约与精通。
+• 从疏散居民到率领跨区车队，部署装甲与炮兵，强化基因与义体，觉醒灵能，驾驶泰坦。挑战六位常规战役首领、章节战、四场强化战与四重神域。
+• 在工作台用 10 个铁锭或铅锭、15 块石块和 4 支火把制作帝国铸造台。输入 /wh40k guide 查看战地手册。按键可在设置中修改。
+
+Terra Falls  ·  2.0.1  Four Domains
+
+The bells fall silent. An eye rises above the rooftops. Stand before a mirror, wait for its gaze to lock, then dodge sideways to return the beam.
+
+• Press U or enter /tf for the War Atlas. Follow First orders to meet the Mechanist envoy. Use J for field actions and counters.
+• Explore Blackbell Ward, Ember Cathedral, the Works, the Underhive and the Folded Sepulchre. New worlds generate sites. Existing worlds can add them from Sites.
+• Complete contracts and trials for 34 factions to earn signature weapons and armor. Record 110 weapons in the Arsenal. K opens the arts, oaths and mastery of 24 Legions.
+• Evacuate a district, escort an armored column, develop augments and psychic powers, and pilot a Titan. Face six commanders, chapter battles, four enhanced encounters and four divine domains.
+• At a work bench, craft the Imperial Forge with 10 Iron or Lead Bars, 15 Stone Blocks and 4 Torches. Use /wh40k guide for the Field Manual. Keys can be rebound in Controls.

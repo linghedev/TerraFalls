@@ -1,0 +1,444 @@
+[
+  {
+    "index": 0,
+    "key": "SealWeapon00",
+    "label": "卡利班等离子大剑炮",
+    "name_en": "Caliban Plasma-Brand",
+    "file": "final/000.png",
+    "logical_size": [
+      36,
+      15
+    ],
+    "physical_size": [
+      72,
+      30
+    ],
+    "colors": 16,
+    "grip": [
+      7,
+      10
+    ],
+    "tip": [
+      27,
+      5
+    ],
+    "source_pack": "raw/pack1_ranged.png",
+    "source_frame": "processed/pack1_ranged/pack1-1.png"
+  },
+  {
+    "index": 1,
+    "key": "SealWeapon01",
+    "label": "巧高里斯风暴长刀",
+    "name_en": "Chogoris Storm-Glaive",
+    "file": "final/001.png",
+    "logical_size": [
+      35,
+      11
+    ],
+    "physical_size": [
+      70,
+      22
+    ],
+    "colors": 12,
+    "grip": [
+      11,
+      5
+    ],
+    "tip": [
+      33,
+      2
+    ],
+    "source_pack": "raw/pack4_blades_glaives.png",
+    "source_frame": "processed/pack4_blades_glaives/pack4-1.png"
+  },
+  {
+    "index": 2,
+    "key": "SealWeapon02",
+    "label": "芬里斯霜牙战斧",
+    "name_en": "Fenris Frostfang Axe",
+    "file": "final/002.png",
+    "logical_size": [
+      36,
+      21
+    ],
+    "physical_size": [
+      72,
+      42
+    ],
+    "colors": 13,
+    "grip": [
+      9,
+      9
+    ],
+    "tip": [
+      32,
+      14
+    ],
+    "source_pack": "raw/pack2_axes_hammers.png",
+    "source_frame": "processed/pack2_axes_hammers/pack2-1.png"
+  },
+  {
+    "index": 3,
+    "key": "SealWeapon03",
+    "label": "泰拉壁垒盾锤",
+    "name_en": "Phalanx Bastion-Maul",
+    "file": "final/003.png",
+    "logical_size": [
+      36,
+      20
+    ],
+    "physical_size": [
+      72,
+      40
+    ],
+    "colors": 14,
+    "grip": [
+      10,
+      9
+    ],
+    "tip": [
+      34,
+      9
+    ],
+    "source_pack": "raw/pack2_axes_hammers.png",
+    "source_frame": "processed/pack2_axes_hammers/pack2-2.png"
+  },
+  {
+    "index": 4,
+    "key": "SealWeapon04",
+    "label": "圣血羽翼长剑",
+    "name_en": "Sanguinary Pinion-Blade",
+    "file": "final/004.png",
+    "logical_size": [
+      35,
+      15
+    ],
+    "physical_size": [
+      70,
+      30
+    ],
+    "colors": 13,
+    "grip": [
+      6,
+      7
+    ],
+    "tip": [
+      33,
+      7
+    ],
+    "source_pack": "raw/pack4_blades_glaives.png",
+    "source_frame": "processed/pack4_blades_glaives/pack4-2.png"
+  },
+  {
+    "index": 5,
+    "key": "SealWeapon05",
+    "label": "美杜莎伺服重炮",
+    "name_en": "Medusa Servo-Breech",
+    "file": "final/005.png",
+    "logical_size": [
+      37,
+      18
+    ],
+    "physical_size": [
+      74,
+      36
+    ],
+    "colors": 15,
+    "grip": [
+      8,
+      12
+    ],
+    "tip": [
+      35,
+      7
+    ],
+    "source_pack": "raw/pack1_ranged.png",
+    "source_frame": "processed/pack1_ranged/pack1-2.png"
+  },
+  {
+    "index": 6,
+    "key": "SealWeapon06",
+    "label": "马库拉格法典复合爆弹枪",
+    "name_en": "Macragge Codex Bolter",
+    "file": "final/006.png",
+    "logical_size": [
+      34,
+      19
+    ],
+    "physical_size": [
+      68,
+      38
+    ],
+    "colors": 14,
+    "grip": [
+      7,
+      13
+    ],
+    "tip": [
+      32,
+      7
+    ],
+    "source_pack": "raw/pack1_ranged.png",
+    "source_frame": "processed/pack1_ranged/pack1-3.png"
+  },
+  {
+    "index": 7,
+    "key": "SealWeapon07",
+    "label": "诺克图恩火龙战锤",
+    "name_en": "Nocturne Drake-Hammer",
+    "file": "final/007.png",
+    "logical_size": [
+      36,
+      20
+    ],
+    "physical_size": [
+      72,
+      40
+    ],
+    "colors": 14,
+    "grip": [
+      9,
+      10
+    ],
+    "tip": [
+      33,
+      10
+    ],
+    "source_pack": "raw/pack2_axes_hammers.png",
+    "source_frame": "processed/pack2_axes_hammers/pack2-3.png"
+  },
+  {
+    "index": 8,
+    "key": "SealWeapon08",
+    "label": "拯救者影袭闪电爪",
+    "name_en": "Deliverance Shadow-Claws",
+    "file": "final/008.png",
+    "logical_size": [
+      36,
+      15
+    ],
+    "physical_size": [
+      72,
+      30
+    ],
+    "colors": 12,
+    "grip": [
+      10,
+      7
+    ],
+    "tip": [
+      34,
+      7
+    ],
+    "source_pack": "raw/pack5_claws.png",
+    "source_frame": "processed/pack5_claws/pack5-1.png"
+  },
+  {
+    "index": 9,
+    "key": "SealWeapon09",
+    "label": "禁卫谐音音波炮",
+    "name_en": "Palatine Sonic-Harp",
+    "file": "final/009.png",
+    "logical_size": [
+      37,
+      18
+    ],
+    "physical_size": [
+      74,
+      36
+    ],
+    "colors": 15,
+    "grip": [
+      8,
+      13
+    ],
+    "tip": [
+      35,
+      8
+    ],
+    "source_pack": "raw/pack3_arcane_sonic.png",
+    "source_frame": "processed/pack3_arcane_sonic/pack3-1.png"
+  },
+  {
+    "index": 10,
+    "key": "SealWeapon10",
+    "label": "奥林匹亚攻城迫击炮",
+    "name_en": "Olympia Siege-Mortar",
+    "file": "final/010.png",
+    "logical_size": [
+      36,
+      17
+    ],
+    "physical_size": [
+      72,
+      34
+    ],
+    "colors": 14,
+    "grip": [
+      7,
+      12
+    ],
+    "tip": [
+      34,
+      7
+    ],
+    "source_pack": "raw/pack1_ranged.png",
+    "source_frame": "processed/pack1_ranged/pack1-4.png"
+  },
+  {
+    "index": 11,
+    "key": "SealWeapon11",
+    "label": "诺斯特拉莫恐虐镰戟",
+    "name_en": "Nostramo Terror-Glaive",
+    "file": "final/011.png",
+    "logical_size": [
+      35,
+      13
+    ],
+    "physical_size": [
+      70,
+      26
+    ],
+    "colors": 15,
+    "grip": [
+      10,
+      6
+    ],
+    "tip": [
+      33,
+      6
+    ],
+    "source_pack": "raw/pack4_blades_glaives.png",
+    "source_frame": "processed/pack4_blades_glaives/pack4-3.png"
+  },
+  {
+    "index": 12,
+    "key": "SealWeapon12",
+    "label": "努凯里亚屠夫双锯斧",
+    "name_en": "Nuceria Butcher-Axes",
+    "file": "final/012.png",
+    "logical_size": [
+      37,
+      20
+    ],
+    "physical_size": [
+      74,
+      40
+    ],
+    "colors": 15,
+    "grip": [
+      9,
+      10
+    ],
+    "tip": [
+      35,
+      10
+    ],
+    "source_pack": "raw/pack2_axes_hammers.png",
+    "source_frame": "processed/pack2_axes_hammers/pack2-4.png"
+  },
+  {
+    "index": 13,
+    "key": "SealWeapon13",
+    "label": "巴巴鲁斯瘟疫香炉镰",
+    "name_en": "Barbarus Plague-Censer",
+    "file": "final/013.png",
+    "logical_size": [
+      36,
+      22
+    ],
+    "physical_size": [
+      72,
+      44
+    ],
+    "colors": 15,
+    "grip": [
+      10,
+      7
+    ],
+    "tip": [
+      33,
+      13
+    ],
+    "source_pack": "raw/pack3_arcane_sonic.png",
+    "source_frame": "processed/pack3_arcane_sonic/pack3-2.png"
+  },
+  {
+    "index": 14,
+    "key": "SealWeapon14",
+    "label": "普罗斯佩罗星界镰杖",
+    "name_en": "Prospero Astral-Khopesh",
+    "file": "final/014.png",
+    "logical_size": [
+      36,
+      16
+    ],
+    "physical_size": [
+      72,
+      32
+    ],
+    "colors": 13,
+    "grip": [
+      9,
+      7
+    ],
+    "tip": [
+      34,
+      6
+    ],
+    "source_pack": "raw/pack3_arcane_sonic.png",
+    "source_frame": "processed/pack3_arcane_sonic/pack3-3.png"
+  },
+  {
+    "index": 15,
+    "key": "SealWeapon15",
+    "label": "克托尼亚矛尖利爪",
+    "name_en": "Cthonia Speartip-Talon",
+    "file": "final/015.png",
+    "logical_size": [
+      37,
+      17
+    ],
+    "physical_size": [
+      74,
+      34
+    ],
+    "colors": 14,
+    "grip": [
+      12,
+      8
+    ],
+    "tip": [
+      35,
+      8
+    ],
+    "source_pack": "raw/pack5_claws.png",
+    "source_frame": "processed/pack5_claws/pack5-2.png"
+  },
+  {
+    "index": 16,
+    "key": "SealWeapon16",
+    "label": "科尔基斯暗祈权杖",
+    "name_en": "Colchis Litany-Crozius",
+    "file": "final/016.png",
+    "logical_size": [
+      35,
+      19
+    ],
+    "physical_size": [
+      70,
+      38
+    ],
+    "colors": 15,
+    "grip": [
+      10,
+      9
+    ],
+    "tip": [
+      33,
+      9
+    ],
+    "source_pack": "raw/pack3_arcane_sonic.png",
+    "source_frame": "processed/pack3_arcane_sonic/pack3-4.png"
+  }
+]

@@ -1,0 +1,884 @@
+{
+  "method": "Instrumented test fixture on an isolated installation. Selected pauses in ms. Do not mix these with release stress timings.",
+  "times1": {
+    "phases": [
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 193,
+        "ms": 9.0269,
+        "bytes": 6368
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 258,
+        "ms": 5.753,
+        "bytes": 704
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 382,
+        "ms": 5.2569,
+        "bytes": 488
+      },
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 479,
+        "ms": 9.39,
+        "bytes": 145840
+      },
+      {
+        "phase": "Fixture",
+        "t": 534,
+        "ms": 14.3841,
+        "bytes": 108296
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 560,
+        "ms": 12.2748,
+        "bytes": 5864
+      },
+      {
+        "phase": "PostUpdateProjectiles",
+        "t": 666,
+        "ms": 10.8517,
+        "bytes": 1200
+      },
+      {
+        "phase": "Fixture",
+        "t": 770,
+        "ms": 0.0034,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 770,
+        "ms": 0.4065,
+        "bytes": 4664
+      },
+      {
+        "phase": "PreUpdateNPCs",
+        "t": 770,
+        "ms": 0.0119,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 770,
+        "ms": 0.3988,
+        "bytes": 1136
+      },
+      {
+        "phase": "PreUpdateGores",
+        "t": 770,
+        "ms": 0.001,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateGores",
+        "t": 770,
+        "ms": 0.0056,
+        "bytes": 584
+      },
+      {
+        "phase": "PreUpdateProjectiles",
+        "t": 770,
+        "ms": 0.0008,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateProjectiles",
+        "t": 770,
+        "ms": 16.6206,
+        "bytes": 2072
+      },
+      {
+        "phase": "PreUpdateItems",
+        "t": 770,
+        "ms": 0.0724,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateItems",
+        "t": 770,
+        "ms": 0.0128,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateDusts",
+        "t": 770,
+        "ms": 0.0007,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateDusts",
+        "t": 770,
+        "ms": 0.0354,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateTime",
+        "t": 770,
+        "ms": 0.0031,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateTime",
+        "t": 770,
+        "ms": 0.0098,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateWorld",
+        "t": 770,
+        "ms": 0.001,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 770,
+        "ms": 0.1926,
+        "bytes": 240
+      },
+      {
+        "phase": "PreUpdateInvasions",
+        "t": 770,
+        "ms": 0.0008,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateInvasions",
+        "t": 770,
+        "ms": 0.0009,
+        "bytes": 48
+      },
+      {
+        "phase": "Other",
+        "t": 770,
+        "ms": 0.0045,
+        "bytes": 48
+      },
+      {
+        "phase": "PrePlayers",
+        "t": 770,
+        "ms": 0.0303,
+        "bytes": 872
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 948,
+        "ms": 8.4333,
+        "bytes": 488
+      }
+    ],
+    "battle": {
+      "count": 1799,
+      "median": 16.614,
+      "p95": 19.227,
+      "p99": 20.505,
+      "max": 33.153,
+      "peakTick": 770,
+      "over25": 3,
+      "over50": 0
+    }
+  },
+  "times2": {
+    "delays": [
+      {
+        "t": 770,
+        "hook": "Damage",
+        "ms": 16.2009,
+        "left": 152,
+        "type": 1023,
+        "a": 1,
+        "b": 0,
+        "name": "CannonShell",
+        "active": true
+      },
+      {
+        "t": 770,
+        "hook": "Update",
+        "ms": 16.3382,
+        "left": 152,
+        "type": 1023,
+        "a": 1,
+        "b": 0,
+        "name": "CannonShell",
+        "active": true
+      }
+    ],
+    "phases": [
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 423,
+        "ms": 6.3348,
+        "bytes": 6112
+      },
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 479,
+        "ms": 8.7203,
+        "bytes": 145840
+      },
+      {
+        "phase": "Fixture",
+        "t": 534,
+        "ms": 13.7822,
+        "bytes": 108296
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 560,
+        "ms": 11.184,
+        "bytes": 5920
+      },
+      {
+        "phase": "Fixture",
+        "t": 770,
+        "ms": 0.1471,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 770,
+        "ms": 0.3205,
+        "bytes": 4664
+      },
+      {
+        "phase": "PreUpdateNPCs",
+        "t": 770,
+        "ms": 0.0012,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 770,
+        "ms": 0.36,
+        "bytes": 1136
+      },
+      {
+        "phase": "PreUpdateGores",
+        "t": 770,
+        "ms": 0.0009,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateGores",
+        "t": 770,
+        "ms": 0.0044,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateProjectiles",
+        "t": 770,
+        "ms": 0.0008,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateProjectiles",
+        "t": 770,
+        "ms": 16.6557,
+        "bytes": 2408
+      },
+      {
+        "phase": "PreUpdateItems",
+        "t": 770,
+        "ms": 0.0011,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateItems",
+        "t": 770,
+        "ms": 0.0087,
+        "bytes": 584
+      },
+      {
+        "phase": "PreUpdateDusts",
+        "t": 770,
+        "ms": 0.0008,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateDusts",
+        "t": 770,
+        "ms": 0.0328,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateTime",
+        "t": 770,
+        "ms": 0.002,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateTime",
+        "t": 770,
+        "ms": 0.0088,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateWorld",
+        "t": 770,
+        "ms": 0.0009,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 770,
+        "ms": 0.1729,
+        "bytes": 240
+      },
+      {
+        "phase": "PreUpdateInvasions",
+        "t": 770,
+        "ms": 0.0008,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateInvasions",
+        "t": 770,
+        "ms": 0.0011,
+        "bytes": 48
+      },
+      {
+        "phase": "Other",
+        "t": 770,
+        "ms": 0.0073,
+        "bytes": 48
+      },
+      {
+        "phase": "PrePlayers",
+        "t": 770,
+        "ms": 0.0332,
+        "bytes": 728
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 948,
+        "ms": 8.0525,
+        "bytes": 352
+      }
+    ],
+    "battle": {
+      "count": 1799,
+      "median": 16.609,
+      "p95": 18.832,
+      "p99": 19.937,
+      "max": 36.006,
+      "peakTick": 1091,
+      "over25": 2,
+      "over50": 0
+    }
+  },
+  "times3": {
+    "delays": [
+      {
+        "t": 770,
+        "hook": "loot",
+        "ms": 0.0405,
+        "name": "NoiseMarine",
+        "active": true,
+        "hp": -66,
+        "after": -66
+      },
+      {
+        "t": 770,
+        "hook": "checkDead",
+        "ms": 0.0779,
+        "name": "NoiseMarine",
+        "active": false,
+        "hp": -66,
+        "after": -66
+      },
+      {
+        "t": 770,
+        "hook": "strike",
+        "ms": 13.953,
+        "name": "NoiseMarine",
+        "active": false,
+        "hp": 134,
+        "after": -66
+      },
+      {
+        "t": 770,
+        "hook": "buff",
+        "ms": 0.0031,
+        "name": "NoiseMarine",
+        "active": false,
+        "hp": -66,
+        "after": -66
+      },
+      {
+        "t": 770,
+        "hook": "Damage",
+        "ms": 15.946,
+        "left": 152,
+        "type": 1023,
+        "a": 1,
+        "b": 0,
+        "name": "CannonShell",
+        "active": true
+      },
+      {
+        "t": 770,
+        "hook": "loot",
+        "ms": 0.0048,
+        "name": "NecronWarrior",
+        "active": true,
+        "hp": -182,
+        "after": -182
+      },
+      {
+        "t": 770,
+        "hook": "checkDead",
+        "ms": 0.0138,
+        "name": "NecronWarrior",
+        "active": false,
+        "hp": -182,
+        "after": -182
+      },
+      {
+        "t": 770,
+        "hook": "strike",
+        "ms": 0.0737,
+        "name": "NecronWarrior",
+        "active": false,
+        "hp": 28,
+        "after": -182
+      },
+      {
+        "t": 770,
+        "hook": "buff",
+        "ms": 0.0002,
+        "name": "NecronWarrior",
+        "active": false,
+        "hp": -182,
+        "after": -182
+      },
+      {
+        "t": 770,
+        "hook": "Update",
+        "ms": 16.16,
+        "left": 152,
+        "type": 1023,
+        "a": 1,
+        "b": 0,
+        "name": "CannonShell",
+        "active": true
+      }
+    ],
+    "phases": [
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 479,
+        "ms": 8.1966,
+        "bytes": 145840
+      },
+      {
+        "phase": "Fixture",
+        "t": 534,
+        "ms": 14.3378,
+        "bytes": 108296
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 560,
+        "ms": 12.1502,
+        "bytes": 5824
+      },
+      {
+        "phase": "Fixture",
+        "t": 770,
+        "ms": 0.1723,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 770,
+        "ms": 0.3258,
+        "bytes": 4664
+      },
+      {
+        "phase": "PreUpdateNPCs",
+        "t": 770,
+        "ms": 0.0009,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 770,
+        "ms": 0.3647,
+        "bytes": 1232
+      },
+      {
+        "phase": "PreUpdateGores",
+        "t": 770,
+        "ms": 0.0013,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateGores",
+        "t": 770,
+        "ms": 0.0051,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateProjectiles",
+        "t": 770,
+        "ms": 0.0008,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateProjectiles",
+        "t": 770,
+        "ms": 16.4375,
+        "bytes": 4624
+      },
+      {
+        "phase": "PreUpdateItems",
+        "t": 770,
+        "ms": 0.0007,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateItems",
+        "t": 770,
+        "ms": 0.0111,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateDusts",
+        "t": 770,
+        "ms": 0.005,
+        "bytes": 584
+      },
+      {
+        "phase": "PostUpdateDusts",
+        "t": 770,
+        "ms": 0.0372,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateTime",
+        "t": 770,
+        "ms": 0.0025,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateTime",
+        "t": 770,
+        "ms": 0.0079,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateWorld",
+        "t": 770,
+        "ms": 0.0012,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 770,
+        "ms": 0.1797,
+        "bytes": 240
+      },
+      {
+        "phase": "PreUpdateInvasions",
+        "t": 770,
+        "ms": 0.0813,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateInvasions",
+        "t": 770,
+        "ms": 0.0015,
+        "bytes": 48
+      },
+      {
+        "phase": "Other",
+        "t": 770,
+        "ms": 0.0041,
+        "bytes": 48
+      },
+      {
+        "phase": "PrePlayers",
+        "t": 770,
+        "ms": 0.0326,
+        "bytes": 728
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 774,
+        "ms": 6.3232,
+        "bytes": 352
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 1950,
+        "ms": 8.5299,
+        "bytes": 352
+      }
+    ],
+    "battle": {
+      "count": 1799,
+      "median": 16.581,
+      "p95": 19.52,
+      "p99": 20.606,
+      "max": 41.328,
+      "peakTick": 904,
+      "over25": 4,
+      "over50": 0
+    }
+  },
+  "times4": {
+    "delays": [
+      {
+        "t": 770,
+        "hook": "effects",
+        "ms": 0.0835,
+        "name": "NoiseMarine",
+        "active": true,
+        "hp": -6,
+        "after": -6
+      },
+      {
+        "t": 770,
+        "hook": "loot",
+        "ms": 0.0244,
+        "name": "NoiseMarine",
+        "active": true,
+        "hp": -6,
+        "after": -6
+      },
+      {
+        "t": 770,
+        "hook": "checkDead",
+        "ms": 0.1297,
+        "name": "NoiseMarine",
+        "active": false,
+        "hp": -6,
+        "after": -6
+      },
+      {
+        "t": 770,
+        "hook": "strike",
+        "ms": 0.5814,
+        "name": "NoiseMarine",
+        "active": false,
+        "hp": 172,
+        "after": -6
+      },
+      {
+        "t": 770,
+        "hook": "buff",
+        "ms": 0.0025,
+        "name": "NoiseMarine",
+        "active": false,
+        "hp": -6,
+        "after": -6
+      },
+      {
+        "t": 797,
+        "hook": "effects",
+        "ms": 13.8726,
+        "name": "FlayedOne",
+        "active": true,
+        "hp": -167,
+        "after": -167
+      },
+      {
+        "t": 797,
+        "hook": "strike",
+        "ms": 14.0901,
+        "name": "FlayedOne",
+        "active": false,
+        "hp": 59,
+        "after": -167
+      },
+      {
+        "t": 797,
+        "hook": "Damage",
+        "ms": 14.562,
+        "left": 148,
+        "type": 1023,
+        "a": 1,
+        "b": 0,
+        "name": "CannonShell",
+        "active": true
+      },
+      {
+        "t": 797,
+        "hook": "Update",
+        "ms": 14.638,
+        "left": 148,
+        "type": 1023,
+        "a": 1,
+        "b": 0,
+        "name": "CannonShell",
+        "active": true
+      }
+    ],
+    "phases": [
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 479,
+        "ms": 9.0795,
+        "bytes": 145840
+      },
+      {
+        "phase": "Fixture",
+        "t": 534,
+        "ms": 13.0918,
+        "bytes": 108088
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 560,
+        "ms": 13.2333,
+        "bytes": 5728
+      },
+      {
+        "phase": "Fixture",
+        "t": 770,
+        "ms": 0.1194,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdatePlayers",
+        "t": 770,
+        "ms": 0.2894,
+        "bytes": 4664
+      },
+      {
+        "phase": "PreUpdateNPCs",
+        "t": 770,
+        "ms": 0.0009,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateNPCs",
+        "t": 770,
+        "ms": 0.3442,
+        "bytes": 1208
+      },
+      {
+        "phase": "PreUpdateGores",
+        "t": 770,
+        "ms": 0.0009,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateGores",
+        "t": 770,
+        "ms": 0.0049,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateProjectiles",
+        "t": 770,
+        "ms": 0.0007,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateProjectiles",
+        "t": 770,
+        "ms": 1.1357,
+        "bytes": 2560
+      },
+      {
+        "phase": "PreUpdateItems",
+        "t": 770,
+        "ms": 0.0583,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateItems",
+        "t": 770,
+        "ms": 0.0097,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateDusts",
+        "t": 770,
+        "ms": 0.0051,
+        "bytes": 584
+      },
+      {
+        "phase": "PostUpdateDusts",
+        "t": 770,
+        "ms": 0.0362,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateTime",
+        "t": 770,
+        "ms": 0.0668,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateTime",
+        "t": 770,
+        "ms": 0.0649,
+        "bytes": 48
+      },
+      {
+        "phase": "PreUpdateWorld",
+        "t": 770,
+        "ms": 0.0465,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 770,
+        "ms": 0.2284,
+        "bytes": 240
+      },
+      {
+        "phase": "PreUpdateInvasions",
+        "t": 770,
+        "ms": 0.0559,
+        "bytes": 48
+      },
+      {
+        "phase": "PostUpdateInvasions",
+        "t": 770,
+        "ms": 0.0009,
+        "bytes": 48
+      },
+      {
+        "phase": "Other",
+        "t": 770,
+        "ms": 0.0054,
+        "bytes": 48
+      },
+      {
+        "phase": "PrePlayers",
+        "t": 770,
+        "ms": 0.0382,
+        "bytes": 296
+      },
+      {
+        "phase": "PostUpdateProjectiles",
+        "t": 797,
+        "ms": 14.8501,
+        "bytes": 2512
+      },
+      {
+        "phase": "PostUpdateWorld",
+        "t": 948,
+        "ms": 9.3136,
+        "bytes": 352
+      }
+    ],
+    "battle": {
+      "count": 1799,
+      "median": 16.782,
+      "p95": 19.133,
+      "p99": 20.487,
+      "max": 56.71,
+      "peakTick": 1755,
+      "over25": 4,
+      "over50": 1
+    }
+  }
+}

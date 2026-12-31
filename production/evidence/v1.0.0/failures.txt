@@ -1,0 +1,50 @@
+
+[leave the beacon, wait out cooldown and retry]
+8 EVENT None Idle 0 0 0 t=0 end=0 mask=0 site={X:0 Y:0}
+26 EVENT Hive Rally 1 5 100 t=239 end=0 mask=0 site={X:51176 Y:5280}
+265 EVENT Hive Fighting 1 5 100 t=5400 end=0 mask=0 site={X:51176 Y:5280}
+626 EVENT Hive Fighting 1 5 97 t=5039 end=0 mask=0 site={X:51176 Y:5280}
+676 EVENT Hive Lost 1 5 97 t=180 end=900 mask=0 site={X:51176 Y:5280}
+856 EVENT None Idle 1 5 97 t=0 end=720 mask=0 site={X:51176 Y:5280}
+1597 EVENT Hive Rally 1 5 100 t=239 end=0 mask=0 site={X:51176 Y:5280}
+1836 EVENT Hive Fighting 1 5 100 t=5400 end=0 mask=0 site={X:51176 Y:5280}
+1917 done
+
+[six bosses, two recoveries each]
+92 BEGIN NecronOverlord retry=False life=8500 held=王朝冠冕
+261 LOSS NecronOverlord method=death adds=1 shots=1
+416 RECOVER NecronOverlord retry=False flags=0 alive=False adds=0 shots=0 loot=False
+632 BEGIN NecronOverlord retry=True life=8500 held=王朝冠冕
+678 LOSS NecronOverlord method=distance adds=1 shots=0
+833 RECOVER NecronOverlord retry=True flags=0 alive=False adds=0 shots=0 loot=False
+964 BEGIN HiveTyrant retry=False life=7600 held=虫巢獠牙
+1133 LOSS HiveTyrant method=death adds=3 shots=3
+1288 RECOVER HiveTyrant retry=False flags=0 alive=False adds=0 shots=0 loot=False
+1504 BEGIN HiveTyrant retry=True life=7600 held=虫巢獠牙
+1550 LOSS HiveTyrant method=distance adds=0 shots=0
+1705 RECOVER HiveTyrant retry=True flags=0 alive=False adds=0 shots=0 loot=False
+1836 BEGIN Bloodthirster retry=False life=11400 held=鲜血战印
+2060 LOSS Bloodthirster method=death adds=0 shots=5
+2215 RECOVER Bloodthirster retry=False flags=0 alive=False adds=0 shots=0 loot=False
+2431 BEGIN Bloodthirster retry=True life=11400 held=鲜血战印
+2477 LOSS Bloodthirster method=distance adds=0 shots=0
+2632 RECOVER Bloodthirster retry=True flags=0 alive=False adds=0 shots=0 loot=False
+2763 BEGIN GreatUncleanOne retry=False life=13200 held=瘟疫香炉
+2932 LOSS GreatUncleanOne method=death adds=0 shots=10
+3087 RECOVER GreatUncleanOne retry=False flags=0 alive=False adds=0 shots=0 loot=False
+3303 BEGIN GreatUncleanOne retry=True life=13200 held=瘟疫香炉
+3349 LOSS GreatUncleanOne method=distance adds=0 shots=0
+3504 RECOVER GreatUncleanOne retry=True flags=0 alive=False adds=0 shots=0 loot=False
+3635 BEGIN LordOfChange retry=False life=9850 held=万变之眼
+3804 LOSS LordOfChange method=death adds=2 shots=6
+3959 RECOVER LordOfChange retry=False flags=0 alive=False adds=0 shots=0 loot=False
+4175 BEGIN LordOfChange retry=True life=9850 held=万变之眼
+4221 LOSS LordOfChange method=distance adds=0 shots=0
+4376 RECOVER LordOfChange retry=True flags=0 alive=False adds=0 shots=0 loot=False
+4507 BEGIN KeeperOfSecrets retry=False life=10100 held=诱惑宝珠
+4773 LOSS KeeperOfSecrets method=death adds=0 shots=3
+4928 RECOVER KeeperOfSecrets retry=False flags=0 alive=False adds=0 shots=0 loot=False
+5144 BEGIN KeeperOfSecrets retry=True life=10100 held=诱惑宝珠
+5190 LOSS KeeperOfSecrets method=distance adds=0 shots=0
+5345 RECOVER KeeperOfSecrets retry=True flags=0 alive=False adds=0 shots=0 loot=False
+5345 done

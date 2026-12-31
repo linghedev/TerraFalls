@@ -1,0 +1,1837 @@
+{
+  "version": "1.2.0",
+  "tModLoader": "2026.10.3.1",
+  "mod_sha256": "b6f6d64b8d5014994f4aa5bf24dabaccb81116f40eb148748757e122cfee09e6",
+  "bytes": 6021240,
+  "platform": "macOS",
+  "scope": [
+    "Isolated worlds and players. Co-op used a local dedicated server plus Chinese and English clients.",
+    "The combat run uses late-game equipment, a flat arena, scripted inputs and in-game potions. No forced immunity or direct strikes.",
+    "The outdoors run invokes the actual command handlers on generated terrain. No flattening or forced camera. Only one test world.",
+    "Other regression probes include assisted damage and immunity for timing and coverage.",
+    "The Oath matrix combines live game hooks with controlled state. It is not 24 full campaign runs.",
+    "Checks overlap between locales and repeat runs. Counts describe assertions within each run.",
+    "No WAN latency, other mods, Windows or Linux, human balance or frame-rate certification."
+  ],
+  "runs": {
+    "outdoors": {
+      "passed": true,
+      "check_count": 11,
+      "checks": {
+        "outdoors": [
+          "natural_new_character",
+          "quick_b_complete",
+          "quick_b_repeat",
+          "natural_a_omen",
+          "natural_a_skip",
+          "natural_a_stop",
+          "natural_c_omen",
+          "natural_c_skip",
+          "natural_c_stop",
+          "natural_topology",
+          "natural_return"
+        ]
+      },
+      "natural_ground": {
+        "offsetTiles": 0,
+        "candidates": 1,
+        "surfaceY": 292,
+        "leftPostOffsetPixels": 0,
+        "rightPostOffsetPixels": -16,
+        "topologyCells": 4753,
+        "changed": 0,
+        "victories": 0
+      }
+    },
+    "sustained": {
+      "passed": true,
+      "check_count": 7,
+      "checks": {
+        "sustained": [
+          "combat_formal_victory",
+          "combat_quota",
+          "combat_wave_fire",
+          "combat_boss_projectiles",
+          "combat_shatter_mirror",
+          "combat_single_trophy",
+          "continuous_fire"
+        ]
+      },
+      "sustained": {
+        "defenseTicks": 562,
+        "duelTicks": 1786,
+        "quota": 10,
+        "credited": 10,
+        "incoming": 55,
+        "minimumLife": 500,
+        "finalLife": 533,
+        "potions": 0,
+        "bossHits": 102,
+        "bossProjectileDamage": 14023,
+        "mirrorBroken": true,
+        "knightPiloted": false,
+        "newRewards": 1,
+        "retaps": 0,
+        "holdTicks": 1786,
+        "duelShots": 106,
+        "longestGap": 17,
+        "sources": {
+          "FieldRay": 18637
+        },
+        "fired": {
+          "FieldRay": 140,
+          "ThrusterDashWake": 6
+        }
+      }
+    },
+    "front": {
+      "passed": true,
+      "check_count": 81,
+      "checks": {
+        "single": [
+          "chapter_world_contract",
+          "frontcheck_registry",
+          "single_language",
+          "initial_clean_state",
+          "formal_assist_downgrade",
+          "away_pause_resume_timeout",
+          "away_lost_clean",
+          "practice_a_and_stop",
+          "practice_c_no_formal_record",
+          "formal_a_lifecycle",
+          "formal_a_descent_360",
+          "formal_a_boss_lord_of_change",
+          "formal_a_gaze_target_and_breach",
+          "formal_a_victory_and_prism_drop",
+          "formal_a_stills",
+          "formal_a_terrain_and_time_intact",
+          "formal_c_lifecycle",
+          "formal_c_descent_360",
+          "formal_c_boss_hive_tyrant",
+          "formal_c_mech_borrow_once",
+          "formal_c_victory_and_mortar_drop",
+          "formal_c_stills",
+          "formal_c_terrain_and_time_intact",
+          "single_final_terrain_intact"
+        ],
+        "single_reload": [
+          "reload_both_world_victories",
+          "reload_no_transient_scene"
+        ],
+        "duo.Host": [
+          "duo_host_chapter_world_contract",
+          "duo_host_players_joined",
+          "duo_host_chapter_c_lifecycle",
+          "duo_host_c_descent_360",
+          "duo_host_c_boss_hive_tyrant",
+          "duo_host_c_mech_borrow_once",
+          "duo_host_c_second_pilot",
+          "duo_host_c_victory_and_mortar_drop",
+          "duo_host_chapter_a_lifecycle",
+          "duo_host_a_descent_360",
+          "duo_host_a_boss_lord_of_change",
+          "duo_host_a_gaze_and_breach",
+          "duo_host_a_victory_and_prism_ground",
+          "duo_host_terrain_and_time_intact"
+        ],
+        "duo.P1": [
+          "duo_client_chapter_world_contract",
+          "duo_client_language",
+          "duo_p1_mp_cmd_guard",
+          "duo_p1_chapter_c_lifecycle",
+          "duo_p1_c_descent_360",
+          "duo_p1_c_boss_hive_tyrant",
+          "duo_p1_c_mech_borrow_once",
+          "duo_p1_c_victory_and_mortar",
+          "duo_p1_c_stills",
+          "duo_p1_chapter_a_lifecycle",
+          "duo_p1_a_descent_360",
+          "duo_p1_a_boss_lord_of_change",
+          "duo_p1_a_gaze_and_breach",
+          "duo_p1_a_victory_and_prism_ground",
+          "duo_p1_a_stills"
+        ],
+        "duo.P2": [
+          "duo_client_chapter_world_contract",
+          "duo_client_language",
+          "duo_p2_same_chapter_c_sync",
+          "duo_p2_c_descent_360",
+          "duo_p2_busy_mutex_and_stop_guard",
+          "duo_p2_c_key_without_fang",
+          "duo_p2_c_boss_and_remote_mech",
+          "duo_p2_c_victory_sync",
+          "duo_p2_c_stills",
+          "duo_p2_chapter_a_lifecycle",
+          "duo_p2_a_descent_360",
+          "duo_p2_a_boss_lord_of_change",
+          "duo_p2_a_gaze_and_breach",
+          "duo_p2_a_victory_and_prism_ground",
+          "duo_p2_a_stills"
+        ],
+        "duo.cross": [
+          "duo_cross_languages",
+          "duo_cross_c_same_story",
+          "duo_cross_c_same_center",
+          "duo_cross_c_descent_360",
+          "duo_cross_a_same_story",
+          "duo_cross_a_same_center",
+          "duo_cross_a_descent_360",
+          "duo_cross_a_gaze_target_sync",
+          "duo_cross_a_breach_sync",
+          "duo_cross_victories_sync",
+          "duo_cross_trophies_single_drop"
+        ]
+      },
+      "probe_free_seconds_after_entry": 10.15
+    },
+    "front_en": {
+      "passed": true,
+      "check_count": 26,
+      "checks": {
+        "single": [
+          "chapter_world_contract",
+          "frontcheck_registry",
+          "single_language",
+          "initial_clean_state",
+          "formal_assist_downgrade",
+          "away_pause_resume_timeout",
+          "away_lost_clean",
+          "practice_a_and_stop",
+          "practice_c_no_formal_record",
+          "formal_a_lifecycle",
+          "formal_a_descent_360",
+          "formal_a_boss_lord_of_change",
+          "formal_a_gaze_target_and_breach",
+          "formal_a_victory_and_prism_drop",
+          "formal_a_stills",
+          "formal_a_terrain_and_time_intact",
+          "formal_c_lifecycle",
+          "formal_c_descent_360",
+          "formal_c_boss_hive_tyrant",
+          "formal_c_mech_borrow_once",
+          "formal_c_victory_and_mortar_drop",
+          "formal_c_stills",
+          "formal_c_terrain_and_time_intact",
+          "single_final_terrain_intact"
+        ],
+        "single_reload": [
+          "reload_both_world_victories",
+          "reload_no_transient_scene"
+        ]
+      }
+    },
+    "duo": {
+      "passed": true,
+      "check_count": 55,
+      "checks": {
+        "duo.Host": [
+          "duo_host_chapter_world_contract",
+          "duo_host_players_joined",
+          "duo_host_chapter_c_lifecycle",
+          "duo_host_c_descent_360",
+          "duo_host_c_boss_hive_tyrant",
+          "duo_host_c_mech_borrow_once",
+          "duo_host_c_second_pilot",
+          "duo_host_c_victory_and_mortar_drop",
+          "duo_host_chapter_a_lifecycle",
+          "duo_host_a_descent_360",
+          "duo_host_a_boss_lord_of_change",
+          "duo_host_a_gaze_and_breach",
+          "duo_host_a_victory_and_prism_ground",
+          "duo_host_terrain_and_time_intact"
+        ],
+        "duo.P1": [
+          "duo_client_chapter_world_contract",
+          "duo_client_language",
+          "duo_p1_mp_cmd_guard",
+          "duo_p1_chapter_c_lifecycle",
+          "duo_p1_c_descent_360",
+          "duo_p1_c_boss_hive_tyrant",
+          "duo_p1_c_mech_borrow_once",
+          "duo_p1_c_victory_and_mortar",
+          "duo_p1_c_stills",
+          "duo_p1_chapter_a_lifecycle",
+          "duo_p1_a_descent_360",
+          "duo_p1_a_boss_lord_of_change",
+          "duo_p1_a_gaze_and_breach",
+          "duo_p1_a_victory_and_prism_ground",
+          "duo_p1_a_stills"
+        ],
+        "duo.P2": [
+          "duo_client_chapter_world_contract",
+          "duo_client_language",
+          "duo_p2_same_chapter_c_sync",
+          "duo_p2_c_descent_360",
+          "duo_p2_busy_mutex_and_stop_guard",
+          "duo_p2_c_key_without_fang",
+          "duo_p2_c_boss_and_remote_mech",
+          "duo_p2_c_victory_sync",
+          "duo_p2_c_stills",
+          "duo_p2_chapter_a_lifecycle",
+          "duo_p2_a_descent_360",
+          "duo_p2_a_boss_lord_of_change",
+          "duo_p2_a_gaze_and_breach",
+          "duo_p2_a_victory_and_prism_ground",
+          "duo_p2_a_stills"
+        ],
+        "duo.cross": [
+          "duo_cross_languages",
+          "duo_cross_c_same_story",
+          "duo_cross_c_same_center",
+          "duo_cross_c_descent_360",
+          "duo_cross_a_same_story",
+          "duo_cross_a_same_center",
+          "duo_cross_a_descent_360",
+          "duo_cross_a_gaze_target_sync",
+          "duo_cross_a_breach_sync",
+          "duo_cross_victories_sync",
+          "duo_cross_trophies_single_drop"
+        ]
+      }
+    },
+    "combat": {
+      "passed": true,
+      "check_count": 12,
+      "checks": {
+        "combat_a": [
+          "combat_formal_victory",
+          "combat_quota",
+          "combat_wave_fire",
+          "combat_boss_projectiles",
+          "combat_shatter_mirror",
+          "combat_single_trophy"
+        ],
+        "combat_c": [
+          "combat_formal_victory",
+          "combat_quota",
+          "combat_wave_fire",
+          "combat_boss_projectiles",
+          "combat_knight_cannon",
+          "combat_single_trophy"
+        ]
+      },
+      "combat_a": {
+        "defenseTicks": 551,
+        "duelTicks": 2077,
+        "quota": 10,
+        "credited": 10,
+        "incoming": 174,
+        "minimumLife": 426,
+        "finalLife": 428,
+        "potions": 0,
+        "bossHits": 114,
+        "bossProjectileDamage": 14108,
+        "mirrorBroken": true,
+        "knightPiloted": false,
+        "newRewards": 1,
+        "retaps": 3,
+        "sources": {
+          "FieldRay": 18255
+        },
+        "fired": {
+          "FieldRay": 138,
+          "ThrusterDashWake": 7
+        }
+      },
+      "combat_c": {
+        "defenseTicks": 646,
+        "duelTicks": 2034,
+        "quota": 15,
+        "credited": 15,
+        "incoming": 42,
+        "minimumLife": 435,
+        "finalLife": 439,
+        "potions": 0,
+        "bossHits": 75,
+        "bossProjectileDamage": 13201,
+        "mirrorBroken": false,
+        "knightPiloted": true,
+        "newRewards": 1,
+        "retaps": 1,
+        "sources": {
+          "FieldRay": 3188,
+          "CannonShell": 14432,
+          "SupportRocket": 1347,
+          "SupportPulse": 1932
+        },
+        "fired": {
+          "FieldRay": 18,
+          "SupportPulse": 84,
+          "SupportRocket": 18,
+          "CannonShell": 65
+        }
+      }
+    },
+    "oath": {
+      "passed": true,
+      "check_count": 32,
+      "checks": {
+        "single": [
+          "registry_counterplay_trophies",
+          "counterplay_unarmored_guard",
+          "counterplay_evade_displacement_cooldown",
+          "counterplay_evade_8way_diagonal",
+          "counterplay_evade_wall_collision",
+          "counterplay_parry_success",
+          "counterplay_parry_riposte_damage",
+          "counterplay_parry_whiff_window",
+          "counterplay_terminator_preserves_ironhalo",
+          "oath_initial_state",
+          "oath_trial_no_progress_and_taint_guard",
+          "oath_partial_progress_and_switch_preserve",
+          "oath_completion_and_public_api",
+          "oath_reward_effects_active",
+          "oath_switch_armor_and_save_isolation",
+          "oath_codex_k_menu_screenshot",
+          "trophy_vigil_prism_lmb_rmb",
+          "trophy_brood_mortar_lmb_rmb",
+          "trophy_oath_glaive_lmb_rmb",
+          "arena_cleanup_isolation"
+        ],
+        "single_reload": [
+          "reload_only_earned_oath"
+        ],
+        "duo.Host": [
+          "duo_host_players_joined",
+          "duo_host_counterplay_pkt91",
+          "duo_host_oaths_pkt92",
+          "duo_host_trophies_and_damage_sync"
+        ],
+        "duo.P1": [
+          "duo_client_connection_and_mp_guard",
+          "duo_client_counterplay_pkt91",
+          "duo_p1_oath_pkt92_sync",
+          "duo_client_trophies_sync"
+        ],
+        "duo.P2": [
+          "duo_client_connection_and_mp_guard",
+          "duo_client_counterplay_pkt91",
+          "duo_client_trophies_sync"
+        ]
+      }
+    },
+    "oath_en": {
+      "passed": true,
+      "check_count": 21,
+      "checks": {
+        "single": [
+          "registry_counterplay_trophies",
+          "counterplay_unarmored_guard",
+          "counterplay_evade_displacement_cooldown",
+          "counterplay_evade_8way_diagonal",
+          "counterplay_evade_wall_collision",
+          "counterplay_parry_success",
+          "counterplay_parry_riposte_damage",
+          "counterplay_parry_whiff_window",
+          "counterplay_terminator_preserves_ironhalo",
+          "oath_initial_state",
+          "oath_trial_no_progress_and_taint_guard",
+          "oath_partial_progress_and_switch_preserve",
+          "oath_completion_and_public_api",
+          "oath_reward_effects_active",
+          "oath_switch_armor_and_save_isolation",
+          "oath_codex_k_menu_screenshot",
+          "trophy_vigil_prism_lmb_rmb",
+          "trophy_brood_mortar_lmb_rmb",
+          "trophy_oath_glaive_lmb_rmb",
+          "arena_cleanup_isolation"
+        ],
+        "single_reload": [
+          "reload_only_earned_oath"
+        ]
+      }
+    },
+    "matrix": {
+      "passed": true,
+      "check_count": 69,
+      "checks": {
+        "matrix": [
+          "oath_judge_00_DarkAngels",
+          "oath_judge_01_WhiteScars",
+          "oath_judge_02_SpaceWolves",
+          "oath_judge_03_ImperialFists",
+          "oath_judge_04_BloodAngels",
+          "oath_judge_05_IronHands",
+          "oath_judge_06_Ultramarines",
+          "oath_judge_07_Salamanders",
+          "oath_judge_08_RavenGuard",
+          "oath_judge_09_EmperorsChildren",
+          "oath_judge_10_IronWarriors",
+          "oath_judge_11_NightLords",
+          "oath_judge_12_WorldEaters",
+          "oath_judge_13_DeathGuard",
+          "oath_judge_14_ThousandSons",
+          "oath_judge_15_SonsOfHorus",
+          "oath_judge_16_WordBearers",
+          "oath_judge_17_AlphaLegion",
+          "oath_judge_18_BlackTemplars",
+          "oath_judge_19_GreyKnights",
+          "oath_judge_20_Deathwatch",
+          "oath_judge_21_BlackLegion",
+          "oath_judge_22_BloodRavens",
+          "oath_judge_23_Carcharodons",
+          "oath_matrix_24_complete",
+          "trait_baseline_and_honor_seed",
+          "oath_trait_00_DarkAngels",
+          "oath_trait_01_WhiteScars",
+          "oath_trait_02_SpaceWolves",
+          "oath_trait_03_ImperialFists",
+          "oath_trait_04_BloodAngels",
+          "oath_trait_05_IronHands",
+          "oath_trait_06_Ultramarines",
+          "oath_trait_07_Salamanders",
+          "oath_trait_08_RavenGuard",
+          "oath_trait_09_EmperorsChildren",
+          "oath_trait_10_IronWarriors",
+          "oath_trait_11_NightLords",
+          "oath_trait_12_WorldEaters",
+          "oath_trait_13_DeathGuard",
+          "oath_trait_14_ThousandSons",
+          "oath_trait_15_SonsOfHorus",
+          "oath_trait_16_WordBearers",
+          "oath_trait_17_AlphaLegion",
+          "oath_trait_18_BlackTemplars",
+          "oath_trait_19_GreyKnights",
+          "oath_trait_20_Deathwatch",
+          "oath_trait_21_BlackLegion",
+          "oath_trait_22_BloodRavens",
+          "oath_trait_23_Carcharodons",
+          "trait_matrix_24_complete",
+          "armor_astartes_full_enables_trait",
+          "armor_terminator_full_enables_trait",
+          "armor_unequip_helmet_disables_trait",
+          "armor_unequip_all_disables_trait",
+          "armor_scout_set_disables_trait",
+          "armor_mixed_suit_disables_trait",
+          "armor_reequip_restores_trait",
+          "trait_follows_legion_switch",
+          "trait_inactive_on_unhonored_legion",
+          "da_heat_control_unhonored_melts",
+          "da_heat_honored_mitigates_below_threshold",
+          "da_heat_honored_melts_above_mitigated_threshold",
+          "da_heat_terminator_mitigates_threshold",
+          "da_heat_unequipped_loses_mitigation",
+          "da_heat_switched_legion_loses_mitigation",
+          "da_heat_non_overcharge_clamps_without_meltdown",
+          "oath_trial_taint_blocks_after_exit",
+          "oath_tagcompound_roundtrip"
+        ]
+      },
+      "legionJudgments": [
+        {
+          "id": 0,
+          "legion": "DarkAngels",
+          "scope": "live_combat_hook",
+          "target": 12,
+          "passed": true
+        },
+        {
+          "id": 1,
+          "legion": "WhiteScars",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 2,
+          "legion": "SpaceWolves",
+          "scope": "live_combat_hook",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 3,
+          "legion": "ImperialFists",
+          "scope": "live_combat_hook",
+          "target": 15,
+          "passed": true
+        },
+        {
+          "id": 4,
+          "legion": "BloodAngels",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 12,
+          "passed": true
+        },
+        {
+          "id": 5,
+          "legion": "IronHands",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 10,
+          "passed": true
+        },
+        {
+          "id": 6,
+          "legion": "Ultramarines",
+          "scope": "internal_api_reflection",
+          "target": 1,
+          "passed": true
+        },
+        {
+          "id": 7,
+          "legion": "Salamanders",
+          "scope": "live_combat_hook",
+          "target": 16,
+          "passed": true
+        },
+        {
+          "id": 8,
+          "legion": "RavenGuard",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 9,
+          "legion": "EmperorsChildren",
+          "scope": "live_combat_hook",
+          "target": 10,
+          "passed": true
+        },
+        {
+          "id": 10,
+          "legion": "IronWarriors",
+          "scope": "live_combat_hook",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 11,
+          "legion": "NightLords",
+          "scope": "internal_api_reflection",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 12,
+          "legion": "WorldEaters",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 13,
+          "legion": "DeathGuard",
+          "scope": "live_combat_hook",
+          "target": 16,
+          "passed": true
+        },
+        {
+          "id": 14,
+          "legion": "ThousandSons",
+          "scope": "live_combat_hook",
+          "target": 16,
+          "passed": true
+        },
+        {
+          "id": 15,
+          "legion": "SonsOfHorus",
+          "scope": "live_combat_hook",
+          "target": 8,
+          "passed": true
+        },
+        {
+          "id": 16,
+          "legion": "WordBearers",
+          "scope": "internal_api_reflection",
+          "target": 12,
+          "passed": true
+        },
+        {
+          "id": 17,
+          "legion": "AlphaLegion",
+          "scope": "live_combat_hook",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 18,
+          "legion": "BlackTemplars",
+          "scope": "live_combat_hook",
+          "target": 14,
+          "passed": true
+        },
+        {
+          "id": 19,
+          "legion": "GreyKnights",
+          "scope": "live_combat_hook",
+          "target": 15,
+          "passed": true
+        },
+        {
+          "id": 20,
+          "legion": "Deathwatch",
+          "scope": "live_combat_hook",
+          "target": 15,
+          "passed": true
+        },
+        {
+          "id": 21,
+          "legion": "BlackLegion",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 2,
+          "passed": true
+        },
+        {
+          "id": 22,
+          "legion": "BloodRavens",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 12,
+          "passed": true
+        },
+        {
+          "id": 23,
+          "legion": "Carcharodons",
+          "scope": "controlled_state_plus_real_judgment",
+          "target": 14,
+          "passed": true
+        }
+      ],
+      "legionTraits": [
+        {
+          "id": 0,
+          "legion": "DarkAngels",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 1,
+          "legion": "WhiteScars",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 2,
+          "legion": "SpaceWolves",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 3,
+          "legion": "ImperialFists",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 4,
+          "legion": "BloodAngels",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 5,
+          "legion": "IronHands",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 6,
+          "legion": "Ultramarines",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 7,
+          "legion": "Salamanders",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 8,
+          "legion": "RavenGuard",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 9,
+          "legion": "EmperorsChildren",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 10,
+          "legion": "IronWarriors",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 11,
+          "legion": "NightLords",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 12,
+          "legion": "WorldEaters",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 13,
+          "legion": "DeathGuard",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 14,
+          "legion": "ThousandSons",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 15,
+          "legion": "SonsOfHorus",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 16,
+          "legion": "WordBearers",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 17,
+          "legion": "AlphaLegion",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 18,
+          "legion": "BlackTemplars",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 19,
+          "legion": "GreyKnights",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 20,
+          "legion": "Deathwatch",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 21,
+          "legion": "BlackLegion",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 22,
+          "legion": "BloodRavens",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        },
+        {
+          "id": 23,
+          "legion": "Carcharodons",
+          "scope": "controlled_state_plus_real_judgment",
+          "passed": true
+        }
+      ]
+    },
+    "keys": {
+      "passed": true,
+      "check_count": 29,
+      "checks": {
+        "clean_tristate": [
+          "combat_labels_fresh",
+          "clean_first_launch_labels",
+          "clean_codex_toggle_K",
+          "clean_art_cast_G",
+          "clean_debug_toggle_O",
+          "clean_eject_V",
+          "combat_labels_rebound",
+          "rebind_labels",
+          "rebind_old_defaults_blocked_GKO",
+          "rebind_new_keys_FHP_work",
+          "rebind_walker_old_V_blocked",
+          "rebind_walker_new_B_ejects",
+          "rebind_mouse3",
+          "rebind_mouse3_blocks_G",
+          "rebind_gamepad_RightShoulder",
+          "combat_labels_cleared",
+          "cleared_labels_unbound",
+          "cleared_defaults_and_old_blocked",
+          "cleared_kb_blocks_G_with_gamepad_bound",
+          "cleared_kb_gamepad_still_triggers",
+          "combat_labels_reset",
+          "reset_to_default_labels",
+          "reset_to_default_single_toggle_K",
+          "no_input_profiles_mutation"
+        ],
+        "mixed_json": [
+          "combat_labels_mixed",
+          "mixed_json_labels",
+          "mixed_json_input_matrix",
+          "mixed_json_custom_J_works",
+          "no_input_profiles_mutation"
+        ]
+      }
+    },
+    "wrath": {
+      "passed": true,
+      "check_count": 53,
+      "checks": {
+        "single": [
+          "visual_options",
+          "registry_localization",
+          "ui_manual_zh",
+          "ui_debug_wrath_zh",
+          "armor_scout",
+          "armor_astartes_donning",
+          "backpack_jumpjets",
+          "backpack_dash",
+          "backpack_dive",
+          "armor_terminator_donning",
+          "armor_terminator_ironhalo",
+          "arsenal_chainsword_combo",
+          "arsenal_chainsword_saw",
+          "arsenal_chainsword_ripper",
+          "arsenal_bolter_primary",
+          "arsenal_bolter_rmb_burst",
+          "arsenal_bolter_low_ammo",
+          "arsenal_hammer_charge",
+          "arsenal_hammer_leap",
+          "arsenal_plasma_heat",
+          "walker_dreadnought",
+          "walker_knight",
+          "support_supply_drop",
+          "support_airstrike",
+          "support_orbital_multistage",
+          "access_full_bag_refusal",
+          "access_safe_loadout_equip_guard",
+          "access_auto_equip_and_world_safe",
+          "legions_keybind_and_ui",
+          "legions_unarmored_guard",
+          "legions_sample_art_cast",
+          "legions_rank_preview_isolated",
+          "legions_test_cast_isolated",
+          "arena_cleanup_isolation"
+        ],
+        "duo.Host": [
+          "duo_host_players_joined",
+          "duo_host_combat_damage",
+          "duo_host_armor_dash_pkt80",
+          "duo_host_legions_net_pkt83",
+          "duo_host_walkers_sync",
+          "duo_host_support_sync"
+        ],
+        "duo.P1": [
+          "duo_client_lang_and_mp_guard",
+          "duo_p1_jumppack",
+          "duo_client_armor_dash_pkt80",
+          "duo_client_legions_net_pkt83",
+          "duo_client_arsenal",
+          "duo_client_walkers_sync",
+          "duo_client_support_sync"
+        ],
+        "duo.P2": [
+          "duo_client_lang_and_mp_guard",
+          "duo_client_armor_dash_pkt80",
+          "duo_client_legions_net_pkt83",
+          "duo_client_arsenal",
+          "duo_client_walkers_sync",
+          "duo_client_support_sync"
+        ]
+      },
+      "probe_free_seconds_after_entry": 10.17
+    },
+    "night": {
+      "passed": true,
+      "check_count": 34,
+      "checks": {
+        "single": [
+          "visual_options",
+          "registry_localization",
+          "ui_manual_zh",
+          "ui_debug_wrath_zh",
+          "armor_scout",
+          "armor_astartes_donning",
+          "backpack_jumpjets",
+          "backpack_dash",
+          "backpack_dive",
+          "armor_terminator_donning",
+          "armor_terminator_ironhalo",
+          "arsenal_chainsword_combo",
+          "arsenal_chainsword_saw",
+          "arsenal_chainsword_ripper",
+          "arsenal_bolter_primary",
+          "arsenal_bolter_rmb_burst",
+          "arsenal_bolter_low_ammo",
+          "arsenal_hammer_charge",
+          "arsenal_hammer_leap",
+          "arsenal_plasma_heat",
+          "walker_dreadnought",
+          "walker_knight",
+          "support_supply_drop",
+          "support_airstrike",
+          "support_orbital_multistage",
+          "access_full_bag_refusal",
+          "access_safe_loadout_equip_guard",
+          "access_auto_equip_and_world_safe",
+          "legions_keybind_and_ui",
+          "legions_unarmored_guard",
+          "legions_sample_art_cast",
+          "legions_rank_preview_isolated",
+          "legions_test_cast_isolated",
+          "arena_cleanup_isolation"
+        ]
+      }
+    },
+    "legions": {
+      "passed": true,
+      "check_count": 109,
+      "checks": {
+        "main_zh": [
+          "art_day_standard",
+          "keybinds_registered_no_conflict",
+          "localization_zh-Hans",
+          "fresh_character_baseline",
+          "gate_unarmored_blocked",
+          "gate_partial_armor_blocked",
+          "gate_scout_armor_blocked",
+          "tactical_hud_top_left_dock",
+          "default_astartes_ultramarines_cast",
+          "default_ultramarines_hit_buff_cd",
+          "terminator_armor_cd_reduction",
+          "terminator_armor_damage_boost",
+          "codex_ui_open_hides_hud",
+          "codex_trial_unlock_24",
+          "codex_active_chat_stays_open",
+          "codex_modal_mutual_exclusion",
+          "codex_ui_close",
+          "keybind_default_display_zh",
+          "keybind_default_response_G_K_fresh",
+          "keybind_custom_display_zh",
+          "keybind_custom_old_defaults_ignored",
+          "keybind_custom_response_F_H",
+          "keybind_cleared_display_zh",
+          "keybind_cleared_blocks_defaults",
+          "keybind_uninitialized_safe_display",
+          "keybind_uninitialized_safe_fallback",
+          "trial_locked_legion_rank3_no_xp_write",
+          "trial_exit_mask_and_xp_clean",
+          "trial_exit_selection_restored_and_castable",
+          "trial_exit_clears_delayed_residue",
+          "legion_set_locked_rejected",
+          "sweep_all_24_legions",
+          "sweep24_trial_zero_xp_pollution",
+          "bt_chainsword_lmb_zeal_slash",
+          "bt_chainsword_rmb_zeal_slash",
+          "bt_thunderhammer_charge_no_early_zeal",
+          "bt_thunderhammer_release_zeal_slash",
+          "blink_flat_y5_all3",
+          "blink_flat_y18_all3",
+          "blink_no_wall_clip_all3",
+          "blink_no_lava_entry_all3",
+          "target_filter_town_and_critter_safe",
+          "proving_ground_blocks_cast",
+          "armor_removal_blocks_new_cast",
+          "armor_removal_ironhands_immediate_cancel",
+          "armor_removal_imperialfists_shield_cancel",
+          "pre_trial_real_cast",
+          "trial_other_starter_autosave",
+          "trial_real_cooldown_advances"
+        ],
+        "switch_beta": [
+          "character_switch_clean_isolation",
+          "character_switch_beta_can_cast_default",
+          "character_switch_beta_hits_enemy"
+        ],
+        "reload_alpha": [
+          "reload_debug_unlock_reset",
+          "reload_cooldown_persisted",
+          "reload_unlocked_mask_clean",
+          "reload_selected_legion_valid_and_castable",
+          "reload_no_locked_trial_xp_or_rank"
+        ],
+        "codex_en": [
+          "keybinds_registered_no_conflict",
+          "localization_en-US",
+          "keybind_display_en_all_states"
+        ],
+        "night_zh": [
+          "art_night_reduced",
+          "keybinds_registered_no_conflict",
+          "localization_zh-Hans",
+          "fresh_character_baseline",
+          "gate_unarmored_blocked",
+          "gate_partial_armor_blocked",
+          "gate_scout_armor_blocked",
+          "tactical_hud_top_left_dock",
+          "default_astartes_ultramarines_cast",
+          "default_ultramarines_hit_buff_cd",
+          "terminator_armor_cd_reduction",
+          "terminator_armor_damage_boost",
+          "codex_ui_open_hides_hud",
+          "codex_trial_unlock_24",
+          "codex_active_chat_stays_open",
+          "codex_modal_mutual_exclusion",
+          "codex_ui_close",
+          "keybind_default_display_zh",
+          "keybind_default_response_G_K_fresh",
+          "keybind_custom_display_zh",
+          "keybind_custom_old_defaults_ignored",
+          "keybind_custom_response_F_H",
+          "keybind_cleared_display_zh",
+          "keybind_cleared_blocks_defaults",
+          "keybind_uninitialized_safe_display",
+          "keybind_uninitialized_safe_fallback",
+          "trial_locked_legion_rank3_no_xp_write",
+          "trial_exit_mask_and_xp_clean",
+          "trial_exit_selection_restored_and_castable",
+          "trial_exit_clears_delayed_residue",
+          "legion_set_locked_rejected",
+          "sweep_all_24_legions",
+          "sweep24_trial_zero_xp_pollution",
+          "bt_chainsword_lmb_zeal_slash",
+          "bt_chainsword_rmb_zeal_slash",
+          "bt_thunderhammer_charge_no_early_zeal",
+          "bt_thunderhammer_release_zeal_slash",
+          "blink_flat_y5_all3",
+          "blink_flat_y18_all3",
+          "blink_no_wall_clip_all3",
+          "blink_no_lava_entry_all3",
+          "target_filter_town_and_critter_safe",
+          "proving_ground_blocks_cast",
+          "armor_removal_blocks_new_cast",
+          "armor_removal_ironhands_immediate_cancel",
+          "armor_removal_imperialfists_shield_cancel",
+          "pre_trial_real_cast",
+          "trial_other_starter_autosave",
+          "trial_real_cooldown_advances"
+        ]
+      }
+    },
+    "legacy": {
+      "passed": true,
+      "check_count": 25,
+      "checks": {
+        "legacy_fort": [
+          "legacy_campaign_9_of_9",
+          "legacy_equipment_recognized",
+          "legacy_power_armor_recognized",
+          "legacy_natural_unlock_24_of_24",
+          "non_starter_chapter_selected",
+          "non_starter_cast_and_combat_hit",
+          "natural_mastery_growth_earned",
+          "disk_tplr_updated_after_save",
+          "legacy_sources_untouched"
+        ],
+        "reload_fort": [
+          "reload_campaign_9_of_9_preserved",
+          "reload_equipment_preserved",
+          "reload_legion_selection_and_unlocks_preserved",
+          "reload_mastery_growth_preserved",
+          "reload_cooldown_persisted_and_ticks"
+        ],
+        "fresh_world": [
+          "fresh_world_is_blank",
+          "fresh_world_character_state_carried",
+          "fresh_world_non_starter_cast_and_growth",
+          "mastery_rank2_reached_naturally",
+          "mastery_rank2_cooldown_and_combat",
+          "mastery_rank3_reached_naturally",
+          "mastery_rank3_cooldown_talons_and_hit",
+          "disk_fresh_tplr_updated_after_save"
+        ],
+        "reload_fresh_rank3": [
+          "reload_rank3_mastery_persisted",
+          "reload_rank3_equipment_and_blank_world_preserved",
+          "reload_rank3_cooldown_and_maxcd_persisted"
+        ]
+      }
+    },
+    "mastery": {
+      "passed": true,
+      "check_count": 29,
+      "checks": {
+        "host_a": [
+          "hostA_nonqual_zero_xp",
+          "hostA_p1_real_hit_and_kill_xp",
+          "hostA_p2_darkangels_xp",
+          "hostA_rejoin1_exact_xp_cd_sel",
+          "hostA_abrupt_reconnect_recovery",
+          "hostA_three_disconnects_observed"
+        ],
+        "p1_phase1_2": [
+          "p1_100_migration_and_mp_guards",
+          "p1_select_salamanders",
+          "p1_nonqual_test_statue_trial_zero_xp",
+          "p1_real_hit_oneshot_and_finisher_xp",
+          "p1_pre_save_cast_and_cd",
+          "p1_disk_tplr_after_save1",
+          "p1_rejoin1_no_double_xp_cd_sel_recovered",
+          "p1_pre_crash_new_unsaved_xp"
+        ],
+        "p2_phase1": [
+          "p2_100_migration_and_mp_guards",
+          "p2_darkangels_nonstarter_xp_and_isolation"
+        ],
+        "p1_phase3": [
+          "p1_phase3_unsaved_xp_recovered_no_double",
+          "p1_phase3_cast_and_save_mid_cd"
+        ],
+        "host_b": [
+          "hostB_clean_pre_boss3_world",
+          "hostB_p1_disk_restore_exact",
+          "hostB_p1_replay_restore_idempotent",
+          "hostB_p2_nonstarter_disk_restore_and_cast"
+        ],
+        "p1_phase4": [
+          "p1_hostB_fresh_server_disk_persistence",
+          "p1_hostB_duplicate_restore_rejected"
+        ],
+        "p2_phase4": [
+          "p2_hostB_nonstarter_darkangels_persisted",
+          "p2_hostB_post_rejoin_cast_exact_delta"
+        ],
+        "independent": [
+          "tplr_changed_on_graceful_save1",
+          "tplr_unchanged_on_abrupt_crash",
+          "tplr_updated_after_phase3_recovery_save"
+        ]
+      }
+    }
+  },
+  "legion_guide": {
+    "sha256": "17752c32b05da05bf55d9c1da9981a4284c49ab0863cc98715640b0b8720f642",
+    "capture_count": 52,
+    "oaths": 24
+  },
+  "packaged_recheck": {
+    "language": "en-US",
+    "passed": true,
+    "shot_rounds": [
+      {
+        "heat": 34,
+        "basics": 0,
+        "charged": 1,
+        "shards": 0,
+        "parentHits": 0,
+        "children": 0,
+        "distinct": 0
+      },
+      {
+        "heat": 34,
+        "basics": 0,
+        "charged": 1,
+        "shards": 2,
+        "parentHits": 0,
+        "children": 0,
+        "distinct": 2
+      },
+      {
+        "heat": 34,
+        "basics": 0,
+        "charged": 1,
+        "shards": 2,
+        "parentHits": 0,
+        "children": 0,
+        "distinct": 2
+      },
+      {
+        "heat": 34,
+        "basics": 0,
+        "charged": 1,
+        "shards": 2,
+        "parentHits": 0,
+        "children": 0,
+        "distinct": 2
+      },
+      {
+        "heat": 0,
+        "basics": 1,
+        "charged": 1,
+        "shards": 0,
+        "parentHits": 2,
+        "children": 2,
+        "distinct": 0
+      },
+      {
+        "heat": 14,
+        "basics": 1,
+        "charged": 0,
+        "shards": 0,
+        "parentHits": 0,
+        "children": 0,
+        "distinct": 0
+      }
+    ],
+    "shells": 65,
+    "rockets": 6,
+    "calm": {
+      "peak_npcs": 1,
+      "peak_projectiles": 0,
+      "updateMs": {
+        "count": 300,
+        "median": 0.751,
+        "p95": 0.973,
+        "p99": 1.169,
+        "max": 2.339,
+        "over25": 0,
+        "over50": 0
+      },
+      "drawIntervalMs": {
+        "count": 299,
+        "median": 16.612,
+        "p95": 19.258,
+        "p99": 20.138,
+        "max": 35.27,
+        "over25": 1,
+        "over50": 0
+      }
+    },
+    "battle": {
+      "peak_npcs": 30,
+      "peak_projectiles": 15,
+      "updateMs": {
+        "count": 1800,
+        "median": 1.037,
+        "p95": 1.362,
+        "p99": 2.189,
+        "max": 17.794,
+        "over25": 0,
+        "over50": 0
+      },
+      "drawIntervalMs": {
+        "count": 1799,
+        "median": 16.702,
+        "p95": 19.063,
+        "p99": 20.42,
+        "max": 34.772,
+        "over25": 4,
+        "over50": 0
+      }
+    }
+  },
+  "fresh_worlds": {
+    "zh-Hans": {
+      "items": 63,
+      "recipes": 50,
+      "stress": true,
+      "passed": true,
+      "shot_rounds": [
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 0,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 0
+        },
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 2,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 2
+        },
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 2,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 2
+        },
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 2,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 2
+        },
+        {
+          "heat": 0,
+          "basics": 1,
+          "charged": 1,
+          "shards": 0,
+          "parentHits": 2,
+          "children": 2,
+          "distinct": 0
+        },
+        {
+          "heat": 14,
+          "basics": 1,
+          "charged": 0,
+          "shards": 0,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 0
+        }
+      ],
+      "shells": 65,
+      "rockets": 6,
+      "calm": {
+        "peak_npcs": 1,
+        "peak_projectiles": 0,
+        "updateMs": {
+          "count": 300,
+          "median": 0.679,
+          "p95": 0.876,
+          "p99": 1.08,
+          "max": 5.754,
+          "over25": 0,
+          "over50": 0
+        },
+        "drawIntervalMs": {
+          "count": 299,
+          "median": 16.776,
+          "p95": 18.909,
+          "p99": 19.934,
+          "max": 63.44,
+          "over25": 1,
+          "over50": 1
+        }
+      },
+      "battle": {
+        "peak_npcs": 29,
+        "peak_projectiles": 16,
+        "updateMs": {
+          "count": 1800,
+          "median": 1.011,
+          "p95": 1.331,
+          "p99": 1.938,
+          "max": 19.284,
+          "over25": 0,
+          "over50": 0
+        },
+        "drawIntervalMs": {
+          "count": 1799,
+          "median": 16.675,
+          "p95": 18.848,
+          "p99": 19.995,
+          "max": 58.697,
+          "over25": 5,
+          "over50": 2
+        }
+      }
+    },
+    "en-US": {
+      "items": 63,
+      "recipes": 50,
+      "stress": false,
+      "passed": true,
+      "shot_rounds": [
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 0,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 0
+        },
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 2,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 2
+        },
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 2,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 2
+        },
+        {
+          "heat": 34,
+          "basics": 0,
+          "charged": 1,
+          "shards": 2,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 2
+        },
+        {
+          "heat": 0,
+          "basics": 1,
+          "charged": 1,
+          "shards": 0,
+          "parentHits": 2,
+          "children": 2,
+          "distinct": 0
+        },
+        {
+          "heat": 14,
+          "basics": 1,
+          "charged": 0,
+          "shards": 0,
+          "parentHits": 0,
+          "children": 0,
+          "distinct": 0
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "sha256": "b58a8925f138aa61c8e33fc6b1840567895a1fab69fc165d07345bf2671f1777",
+    "width": 1280,
+    "height": 720,
+    "capture_count": 42,
+    "highlights": {
+      "natural_a_eye": "outdoors",
+      "combat_a_reflection": "combat",
+      "18_support_orbital_strike": "wrath",
+      "c_05_descent_breach": "front",
+      "duo_p2_c_03_duel": "duo",
+      "abc_field_manual": "front"
+    },
+    "entries": [
+      {
+        "group": "A",
+        "source": "outdoors",
+        "key": "natural_a_windows",
+        "title": "窗里的灯还亮着",
+        "tip": "在新世界出生地开始演练。月亮升起，装备投影读取角色身上实际穿戴的三件动力甲。",
+        "sha256": "f81288ce471e7ac54bc74cb67e68481f476d9507422e42611c11c6358953bae2"
+      },
+      {
+        "group": "A",
+        "source": "outdoors",
+        "key": "natural_a_eye",
+        "title": "树梢之后",
+        "tip": "注意巨眼与钟楼的位置。新世界保留原有树木和坡地，建筑只在战斗期间显现。",
+        "sha256": "91e67708892d7773772ec19c414bec41ff6e33f4ce142737108b95d8565f9cb9"
+      },
+      {
+        "group": "A",
+        "source": "front",
+        "key": "a_02_eye",
+        "title": "天幕睁眼",
+        "tip": "眼睛先跟随玩家，再转向左侧钟楼。白天也能触发这段夜景，世界时钟照常走。",
+        "sha256": "a4cc7365aa8750887464f7bebc2c4f5eda28854b9adbfafbae8f86aa606f447c"
+      },
+      {
+        "group": "A",
+        "source": "front",
+        "key": "a_03_belltower",
+        "title": "钟楼断裂",
+        "tip": "钟楼挨击，拱桥断裂，混沌军团随后进入街道。战斗结束时场景会复原。",
+        "sha256": "a1e0e9b4edbe2b459404a5adc21788a2c9b185ac18b208347bfa084259a5a57d"
+      },
+      {
+        "group": "A",
+        "source": "combat",
+        "key": "combat_a_defense",
+        "title": "实战 · 混沌围攻",
+        "tip": "在街道上左右穿插，清理两侧的入侵者。单人需要击败 10 名指定敌人。",
+        "sha256": "b7b7d801e6c2edadde57028815e328bb391978f155f84856f562b5edd3906073"
+      },
+      {
+        "group": "A",
+        "source": "front",
+        "key": "a_04_breach",
+        "title": "引光破镜",
+        "tip": "把注视引到幻镜上，等双线锁定后躲开。反射会清空首领弹幕，并让它在 2.5 秒内多受 75% 伤害。",
+        "sha256": "11f7461956de390cbeacc3db8ccdabf46338b2ef95bd2b64437b54a09c9c53ba"
+      },
+      {
+        "group": "A",
+        "source": "combat",
+        "key": "combat_a_reflection",
+        "title": "实战 · 魔君露出破绽",
+        "tip": "反射从碎镜处射回魔君。看到首领血条上方出现破镜提示，就能用高斯剥离枪持续追击。",
+        "sha256": "7cf948f6fe9492a47a9362da3cacacb75f0e9ce1927d0081e94326c76f6b987b"
+      },
+      {
+        "group": "A",
+        "source": "front",
+        "key": "a_05_won",
+        "title": "夜色消退",
+        "tip": "正式胜利后回集结点，全队可拾取一把守望棱镜。",
+        "sha256": "c0c6966272ae814edb4cea7a6c2f35ecf17bd8123e191911efe4d4b2dd8a6d04"
+      },
+      {
+        "group": "A",
+        "source": "oath",
+        "key": "09_trophy_vigil_prism",
+        "title": "战利品 · 守望棱镜",
+        "tip": "右键布置镜面，左键把光束射向镜面。可用两面镜交叉射击。",
+        "sha256": "724c53b4081f460d49d67fbdd7b4eb269a78c98e865819b60e108d8fe988ae39"
+      },
+      {
+        "group": "B",
+        "source": "outdoors",
+        "key": "natural_b_donning",
+        "title": "第一次穿甲",
+        "tip": "单人用新角色输入 /wh40k b，三个空护甲栏会直接穿上动力甲。再次输入不会叠出第二套。",
+        "sha256": "0d6d32ccbe45c08a937a6c8efa675d692f38fd3b402c9ad682bb912413f53886"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "03_armor_astartes_donning",
+        "title": "动力甲就位",
+        "tip": "穿齐全套动力甲，启用喷射、精确格挡与军团能力。",
+        "sha256": "cfc26c2d52c21db25572fb14758f95af479260d674ca26f1fda36e95a9d16de8"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "06b_dive_impact",
+        "title": "喷射俯冲",
+        "tip": "空中按住下再按跳跃，向地面俯冲。落点的敌人会受到冲击。",
+        "sha256": "a26e462e4b0e22fdd0a96a714dd929b8f4dfde2e0f385689541e4841212775e9"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "08b_arsenal_ripper",
+        "title": "高热终结斩",
+        "tip": "链锯剑右键持续锯切。热量达到 60 后，松开右键接左键。",
+        "sha256": "16815ad6c3df687ca974bea0b6cb8bf9fe0649c9eff60a28e473e5871de23203"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "09b_arsenal_kraken",
+        "title": "克拉肯穿甲弹",
+        "tip": "爆弹枪右键点射。带足弹药，第三发穿甲弹可以贯穿敌群。",
+        "sha256": "7fa5efabe6621315d326922ec164ae4444188d61fdfe74f1c1124ace320255fd"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "11b_arsenal_impact",
+        "title": "战锤落地",
+        "tip": "雷霆战锤左键蓄力，右键发起跃击。",
+        "sha256": "572297072d2a81f01553a3f031f985ee42a685331eb2a8c7a480e74853d44155"
+      },
+      {
+        "group": "B",
+        "source": "oath",
+        "key": "03_counterplay_parry_arc",
+        "title": "精确格挡",
+        "tip": "伤害命中前按 X。阿斯塔特套装有 14 帧判定，终结者套装有 16 帧。",
+        "sha256": "18594839dc9dbfe14589332914957910fc7d8d46e1b9031fff849329267708d7"
+      },
+      {
+        "group": "B",
+        "source": "oath",
+        "key": "05_counterplay_riposte_slash",
+        "title": "近身反击",
+        "tip": "格挡成功后，在短暂窗口内接近战命中，获得一次必定暴击的反击。",
+        "sha256": "c03fd5d368bfdb37c173aec631d6ab521003f4955a55bb7397c9277f406610c5"
+      },
+      {
+        "group": "B",
+        "source": "oath",
+        "key": "01_counterplay_evade",
+        "title": "八向闪避",
+        "tip": "方向键加 Z 进行短距离位移。贴墙时如果无法起步，闪避不会进入冷却。",
+        "sha256": "07570a31a2402c54222372240a0d55c9bbed8060749be4c466ba649d6f13af47"
+      },
+      {
+        "group": "B",
+        "source": "oath",
+        "key": "08_codex_k_menu_oath",
+        "title": "军团誓约",
+        "tip": "按 K 查看当前军团的目标和特长。完成一支军团的誓约后，可以在帝国铸造台锻造誓约战刃。",
+        "sha256": "660d27effae81047851b605284785850b2adfb8f46cb2d169f39906010cfd121"
+      },
+      {
+        "group": "B",
+        "source": "oath",
+        "key": "11_trophy_oath_glaive_throw",
+        "title": "誓约战刃 · 投掷",
+        "tip": "右键掷出回旋战刃，飞行中再次按右键可以急召。",
+        "sha256": "2e59667cc3d0165c98f35cd65fcbd0c3b6e5bead1a5368287f78a84cd9c33ac4"
+      },
+      {
+        "group": "B",
+        "source": "oath",
+        "key": "12_trophy_oath_glaive_sever",
+        "title": "誓约战刃 · 金色月弧",
+        "tip": "有效投掷后持刃接回，在 2.5 秒内按左键打出金色月弧。",
+        "sha256": "00f136e2ed953e1fcfe70c7857aff0596c58d87a4618ec6adf8f4a0bbd693282"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "12_walker_dreadnought",
+        "title": "无畏机甲",
+        "tip": "切换到重型作战方式，机甲面板会显示剩余部署时间和特殊火力。",
+        "sha256": "ce56514f1dc33de397b682c22b9799497649cbf41b87e64fba0ee764aeb776bd"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "15_support_airstrike",
+        "title": "空中支援",
+        "tip": "标记目标区域，从上空压制正在推进的敌人。",
+        "sha256": "661e5260a87fafead85554bb80139a8cdf31e5a8264857608022d1707b784d0e"
+      },
+      {
+        "group": "B",
+        "source": "night",
+        "key": "17_support_orbital_charge",
+        "title": "夜间预警 · 减闪模式",
+        "tip": "标记地面后再次确认。英文夜间场景关闭镜头震动，打击前仍能看到两侧的警戒线。",
+        "sha256": "77b035dcf3236476bbe3ff7d868cc92a718db7ac913719e6a403e6befe18428d"
+      },
+      {
+        "group": "B",
+        "source": "wrath",
+        "key": "18_support_orbital_strike",
+        "title": "轨道打击",
+        "tip": "引导完成后，重火力命中标记区。",
+        "sha256": "0a684385ef2a343ec5bf1ee6eea5fc1b9897097881a6ca6ee1d9093a734c3801"
+      },
+      {
+        "group": "C",
+        "source": "outdoors",
+        "key": "natural_c_fleet",
+        "title": "树冠上的舰影",
+        "tip": "演练与 A 在同一处出生地开始。上空是母舰，地面展开临时的帝国阵地。",
+        "sha256": "6b77059131bd17230f31ef6427a5c4619b86b0b190db773890a06da9dc5a2ab0"
+      },
+      {
+        "group": "C",
+        "source": "front",
+        "key": "c_01_mothership",
+        "title": "生物舰过境",
+        "tip": "巨舰遮蔽天空。孢子开始污染地表，两翼炮阵随后展开。",
+        "sha256": "5d8cdad02665509f72c2c0f489ba4ac7084ad6cdd3dc68cbfb2a79855437ab8e"
+      },
+      {
+        "group": "C",
+        "source": "front",
+        "key": "c_02_turrets",
+        "title": "两翼炮阵",
+        "tip": "守住炮台。靠近受损阵地可以维修，防线失守会结束围攻。",
+        "sha256": "96e961246d6ad04bcd136f6b33e39523628209e6f218df6b9b74b97ff1b3d8d7"
+      },
+      {
+        "group": "C",
+        "source": "front",
+        "key": "c_03_burrow",
+        "title": "脚下异动",
+        "tip": "观察地表的钻地预警，在虫群冒出前离开落点。",
+        "sha256": "05fa022ec0b55ee8e4767948cdea2852ecaaa18c4522dcd3468ef9d023fcfed9"
+      },
+      {
+        "group": "C",
+        "source": "front",
+        "key": "c_04_erupt_surface",
+        "title": "虫群涌出",
+        "tip": "在两翼之间清理敌人，尽快压低侵蚀。",
+        "sha256": "42cfa874148de955cf022a8782c413a3d671b1a047a6b57f0899f494bf8bebaa"
+      },
+      {
+        "group": "C",
+        "source": "outdoors",
+        "key": "natural_c_siege",
+        "title": "自然地表 · 虫潮来袭",
+        "tip": "脚下的预警意味着虫群即将钻出。这场演练的两座炮台相差一格高度，能适应缓坡。",
+        "sha256": "3dbd87a6a0c40be1f0e67de49667869fb5c5c6e4e0b33fe75ac9f91830a05706"
+      },
+      {
+        "group": "C",
+        "source": "combat",
+        "key": "combat_c_defense",
+        "title": "实战 · 守住炮阵",
+        "tip": "在两翼之间分配火力，靠近受损炮台维修。单人需要击败 15 名指定敌人。",
+        "sha256": "65a933225215f907d2fe5120ce5f5e8e08a9fde1c397866d1530684136c9acfd"
+      },
+      {
+        "group": "C",
+        "source": "front",
+        "key": "c_05_descent_breach",
+        "title": "巨兽破土",
+        "tip": "从破土到决战，每人可以按 V 调用一次帝国骑士。再次按下即可离机。",
+        "sha256": "59520666fd272957a8e798b6a18eb19738ea97cc2f5bb4c9c3713121872fec59"
+      },
+      {
+        "group": "C",
+        "source": "front",
+        "key": "c_06_mech_tyrant",
+        "title": "迎击暴君",
+        "tip": "驾驶骑士与暴君正面交锋。左键开炮，右键齐射。",
+        "sha256": "d09b9930e41238eecc131ed043a2e07436feed0fa99a4fa21d7b499071669f11"
+      },
+      {
+        "group": "C",
+        "source": "combat",
+        "key": "combat_c_duel",
+        "title": "实战 · 骑士主炮",
+        "tip": "用主炮追踪暴君，等它靠近时齐射。右下角可以查看剩余的登机时间。",
+        "sha256": "ff22cb063610ef886f2b0f358bb0bec03d6ccc1372c82a36c80e83bcdab36101"
+      },
+      {
+        "group": "C",
+        "source": "duo",
+        "key": "duo_p2_c_03_duel",
+        "title": "双人联机 · 两台骑士",
+        "tip": "英文客户端视角。两名玩家各自使用一次借调机会。队友无需携带虫巢獠牙。",
+        "sha256": "dd346df120d77aaf8de611e369bc7263de1d2c1301275d6901687d3164235030"
+      },
+      {
+        "group": "C",
+        "source": "front",
+        "key": "c_07_won",
+        "title": "防线守住了",
+        "tip": "击败暴君后骑士撤回。每场正式胜利全队共享一把孢囊迫击炮。",
+        "sha256": "aa0b3df7d0256e7369963a79aed2eb9b79e2d846901ace274cc92e038c67c531"
+      },
+      {
+        "group": "C",
+        "source": "oath",
+        "key": "10_trophy_brood_mortar",
+        "title": "战利品 · 孢囊迫击炮",
+        "tip": "左键埋下最多五枚孢囊，熟化后右键依次引爆。至少同时引爆三枚可以强化最后一爆。",
+        "sha256": "83fa052ae9708f3d496136149611b600a6012340af302fc7fa623a5d3c92394a"
+      },
+      {
+        "group": "C",
+        "source": "outdoors",
+        "key": "natural_return",
+        "title": "撤收阵地",
+        "tip": "单人输入 /wh40k stop 结束演练。背景与敌人撤走，角色已经领取的装备仍然保留。",
+        "sha256": "17fbe837033abc4d941d9e0a50921f39b2857fc54279cf4f04ec904d4ea754e9"
+      },
+      {
+        "group": "UI",
+        "source": "outdoors",
+        "key": "natural_o_controls",
+        "title": "调试面板 · 单人",
+        "tip": "按字母 O 或输入 /wh40k 打开调试面板。切换到「三章」就能直接开始演练。",
+        "sha256": "7a8485fc6089f9429ce48fd83003d400dd8cd47cf905bc7cca639eb28fee2c33"
+      },
+      {
+        "group": "UI",
+        "source": "front",
+        "key": "abc_field_manual",
+        "title": "战地手册 · 三章",
+        "tip": "输入 /wh40k fronts 直接查看 A、C 的世界胜利和角色的军团誓约。",
+        "sha256": "58906a75d86c6c0e98d49615642f74177a8c8c93b3b3105c8bb208e3407b463e"
+      },
+      {
+        "group": "UI",
+        "source": "front_en",
+        "key": "abc_field_manual",
+        "title": "Field manual · Fronts",
+        "tip": "英文客户端同一页。切换语言后，物品名、目标和操作提示跟随语言设置。",
+        "sha256": "ce15b773e2ff940e282f337c1f05e7497545ec2a5ab9d4815f67f03466ca2d6b"
+      }
+    ]
+  }
+}

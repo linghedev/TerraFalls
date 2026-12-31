@@ -1,0 +1,426 @@
+{
+  "Keybinds.ApothecarySkill.DisplayName": {
+    "zh": "药剂师主动技 / 仪典共鸣",
+    "en": "Apothecary Skill / Ritual Surge"
+  },
+  "Keybinds.ApothecaryPanel.DisplayName": {
+    "zh": "打开药剂师改造型录",
+    "en": "Toggle Apothecarion Console"
+  },
+  "Buffs.ApothecaryGeneSurgeBuff.DisplayName": {
+    "zh": "基因激昂",
+    "en": "Gene-Seed Surge"
+  },
+  "Buffs.ApothecaryGeneSurgeBuff.Description": {
+    "zh": "拉拉曼凝血全速运转：大幅提高生命再生、减伤12%并免疫流血/中毒/寒冷/破甲",
+    "en": "Larraman clotting at full flow: heavy life regen, +12% endurance, immune to bleed, poison, chilled, and broken armor"
+  },
+  "Buffs.ApothecaryFurnaceCooldownBuff.DisplayName": {
+    "zh": "贝利撒留熔炉冷却",
+    "en": "Belisarian Furnace Recovery"
+  },
+  "Buffs.ApothecaryFurnaceCooldownBuff.Description": {
+    "zh": "应急生命熔炉正在重新蓄能",
+    "en": "Emergency bio-furnace is recharging"
+  },
+  "Buffs.ApothecaryReflexBuff.DisplayName": {
+    "zh": "神经反射加速",
+    "en": "Myomer Reflex Surge"
+  },
+  "Buffs.ApothecaryReflexBuff.Description": {
+    "zh": "提高近战攻击速度与近战伤害",
+    "en": "Increased melee attack speed and melee damage"
+  },
+  "Buffs.ApothecaryOverdriveBuff.DisplayName": {
+    "zh": "机魂过载",
+    "en": "Machine-Spirit Overdrive"
+  },
+  "Buffs.ApothecaryOverdriveBuff.Description": {
+    "zh": "提高远程与召唤伤害、暴击率及防御",
+    "en": "Increased ranged and summon damage, critical strike chance, and defense"
+  },
+  "Buffs.ApothecaryPsyAegisBuff.DisplayName": {
+    "zh": "灵能护盾",
+    "en": "Telekinetic Aegis"
+  },
+  "Buffs.ApothecaryPsyAegisBuff.Description": {
+    "zh": "念动力偏转护幕：提升防御、减伤10%并免疫击退",
+    "en": "Psychic barrier: increased defense, +10% endurance, and knockback immunity"
+  },
+  "Buffs.ApothecarySunderedDebuff.DisplayName": {
+    "zh": "破甲裂创",
+    "en": "Sundered Armor"
+  },
+  "Buffs.ApothecarySunderedDebuff.Description": {
+    "zh": "近战改造震击削减12点防御",
+    "en": "Defense reduced by 12 from kinetic melee augments"
+  },
+  "Buffs.ApothecaryAuspexDebuff.DisplayName": {
+    "zh": "鸟卜仪锁定",
+    "en": "Auspex Target-Lock"
+  },
+  "Buffs.ApothecaryAuspexDebuff.Description": {
+    "zh": "机魂瞄准标记：受到的伤害提高10%",
+    "en": "Machine-spirit target lock: takes 10% more damage"
+  },
+  "Buffs.ApothecaryPrescienceDebuff.DisplayName": {
+    "zh": "预知洞穿",
+    "en": "Prescient Mark"
+  },
+  "Buffs.ApothecaryPrescienceDebuff.Description": {
+    "zh": "预知灵能暴露弱点：防御降低10点且受伤提高8%",
+    "en": "Exposed by divination: -10 defense and +8% damage taken"
+  },
+  "Projectiles.ApothecaryBioPulse.DisplayName": {
+    "zh": "生物震荡脉冲",
+    "en": "Bio-Shock Pulse"
+  },
+  "Projectiles.ApothecaryCleaveArc.DisplayName": {
+    "zh": "动力斩击波",
+    "en": "Kinetic Cleave Arc"
+  },
+  "Projectiles.ApothecaryArcBolt.DisplayName": {
+    "zh": "鸟卜仪电弧矢",
+    "en": "Auspex Arc Bolt"
+  },
+  "Projectiles.ApothecaryPsyLance.DisplayName": {
+    "zh": "灵焰穿刺枪",
+    "en": "Soulfire Psy-Lance"
+  },
+  "Projectiles.ApothecaryPsyWave.DisplayName": {
+    "zh": "亚空间冲击环",
+    "en": "Psychic Resonance Wave"
+  },
+  "Projectiles.ApothecaryWarpBolt.DisplayName": {
+    "zh": "亚空间异光弹",
+    "en": "Warp Apparition Bolt"
+  },
+  "Projectiles.ApothecaryWarpShear.DisplayName": {
+    "zh": "星界裂隙光柱",
+    "en": "Astral Shear Beam"
+  },
+  "Projectiles.ApothecaryRitualAnchor.DisplayName": {
+    "zh": "星界觉醒方尖碑",
+    "en": "Astral Conduit Obelisk"
+  },
+  "NPCs.ApothecaryWarpEcho.DisplayName": {
+    "zh": "亚空间回响",
+    "en": "Warp Echo"
+  },
+  "NPCs.ApothecaryWarpConduit.DisplayName": {
+    "zh": "亚空间危厄导管",
+    "en": "Perils Conduit"
+  },
+  "NPCs.ApothecaryAstralWarden.DisplayName": {
+    "zh": "帷幕星界守望者",
+    "en": "Astral Veil Warden"
+  },
+  "Ascension.Apothecary.Title": {
+    "zh": "药剂师改造型录 · 自由混搭成长",
+    "en": "Apothecarion Augment Bay · Combinable Progression"
+  },
+  "Ascension.Apothecary.Track.Gene": {
+    "zh": "重装基因疗法",
+    "en": "Heavy Gene Therapy"
+  },
+  "Ascension.Apothecary.Track.Melee": {
+    "zh": "近战动作改造",
+    "en": "Melee Action Augments"
+  },
+  "Ascension.Apothecary.Track.Implant": {
+    "zh": "机甲驾驶义体",
+    "en": "Pilot Mech Implants"
+  },
+  "Ascension.Apothecary.Track.Psy": {
+    "zh": "灵能觉醒修习",
+    "en": "Psychic Discipline"
+  },
+  "Ascension.Apothecary.Short.Gene": {
+    "zh": "基因",
+    "en": "GENE"
+  },
+  "Ascension.Apothecary.Short.Melee": {
+    "zh": "近战",
+    "en": "MELE"
+  },
+  "Ascension.Apothecary.Short.Implant": {
+    "zh": "义体",
+    "en": "MIU "
+  },
+  "Ascension.Apothecary.Short.Psy": {
+    "zh": "灵能",
+    "en": "PSY "
+  },
+  "Ascension.Apothecary.Mode.Off": {
+    "zh": "休眠（关闭）",
+    "en": "Dormant (Off)"
+  },
+  "Ascension.Apothecary.Mode.Gene1": {
+    "zh": "骨化壁垒",
+    "en": "Bulwark Carapace"
+  },
+  "Ascension.Apothecary.Mode.Gene2": {
+    "zh": "激昂腺体",
+    "en": "Stimulant Gland"
+  },
+  "Ascension.Apothecary.Mode.Melee1": {
+    "zh": "反射节律",
+    "en": "Reflex Tempo"
+  },
+  "Ascension.Apothecary.Mode.Melee2": {
+    "zh": "处决撕裂",
+    "en": "Execution Rend"
+  },
+  "Ascension.Apothecary.Mode.Implant1": {
+    "zh": "鸟卜仪陀螺",
+    "en": "Auspex Gyro"
+  },
+  "Ascension.Apothecary.Mode.Implant2": {
+    "zh": "反应堆超链",
+    "en": "Reactor Overlink"
+  },
+  "Ascension.Apothecary.Mode.Psy1": {
+    "zh": "念动力护幕",
+    "en": "Telekinesis Aegis"
+  },
+  "Ascension.Apothecary.Mode.Psy2": {
+    "zh": "灵焰投枪",
+    "en": "Pyromancy Lance"
+  },
+  "Ascension.Apothecary.Mode.Psy3": {
+    "zh": "预知洞穿",
+    "en": "Divination Ward"
+  },
+  "Ascension.Apothecary.Lab.Either": {
+    "zh": "需：圣焰大教堂 / 机械工厂，或帝国铸造台 + 实验台",
+    "en": "Needs: Ember Cathedral / The Works, or Imperial Forge + lab bench"
+  },
+  "Ascension.Apothecary.Lab.Factory": {
+    "zh": "需：机械工厂，或帝国铸造台 + 工匠作坊/砧",
+    "en": "Needs: The Works, or Imperial Forge + Tinkerer's/Anvil"
+  },
+  "Ascension.Apothecary.Lab.Chapel": {
+    "zh": "需：圣焰大教堂，或帝国铸造台 + 水晶球/炼药台",
+    "en": "Needs: Ember Cathedral, or Imperial Forge + Crystal Ball/Alchemy"
+  },
+  "Ascension.Apothecary.Lab.AtFactory": {
+    "zh": "实验设施：已接入机械工厂",
+    "en": "Lab Online: The Works"
+  },
+  "Ascension.Apothecary.Lab.AtChapel": {
+    "zh": "实验设施：已接入圣焰大教堂",
+    "en": "Lab Online: Ember Cathedral"
+  },
+  "Ascension.Apothecary.Lab.FieldFactory": {
+    "zh": "实验设施：战地工坊就绪",
+    "en": "Lab Online: Field Workshop"
+  },
+  "Ascension.Apothecary.Lab.FieldChapel": {
+    "zh": "实验设施：战地药剂圣坛就绪",
+    "en": "Lab Online: Field Apothecary Sanctum"
+  },
+  "Ascension.Apothecary.Lab.BothReady": {
+    "zh": "实验设施：工厂与教堂双线就绪",
+    "en": "Lab Online: The Works & Ember Cathedral"
+  },
+  "Ascension.Apothecary.Lab.None": {
+    "zh": "未接入设施（请前往机械工厂 / 圣焰大教堂，或搭建帝国铸造台）",
+    "en": "No Lab Nearby (Visit The Works, Ember Cathedral, or an Imperial Forge)"
+  },
+  "Ascension.Apothecary.AwakenedShort": {
+    "zh": "灵能已觉醒",
+    "en": "Psy Awakened"
+  },
+  "Ascension.Apothecary.DormantShort": {
+    "zh": "待灵能觉醒",
+    "en": "Psy Unawakened"
+  },
+  "Ascension.Apothecary.Status.Summary": {
+    "zh": "药剂师 · 基因{0}/3 近战{1}/3 义体{2}/3 灵能{3}/3 · {4}",
+    "en": "Apothecary · Gene {0}/3 Melee {1}/3 MIU {2}/3 Psy {3}/3 · {4}"
+  },
+  "Ascension.Apothecary.Status.TrackMax": {
+    "zh": "{0} 已满阶（3/3）· 当前模式：{1}",
+    "en": "{0} MAX (3/3) · Mode: {1}"
+  },
+  "Ascension.Apothecary.Status.TrackNext": {
+    "zh": "{0} {1}/{2}（{3}）· 下一阶：{4}",
+    "en": "{0} {1}/{2} ({3}) · Next: {4}"
+  },
+  "Ascension.Apothecary.Status.PsyNeedRite": {
+    "zh": "{0} 尚未开启 · 需在圣焰大教堂完成觉醒仪式",
+    "en": "{0} Locked · Complete Awakening at Ember Cathedral"
+  },
+  "Ascension.Apothecary.Status.Awakening": {
+    "zh": "觉醒仪式 · 阶段 {0}/3 · 校准 {1}% · 稳定 {2}%",
+    "en": "Awakening · Phase {0}/3 · {1}% · Stability {2}%"
+  },
+  "Ascension.Apothecary.Status.AwakeningDone": {
+    "zh": "觉醒仪式（已完成 · 可重演）",
+    "en": "Awakening Complete (Replayable)"
+  },
+  "Ascension.Apothecary.Status.AwakeningReady": {
+    "zh": "觉醒仪式 · 可于圣焰大教堂发起",
+    "en": "Awakening · Ready at Ember Cathedral"
+  },
+  "Ascension.Apothecary.Chat.Header": {
+    "zh": "[药剂师] {0}",
+    "en": "[Apothecary] {0}"
+  },
+  "Ascension.Apothecary.Chat.LabLine": {
+    "zh": "[药剂师] {0}",
+    "en": "[Apothecary] {0}"
+  },
+  "Ascension.Apothecary.Chat.Upgraded": {
+    "zh": "{0} 晋升至 {1} 阶！当前激活模式：{2}（可随时无损切换）。",
+    "en": "{0} upgraded to Tier {1}! Active mode: {2} (free to switch anytime)."
+  },
+  "Ascension.Apothecary.Chat.ModeSwitched": {
+    "zh": "{0} 模式已切换为：{1}。",
+    "en": "{0} mode switched to: {1}."
+  },
+  "Ascension.Apothecary.Chat.SkillBound": {
+    "zh": "药剂师主动技快捷键已绑定：{0}。",
+    "en": "Apothecary active skill bound to: {0}."
+  },
+  "Ascension.Apothecary.Error.AlreadyMax": {
+    "zh": "{0} 已达到最高阶。",
+    "en": "{0} is already at maximum tier."
+  },
+  "Ascension.Apothecary.Error.NeedAwakening": {
+    "zh": "需先在圣焰大教堂完成「觉醒仪式」方可修习灵能。",
+    "en": "Complete the Awakening rite at Ember Cathedral first."
+  },
+  "Ascension.Apothecary.Error.NeedLab": {
+    "zh": "当前不在合格实验设施内：{0}。",
+    "en": "Required lab facility not in range: {0}."
+  },
+  "Ascension.Apothecary.Error.NeedMaterials": {
+    "zh": "材料不足，所需：{0}。",
+    "en": "Insufficient materials. Required: {0}."
+  },
+  "Ascension.Apothecary.Error.TrackLocked": {
+    "zh": "尚未解锁 {0}，请先在对应实验设施完成1阶植入。",
+    "en": "{0} is not unlocked yet. Upgrade to Tier 1 at a lab first."
+  },
+  "Ascension.Apothecary.Error.TrackDormant": {
+    "zh": "{0} 当前处于休眠状态，请先切换为激活模式。",
+    "en": "{0} is currently Dormant. Switch to an active mode first."
+  },
+  "Ascension.Apothecary.Error.Cooling": {
+    "zh": "药剂师主动技冷却中，剩余 {0} 秒。",
+    "en": "Apothecary skill cooling down: {0}s remaining."
+  },
+  "Ascension.Apothecary.Error.NeedMana": {
+    "zh": "魔力不足，需要 {0} 点魔力。",
+    "en": "Not enough mana ({0} required)."
+  },
+  "Ascension.Apothecary.Error.RiteAlreadyActive": {
+    "zh": "灵能觉醒仪典正在进行中！",
+    "en": "The Psychic Awakening Rite is already underway!"
+  },
+  "Ascension.Apothecary.Error.RiteNeedChapel": {
+    "zh": "必须在圣焰大教堂（或帝国铸造台 + 水晶球/炼药台旁）发起觉醒仪式。",
+    "en": "Must be at Ember Cathedral (or Imperial Forge + Crystal Ball/Alchemy Table) to start Awakening."
+  },
+  "Ascension.Apothecary.Error.HostOnlyAbort": {
+    "zh": "多人仪典仅限发起者中止撤离。",
+    "en": "Only the ritual host can abort an active multiplayer rite."
+  },
+  "Ascension.Apothecary.AwakeningStart": {
+    "zh": "星界帷幕开启！站入青金共鸣环，或按主动技键/战场交互键校准节点，摧毁亚空间危厄导管！",
+    "en": "The Astral Veil parts! Stand in cyan-gold Harmonic Rings or pulse with your Skill/Field Action key to attune, and shatter Perils Conduits!"
+  },
+  "Ascension.Apothecary.AwakeningPhase2": {
+    "zh": "【觉醒阶段 II】亚空间风压骤升！躲避星界裂隙光柱并击破危厄导管！",
+    "en": "[Awakening Phase II] Perils of the Warp intensify! Evade Astral Shears and destroy Perils Conduits!"
+  },
+  "Ascension.Apothecary.AwakeningPhase3": {
+    "zh": "【觉醒阶段 III】帷幕星界守望者现身！击败它以彻底完成灵能觉醒！",
+    "en": "[Awakening Phase III] The Astral Veil Warden manifests! Defeat it to complete your Psychic Awakening!"
+  },
+  "Ascension.Apothecary.PerilsSurge": {
+    "zh": "危厄导管失控引爆！仪典稳定性下降！",
+    "en": "A Perils Conduit detonated! Ritual stability dropped!"
+  },
+  "Ascension.Apothecary.AwakeningWon": {
+    "zh": "灵能觉醒完成！星界印记已铭刻，所有参与者已开启灵能修习（可自由切换三系法门）！",
+    "en": "Psychic Awakening complete! The Astral Seal is bound and all participants unlocked Psychic Discipline!"
+  },
+  "Ascension.Apothecary.AwakeningFailed": {
+    "zh": "仪典稳定性崩溃，亚空间回响消散，可重整后再次发起。",
+    "en": "Ritual stability collapsed. The warp apparitions disperse cleanly."
+  },
+  "Ascension.Apothecary.AwakeningWithdrawn": {
+    "zh": "无人留守星界仪典范围，觉醒仪典已安全中止并清理。",
+    "en": "Arena deserted — Psychic Awakening Rite safely withdrawn and cleared."
+  },
+  "Ascension.Apothecary.AwakeningAborted": {
+    "zh": "已主动中止灵能觉醒仪典，残留异象已清除。",
+    "en": "Psychic Awakening Rite aborted and all remnants cleared."
+  },
+  "Ascension.Apothecary.Hud.RiteHeader": {
+    "zh": "灵能觉醒 · 阶段 {0}/3 · 校准 {1}% · 稳定 {2}%",
+    "en": "Psychic Awakening · Phase {0}/3 · {1}% · Stability {2}%"
+  },
+  "Ascension.Apothecary.Hud.CueConduit": {
+    "zh": "危厄导管充能中！击毁导管或靠近按 [{0}] 打断",
+    "en": "Perils Conduit charging! Destroy it or press [{0}] nearby to disrupt"
+  },
+  "Ascension.Apothecary.Hud.CueWarden": {
+    "zh": "击败帷幕星界守望者以完成觉醒！",
+    "en": "Defeat the Astral Veil Warden to complete Awakening!"
+  },
+  "Ascension.Apothecary.Hud.CueNode": {
+    "zh": "站入青金共鸣环或靠近按 [{0}] 加速校准节点",
+    "en": "Stand in Harmonic Rings or press [{0}] nearby to surge-attune"
+  },
+  "Ascension.Apothecary.Hud.LabPrompt": {
+    "zh": "按 [{0}] 打开药剂师型录 · {1}",
+    "en": "Press [{0}] Apothecarion Console · {1}"
+  },
+  "Ascension.Apothecary.Hud.Maxed": {
+    "zh": "已达 3 阶巅峰",
+    "en": "Tier 3 Mastered"
+  },
+  "Ascension.Apothecary.Hud.NeedRiteShort": {
+    "zh": "需先完成下方觉醒仪典",
+    "en": "Complete Awakening Rite below"
+  },
+  "Ascension.Apothecary.Hud.Offering": {
+    "zh": "仪典祭品：{0}",
+    "en": "Rite Offering: {0}"
+  },
+  "Ascension.Apothecary.Btn.Upgrade": {
+    "zh": "晋升 T{0}",
+    "en": "Upgrade T{0}"
+  },
+  "Ascension.Apothecary.Btn.Max": {
+    "zh": "已满阶",
+    "en": "MAXED"
+  },
+  "Ascension.Apothecary.Btn.SwitchMode": {
+    "zh": "切换模式",
+    "en": "Switch Mode"
+  },
+  "Ascension.Apothecary.Btn.BindSkill": {
+    "zh": "绑定 [{0}] 技",
+    "en": "Bind [{0}] Skill"
+  },
+  "Ascension.Apothecary.Btn.BoundSkill": {
+    "zh": "已绑 [{0}]",
+    "en": "Bound [{0}]"
+  },
+  "Ascension.Apothecary.Btn.StartRite": {
+    "zh": "发起灵能觉醒仪典",
+    "en": "Start Awakening Rite"
+  },
+  "Ascension.Apothecary.Btn.ReplayRite": {
+    "zh": "重演灵能觉醒仪典",
+    "en": "Replay Awakening Rite"
+  },
+  "Ascension.Apothecary.Btn.AbortRite": {
+    "zh": "中止并清理仪典",
+    "en": "Abort & Clear Rite"
+  }
+}

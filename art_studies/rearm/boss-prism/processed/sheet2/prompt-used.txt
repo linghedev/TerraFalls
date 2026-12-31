@@ -1,0 +1,27 @@
+A 2x2 pixel-art boss sprite animation sheet of the EXACT SAME original mirror-winged crystalline boss creature shown in the reference image (/Users/linghe/project/terraria/art_studies/rearm/boss-prism/raw/sheet1_raw.png), on a 100% solid flat magenta (#FF00FF) background.
+
+VISUAL REFERENCES (strict roles):
+1. IDENTITY & STYLE LOCK reference: /Users/linghe/project/terraria/art_studies/rearm/boss-prism/raw/sheet1_raw.png
+   Preserve the EXACT SAME creature identity, anatomy, proportions, pixel density, dark outline thickness, and color palette in every single cell:
+   - Predatory beaked black-and-gold armored mask with glowing cyan eye slit and 5 upward-spiking golden crown horns
+   - Centered diamond-shaped ice-blue prism crystal with sharp dark vertical slit pupil embedded in the center of the dark-indigo gold-trimmed chest armor
+   - Colossal layered ice-blue crystal mirror-wings growing upward and backward from golden metallic shoulder-blade hinges
+   - Two curved articulated golden metallic claws/talons beneath dark-armored shoulders
+   - Slender segmented tapering ice-blue crystal tail hanging below the armored waist
+   - Identical chunky Terraria-style pixel art rendering, continuous dark indigo-black outlines, deep indigo shadows, sapphire/ice-blue crystal facets, crisp white specular highlights, burnished gold trim.
+   Change ONLY the action pose in each cell; do NOT redesign the creature or change its scale.
+2. Layout-only reference: /Users/linghe/project/terraria/art_studies/rearm/boss-prism/guides/layout_2x2_11x10.png
+   Use ONLY for invisible 2x2 equal cell slots, dead-center alignment, and generous safe padding. DO NOT draw any guide lines, boxes, borders, labels, or white background.
+
+4 NEW COMBAT & STATE POSES (2x2 grid, same creature, same body scale, front-facing slightly right, chest prism near cell center):
+- Top-left (Frame 04 - Prism Cast / 棱镜施法): Channeling arcane prism energy. Layered ice-blue crystal wings angled high and curved dramatically upward/forward framing the torso, both curved golden claws raised and angled inward near chest height framing the brightly glowing ice-blue chest prism diamond (without covering the prism), beaked crowned head tilted slightly upward in sovereign command, crystal tail curving sharply taut. No detached particles or magic beams outside the body.
+- Top-right (Frame 05 - Breach / Guard-Broken Recoil / 破防蜷缩): Staggered and vulnerable during shield breach. Body hunched and recoiling slightly back-left, layered crystal wings drooping and pulled unevenly inward/downward in defensive stagger, curved golden claws flinching inward near waist, beaked head wincing/pulled back into shoulders, exposed chest prism slightly strained, tail curling defensively inward.
+- Bottom-left (Frame 06 - Blink / Z-Fold Dash Lunge / 跃迁突袭): High-speed predatory strike lunging forward to the right. Torso tilted dynamically forward-right, colossal layered crystal wings swept sharply backward and streamlined like crystal scythes behind the shoulders, curved golden claws thrust forward-right ready to rend, beaked head lowered aggressively forward aiming right, slender crystal tail streaming back to the left for aerodynamic balance. Still stays completely inside its cell with magenta margin on all sides!
+- Bottom-right (Frame 07 - Collapse / Defeat Bow / 崩溃低头): Defeated and breaking down. Crowned beaked head bowed deeply downward over the dimming chest prism, layered ice-blue crystal wings heavy, drooping low and slumped downward on both sides with a visibly fatigued/fractured posture, curved golden claws hanging limp downward, crystal tail drooping limply below.
+
+STRICT CONTAINMENT & NEGATIVE RULES:
+- Background is 100% uniform flat solid magenta (#FF00FF), zero gradients, zero lighting falloff, zero shadows.
+- EXACTLY 2x2 grid (4 equal invisible cells), NO dividing lines, NO frames, NO text, NO numbers, NO UI.
+- Every pose fits completely inside the central 72% safe area of its cell with generous solid magenta margin on ALL four sides — NO wing tip, claw, crown horn, or tail tip may ever touch or cross a cell boundary.
+- Same creature proportions, same head/torso size, same pixel scale as sheet1_raw.png across all 4 cells.
+- STRICTLY FORBIDDEN: NO blue sphere/orb icon, NO lineless glow fog/mist, NO soft aura, NO geometric rings/halos, NO runes, NO magic beams, NO floating particles/sparkles/debris, NO background elements, NO ground shadow.

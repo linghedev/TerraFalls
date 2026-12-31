@@ -1,0 +1,2925 @@
+{
+  "language": "zh-Hans",
+  "version": "1.0.0",
+  "items": [
+    {
+      "key": "AirstrikePod",
+      "name": "\u96F7\u7FFC\u7A7A\u88AD\u4FE1\u6807",
+      "texture": "Warhammer40kMod/Content/Items/Support/AirstrikePod",
+      "crate": []
+    },
+    {
+      "key": "AstartesBreastplate",
+      "name": "\u963F\u65AF\u5854\u7279\u52A8\u529B\u80F8\u7532",
+      "texture": "Warhammer40kMod/Content/Items/Armor/AstartesBreastplate",
+      "crate": []
+    },
+    {
+      "key": "AstartesGreaves",
+      "name": "\u963F\u65AF\u5854\u7279\u52A8\u529B\u62A4\u817F",
+      "texture": "Warhammer40kMod/Content/Items/Armor/AstartesGreaves",
+      "crate": []
+    },
+    {
+      "key": "AstartesHelmet",
+      "name": "\u963F\u65AF\u5854\u7279\u52A8\u529B\u5934\u76D4",
+      "texture": "Warhammer40kMod/Content/Items/Armor/AstartesHelmet",
+      "crate": []
+    },
+    {
+      "key": "BlightCell",
+      "name": "\u8150\u8680\u50A8\u7F50",
+      "texture": "Warhammer40kMod/Content/Items/Materials/BlightCell",
+      "crate": []
+    },
+    {
+      "key": "BloodEmber",
+      "name": "\u6D74\u8840\u4F59\u70EC",
+      "texture": "Warhammer40kMod/Content/Items/Materials/BloodEmber",
+      "crate": []
+    },
+    {
+      "key": "BloodSigil",
+      "name": "\u9C9C\u8840\u6218\u5370",
+      "texture": "Warhammer40kMod/Content/Items/Relics/BloodSigil",
+      "crate": []
+    },
+    {
+      "key": "BoltRound",
+      "name": ".75 \u7206\u5F39",
+      "texture": "Warhammer40kMod/Content/Items/Ammo/BoltRound",
+      "crate": []
+    },
+    {
+      "key": "Bolter",
+      "name": "\u963F\u65AF\u5854\u7279\u7206\u5F39\u67AA",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Bolter",
+      "crate": []
+    },
+    {
+      "key": "BroodFang",
+      "name": "\u866B\u5DE2\u7360\u7259",
+      "texture": "Warhammer40kMod/Content/Items/Relics/BroodFang",
+      "crate": []
+    },
+    {
+      "key": "CeramiteBar",
+      "name": "\u9676\u94A2\u952D",
+      "texture": "Warhammer40kMod/Content/Items/Materials/CeramiteBar",
+      "crate": []
+    },
+    {
+      "key": "CeramiteScrap",
+      "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+      "texture": "Warhammer40kMod/Content/Items/Materials/CeramiteScrap",
+      "crate": []
+    },
+    {
+      "key": "Chainaxe",
+      "name": "\u6050\u8650\u94FE\u952F\u65A7",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Chainaxe",
+      "crate": []
+    },
+    {
+      "key": "Chainsword",
+      "name": "\u963F\u65AF\u5854\u7279\u94FE\u952F\u5251",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Chainsword",
+      "crate": []
+    },
+    {
+      "key": "CrownShard",
+      "name": "\u4E0D\u673D\u738B\u51A0\u788E\u7247",
+      "texture": "Warhammer40kMod/Content/Items/Materials/CrownShard",
+      "crate": []
+    },
+    {
+      "key": "DiscordPearl",
+      "name": "\u5931\u8C10\u73CD\u73E0",
+      "texture": "Warhammer40kMod/Content/Items/Materials/DiscordPearl",
+      "crate": []
+    },
+    {
+      "key": "DreadnoughtCore",
+      "name": "\u65E0\u754F\u673A\u7532\u6838\u5FC3",
+      "texture": "Warhammer40kMod/Content/Items/Support/DreadnoughtCore",
+      "crate": []
+    },
+    {
+      "key": "DropFlare",
+      "name": "\u8865\u7ED9\u7A7A\u6295\u4FE1\u6807",
+      "texture": "Warhammer40kMod/Content/Items/Support/DropFlare",
+      "crate": []
+    },
+    {
+      "key": "DynastySigil",
+      "name": "\u738B\u671D\u5BC6\u5370",
+      "texture": "Warhammer40kMod/Content/Items/Materials/DynastySigil",
+      "crate": []
+    },
+    {
+      "key": "Eviscerator",
+      "name": "\u53CC\u624B\u94FE\u952F\u5DE8\u5251\u00B7\u5254\u9AA8\u8005",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Eviscerator",
+      "crate": []
+    },
+    {
+      "key": "FieldManual",
+      "name": "\u6CF0\u62C9\u6218\u5730\u624B\u518C",
+      "texture": "Warhammer40kMod/Content/Items/Relics/FieldManual",
+      "crate": []
+    },
+    {
+      "key": "GaussFlayer",
+      "name": "\u9AD8\u65AF\u5265\u79BB\u67AA",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/GaussFlayer",
+      "crate": []
+    },
+    {
+      "key": "HiveLure",
+      "name": "\u866B\u5DE2\u8BF1\u9975",
+      "texture": "Warhammer40kMod/Content/Items/Relics/HiveLure",
+      "crate": []
+    },
+    {
+      "key": "HiveSynapse",
+      "name": "\u866B\u5DE2\u7A81\u89E6\u6838",
+      "texture": "Warhammer40kMod/Content/Items/Materials/HiveSynapse",
+      "crate": []
+    },
+    {
+      "key": "ImperialForgeItem",
+      "name": "\u5E1D\u56FD\u94F8\u9020\u53F0",
+      "texture": "Warhammer40kMod/Content/Items/Placeables/ImperialForgeItem",
+      "crate": []
+    },
+    {
+      "key": "KnightCore",
+      "name": "\u5E1D\u56FD\u9A91\u58EB\u6838\u5FC3",
+      "texture": "Warhammer40kMod/Content/Items/Support/KnightCore",
+      "crate": []
+    },
+    {
+      "key": "Lasgun",
+      "name": "\u5E1D\u56FD\u6FC0\u5149\u67AA",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Lasgun",
+      "crate": []
+    },
+    {
+      "key": "Meltagun",
+      "name": "\u70ED\u7194\u67AA",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Meltagun",
+      "crate": []
+    },
+    {
+      "key": "NecrodermisShard",
+      "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247",
+      "texture": "Warhammer40kMod/Content/Items/Materials/NecrodermisShard",
+      "crate": []
+    },
+    {
+      "key": "OrbitalTargeter",
+      "name": "\u8F68\u9053\u6253\u51FB\u6307\u793A\u4EEA",
+      "texture": "Warhammer40kMod/Content/Items/Support/OrbitalTargeter",
+      "crate": []
+    },
+    {
+      "key": "OverchargeCore",
+      "name": "\u7B49\u79BB\u5B50\u8FC7\u8F7D\u6838\u5FC3",
+      "texture": "Warhammer40kMod/Content/Items/Relics/OverchargeCore",
+      "crate": []
+    },
+    {
+      "key": "PlagueCenser",
+      "name": "\u761F\u75AB\u9999\u7089",
+      "texture": "Warhammer40kMod/Content/Items/Relics/PlagueCenser",
+      "crate": []
+    },
+    {
+      "key": "PlasmaGun",
+      "name": "\u5E1D\u56FD\u7B49\u79BB\u5B50\u67AA",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/PlasmaGun",
+      "crate": []
+    },
+    {
+      "key": "PowerSword",
+      "name": "\u52A8\u529B\u5251",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/PowerSword",
+      "crate": []
+    },
+    {
+      "key": "PrismEye",
+      "name": "\u4E07\u53D8\u4E4B\u7FBD",
+      "texture": "Warhammer40kMod/Content/Items/Materials/PrismEye",
+      "crate": []
+    },
+    {
+      "key": "RageCog",
+      "name": "\u72C2\u6012\u952F\u8F6E",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RageCog",
+      "crate": []
+    },
+    {
+      "key": "Resonator",
+      "name": "\u566A\u97F3\u8C10\u632F\u5668",
+      "texture": "Warhammer40kMod/Content/Items/Materials/Resonator",
+      "crate": []
+    },
+    {
+      "key": "RiftSeal",
+      "name": "\u88C2\u9699\u5C01\u5370",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RiftSeal",
+      "crate": []
+    },
+    {
+      "key": "RotHeart",
+      "name": "\u8150\u8D25\u4E4B\u5FC3",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RotHeart",
+      "crate": []
+    },
+    {
+      "key": "RoyalCrown",
+      "name": "\u738B\u671D\u51A0\u5195",
+      "texture": "Warhammer40kMod/Content/Items/Relics/RoyalCrown",
+      "crate": []
+    },
+    {
+      "key": "RunePlate",
+      "name": "\u7B26\u6587\u7532\u7247",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RunePlate",
+      "crate": []
+    },
+    {
+      "key": "ScoutBreastplate",
+      "name": "\u4FA6\u5BDF\u5175\u4F5C\u6218\u670D",
+      "texture": "Warhammer40kMod/Content/Items/Armor/ScoutBreastplate",
+      "crate": []
+    },
+    {
+      "key": "ScoutGreaves",
+      "name": "\u4FA6\u5BDF\u5175\u7ED1\u817F",
+      "texture": "Warhammer40kMod/Content/Items/Armor/ScoutGreaves",
+      "crate": []
+    },
+    {
+      "key": "ScoutHelmet",
+      "name": "\u4FA6\u5BDF\u5175\u515C\u5E3D",
+      "texture": "Warhammer40kMod/Content/Items/Armor/ScoutHelmet",
+      "crate": []
+    },
+    {
+      "key": "ShiftingEye",
+      "name": "\u4E07\u53D8\u4E4B\u773C",
+      "texture": "Warhammer40kMod/Content/Items/Relics/ShiftingEye",
+      "crate": []
+    },
+    {
+      "key": "SirenPearl",
+      "name": "\u8BF1\u60D1\u5B9D\u73E0",
+      "texture": "Warhammer40kMod/Content/Items/Relics/SirenPearl",
+      "crate": []
+    },
+    {
+      "key": "SonicBlaster",
+      "name": "\u566A\u97F3\u97F3\u7206\u67AA",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/SonicBlaster",
+      "crate": []
+    },
+    {
+      "key": "StormLance",
+      "name": "\u516D\u5370\u98CE\u66B4\u957F\u77DB",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/StormLance",
+      "crate": []
+    },
+    {
+      "key": "SupplyCrate",
+      "name": "\u7A7A\u6295\u8865\u7ED9\u7BB1",
+      "texture": "Warhammer40kMod/Content/Items/Support/SupplyCrate",
+      "crate": [
+        {
+          "key": "BoltRound",
+          "name": ".75 \u7206\u5F39",
+          "min": 65,
+          "max": 90,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Terraria.HealingPotion",
+          "name": "\u6CBB\u7597\u836F\u6C34",
+          "min": 2,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Terraria.ManaPotion",
+          "name": "\u9B54\u529B\u836F\u6C34",
+          "min": 2,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TerminatorBreastplate",
+      "name": "\u7EC8\u7ED3\u8005\u91CD\u578B\u80F8\u7532",
+      "texture": "Warhammer40kMod/Content/Items/Armor/TerminatorBreastplate",
+      "crate": []
+    },
+    {
+      "key": "TerminatorGreaves",
+      "name": "\u7EC8\u7ED3\u8005\u52A8\u529B\u62A4\u817F",
+      "texture": "Warhammer40kMod/Content/Items/Armor/TerminatorGreaves",
+      "crate": []
+    },
+    {
+      "key": "TerminatorHelmet",
+      "name": "\u7EC8\u7ED3\u8005\u91CD\u76D4",
+      "texture": "Warhammer40kMod/Content/Items/Armor/TerminatorHelmet",
+      "crate": []
+    },
+    {
+      "key": "ThunderHammer",
+      "name": "\u96F7\u9706\u6218\u9524",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/ThunderHammer",
+      "crate": []
+    },
+    {
+      "key": "TombKey",
+      "name": "\u5893\u7A74\u79D8\u94A5",
+      "texture": "Warhammer40kMod/Content/Items/Relics/TombKey",
+      "crate": []
+    },
+    {
+      "key": "TyranidChitin",
+      "name": "\u6CF0\u4F26\u7532\u58F3",
+      "texture": "Warhammer40kMod/Content/Items/Materials/TyranidChitin",
+      "crate": []
+    },
+    {
+      "key": "TyrantFang",
+      "name": "\u66B4\u541B\u9570\u722A",
+      "texture": "Warhammer40kMod/Content/Items/Materials/TyrantFang",
+      "crate": []
+    },
+    {
+      "key": "VictoryStandard",
+      "name": "\u6CF0\u62C9\u5B88\u671B\u8005\u52CB\u7AE0",
+      "texture": "Warhammer40kMod/Content/Items/Relics/VictoryStandard",
+      "crate": []
+    },
+    {
+      "key": "WarpBeacon",
+      "name": "\u4E9A\u7A7A\u95F4\u4FE1\u6807",
+      "texture": "Warhammer40kMod/Content/Items/Relics/WarpBeacon",
+      "crate": []
+    },
+    {
+      "key": "WarpEssence",
+      "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+      "texture": "Warhammer40kMod/Content/Items/Materials/WarpEssence",
+      "crate": []
+    },
+    {
+      "key": "WarpStaff",
+      "name": "\u4E9A\u7A7A\u95F4\u706B\u7130\u6CD5\u6756",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/WarpStaff",
+      "crate": []
+    }
+  ],
+  "actors": [
+    {
+      "key": "Berserker",
+      "name": "\u541E\u4E16\u8005\u72C2\u6218\u58EB",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "RageCog",
+          "name": "\u72C2\u6012\u952F\u8F6E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "BlightBud",
+      "name": "\u8150\u751F\u5B62\u56CA",
+      "boss": false,
+      "drops": []
+    },
+    {
+      "key": "Bloodthirster",
+      "name": "\u55DC\u8840\u72C2\u9B54",
+      "boss": true,
+      "drops": [
+        {
+          "key": "BloodEmber",
+          "name": "\u6D74\u8840\u4F59\u70EC",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "\u9676\u94A2\u952D",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "ChaosSpaceMarine",
+      "name": "\u6DF7\u6C8C\u661F\u9645\u6218\u58EB",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5,
+          "conditional": false
+        },
+        {
+          "key": "BoltRound",
+          "name": ".75 \u7206\u5F39",
+          "min": 12,
+          "max": 24,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "FlayedOne",
+      "name": "\u6B7B\u7075\u5265\u76AE\u8005",
+      "boss": false,
+      "drops": [
+        {
+          "key": "NecrodermisShard",
+          "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "GreatUncleanOne",
+      "name": "\u5927\u4E0D\u51C0\u8005",
+      "boss": true,
+      "drops": [
+        {
+          "key": "RotHeart",
+          "name": "\u8150\u8D25\u4E4B\u5FC3",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "\u9676\u94A2\u952D",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "HiveTyrant",
+      "name": "\u866B\u5DE2\u66B4\u541B",
+      "boss": true,
+      "drops": [
+        {
+          "key": "TyrantFang",
+          "name": "\u66B4\u541B\u9570\u722A",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "\u9676\u94A2\u952D",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "KeeperOfSecrets",
+      "name": "\u5B88\u5BC6\u8005",
+      "boss": true,
+      "drops": [
+        {
+          "key": "DiscordPearl",
+          "name": "\u5931\u8C10\u73CD\u73E0",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "\u9676\u94A2\u952D",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "KhorneBloodletter",
+      "name": "\u6050\u8650\u653E\u8840\u9B3C",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 1,
+          "max": 2,
+          "chance": 0.25,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "LordOfChange",
+      "name": "\u4E07\u53D8\u9B54\u541B",
+      "boss": true,
+      "drops": [
+        {
+          "key": "PrismEye",
+          "name": "\u4E07\u53D8\u4E4B\u7FBD",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "\u9676\u94A2\u952D",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "MirrorShard",
+      "name": "\u5E7B\u8C61\u4E4B\u955C",
+      "boss": false,
+      "drops": []
+    },
+    {
+      "key": "NecronOverlord",
+      "name": "\u592A\u7A7A\u6B7B\u7075\u9738\u4E3B",
+      "boss": true,
+      "drops": [
+        {
+          "key": "CrownShard",
+          "name": "\u4E0D\u673D\u738B\u51A0\u788E\u7247",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "\u9676\u94A2\u952D",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "NecronWarrior",
+      "name": "\u592A\u7A7A\u6B7B\u7075\u6218\u58EB",
+      "boss": false,
+      "drops": [
+        {
+          "key": "NecrodermisShard",
+          "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247",
+          "min": 1,
+          "max": 3,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 1,
+          "max": 2,
+          "chance": 0.25,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "NoiseMarine",
+      "name": "\u5E1D\u7687\u4E4B\u5B50\u566A\u97F3\u6218\u58EB",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Resonator",
+          "name": "\u566A\u97F3\u8C10\u632F\u5668",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "NurglePlaguebearer",
+      "name": "\u7EB3\u57A2\u761F\u75AB\u643A\u5E26\u8005",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Terraria.RottenChunk",
+          "name": "\u8150\u8089",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "Nurgling",
+      "name": "\u7EB3\u57A2\u7075",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 1,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "PlagueMarine",
+      "name": "\u6B7B\u4EA1\u5B88\u536B\u761F\u75AB\u6218\u58EB",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "BlightCell",
+          "name": "\u8150\u8680\u50A8\u7F50",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "ReanimationOrb",
+      "name": "\u590D\u6D3B\u7403",
+      "boss": false,
+      "drops": []
+    },
+    {
+      "key": "RubricMarine",
+      "name": "\u5343\u5B50\u7EA2\u5B57\u6218\u58EB",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "RunePlate",
+          "name": "\u7B26\u6587\u7532\u7247",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "Scarab",
+      "name": "\u51A5\u5DE5\u5723\u7532\u866B",
+      "boss": false,
+      "drops": [
+        {
+          "key": "NecrodermisShard",
+          "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "SlaaneshDaemonette",
+      "name": "\u8272\u5B7D\u6B32\u9B54",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "Termagant",
+      "name": "\u6CF0\u4F26\u67AA\u866B",
+      "boss": false,
+      "drops": [
+        {
+          "key": "TyranidChitin",
+          "name": "\u6CF0\u4F26\u7532\u58F3",
+          "min": 1,
+          "max": 3,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TyranidHormagaunt",
+      "name": "\u6CF0\u4F26\u5200\u866B",
+      "boss": false,
+      "drops": [
+        {
+          "key": "TyranidChitin",
+          "name": "\u6CF0\u4F26\u7532\u58F3",
+          "min": 1,
+          "max": 3,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TyranidWarrior",
+      "name": "\u6CF0\u4F26\u6B66\u58EB\u866B",
+      "boss": false,
+      "drops": [
+        {
+          "key": "TyranidChitin",
+          "name": "\u6CF0\u4F26\u7532\u58F3",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteScrap",
+          "name": "\u8150\u5316\u9676\u94A2\u788E\u7247",
+          "min": 1,
+          "max": 2,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TzeentchBlueHorror",
+      "name": "\u5978\u5947\u84DD\u8272\u60E7\u5996",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 1,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TzeentchPinkHorror",
+      "name": "\u5978\u5947\u7C89\u7EA2\u60E7\u5996",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5,
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "key": "BoltRound",
+      "count": 50,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "\u706B\u628A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BoltRound",
+      "count": 50,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.MusketBall",
+          "count": 50,
+          "choices": [
+            {
+              "key": "Terraria.MusketBall",
+              "name": "\u706B\u67AA\u5B50\u5F39"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteScrap",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CeramiteScrap",
+              "name": "\u8150\u5316\u9676\u94A2\u788E\u7247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 18,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.HellstoneBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.HellstoneBar",
+              "name": "\u72F1\u77F3\u952D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 20,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 4,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesGreaves",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesHelmet",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Glass",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Glass",
+              "name": "\u73BB\u7483"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ScoutBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Silk",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Silk",
+              "name": "\u4E1D\u7EF8"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Lens",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Lens",
+              "name": "\u6676\u72B6\u4F53"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ScoutGreaves",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Silk",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Silk",
+              "name": "\u4E1D\u7EF8"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Lens",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Lens",
+              "name": "\u6676\u72B6\u4F53"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ScoutHelmet",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Silk",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Silk",
+              "name": "\u4E1D\u7EF8"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Lens",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.Lens",
+              "name": "\u6676\u72B6\u4F53"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TerminatorBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "AstartesBreastplate",
+          "count": 1,
+          "choices": [
+            {
+              "key": "AstartesBreastplate",
+              "name": "\u963F\u65AF\u5854\u7279\u52A8\u529B\u80F8\u7532"
+            }
+          ]
+        },
+        {
+          "key": "BloodEmber",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BloodEmber",
+              "name": "\u6D74\u8840\u4F59\u70EC"
+            }
+          ]
+        },
+        {
+          "key": "RotHeart",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RotHeart",
+              "name": "\u8150\u8D25\u4E4B\u5FC3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TerminatorGreaves",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "AstartesGreaves",
+          "count": 1,
+          "choices": [
+            {
+              "key": "AstartesGreaves",
+              "name": "\u963F\u65AF\u5854\u7279\u52A8\u529B\u62A4\u817F"
+            }
+          ]
+        },
+        {
+          "key": "DiscordPearl",
+          "count": 1,
+          "choices": [
+            {
+              "key": "DiscordPearl",
+              "name": "\u5931\u8C10\u73CD\u73E0"
+            }
+          ]
+        },
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "\u66B4\u541B\u9570\u722A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TerminatorHelmet",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "AstartesHelmet",
+          "count": 1,
+          "choices": [
+            {
+              "key": "AstartesHelmet",
+              "name": "\u963F\u65AF\u5854\u7279\u52A8\u529B\u5934\u76D4"
+            }
+          ]
+        },
+        {
+          "key": "PrismEye",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PrismEye",
+              "name": "\u4E07\u53D8\u4E4B\u7FBD"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "\u4E0D\u673D\u738B\u51A0\u788E\u7247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CeramiteBar",
+      "count": 2,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteScrap",
+          "count": 3,
+          "choices": [
+            {
+              "key": "CeramiteScrap",
+              "name": "\u8150\u5316\u9676\u94A2\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CeramiteBar",
+      "count": 2,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.DemoniteBar",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.DemoniteBar",
+              "name": "\u9B54\u77FF\u952D"
+            },
+            {
+              "key": "Terraria.CrimtaneBar",
+              "name": "\u7329\u7EA2\u77FF\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Obsidian",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Obsidian",
+              "name": "\u9ED1\u66DC\u77F3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ImperialForgeItem",
+      "count": 1,
+      "station": "Terraria.WorkBench",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.StoneBlock",
+          "count": 15,
+          "choices": [
+            {
+              "key": "Terraria.StoneBlock",
+              "name": "\u77F3\u5757"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "\u706B\u628A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BloodSigil",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "RageCog",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RageCog",
+              "name": "\u72C2\u6012\u952F\u8F6E"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BroodFang",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "HiveSynapse",
+          "count": 2,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "\u866B\u5DE2\u7A81\u89E6\u6838"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 6,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "\u6CF0\u4F26\u7532\u58F3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FieldManual",
+      "count": 1,
+      "station": "Terraria.WorkBench",
+      "ingredients": [
+        {
+          "key": "Terraria.Wood",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.Wood",
+              "name": "\u6728\u6750"
+            },
+            {
+              "key": "Terraria.Ebonwood",
+              "name": "\u4E4C\u6728"
+            },
+            {
+              "key": "Terraria.RichMahogany",
+              "name": "\u7EA2\u6728"
+            },
+            {
+              "key": "Terraria.Pearlwood",
+              "name": "\u73CD\u73E0\u6728"
+            },
+            {
+              "key": "Terraria.Shadewood",
+              "name": "\u6697\u5F71\u6728"
+            },
+            {
+              "key": "Terraria.SpookyWood",
+              "name": "\u9634\u68EE\u6728"
+            },
+            {
+              "key": "Terraria.BorealWood",
+              "name": "\u9488\u53F6\u6728"
+            },
+            {
+              "key": "Terraria.PalmWood",
+              "name": "\u68D5\u6988\u6728"
+            },
+            {
+              "key": "Terraria.AshWood",
+              "name": "\u767D\u8721\u6728"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "\u706B\u628A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HiveLure",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "TyranidChitin",
+          "count": 3,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "\u6CF0\u4F26\u7532\u58F3"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Gel",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.Gel",
+              "name": "\u51DD\u80F6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HiveLure",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.Stinger",
+          "count": 3,
+          "choices": [
+            {
+              "key": "Terraria.Stinger",
+              "name": "\u6BD2\u523A"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.JungleSpores",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.JungleSpores",
+              "name": "\u4E1B\u6797\u5B62\u5B50"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Gel",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.Gel",
+              "name": "\u51DD\u80F6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "OverchargeCore",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 2,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PlagueCenser",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "BlightCell",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BlightCell",
+              "name": "\u8150\u8680\u50A8\u7F50"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RoyalCrown",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "DynastySigil",
+          "count": 2,
+          "choices": [
+            {
+              "key": "DynastySigil",
+              "name": "\u738B\u671D\u5BC6\u5370"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ShiftingEye",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "RunePlate",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RunePlate",
+              "name": "\u7B26\u6587\u7532\u7247"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SirenPearl",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "Resonator",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Resonator",
+              "name": "\u566A\u97F3\u8C10\u632F\u5668"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TombKey",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 3,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Glass",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.Glass",
+              "name": "\u73BB\u7483"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "VictoryStandard",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "BloodEmber",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BloodEmber",
+              "name": "\u6D74\u8840\u4F59\u70EC"
+            }
+          ]
+        },
+        {
+          "key": "RotHeart",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RotHeart",
+              "name": "\u8150\u8D25\u4E4B\u5FC3"
+            }
+          ]
+        },
+        {
+          "key": "PrismEye",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PrismEye",
+              "name": "\u4E07\u53D8\u4E4B\u7FBD"
+            }
+          ]
+        },
+        {
+          "key": "DiscordPearl",
+          "count": 1,
+          "choices": [
+            {
+              "key": "DiscordPearl",
+              "name": "\u5931\u8C10\u73CD\u73E0"
+            }
+          ]
+        },
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "\u66B4\u541B\u9570\u722A"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "\u4E0D\u673D\u738B\u51A0\u788E\u7247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WarpBeacon",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "WarpEssence",
+          "count": 4,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AirstrikePod",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "HiveSynapse",
+          "count": 1,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "\u866B\u5DE2\u7A81\u89E6\u6838"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 7,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "BoltRound",
+          "count": 40,
+          "choices": [
+            {
+              "key": "BoltRound",
+              "name": ".75 \u7206\u5F39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DreadnoughtCore",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "HiveSynapse",
+          "count": 2,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "\u866B\u5DE2\u7A81\u89E6\u6838"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 5,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "\u6CF0\u4F26\u7532\u58F3"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DropFlare",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "\u706B\u628A"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "KnightCore",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "\u66B4\u541B\u9570\u722A"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "\u4E0D\u673D\u738B\u51A0\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 16,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "OrbitalTargeter",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "DynastySigil",
+          "count": 2,
+          "choices": [
+            {
+              "key": "DynastySigil",
+              "name": "\u738B\u671D\u5BC6\u5370"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Bolter",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IllegalGunParts",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.IllegalGunParts",
+              "name": "\u975E\u6CD5\u67AA\u68B0\u90E8\u4EF6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Bolter",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Obsidian",
+          "count": 12,
+          "choices": [
+            {
+              "key": "Terraria.Obsidian",
+              "name": "\u9ED1\u66DC\u77F3"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "\u706B\u628A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Chainaxe",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Chainsword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Chainsword",
+              "name": "\u963F\u65AF\u5854\u7279\u94FE\u952F\u5251"
+            }
+          ]
+        },
+        {
+          "key": "RageCog",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RageCog",
+              "name": "\u72C2\u6012\u952F\u8F6E"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Chainsword",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Chain",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Chain",
+              "name": "\u94FE\u6761"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Eviscerator",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Chainsword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Chainsword",
+              "name": "\u963F\u65AF\u5854\u7279\u94FE\u952F\u5251"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 8,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "\u6CF0\u4F26\u7532\u58F3"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Chain",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.Chain",
+              "name": "\u94FE\u6761"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Eviscerator",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Chainsword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Chainsword",
+              "name": "\u963F\u65AF\u5854\u7279\u94FE\u952F\u5251"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.HellstoneBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.HellstoneBar",
+              "name": "\u72F1\u77F3\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Chain",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.Chain",
+              "name": "\u94FE\u6761"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "GaussFlayer",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Lasgun",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Lasgun",
+              "name": "\u5E1D\u56FD\u6FC0\u5149\u67AA"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 8,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "DynastySigil",
+          "count": 2,
+          "choices": [
+            {
+              "key": "DynastySigil",
+              "name": "\u738B\u671D\u5BC6\u5370"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Lasgun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "\u94C1\u952D"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "\u94C5\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Glass",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Glass",
+              "name": "\u73BB\u7483"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Meltagun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "HiveSynapse",
+          "count": 2,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "\u866B\u5DE2\u7A81\u89E6\u6838"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 6,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "\u6CF0\u4F26\u7532\u58F3"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.HellstoneBar",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.HellstoneBar",
+              "name": "\u72F1\u77F3\u952D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PlasmaGun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 6,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.MeteoriteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.MeteoriteBar",
+              "name": "\u9668\u77F3\u952D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PlasmaGun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PowerSword",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 3,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Wire",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.Wire",
+              "name": "\u7535\u7EBF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SonicBlaster",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Resonator",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Resonator",
+              "name": "\u566A\u97F3\u8C10\u632F\u5668"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "StormLance",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "PowerSword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PowerSword",
+              "name": "\u52A8\u529B\u5251"
+            }
+          ]
+        },
+        {
+          "key": "BloodEmber",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BloodEmber",
+              "name": "\u6D74\u8840\u4F59\u70EC"
+            }
+          ]
+        },
+        {
+          "key": "RotHeart",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RotHeart",
+              "name": "\u8150\u8D25\u4E4B\u5FC3"
+            }
+          ]
+        },
+        {
+          "key": "PrismEye",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PrismEye",
+              "name": "\u4E07\u53D8\u4E4B\u7FBD"
+            }
+          ]
+        },
+        {
+          "key": "DiscordPearl",
+          "count": 1,
+          "choices": [
+            {
+              "key": "DiscordPearl",
+              "name": "\u5931\u8C10\u73CD\u73E0"
+            }
+          ]
+        },
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "\u66B4\u541B\u9570\u722A"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "\u4E0D\u673D\u738B\u51A0\u788E\u7247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ThunderHammer",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "\u9676\u94A2\u952D"
+            }
+          ]
+        },
+        {
+          "key": "BlightCell",
+          "count": 2,
+          "choices": [
+            {
+              "key": "BlightCell",
+              "name": "\u8150\u8680\u50A8\u7F50"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 5,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "\u6D3B\u4F53\u91D1\u5C5E\u788E\u7247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WarpStaff",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RunePlate",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RunePlate",
+              "name": "\u7B26\u6587\u7532\u7247"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "\u88C2\u9699\u5C01\u5370"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 6,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "\u4E9A\u7A7A\u95F4\u7CBE\u534E"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "\u5760\u843D\u4E4B\u661F"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

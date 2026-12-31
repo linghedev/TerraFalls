@@ -1,0 +1,102 @@
+{
+  "Keybinds.BattleAction.DisplayName": {
+    "zh": "战场交互与反制",
+    "en": "Field action and counter"
+  },
+  "Ascension.Input.Help": {
+    "zh": "战斗中按 {0} 触发当前反制。",
+    "en": "Use {0} for the active counter in combat."
+  },
+  "Ascension.Input.Idle": {
+    "zh": "没有可用的交互。按 {0} 打开战区星图。",
+    "en": "No field action here. Press {0} to open the War Atlas."
+  },
+  "Ascension.Input.Signal": {
+    "zh": "集结信号",
+    "en": "Rally signal"
+  },
+  "Ascension.Input.Burn": {
+    "zh": "灼烧孵化器",
+    "en": "Cauterize"
+  },
+  "Ascension.Input.Volley": {
+    "zh": "指示炮击目标",
+    "en": "Mark barrage target"
+  },
+  "Ascension.Input.Attune": {
+    "zh": "发出灵能脉冲",
+    "en": "Ritual pulse"
+  },
+  "Ascension.Input.Touch": {
+    "zh": "激活附近机关",
+    "en": "Activate mechanism"
+  },
+  "Ascension.Input.Trace": {
+    "zh": "追踪异象",
+    "en": "Track anomaly"
+  },
+  "Ascension.Input.Interact": {
+    "zh": "执行战术动作",
+    "en": "Field interaction"
+  },
+  "Ascension.Input.Disrupt": {
+    "zh": "打断共振",
+    "en": "Break resonance"
+  },
+  "Ascension.Input.Battery": {
+    "zh": "下令炮阵齐射",
+    "en": "Order a broadside"
+  },
+  "Ascension.Input.Focus": {
+    "zh": "集中招架",
+    "en": "Clash focus"
+  },
+  "Ascension.Input.Cleanse": {
+    "zh": "净化腐蚀",
+    "en": "Cleanse rot"
+  },
+  "Ascension.Input.Refract": {
+    "zh": "瞄准棱镜聚焦",
+    "en": "Focus on prism"
+  },
+  "Ascension.Input.Mute": {
+    "zh": "聚焦静默",
+    "en": "Focus silence"
+  },
+  "Ascension.Input.Engage": {
+    "zh": "提前接战",
+    "en": "Engage omen"
+  },
+  "Ascension.Input.Field": {
+    "zh": "试炼条件 · 击败任一常规战役首领，或进入困难模式。",
+    "en": "Trial · Defeat a campaign commander or reach Hardmode."
+  },
+  "Ascension.Input.Heavy": {
+    "zh": "重装试炼 · 击败 3 位不同的常规战役首领或首个机械首领。",
+    "en": "Heavy trial · Defeat three distinct campaign commanders or one mechanical boss."
+  },
+  "Ascension.Input.Relics": {
+    "zh": "遗珍试炼 · 击败 6 位常规战役首领，或击败世纪之花。",
+    "en": "Relic trial · Defeat all six campaign commanders or Plantera."
+  },
+  "Ascension.Input.Duel0": {
+    "zh": "先在地表用信物左键召唤并击败嗜血狂魔，再发起强化挑战。",
+    "en": "Use the token on the surface to defeat the Bloodthirster before the rematch."
+  },
+  "Ascension.Input.Duel1": {
+    "zh": "先在地表用信物左键召唤并击败大不净者，再发起强化挑战。",
+    "en": "Use the token on the surface to defeat the Great Unclean One before the rematch."
+  },
+  "Ascension.Input.Duel2": {
+    "zh": "先在地表用信物左键召唤并击败守密者，再发起强化挑战。",
+    "en": "Use the token on the surface to defeat the Keeper of Secrets before the rematch."
+  },
+  "Ascension.Input.Duel3": {
+    "zh": "先在地表用信物左键召唤并击败太空死灵霸主，再发起强化挑战。",
+    "en": "Use the token on the surface to defeat the Necron Overlord before the rematch."
+  },
+  "Ascension.Input.BroodGate": {
+    "zh": "先击败地表的虫巢暴君，或在正式章节「虫巢降临」中获胜。",
+    "en": "Defeat the Hive Tyrant at the surface or win a formal Hivefall chapter first."
+  }
+}

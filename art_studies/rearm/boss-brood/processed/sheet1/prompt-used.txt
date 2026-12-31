@@ -1,0 +1,26 @@
+A 2x2 chunky 2D pixel art boss sprite animation sheet of ONE original hovering alien hive matriarch creature ("Broodheart Matriarch"), in 3/4 side view facing RIGHT in all 4 cells.
+
+VISUAL STYLE REFERENCE:
+Use /Users/linghe/project/terraria/art_studies/rearm/boss-ref/campaign.png strictly as the pixel-art style, outline weight, shading density, and creature-anatomy reference (especially the chunky dark-outlined boss craft and purple-chitin/ivory-bone material readability). Create a wholly ORIGINAL hovering hive matriarch boss—do NOT copy any boss from the reference.
+
+LAYOUT GUIDE REFERENCE:
+Use /Users/linghe/project/terraria/art_studies/rearm/boss-brood/guides/2x2-layout-guide.png ONLY as an invisible layout guide for the 2x2 equal cell grid, centering, and safe padding. Do NOT draw any grid lines, borders, boxes, dashed lines, labels, or grey background from the guide.
+
+SUBJECT DESIGN (3 CLEAR FOCAL POINTS: HEAD, SCYTHE CLAWS, BROODHEART):
+- Massive hovering alien hive matriarch with real organic insectoid/xenomorph-like biological anatomy, asymmetric powerful silhouette, NO cute toy proportions, NO geometric cubes or blocky square abdomen, NO mascot or emblem look.
+- HEAVY CARAPACE: Layered, overlapping obsidian-black-purple and deep indigo-violet chitin armor plates arching across a hunched armored back and thorax, with crisp lilac-violet rim highlights.
+- HEAD (Focal Point 1): Low-set armored cranial crest/crown pressed down over the brow, predatory skull facing right with sharp ivory-white fangs/mandibles and small bright piercing yellow-green eyes.
+- SCYTHE CLAWS (Focal Point 2): Two massive curved ivory-white bone scythe talons on both sides (3/4 perspective, near talon slightly lower/forward, far talon arcing higher), hooking forward and downward in menacing curved blades.
+- BROODHEART CORE (Focal Point 3): Beneath the armored thorax hangs a fleshy organic brood sac clasped by jointed dark-chitin ribs and ventral limbs, cradling an unmistakable glowing crimson-red to rose-pink pulsing broodheart core (deep ruby crimson, vivid scarlet-rose, soft coral-pink highlights—clearly red-pink, distinct from the background magenta).
+- LOWER LIMBS & ROOTS: Muscular hanging abdominal tendrils, bio-roots, and articulated lower support legs trailing beneath the brood sac with asymmetric organic curves.
+
+EXACT 2x2 POSES (ALL FACING RIGHT, SAME BOSS, SAME SCALE, SAME THORAX-ABDOMEN CENTER):
+- Top-left cell (00 - Calm Hover Idle): Poised mid-air hover, balanced heavy arched carapace, low crowned head facing right, twin ivory bone scythe talons hooked forward-downward in predatory guard, crimson-pink broodheart clearly visible inside the clasped underbelly sac, lower tendrils hanging steadily.
+- Top-right cell (01 - Breathing Sac Swell): Inhaling hover—dorsal carapace lifted slightly higher, head angled slightly up, underbelly brood sac and crimson-pink broodheart noticeably swollen and fuller, bone scythe talons slightly parted outward, lower tendrils curling softly.
+- Bottom-left cell (02 - Coiling Claw Wind-up): Predatory charge crouch—body coiled slightly back, low head ducked with tensed fangs and glinting eyes, both massive ivory bone scythe talons pulled tightly back and raised near the shoulders ready to strike, abdominal tendrils pulled tense beneath the sac.
+- Bottom-right cell (03 - Lunge Strike Slash): Fierce forward lunge to the right—head thrust forward with fanged jaws wide open, both curved ivory bone scythe talons flung wide and sweeping forward-downward in a raking slash, dorsal plates tilted forward, lower tendrils streaming backward while staying fully inside the cell safe area.
+
+STRICT TECHNICAL & CONTAINMENT RULES:
+- Background is 100% solid flat pure magenta (#FF00FF), completely uniform everywhere with zero gradients, zero shadows, zero ground, zero scenery, zero icon plate.
+- Chunky, crisp retro/indie pixel art with bold unbroken very dark ink outlines (#140E20), clean 3-to-4-value shaded color clusters per material, limited cohesive palette (~20-24 colors), sharp hard pixel edges, NO soft blur, NO painterly gradients, NO glowing fog/smoke/aura/particles, NO floating detached effects, NO cast shadow, NO text, NO labels, NO numbers, NO borders or dividing lines between the 4 cells.
+- CRITICAL CONTAINMENT & SCALE: Identical boss body mass and pixel scale across all 4 cells. Entire boss (every horn, scythe tip, and tendril) must stay comfortably inside the central 75% safe area of each cell with generous flat #FF00FF magenta margin on all 4 sides—nothing touches or crosses any cell boundary.

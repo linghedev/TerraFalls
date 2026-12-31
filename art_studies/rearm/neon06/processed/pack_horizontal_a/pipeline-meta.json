@@ -1,0 +1,155 @@
+{
+  "target": "asset",
+  "mode": "single",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/linghe/project/terraria/art_studies/rearm/neon06/raw/pack_horizontal_a.png",
+  "threshold": 105,
+  "edge_threshold": 155,
+  "duration": 200,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 512,
+  "fit_scale": 0.88,
+  "trim_border": 0,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "all",
+  "component_padding": 0,
+  "min_component_area": 25,
+  "edge_touch_margin": 2,
+  "frame_labels": [
+    "horiz-1",
+    "horiz-2",
+    "horiz-3",
+    "horiz-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        576,
+        432
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        36,
+        72,
+        540,
+        360
+      ],
+      "edge_touch": false,
+      "output_size": [
+        450,
+        257
+      ],
+      "paste_position": [
+        31,
+        127
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        576,
+        0,
+        1152,
+        432
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        81,
+        99,
+        486,
+        360
+      ],
+      "edge_touch": false,
+      "output_size": [
+        450,
+        290
+      ],
+      "paste_position": [
+        31,
+        111
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        432,
+        576,
+        864
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        36,
+        54,
+        540,
+        378
+      ],
+      "edge_touch": false,
+      "output_size": [
+        450,
+        289
+      ],
+      "paste_position": [
+        31,
+        111
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        576,
+        432,
+        1152,
+        864
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        54,
+        90,
+        522,
+        342
+      ],
+      "edge_touch": false,
+      "output_size": [
+        450,
+        242
+      ],
+      "paste_position": [
+        31,
+        135
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

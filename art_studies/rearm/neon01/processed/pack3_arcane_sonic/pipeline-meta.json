@@ -1,0 +1,175 @@
+{
+  "target": "asset",
+  "mode": "sheet",
+  "prompt": "",
+  "role": "",
+  "input": "art_studies/rearm/neon01/raw/pack3_arcane_sonic.png",
+  "threshold": 75,
+  "edge_threshold": 120,
+  "duration": 200,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 512,
+  "fit_scale": 0.92,
+  "trim_border": 0,
+  "edge_clean_depth": 2,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "pack3-1",
+    "pack3-2",
+    "pack3-3",
+    "pack3-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        672,
+        378
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 79512,
+      "selected_component_bbox": [
+        63,
+        73,
+        620,
+        315
+      ],
+      "crop_bbox": [
+        63,
+        73,
+        620,
+        315
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        204
+      ],
+      "paste_position": [
+        20,
+        154
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        672,
+        0,
+        1344,
+        378
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 59123,
+      "selected_component_bbox": [
+        52,
+        42,
+        620,
+        336
+      ],
+      "crop_bbox": [
+        52,
+        42,
+        620,
+        336
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        243
+      ],
+      "paste_position": [
+        20,
+        134
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        378,
+        672,
+        756
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 46293,
+      "selected_component_bbox": [
+        42,
+        94,
+        630,
+        284
+      ],
+      "crop_bbox": [
+        42,
+        94,
+        630,
+        284
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        152
+      ],
+      "paste_position": [
+        20,
+        180
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        672,
+        378,
+        1344,
+        756
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 51872,
+      "selected_component_bbox": [
+        42,
+        63,
+        630,
+        326
+      ],
+      "crop_bbox": [
+        42,
+        63,
+        630,
+        326
+      ],
+      "edge_touch": false,
+      "output_size": [
+        471,
+        210
+      ],
+      "paste_position": [
+        20,
+        151
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

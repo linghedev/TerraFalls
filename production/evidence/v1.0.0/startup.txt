@@ -1,0 +1,15 @@
+
+[dedicated]
+Terraria Server v1.4.4.9
+Server started
+: Saving before exit...
+
+[standalone client]
+[05:08:48.449] [Main Thread/WARN] [FNA]: Non-standard D32S8 window depth format!
+[05:09:01.546] [.NET TP Worker/DEBUG] [tML]: Selected Warhammer40kMod 1.0.0 for tML 2026.10.3.1 from Local.
+[05:09:01.595] [.NET TP Worker/INFO] [tML]: 加载程序集: Warhammer40kMod (Warhammer 40K - Terra Falls (泰拉沦陷)) v1.0.0
+[05:09:01.934] [.NET TP Worker/INFO] [tML]: 自动加载中：Warhammer40kMod (Warhammer 40K - Terra Falls (泰拉沦陷)) v1.0.0
+[05:09:02.788] [.NET TP Worker/INFO] [tML]: 特殊调整内容：Warhammer40kMod (Warhammer 40K - Terra Falls (泰拉沦陷)) v1.0.0
+[05:09:02.974] [.NET TP Worker/INFO] [tML]: 完成最后步骤：Warhammer40kMod (Warhammer 40K - Terra Falls (泰拉沦陷)) v1.0.0
+[05:09:03.731] [.NET TP Worker/INFO] [tML]: Mod Load Completed in 2183ms
+[05:09:06.083] [Main Thread/INFO] [Terraria]: Entering world with player: Ember, IsCloud=False, Width: 6400, Height: 1800, Evil: 1, GameMode: 0

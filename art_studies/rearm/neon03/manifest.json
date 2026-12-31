@@ -1,0 +1,398 @@
+[
+  {
+    "index": 34,
+    "key": "SealWeapon34",
+    "label": "先锋战壕短刃",
+    "english_name": "Vanguard Trench Dirk",
+    "status": "done",
+    "file": "final/034.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack1_034_035_036_038.png",
+    "prompt_file": "raw/pack1_034_035_036_038.prompt.txt",
+    "pack": "pack1",
+    "slot": [
+      0,
+      0
+    ],
+    "logical_size": [
+      25,
+      13
+    ],
+    "physical_size": [
+      50,
+      26
+    ],
+    "color_count": 14,
+    "grip": [
+      6,
+      5
+    ],
+    "tip": [
+      23,
+      6
+    ]
+  },
+  {
+    "index": 35,
+    "key": "SealWeapon35",
+    "label": "堡垒破门重槌",
+    "english_name": "Bastion Breacher Maul",
+    "status": "done",
+    "file": "final/035.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack1_034_035_036_038.png",
+    "prompt_file": "raw/pack1_034_035_036_038.prompt.txt",
+    "pack": "pack1",
+    "slot": [
+      0,
+      1
+    ],
+    "logical_size": [
+      31,
+      17
+    ],
+    "physical_size": [
+      62,
+      34
+    ],
+    "color_count": 15,
+    "grip": [
+      8,
+      8
+    ],
+    "tip": [
+      29,
+      8
+    ]
+  },
+  {
+    "index": 36,
+    "key": "SealWeapon36",
+    "label": "决斗军刀圆盾",
+    "english_name": "Duelist Sabre-Buckler",
+    "status": "done",
+    "file": "final/036.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack1_034_035_036_038.png",
+    "prompt_file": "raw/pack1_034_035_036_038.prompt.txt",
+    "pack": "pack1",
+    "slot": [
+      1,
+      0
+    ],
+    "logical_size": [
+      34,
+      18
+    ],
+    "physical_size": [
+      68,
+      36
+    ],
+    "color_count": 15,
+    "grip": [
+      6,
+      6
+    ],
+    "tip": [
+      32,
+      3
+    ]
+  },
+  {
+    "index": 37,
+    "key": "SealWeapon37",
+    "label": "战壕长柄戟",
+    "english_name": "Trench Pike-Halberd",
+    "status": "done",
+    "file": "final/037.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack2_037_039_040_043.png",
+    "prompt_file": "raw/pack2_037_039_040_043.prompt.txt",
+    "pack": "pack2",
+    "slot": [
+      0,
+      0
+    ],
+    "logical_size": [
+      36,
+      15
+    ],
+    "physical_size": [
+      72,
+      30
+    ],
+    "color_count": 15,
+    "grip": [
+      11,
+      7
+    ],
+    "tip": [
+      34,
+      7
+    ]
+  },
+  {
+    "index": 38,
+    "key": "SealWeapon38",
+    "label": "锯齿钩刃砍刀",
+    "english_name": "Serrated Hook-Cleaver",
+    "status": "done",
+    "file": "final/038.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack1_034_035_036_038.png",
+    "prompt_file": "raw/pack1_034_035_036_038.prompt.txt",
+    "pack": "pack1",
+    "slot": [
+      1,
+      1
+    ],
+    "logical_size": [
+      32,
+      14
+    ],
+    "physical_size": [
+      64,
+      28
+    ],
+    "color_count": 15,
+    "grip": [
+      6,
+      5
+    ],
+    "tip": [
+      30,
+      5
+    ]
+  },
+  {
+    "index": 39,
+    "key": "SealWeapon39",
+    "label": "女武神双翼刃",
+    "english_name": "Valkyrie Wing-Glaives",
+    "status": "done",
+    "file": "final/039.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack2_037_039_040_043.png",
+    "prompt_file": "raw/pack2_037_039_040_043.prompt.txt",
+    "pack": "pack2",
+    "slot": [
+      0,
+      1
+    ],
+    "logical_size": [
+      36,
+      15
+    ],
+    "physical_size": [
+      72,
+      30
+    ],
+    "color_count": 14,
+    "grip": [
+      10,
+      6
+    ],
+    "tip": [
+      34,
+      2
+    ]
+  },
+  {
+    "index": 40,
+    "key": "SealWeapon40",
+    "label": "神盾塔枪",
+    "english_name": "Aegis Tower-Lance",
+    "status": "done",
+    "file": "final/040.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack2_037_039_040_043.png",
+    "prompt_file": "raw/pack2_037_039_040_043.prompt.txt",
+    "pack": "pack2",
+    "slot": [
+      1,
+      0
+    ],
+    "logical_size": [
+      35,
+      17
+    ],
+    "physical_size": [
+      70,
+      34
+    ],
+    "color_count": 15,
+    "grip": [
+      5,
+      8
+    ],
+    "tip": [
+      33,
+      8
+    ]
+  },
+  {
+    "index": 41,
+    "key": "SealWeapon41",
+    "label": "相位收割巨镰",
+    "english_name": "Phase-Scythe Reaver",
+    "status": "done",
+    "file": "final/041.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack3_041_042_044_045.png",
+    "prompt_file": "raw/pack3_041_042_044_045.prompt.txt",
+    "pack": "pack3",
+    "slot": [
+      0,
+      0
+    ],
+    "logical_size": [
+      34,
+      19
+    ],
+    "physical_size": [
+      68,
+      38
+    ],
+    "color_count": 15,
+    "grip": [
+      10,
+      13
+    ],
+    "tip": [
+      32,
+      10
+    ]
+  },
+  {
+    "index": 42,
+    "key": "SealWeapon42",
+    "label": "熔炉链锤",
+    "english_name": "Furnace Chain-Flail",
+    "status": "done",
+    "file": "final/042.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack3_041_042_044_045.png",
+    "prompt_file": "raw/pack3_041_042_044_045.prompt.txt",
+    "pack": "pack3",
+    "slot": [
+      0,
+      1
+    ],
+    "logical_size": [
+      36,
+      15
+    ],
+    "physical_size": [
+      72,
+      30
+    ],
+    "color_count": 15,
+    "grip": [
+      6,
+      7
+    ],
+    "tip": [
+      34,
+      7
+    ]
+  },
+  {
+    "index": 43,
+    "key": "SealWeapon43",
+    "label": "雷暴薙刀",
+    "english_name": "Tempest Naginata",
+    "status": "done",
+    "file": "final/043.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack2_037_039_040_043.png",
+    "prompt_file": "raw/pack2_037_039_040_043.prompt.txt",
+    "pack": "pack2",
+    "slot": [
+      1,
+      1
+    ],
+    "logical_size": [
+      37,
+      11
+    ],
+    "physical_size": [
+      74,
+      22
+    ],
+    "color_count": 14,
+    "grip": [
+      8,
+      6
+    ],
+    "tip": [
+      35,
+      2
+    ]
+  },
+  {
+    "index": 44,
+    "key": "SealWeapon44",
+    "label": "旭日铁砧巨剑",
+    "english_name": "Sun-Anvil Greatsword",
+    "status": "done",
+    "file": "final/044.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack3_041_042_044_045.png",
+    "prompt_file": "raw/pack3_041_042_044_045.prompt.txt",
+    "pack": "pack3",
+    "slot": [
+      1,
+      0
+    ],
+    "logical_size": [
+      37,
+      16
+    ],
+    "physical_size": [
+      74,
+      32
+    ],
+    "color_count": 15,
+    "grip": [
+      8,
+      7
+    ],
+    "tip": [
+      35,
+      7
+    ]
+  },
+  {
+    "index": 45,
+    "key": "SealWeapon45",
+    "label": "虚空冠冕处刑刃",
+    "english_name": "Void-Crowned Executioner",
+    "status": "done",
+    "file": "final/045.png",
+    "source": "Neon 的创意和提示词，父线程的内置 image_gen 生成原图；Neon 执行 generate2dsprite process 去底分帧与 2×2 逻辑像素校准及目视质检。",
+    "raw_sheet": "raw/pack3_041_042_044_045.png",
+    "prompt_file": "raw/pack3_041_042_044_045.prompt.txt",
+    "pack": "pack3",
+    "slot": [
+      1,
+      1
+    ],
+    "logical_size": [
+      36,
+      18
+    ],
+    "physical_size": [
+      72,
+      36
+    ],
+    "color_count": 14,
+    "grip": [
+      7,
+      8
+    ],
+    "tip": [
+      34,
+      8
+    ]
+  }
+]

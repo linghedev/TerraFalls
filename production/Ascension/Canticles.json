@@ -1,0 +1,281 @@
+{
+  "Ascension.Canticles.Title": {
+    "zh": "灵能圣咏武器库",
+    "en": "Canticles Psyker Arsenal"
+  },
+  "Ascension.Canticles.ModeNarrow": {
+    "zh": "贯星窄锋",
+    "en": "Narrow Lance"
+  },
+  "Ascension.Canticles.ModeTriArc": {
+    "zh": "三弧星扇",
+    "en": "Tri-Arc Fan"
+  },
+  "Ascension.Canticles.ModeRepulse": {
+    "zh": "斥力推涌",
+    "en": "Repulse"
+  },
+  "Ascension.Canticles.ModeVortex": {
+    "zh": "涡流牵引",
+    "en": "Vortex"
+  },
+  "Ascension.Canticles.ModeDirge": {
+    "zh": "挽歌重震",
+    "en": "Dirge"
+  },
+  "Ascension.Canticles.ModePaean": {
+    "zh": "凯歌速鸣",
+    "en": "Paean"
+  },
+  "Ascension.Canticles.RuneFang": {
+    "zh": "尖牙印",
+    "en": "Fang Seal"
+  },
+  "Ascension.Canticles.RuneChain": {
+    "zh": "枷锁印",
+    "en": "Chain Seal"
+  },
+  "Ascension.Canticles.RuneCrown": {
+    "zh": "冠冕印",
+    "en": "Crown Seal"
+  },
+  "Ascension.Canticles.Locked": {
+    "zh": "锁定",
+    "en": "Locked"
+  },
+  "Ascension.Canticles.Cycling": {
+    "zh": "轮转",
+    "en": "Cycling"
+  },
+  "Ascension.Canticles.Anchored": {
+    "zh": "时锚已落",
+    "en": "Anchored"
+  },
+  "Ascension.Canticles.NoAnchor": {
+    "zh": "未落时锚",
+    "en": "No Anchor"
+  },
+  "Ascension.Canticles.WardActive": {
+    "zh": "穹盾展开",
+    "en": "Active"
+  },
+  "Ascension.Canticles.WardNone": {
+    "zh": "未展开",
+    "en": "Inactive"
+  },
+  "Ascension.Canticles.ModeFrenzy": {
+    "zh": "狂咏",
+    "en": "Frenzy"
+  },
+  "Ascension.Canticles.ModeReaper": {
+    "zh": "刈咏",
+    "en": "Reaper"
+  },
+  "Ascension.Canticles.MoveRadiance": {
+    "zh": "第一乐章·辉光",
+    "en": "Movement I: Radiance"
+  },
+  "Ascension.Canticles.MoveTempest": {
+    "zh": "第二乐章·风暴",
+    "en": "Movement II: Tempest"
+  },
+  "Ascension.Canticles.MoveRequiem": {
+    "zh": "第三乐章·安魂",
+    "en": "Movement III: Requiem"
+  },
+  "Ascension.Canticles.Status58": {
+    "zh": "调谐: {0} | 占兆印记: {1}/3 | 预见双翼: {2}",
+    "en": "Bearing: {0} | Omen Marks: {1}/3 | Prescience: {2}"
+  },
+  "Ascension.Canticles.Status59": {
+    "zh": "活跃炽灰火盆: {0}/{1}",
+    "en": "Active Braziers: {0}/{1}"
+  },
+  "Ascension.Canticles.Status60": {
+    "zh": "当前念力极性: {0}",
+    "en": "Telekinetic Polarity: {0}"
+  },
+  "Ascension.Canticles.Status61": {
+    "zh": "生灵充能: {0}/{1} | 活跃圣泉: {2}/1",
+    "en": "Vitality Charges: {0}/{1} | Bio-Font: {2}/1"
+  },
+  "Ascension.Canticles.Status62": {
+    "zh": "钟铃和声: {0} | 滞留回响: {1}/{2}",
+    "en": "Harmonic: {0} | Toll Echoes: {1}/{2}"
+  },
+  "Ascension.Canticles.Status63": {
+    "zh": "当前符印: {0} ({1}) | 悬浮咒页: {2}/{3}",
+    "en": "Active Rune: {0} ({1}) | Floating Pages: {2}/{3}"
+  },
+  "Ascension.Canticles.Status64": {
+    "zh": "时间锚点: {0} | 冻结秒影: {1}/{2}",
+    "en": "Temporal Anchor: {0} | Second-Echoes: {1}/{2}"
+  },
+  "Ascension.Canticles.Status65": {
+    "zh": "破法穹盾: {0}",
+    "en": "Abjuration Ward: {0}"
+  },
+  "Ascension.Canticles.Status66": {
+    "zh": "部署雷霆电桩: {0}/{1}",
+    "en": "Storm Pylons: {0}/{1}"
+  },
+  "Ascension.Canticles.Status67": {
+    "zh": "织入以太丝针: {0}/{1}",
+    "en": "Astral Pins: {0}/{1}"
+  },
+  "Ascension.Canticles.Status68": {
+    "zh": "圣咏架势: {0} | 环绕诗节: {1}/{2}",
+    "en": "Stance: {0} | Orbiting Verses: {1}/{2}"
+  },
+  "Ascension.Canticles.Status69": {
+    "zh": "当前乐章: {0} | 圣咏光环: {1}/{2}",
+    "en": "Active Movement: {0} | Choir-Halos: {1}/{2}"
+  },
+
+  "Items.SealWeapon58.DisplayName": {
+    "zh": "占兆星盘",
+    "en": "Astrolabe of Omen"
+  },
+  "Items.SealWeapon58.Tooltip": {
+    "zh": "左键：依调谐发射贯星窄锋或三弧星扇，在命中处烙下占兆星印（最多 3 枚）\n右键：存在星印时收束引爆星芒十字斩，并赋予下 3 次施法预见双翼追踪弹；无星印时零魔力切换调谐模式",
+    "en": "Left-click: Fires Narrow Lance or Tri-Arc star darts that plant hovering Omen Marks (max 3)\nRight-click: Collapses all Marks into starlight cross-cuts and grants 3 Prescience flank casts; with 0 Marks, tunes bearing for 0 mana"
+  },
+  "Items.SealWeapon59.DisplayName": {
+    "zh": "炽灰香炉",
+    "en": "Ember-Censer of Ignis"
+  },
+  "Items.SealWeapon59.Tooltip": {
+    "zh": "左键：抛射炽灰火团，落地燃起滞留灼烧火盆（最多 3 座）\n右键：连锁引爆所有火盆引发递增回燃火柱；若身处火盆附近则借热气流跃升脱身",
+    "en": "Left-click: Lobs a cinder glob that ignites a lingering scorching Brazier sigil (max 3)\nRight-click: Chain-detonates all Braziers in escalating Backdraft pyres; vaults upward on thermal updraft if standing near a Brazier"
+  },
+  "Items.SealWeapon60.DisplayName": {
+    "zh": "念动音叉",
+    "en": "Grav-Fork of Telekinesis"
+  },
+  "Items.SealWeapon60.Tooltip": {
+    "zh": "左键：释放念力震波——斥力模式强击退并在撞墙时震裂，涡流模式穿透并向内牵引非首领敌人\n右键：瞬间反转念力极性并发动方向跃迁（斥力后撤跳，涡流前突进）",
+    "en": "Left-click: Fires a kinetic wave—Repulse shatters against walls, Vortex pierces and pulls non-boss foes inward\nRight-click: Flips polarity (Repulse <-> Vortex) while triggering a directional Telekinetic Vault"
+  },
+  "Items.SealWeapon61.DisplayName": {
+    "zh": "生灵圣杯",
+    "en": "Vena-Chalice of Biomancy"
+  },
+  "Items.SealWeapon61.Tooltip": {
+    "zh": "左键：发射蜿蜒生灵噬带并施加毒蚀，命中真实战斗目标积攒生灵充能（最多 6 层）\n右键：于指针处安置或迁移生灵圣泉提供回复增益；瞄准圣泉且充能≥2时触发爆裂溢流并限量回复生命",
+    "en": "Left-click: Launches a weaving bio-ribbon that poisons foes and builds Vitality Charges (max 6) on real targets\nRight-click: Anchors or relocates a Vitality Bio-Font; targeting your Font at 2+ charges overflows it into a rupture blast and capped heal"
+  },
+  "Items.SealWeapon62.DisplayName": {
+    "zh": "灵歌钟铃",
+    "en": "Choir-Bell of Telepathy"
+  },
+  "Items.SealWeapon62.Tooltip": {
+    "zh": "左键：敲出穿墙灵能音弧（挽歌重震混乱，凯歌高速多穿），并留下滞留钟鸣回响（最多 3 枚）\n右键：存在回响时敲响大教堂丧钟同步引爆并串联回响电弧；无回响时零魔力切换挽歌/凯歌",
+    "en": "Left-click: Rings a wall-passing psychic chime (Dirge confuses, Paean fires faster) leaving lingering Toll-Echoes (max 3)\nRight-click: Tolls the Cathedral Knell to detonate and link all Echoes with telepathic arcs; with 0 Echoes, tunes Dirge <-> Paean for 0 mana"
+  },
+  "Items.SealWeapon63.DisplayName": {
+    "zh": "裂隙咒典",
+    "en": "Hex-Grimoire of the Rift"
+  },
+  "Items.SealWeapon63.Tooltip": {
+    "zh": "左键：书写当前符印咒弹（尖牙/枷锁/冠冕）并悬停一张符文咒页（最多 3 页）\n右键：合拢咒典令全部咒页急飞向指针汇聚引爆，不同符印种类越多威力越强；无咒页时零魔力切换轮转/锁定",
+    "en": "Left-click: Fires a Hex-Page bolt (Fang / Chain / Crown) and suspends a hovering Rune-Page (max 3)\nRight-click: Slams the tome shut, snapping all Pages to the cursor to fuse into a scaling hexagram blast; with 0 Pages, toggles Cycle/Lock for 0 mana"
+  },
+  "Items.SealWeapon64.DisplayName": {
+    "zh": "回秒沙漏",
+    "en": "Sandglass of Echoed Seconds"
+  },
+  "Items.SealWeapon64.Tooltip": {
+    "zh": "左键：发射时之针，每第 2 发在半空冻结一枚秒影晶菱（最多 4 枚）\n右键：首次施法于脚下落锚并回放全部秒影射向指针；再次施法安全回溯至时间锚点，在起止两处引发碎时震波",
+    "en": "Left-click: Fires Chrono-Needles; every 2nd shot freezes a hovering Second-Echo diamond (max 4)\nRight-click: Drops a Temporal Anchor and replays all Second-Echoes toward cursor; casting again rewinds you to the Anchor with dual time-shatter blasts"
+  },
+  "Items.SealWeapon65.DisplayName": {
+    "zh": "破法牧杖",
+    "en": "Abjuration Crook of Null"
+  },
+  "Items.SealWeapon65.Tooltip": {
+    "zh": "左键：发射破法矢，对混沌恶魔与首领增伤 25%；穿过自身穹盾后跃迁为爆裂净世枪\n右键：展开或迁移破法穹盾（盾内获庇护并减缓敌方弹幕）；直接右键点击穹盾可碎盾震退并返还 12 魔力",
+    "en": "Left-click: Fires Sanctic Null-Bolts (+25% vs Chaos Daemons/Bosses) that upgrade into explosive Purge Lances when passing through your Ward\nRight-click: Deploys/shifts an Abjuration Ward Dome (grants Aegis & dampens hostile shots); right-clicking the Ward shatters it for a nova and +12 mana"
+  },
+  "Items.SealWeapon66.DisplayName": {
+    "zh": "唤雷电杆",
+    "en": "Fulmination Rod of Tempest"
+  },
+  "Items.SealWeapon66.Tooltip": {
+    "zh": "左键：瞬发锯齿雷弧，命中已部署雷霆电桩时将贯通整座电网并劈向邻近敌人\n右键：于指针处钉入雷霆电桩（最多 3 座）；对着电桩右键可过载全网拉出切割雷轨并引爆最旧电桩",
+    "en": "Left-click: Snaps a hitscan jagged lightning arc that conducts across your entire Storm Pylon chain into nearby foes\nRight-click: Stakes a floating Storm Pylon (max 3); right-clicking a Pylon with 2+ active overcharges the grid into Tempest Rails and detonates the oldest"
+  },
+  "Items.SealWeapon67.DisplayName": {
+    "zh": "以太织梭",
+    "en": "Aether-Loom Spindle"
+  },
+  "Items.SealWeapon67.Tooltip": {
+    "zh": "左键：射出织梭针，落点钉入以太丝针（最多 4 枚）并在相邻丝针间自动织出切割丝线\n右键：崩断全部以太丝线沿线斩裂，若最新丝针在 540 像素内且安全，则沿丝瞬间掠步换位",
+    "en": "Left-click: Fires a Shuttle Needle that embeds an Astral Pin (max 4), automatically weaving live cutting Weft Threads between consecutive Pins\nRight-click: Shears all woven threads in razor-line blasts and silk-zips you safely to your newest Pin within range"
+  },
+  "Items.SealWeapon68.DisplayName": {
+    "zh": "猩红圣咏仪刃",
+    "en": "Sanguine Canticle Athame"
+  },
+  "Items.SealWeapon68.Tooltip": {
+    "zh": "左键：挥斩猩红灵能弧刃并施加灵液，命中真实目标凝聚环绕诗节（最多 4 枚）\n右键：存在诗节时向指针突进掠步并齐射断头灵光（满 4 诗节绽放猩红玫瑰爆）；无诗节时零魔力切换狂咏/刈咏",
+    "en": "Left-click: Carves Sanguine Psi-Crescents inflicting Ichor and building orbiting Verse Sigils (max 4) on real hits\nRight-click: Lunges toward cursor while firing all Verses as converging guillotine rays (4 Verses triggers a Crimson Rose-Seal); with 0 Verses, tunes Frenzy/Reaper for 0 mana"
+  },
+  "Items.SealWeapon69.DisplayName": {
+    "zh": "苍穹圣咏匣",
+    "en": "Empyrean Choir-Reliquary"
+  },
+  "Items.SealWeapon69.Tooltip": {
+    "zh": "左键：咏唱当前乐章（辉光圣枪 / 风暴双星 / 安魂重力球），穿过圣咏光环可触发质变强化\n右键：部署圣咏光环（最多 2 座）并轮换下一乐章；对光环右键或按住下键右键触发苍穹终曲大审判并获圣咏增幅",
+    "en": "Left-click: Channels the active Choir Movement (Radiance Lance / Tempest Twin-Spiral / Requiem Orb), transformed when passing through a Choir-Halo\nRight-click: Deploys a Choir-Halo (max 2) and advances Movement; right-clicking a Halo (or holding Down) triggers Empyrean Crescendo Judgement and Choir buff"
+  },
+
+  "Projectiles.CanticlesDartProj.DisplayName": { "zh": "占兆星矢", "en": "Omen Dart" },
+  "Projectiles.CanticlesCinderProj.DisplayName": { "zh": "炽灰火团", "en": "Cinder Glob" },
+  "Projectiles.CanticlesWaveProj.DisplayName": { "zh": "念力震波", "en": "Kinetic Wave" },
+  "Projectiles.CanticlesLeechProj.DisplayName": { "zh": "生灵噬带", "en": "Bio-Leech Ribbon" },
+  "Projectiles.CanticlesChimeProj.DisplayName": { "zh": "灵能钟弧", "en": "Psychic Chime" },
+  "Projectiles.CanticlesHexBoltProj.DisplayName": { "zh": "符印咒弹", "en": "Hex-Page Bolt" },
+  "Projectiles.CanticlesChronoNeedleProj.DisplayName": { "zh": "时之针", "en": "Chrono-Needle" },
+  "Projectiles.CanticlesNullBoltProj.DisplayName": { "zh": "破法矢", "en": "Sanctic Null-Bolt" },
+  "Projectiles.CanticlesArcBeamProj.DisplayName": { "zh": "圣咏灵光束", "en": "Canticle Psyker Arc" },
+  "Projectiles.CanticlesShuttleProj.DisplayName": { "zh": "以太织梭针", "en": "Shuttle Needle" },
+  "Projectiles.CanticlesCrescentProj.DisplayName": { "zh": "猩红灵弧", "en": "Sanguine Crescent" },
+  "Projectiles.CanticlesEmpyreanShotProj.DisplayName": { "zh": "苍穹圣咏弹", "en": "Empyrean Psalm" },
+  "Projectiles.CanticlesOmenMarkProj.DisplayName": { "zh": "占兆星印", "en": "Omen Mark" },
+  "Projectiles.CanticlesBrazierProj.DisplayName": { "zh": "炽灰火盆", "en": "Ashen Brazier" },
+  "Projectiles.CanticlesBioFontProj.DisplayName": { "zh": "生灵圣泉", "en": "Vitality Bio-Font" },
+  "Projectiles.CanticlesTollEchoProj.DisplayName": { "zh": "钟鸣回响", "en": "Toll-Echo Ring" },
+  "Projectiles.CanticlesHexPageProj.DisplayName": { "zh": "悬浮咒页", "en": "Hovering Rune-Page" },
+  "Projectiles.CanticlesChronoAnchorProj.DisplayName": { "zh": "时间锚点", "en": "Temporal Anchor" },
+  "Projectiles.CanticlesSecondEchoProj.DisplayName": { "zh": "冻结秒影", "en": "Second-Echo" },
+  "Projectiles.CanticlesNullWardProj.DisplayName": { "zh": "破法穹盾", "en": "Abjuration Ward" },
+  "Projectiles.CanticlesStormPylonProj.DisplayName": { "zh": "雷霆电桩", "en": "Storm Pylon" },
+  "Projectiles.CanticlesAstralPinProj.DisplayName": { "zh": "以太丝针", "en": "Astral Weft Pin" },
+  "Projectiles.CanticlesChoirHaloProj.DisplayName": { "zh": "圣咏光环", "en": "Empyrean Choir-Halo" },
+  "Projectiles.CanticlesSigilBurstProj.DisplayName": { "zh": "灵能圣印爆裂", "en": "Psyker Sigil Rupture" },
+
+  "Buffs.CanticlesVitalityBuff.DisplayName": {
+    "zh": "生灵圣泉滋养",
+    "en": "Vitality Font"
+  },
+  "Buffs.CanticlesVitalityBuff.Description": {
+    "zh": "靠近生灵圣泉时提升生命与魔力再生",
+    "en": "Increased life and mana regeneration near your Bio-Font"
+  },
+  "Buffs.CanticlesAegisBuff.DisplayName": {
+    "zh": "破法庇护",
+    "en": "Sanctic Aegis"
+  },
+  "Buffs.CanticlesAegisBuff.Description": {
+    "zh": "+8 防御、5% 减伤与额外魔力再生",
+    "en": "+8 defense, 5% damage reduction, and boosted mana regeneration"
+  },
+  "Buffs.CanticlesChoirBuff.DisplayName": {
+    "zh": "苍穹圣咏共鸣",
+    "en": "Empyrean Resonance"
+  },
+  "Buffs.CanticlesChoirBuff.Description": {
+    "zh": "+12% 魔法伤害、+18% 移动速度与强化魔力再生",
+    "en": "+12% magic damage, +18% movement speed, and enhanced mana regeneration"
+  }
+}

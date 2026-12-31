@@ -1,0 +1,220 @@
+{
+  "Doctrines.UI.UnlockedBadge": {
+    "zh": "军团 {0}/{1}",
+    "en": "Legions {0}/{1}"
+  },
+  "Doctrines.UI.OathCount": {
+    "zh": "誓约 {0}/{1}",
+    "en": "Oaths {0}/{1}"
+  },
+  "Doctrines.UI.OathTimedPause": {"zh": "调试暂停 {0}秒", "en": "Paused {0}s"},
+  "Doctrines.UI.OathPaused": {"zh": "演练暂停", "en": "Trial paused"},
+  "Doctrines.UI.OathHeader": {
+    "zh": "军团誓约",
+    "en": "Legion Oath"
+  },
+  "Doctrines.UI.OathHonored": {
+    "zh": "已达成",
+    "en": "Honored"
+  },
+  "Doctrines.UI.OathActive": {
+    "zh": "特长生效",
+    "en": "Trait Active"
+  },
+  "Doctrines.UI.OathInProgress": {
+    "zh": "进行中",
+    "en": "In Progress"
+  },
+  "Doctrines.UI.OathLocked": {
+    "zh": "解锁后推进",
+    "en": "Unlock first"
+  },
+  "Doctrines.UI.OathRewardPrefix": {
+    "zh": "奖励：{0}",
+    "en": "Reward: {0}"
+  },
+  "DebugPanel.ChaptersTab": {
+    "zh": "三章",
+    "en": "Fronts"
+  },
+  "DebugPanel.ChaptersNote": {
+    "zh": "单人章节演练 · 不计通关与掉落 · 重按同章可跳序幕或登机",
+    "en": "Solo chapter practice · No clears/drops · Re-press to skip omen or board"
+  },
+  "DebugPanel.ChapterVigil": {
+    "zh": "A：亚空间降临演练",
+    "en": "A: Vigil Practice"
+  },
+  "DebugPanel.ChapterVigilSkip": {
+    "zh": "A：跳过序幕开战",
+    "en": "A: Skip Omen"
+  },
+  "DebugPanel.ChapterBrood": {
+    "zh": "C：虫巢降临演练",
+    "en": "C: Brood Practice"
+  },
+  "DebugPanel.ChapterBroodSkip": {
+    "zh": "C：跳过序幕开战",
+    "en": "C: Skip Omen"
+  },
+  "DebugPanel.ChapterBroodBoard": {
+    "zh": "C：借用帝国骑士",
+    "en": "C: Board Knight"
+  },
+  "DebugPanel.ChapterSkipOmen": {
+    "zh": "二次跳过序幕",
+    "en": "Skip Omen"
+  },
+  "DebugPanel.ChapterBoardKnight": {
+    "zh": "C 登机：借骑士",
+    "en": "C: Loan Knight"
+  },
+  "DebugPanel.ChapterExit": {
+    "zh": "退出章节演练",
+    "en": "Exit Chapter"
+  },
+  "DebugPanel.ChapterGuide": {
+    "zh": "三章图文指引",
+    "en": "Fronts Guide"
+  },
+  "DebugPanel.ChapterWrathKit": {
+    "zh": "B：帝皇之怒体验包",
+    "en": "B: Wrath Preview Kit"
+  },
+  "DebugPanel.ChapterStatusIdle": {
+    "zh": "当前演练：未启动 · 请在地表开阔处开启 A 或 C 演练",
+    "en": "Practice: Idle · Stand on open surface to start A or C"
+  },
+  "DebugPanel.ChapterStatusActive": {
+    "zh": "当前演练：{0} · {1}",
+    "en": "Practice: {0} · {1}"
+  },
+  "DebugPanel.ChapterStatusFormal": {
+    "zh": "当前进行中：{0} · {1}（正式战）",
+    "en": "Active: {0} · {1} (Formal)"
+  },
+  "DebugPanel.ChapterNameVigil": {
+    "zh": "A 亚空间降临",
+    "en": "A · Vigil"
+  },
+  "DebugPanel.ChapterNameBrood": {
+    "zh": "C 虫巢降临",
+    "en": "C · Brood"
+  },
+  "DebugPanel.PhaseOmen": {
+    "zh": "序幕（可重按跳过）",
+    "en": "Omen (re-press to skip)"
+  },
+  "DebugPanel.PhaseSiege": {
+    "zh": "围攻清敌",
+    "en": "Siege"
+  },
+  "DebugPanel.PhaseDescent": {
+    "zh": "首领降临",
+    "en": "Descent"
+  },
+  "DebugPanel.PhaseDescentBrood": {
+    "zh": "巨兽破土（可借骑士）",
+    "en": "Descent (Knight ready)"
+  },
+  "DebugPanel.PhaseDuel": {
+    "zh": "首领决战",
+    "en": "Boss Duel"
+  },
+  "DebugPanel.PhaseDuelBrood": {
+    "zh": "暴君决战（可借骑士）",
+    "en": "Duel (Knight ready)"
+  },
+  "DebugPanel.PhaseEnding": {
+    "zh": "战后收尾",
+    "en": "Ending"
+  },
+  "DebugPanel.ChapterEnded": {
+    "zh": "[三章演练] 已退出当前章节演练。",
+    "en": "[Chapters] Exited active chapter practice."
+  },
+  "DebugPanel.ChapterNeedOmen": {
+    "zh": "[三章演练] 仅在章节演练的序幕阶段可跳过序幕。",
+    "en": "[Chapters] Skip Omen is only available during a practice Omen phase."
+  },
+  "DebugPanel.ChapterNeedBrood": {
+    "zh": "[三章演练] 仅在 C 虫巢降临演练的破土或决战阶段可借用帝国骑士。",
+    "en": "[Chapters] Loan Knight is available during Chapter C practice Descent or Duel."
+  },
+  "Manual.Tab8": {
+    "zh": "三章",
+    "en": "Fronts"
+  },
+  "Manual.Heading8": {
+    "zh": "三线战役  /  战术与进度",
+    "en": "Three Fronts  /  Tactics & Progress"
+  },
+  "Manual.Tip8": {
+    "zh": "A、C 通关记录随世界保存，军团誓约随角色保存。",
+    "en": "Chapter victories are saved to the world. Oaths stay with your character."
+  },
+  "Manual.FrontAName": {
+    "zh": "A · 亚空间降临",
+    "en": "A · The Warp Descends"
+  },
+  "Manual.FrontATrigger": {
+    "zh": "地表右键 {0}（左键仍为原首领战）",
+    "en": "Surface RMB {0} (LMB = classic boss)"
+  },
+  "Manual.FrontABody": {
+    "zh": "把巨眼的光柱引向幻镜，等红线锁定后闪开。\n破镜清除首领弹幕，接下来 2.5 秒对首领增伤 75%。",
+    "en": "Aim at a mirror. Dodge when the red line locks.\nBreak it to clear boss fire and deal 75% more damage for 2.5s."
+  },
+  "Manual.FrontAReward": {
+    "zh": "正式通关后，全队共享一件{0}。",
+    "en": "Clear the battle to earn one {0} for the team."
+  },
+  "Manual.FrontBName": {
+    "zh": "B · 帝皇之怒",
+    "en": "B · Emperor's Wrath"
+  },
+  "Manual.FrontBTrigger": {
+    "zh": "穿齐动力甲 · 按 [{0}] 查看各军团誓约",
+    "en": "Wear Power Armor · Press [{0}] for Oaths"
+  },
+  "Manual.FrontBBody": {
+    "zh": "[{0}] 格挡后接近战反击，方向键 + [{1}] 闪避，[{2}] 施放战技。\n穿齐动力甲，完成所选军团的誓约，解锁专属特长。",
+    "en": "[{0}] Parry, then strike. Move + [{1}] to evade. [{2}] Legion Art.\nWear the full set and fulfill your Legion's Oath to unlock its trait."
+  },
+  "Manual.FrontBReward": {
+    "zh": "完成任一誓约后，在{0}锻造{1}。",
+    "en": "Fulfill any Oath to craft the {1} at the {0}."
+  },
+  "Manual.FrontCName": {
+    "zh": "C · 虫巢降临",
+    "en": "C · Hivefall"
+  },
+  "Manual.FrontCTrigger": {
+    "zh": "地表右键 {0}（左键仍为原首领战）",
+    "en": "Surface RMB {0} (LMB = classic boss)"
+  },
+  "Manual.FrontCBody": {
+    "zh": "靠近炮台维修。暴君破土时按 [{1}] 或右键{0}登机。\n每人每场限借一台骑士，再按 [{1}] 离机。",
+    "en": "Repair nearby guns. At the breach, use [{1}] or RMB {0}.\nEach player gets one Knight per battle. Press [{1}] to exit."
+  },
+  "Manual.FrontCReward": {
+    "zh": "正式通关后，全队共享一件{0}。",
+    "en": "Clear the battle to earn one {0} for the team."
+  },
+  "Manual.FrontCleared": {
+    "zh": "已通关",
+    "en": "Cleared"
+  },
+  "Manual.FrontPending": {
+    "zh": "待通关",
+    "en": "Pending"
+  },
+  "Manual.FrontOathBadge": {
+    "zh": "誓约 {0}/{1}",
+    "en": "Oaths {0}/{1}"
+  },
+  "Manual.FrontTagRmb": {
+    "zh": "右键",
+    "en": "RMB"
+  }
+}

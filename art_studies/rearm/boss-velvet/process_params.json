@@ -1,0 +1,58 @@
+{
+  "generate2dsprite_sheet1": {
+    "input": "raw/sheet1_raw.png",
+    "target": "creature",
+    "mode": "actions",
+    "rows": 2,
+    "cols": 2,
+    "threshold": 90,
+    "edge_threshold": 155,
+    "cell_size": 512,
+    "fit_scale": 0.9,
+    "align": "center",
+    "shared_scale": true,
+    "component_mode": "largest",
+    "component_padding": 4,
+    "trim_border": 4,
+    "edge_clean_depth": 3,
+    "edge_touch_margin": 2,
+    "duration": 220
+  },
+  "generate2dsprite_sheet2": {
+    "input": "raw/sheet2_raw.png",
+    "target": "creature",
+    "mode": "actions",
+    "rows": 2,
+    "cols": 2,
+    "threshold": 90,
+    "edge_threshold": 155,
+    "cell_size": 512,
+    "fit_scale": 0.9,
+    "align": "center",
+    "shared_scale": true,
+    "component_mode": "largest",
+    "component_padding": 4,
+    "trim_border": 4,
+    "edge_clean_depth": 3,
+    "edge_touch_margin": 2,
+    "duration": 220
+  },
+  "pixel_calibration": {
+    "shared_logical_scale": 0.14583333333333334,
+    "logical_canvas": [
+      80,
+      80
+    ],
+    "native_canvas": [
+      160,
+      160
+    ],
+    "pitch": 2,
+    "anchor_rule": "anatomical chest-abdomen midpoint (45% ribcage + 55% waist belt) mapped to logical (40,40) / physical (80,80)",
+    "alpha_coverage_threshold": 0.42,
+    "palette_color_count": 23,
+    "outline_color": "#140C20",
+    "palette_calibration": "Source-key Lab centroid matching mapped to campaign.png-grade 23-color Velvet palette",
+    "vocal_slit_refinement": "Clean vertical rose-magenta vocal slit on frames 00-05 (removing horizontal star flare), dimmed crack ember on 06, extinguished crack on 07"
+  }
+}

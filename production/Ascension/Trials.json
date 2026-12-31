@@ -1,0 +1,490 @@
+{
+  "NPCs.TrialsFoeNpc.DisplayName": {
+    "zh": "试炼构体",
+    "en": "Trial Construct"
+  },
+  "NPCs.TrialsObjectiveNpc.DisplayName": {
+    "zh": "试炼核心节点",
+    "en": "Trial Node"
+  },
+  "Projectiles.TrialsHazardProj.DisplayName": {
+    "zh": "试炼火力",
+    "en": "Trial Hazard"
+  },
+  "Ascension.Trials.Title": {
+    "zh": "势力试炼",
+    "en": "Faction Trials"
+  },
+  "Ascension.Trials.PracticeTag": {
+    "zh": "[演练]",
+    "en": "[Practice]"
+  },
+  "Ascension.Trials.TaintedTag": {
+    "zh": "[无奖励]",
+    "en": "[No Credit]"
+  },
+  "Ascension.Trials.HudStage": {
+    "zh": "{0} · {1}/3",
+    "en": "{0} · {1}/3"
+  },
+  "Ascension.Trials.HudReturn": {
+    "zh": "返回试炼区 {0} {1}格（{2}s）",
+    "en": "Return {0} {1}t ({2}s)"
+  },
+  "Ascension.Trials.StatusActive": {
+    "zh": "{0} ({1}/3)：{2}",
+    "en": "{0} ({1}/3): {2}"
+  },
+  "Ascension.Trials.StatusSummary": {
+    "zh": "试炼完成：{0}/{1}",
+    "en": "Trials cleared: {0}/{1}"
+  },
+  "Ascension.Trials.StatusBusy": {
+    "zh": "当前试炼进行中：{0}",
+    "en": "Trial active: {0}"
+  },
+  "Ascension.Trials.StatusLocked": {
+    "zh": "{0} — 需先完成势力任务达到试炼资格",
+    "en": "{0} — Complete faction quest to unlock"
+  },
+  "Ascension.Trials.StatusReady": {
+    "zh": "{0} — {1}",
+    "en": "{0} — {1}"
+  },
+  "Ascension.Trials.StatusCleared": {
+    "zh": "已通关 · 可复练：{0} — {1}",
+    "en": "Cleared · Replayable: {0} — {1}"
+  },
+  "Ascension.Trials.StagePrep": {
+    "zh": "第 {0}/3 阶段即将展开...",
+    "en": "Stage {0}/3 deploying..."
+  },
+  "Ascension.Trials.ResultVictory": {
+    "zh": "试炼通过！已晋升势力阶位",
+    "en": "Trial conquered!"
+  },
+  "Ascension.Trials.ResultPractice": {
+    "zh": "演练通关（不重复发放奖励）",
+    "en": "Practice clear (no duplicate loot)"
+  },
+  "Ascension.Trials.ResultDefeat": {
+    "zh": "试炼失败",
+    "en": "Trial failed"
+  },
+  "Ascension.Trials.ResultWithdrawn": {
+    "zh": "已撤离试炼",
+    "en": "Trial withdrawn"
+  },
+  "Ascension.Trials.ObjDefend": {
+    "zh": "守护核心 · 完整度 {0}%",
+    "en": "Defend core · Integrity {0}%"
+  },
+  "Ascension.Trials.ObjEscort": {
+    "zh": "护送目标 · 完整度 {0}% · 进度 {1}%",
+    "en": "Escort · Integrity {0}% · Hold {1}%"
+  },
+  "Ascension.Trials.ObjHoldZone": {
+    "zh": "据守圣域阵位 · {0}%",
+    "en": "Hold active zone · {0}%"
+  },
+  "Ascension.Trials.ObjInterrupt": {
+    "zh": "打断仪式威胁 · 危急度 {0}%",
+    "en": "Interrupt threat · Danger {0}%"
+  },
+  "Ascension.Trials.ObjRing": {
+    "zh": "在血环内激战维持誓约 · {0}%",
+    "en": "Fight inside ring · Oath {0}%"
+  },
+  "Ascension.Trials.ObjShift.0": {
+    "zh": "四神流转：黄铜狂潮（高速冲击）",
+    "en": "Shift: Brass Frenzy"
+  },
+  "Ascension.Trials.ObjShift.1": {
+    "zh": "四神流转：腐朽毒沼（避开地面毒潭）",
+    "en": "Shift: Rot Miasma"
+  },
+  "Ascension.Trials.ObjShift.2": {
+    "zh": "四神流转：琉璃光矛（留意激光预警）",
+    "en": "Shift: Glass Prism"
+  },
+  "Ascension.Trials.ObjShift.3": {
+    "zh": "四神流转：紫曜裂隙（躲避斜向裂斩）",
+    "en": "Shift: Violet Rift"
+  },
+  "Ascension.Trials.ObjAspect.0": {
+    "zh": "弱点切相：近战强效窗口",
+    "en": "Expose Window: Melee"
+  },
+  "Ascension.Trials.ObjAspect.1": {
+    "zh": "弱点切相：远程强效窗口",
+    "en": "Expose Window: Ranged"
+  },
+  "Ascension.Trials.ObjAspect.2": {
+    "zh": "弱点切相：灵能/召唤强效窗口",
+    "en": "Expose Window: Arcane/Summon"
+  },
+  "Ascension.Trials.ObjOrdered": {
+    "zh": "按序摧毁回路节点 #{0}",
+    "en": "Break Circuit Node #{0}"
+  },
+  "Ascension.Trials.ObjCrackCapacitors": {
+    "zh": "先击毁电容塔以击穿虚空盾",
+    "en": "Break Capacitors to crack Void-Shield"
+  },
+  "Ascension.Trials.ObjBurnCore": {
+    "zh": "虚空盾已破！趁散热窗口猛攻核心！",
+    "en": "Void-Shield down! Punish the Core!"
+  },
+  "Ascension.Trials.ObjLinkedWindow": {
+    "zh": "快在 {0} 秒内击碎配对等离子导管！",
+    "en": "Break paired Conduit within {0}s!"
+  },
+  "Ascension.Trials.MsgNoneActive": {
+    "zh": "当前没有进行中的试炼。",
+    "en": "No active trial to withdraw from."
+  },
+  "Ascension.Trials.MsgTooFar": {
+    "zh": "距离试炼场过远，无法执行撤离指令。",
+    "en": "Too far from the active trial arena."
+  },
+  "Ascension.Trials.MsgWithdrawn": {
+    "zh": "已主动撤离 {0} 试炼，场地已复原。",
+    "en": "Withdrew from {0} trial. Arena cleared."
+  },
+  "Ascension.Trials.MsgInvalidFaction": {
+    "zh": "无效的势力试炼编号（0–33）。",
+    "en": "Invalid faction trial index (0–33)."
+  },
+  "Ascension.Trials.MsgBusy": {
+    "zh": "当前已有重大战事或试炼正在进行，请稍后再试。",
+    "en": "Another major battle or trial is currently active."
+  },
+  "Ascension.Trials.MsgIneligible": {
+    "zh": "当前状态不符合正式试炼条件（请确保存活且关闭调试保护/飞行）。",
+    "en": "Ineligible to start trial (must be alive with debug aids off)."
+  },
+  "Ascension.Trials.MsgNeedRank": {
+    "zh": "尚未达到 {0} 试炼资格（需先完成该势力外勤委托）。",
+    "en": "Not ready for {0} trial yet (complete the envoy's mission first)."
+  },
+  "Ascension.Trials.MsgGoToPost": {
+    "zh": "请先抵达 {0} 据点房间附近再开启试炼。",
+    "en": "Move near the {0} faction post to start this trial."
+  },
+  "Ascension.Trials.MsgStart": {
+    "zh": "【{0}】试炼开启：{1}！",
+    "en": "[{0}] Trial begun: {1}!"
+  },
+  "Ascension.Trials.MsgStartPractice": {
+    "zh": "【{0}】演练开启：{1}（不重复掉落奖励）。",
+    "en": "[{0}] Practice trial begun: {1} (no duplicate loot)."
+  },
+  "Ascension.Trials.MsgTainted": {
+    "zh": "检测到调试辅助介入，本次试炼转为演练，不计入晋升。",
+    "en": "Debug aid detected; progression disabled for this attempt."
+  },
+  "Ascension.Trials.MsgCoreLost": {
+    "zh": "{0} 试炼失败：守护核心失守。",
+    "en": "{0} trial failed: objective core destroyed."
+  },
+  "Ascension.Trials.MsgAbandoned": {
+    "zh": "全体参战者撤离超时，{0} 试炼已中止。",
+    "en": "All participants left the arena; {0} trial ended."
+  },
+  "Ascension.Trials.MsgTimeout": {
+    "zh": "{0} 试炼超时，未能按期完成。",
+    "en": "{0} trial failed: time expired."
+  },
+  "Ascension.Trials.MsgRingBroken": {
+    "zh": "{0} 试炼失败：脱离血环过久，誓约崩裂。",
+    "en": "{0} trial failed: blood-ring oath broken."
+  },
+  "Ascension.Trials.MsgRitualComplete": {
+    "zh": "{0} 试炼失败：混沌仪式未被及时打断。",
+    "en": "{0} trial failed: dark ritual completed."
+  },
+  "Ascension.Trials.MsgFearOverwhelmed": {
+    "zh": "{0} 试炼失败：恐惧暗影吞没了警戒火光。",
+    "en": "{0} trial failed: blackout fear overwhelmed the arena."
+  },
+  "Ascension.Trials.MsgVictory": {
+    "zh": "【{0}】试炼通过：{1} 已攻克！同进度合格参战者已晋升并获赐势力徽装。",
+    "en": "[{0}] Trial conquered: {1}! Eligible participants advanced and received faction gear."
+  },
+  "Ascension.Trials.MsgPracticeVictory": {
+    "zh": "【{0}】演练通关：{1}（已复原场地）。",
+    "en": "[{0}] Practice clear: {1}."
+  },
+  "Ascension.Trials.Name.DarkAngels": {
+    "zh": "等离子同步熔断试炼",
+    "en": "Plasma Conduit Meltdown"
+  },
+  "Ascension.Trials.Hint.DarkAngels": {
+    "zh": "在窗期内同步击碎配对导管并躲避旋转光矛",
+    "en": "Break linked plasma conduits in sync & dodge lances"
+  },
+  "Ascension.Trials.Name.WhiteScars": {
+    "zh": "疾风追猎接力试炼",
+    "en": "Storm-Rider Relay Chase"
+  },
+  "Ascension.Trials.Hint.WhiteScars": {
+    "zh": "穿越高速航点门并拦截雷霆先驱",
+    "en": "Sprint waypoint gates & intercept storm riders"
+  },
+  "Ascension.Trials.Name.SpaceWolves": {
+    "zh": "霜狼群猎图腾试炼",
+    "en": "Fenrisian Pack Hunt"
+  },
+  "Ascension.Trials.Hint.SpaceWolves": {
+    "zh": "摧毁嚎叫图腾遏制狼群狂暴并决斗狼王",
+    "en": "Break Howler Totems to stop enrage & slay Alpha"
+  },
+  "Ascension.Trials.Name.ImperialFists": {
+    "zh": "黄金壁垒坚守试炼",
+    "en": "Aegis Bastion Hold"
+  },
+  "Ascension.Trials.Hint.ImperialFists": {
+    "zh": "守护黄金核心，靠近核心可缓慢修补护盾",
+    "en": "Defend the golden core; stand near it to bolster"
+  },
+  "Ascension.Trials.Name.BloodAngels": {
+    "zh": "圣血空降熔炉试炼",
+    "en": "Sanguinary Descent Crucible"
+  },
+  "Ascension.Trials.Hint.BloodAngels": {
+    "zh": "闪避高空烈日俯冲，趁落地僵直窗口反打",
+    "en": "Dodge aerial dive zones & punish landing recovery"
+  },
+  "Ascension.Trials.Name.IronHands": {
+    "zh": "双联伺服中继试炼",
+    "en": "Gorgon Relay Defense"
+  },
+  "Ascension.Trials.Hint.IronHands": {
+    "zh": "维护双伺服中继并拆除环绕火炮无人机",
+    "en": "Protect & repair servo relays against gun-drones"
+  },
+  "Ascension.Trials.Name.Ultramarines": {
+    "zh": "圣典协同火力试炼",
+    "en": "Codex Combined-Arms Drill"
+  },
+  "Ascension.Trials.Hint.Ultramarines": {
+    "zh": "据守火力阵位、优先斩首军官并破除交叉火力",
+    "en": "Hold fire-box, focus priority officer, break crossfire"
+  },
+  "Ascension.Trials.Name.Salamanders": {
+    "zh": "熔岩避险淬火试炼",
+    "en": "Nocturne Forge Crucible"
+  },
+  "Ascension.Trials.Hint.Salamanders": {
+    "zh": "依托冷却安全区躲避地脉喷发并熄灭三座熔炉口",
+    "en": "Use cooling pockets against magma & quench Forge Vents"
+  },
+  "Ascension.Trials.Name.RavenGuard": {
+    "zh": "暗影闪步识破试炼",
+    "en": "Shadowstep Glint Counter"
+  },
+  "Ascension.Trials.Hint.RavenGuard": {
+    "zh": "识别银光真身标记，避开自爆幻影伏击",
+    "en": "Read silver glint tells & avoid exploding mirages"
+  },
+  "Ascension.Trials.Name.EmperorsChildren": {
+    "zh": "谐振音环破音试炼",
+    "en": "Harmonic Sonic Crucible"
+  },
+  "Ascension.Trials.Hint.EmperorsChildren": {
+    "zh": "在扩散音环间隙粉碎共鸣水晶并静默乐师",
+    "en": "Weave through sonic rings & shatter Resonator Crystals"
+  },
+  "Ascension.Trials.Name.IronWarriors": {
+    "zh": "围城炮火校射试炼",
+    "en": "Siege Artillery Gauntlet"
+  },
+  "Ascension.Trials.Hint.IronWarriors": {
+    "zh": "躲避抛物炮击并摧毁加速轰炸的校射信标",
+    "en": "Dodge mortar craters & destroy Spotter Beacons"
+  },
+  "Ascension.Trials.Name.NightLords": {
+    "zh": "永夜警戒猎杀试炼",
+    "en": "Blackout Terror Hunt"
+  },
+  "Ascension.Trials.Hint.NightLords": {
+    "zh": "维持警戒光环，击毁恐惧图腾驱散暗影伏兵",
+    "en": "Stay in flare light & shatter Terror Totems"
+  },
+  "Ascension.Trials.Name.WorldEaters": {
+    "zh": "收缩血环狂战试炼",
+    "en": "Brass Blood-Pit Duel"
+  },
+  "Ascension.Trials.Hint.WorldEaters": {
+    "zh": "留在收缩血环内持续命中敌人以撑开环界",
+    "en": "Stay inside shrinking brass ring; hits stabilize it"
+  },
+  "Ascension.Trials.Name.DeathGuard": {
+    "zh": "毒瘴高地清脓试炼",
+    "en": "Miasma Purge Endurance"
+  },
+  "Ascension.Trials.Hint.DeathGuard": {
+    "zh": "借平台高地与净化区躲避毒潭并及时刺破毒囊",
+    "en": "Use high platforms & pop Blight Cysts before burst"
+  },
+  "Ascension.Trials.Name.ThousandSons": {
+    "zh": "星界真印破镜试炼",
+    "en": "Astral Prism Alignment"
+  },
+  "Ascension.Trials.Hint.ThousandSons": {
+    "zh": "击碎金色真符印解除护盾并躲避悬空灵刃",
+    "en": "Shatter the True Rune-Seal & dodge hovering blades"
+  },
+  "Ascension.Trials.Name.SonsOfHorus": {
+    "zh": "矛尖斩首突袭试炼",
+    "en": "Speartip Decapitation"
+  },
+  "Ascension.Trials.Hint.SonsOfHorus": {
+    "zh": "抢在增援计时满前斩首标记指挥官瓦解敌阵",
+    "en": "Eliminate the marked Captain before reinforcements"
+  },
+  "Ascension.Trials.Name.WordBearers": {
+    "zh": "黑暗仪式截断试炼",
+    "en": "Dark Litany Interruption"
+  },
+  "Ascension.Trials.Hint.WordBearers": {
+    "zh": "赶在仪式槽蓄满前摧毁引导方尖碑",
+    "en": "Destroy channeling Obelisks before ritual hits 100%"
+  },
+  "Ascension.Trials.Name.AlphaLegion": {
+    "zh": "九头蛇密文识真试炼",
+    "en": "Hydra Cipher Dissection"
+  },
+  "Ascension.Trials.Hint.AlphaLegion": {
+    "zh": "识别反相符文真身，误杀替身将触发反击",
+    "en": "Eliminate the counter-phase operative; avoid decoys"
+  },
+  "Ascension.Trials.Name.BlackTemplars": {
+    "zh": "圣旗远征推进试炼",
+    "en": "Crusader Banner Escort"
+  },
+  "Ascension.Trials.Hint.BlackTemplars": {
+    "zh": "伴随圣旗推进三处据点并击退狂热近战截击",
+    "en": "Advance with the Banner across 3 checkpoints"
+  },
+  "Ascension.Trials.Name.GreyKnights": {
+    "zh": "银盾放逐裂隙试炼",
+    "en": "Sanctic Ward Banishment"
+  },
+  "Ascension.Trials.Hint.GreyKnights": {
+    "zh": "守护银色圣盾并封堵上下层的亚空间裂隙",
+    "en": "Guard the Aegis Ward & seal upper/lower Warp Tears"
+  },
+  "Ascension.Trials.Name.Deathwatch": {
+    "zh": "猎杀小队切相试炼",
+    "en": "Kill-Team Adaptive Hunt"
+  },
+  "Ascension.Trials.Hint.Deathwatch": {
+    "zh": "顺应周期切相窗口高效猎杀三阶异形构体",
+    "en": "Exploit rotating expose windows across 3 aspects"
+  },
+  "Ascension.Trials.Name.BlackLegion": {
+    "zh": "裂隙斜斩决斗试炼",
+    "en": "Despoiler Rift-Cleave"
+  },
+  "Ascension.Trials.Hint.BlackLegion": {
+    "zh": "躲避斜向空间裂斩、摧毁锚点并决斗利爪冠军",
+    "en": "Sidestep diagonal rifts, break Anchors & duel Talon"
+  },
+  "Ascension.Trials.Name.BloodRavens": {
+    "zh": "圣物伺服颅骨护送试炼",
+    "en": "Relic Recovery Escort"
+  },
+  "Ascension.Trials.Hint.BloodRavens": {
+    "zh": "护送圣物伺服颅骨穿越三处档案航点",
+    "en": "Escort the Relic Skull across 3 archive waypoints"
+  },
+  "Ascension.Trials.Name.Carcharodons": {
+    "zh": "深渊潜猎巨颚试炼",
+    "en": "Abyssal Stalk & Execute"
+  },
+  "Ascension.Trials.Hint.Carcharodons": {
+    "zh": "留心脚下波纹躲避破土巨颚，趁浮出硬直反杀",
+    "en": "Dodge upward ripple jaws & punish surfaced recovery"
+  },
+  "Ascension.Trials.Name.Guard": {
+    "zh": "战壕防线与重坦试炼",
+    "en": "Trench Line & Armour Test"
+  },
+  "Ascension.Trials.Hint.Guard": {
+    "zh": "守住战壕核心并规避重坦构体的主炮直射走廊",
+    "en": "Hold the trench core & dodge main-cannon lanes"
+  },
+  "Ascension.Trials.Name.Guardians": {
+    "zh": "黄金长戟三势决斗试炼",
+    "en": "Hall of Blades Duel"
+  },
+  "Ascension.Trials.Hint.Guardians": {
+    "zh": "读招闪避突刺走廊与旋风环，精准反击长戟守卫",
+    "en": "Read thrust lanes & whirlwind rings in precision duels"
+  },
+  "Ascension.Trials.Name.Sisters": {
+    "zh": "圣焰火盆祝圣试炼",
+    "en": "Sacred Brazier Consecration"
+  },
+  "Ascension.Trials.Hint.Sisters": {
+    "zh": "在高低层火盆圣环内作战完成三座火盆祝圣",
+    "en": "Fight inside 3 tiered braziers to consecrate them"
+  },
+  "Ascension.Trials.Name.Mechanists": {
+    "zh": "齿轮回路定序校准试炼",
+    "en": "Cog-Circuit Calibration"
+  },
+  "Ascension.Trials.Hint.Mechanists": {
+    "zh": "严格按 1→2→3 顺序击毁过载节点以解除护甲",
+    "en": "Destroy Circuit Nodes in 1->2->3 order"
+  },
+  "Ascension.Trials.Name.Titans": {
+    "zh": "泰坦虚空盾压测试炼",
+    "en": "Titan Void-Shield Stress Test"
+  },
+  "Ascension.Trials.Hint.Titans": {
+    "zh": "击毁两侧电容塔击穿虚空盾，趁冷却窗口猛攻核心",
+    "en": "Break Capacitor Pylons to drop Void-Shield & burn core"
+  },
+  "Ascension.Trials.Name.Chaos": {
+    "zh": "四神流转裂域试炼",
+    "en": "Fourfold Warp Shift"
+  },
+  "Ascension.Trials.Hint.Chaos": {
+    "zh": "应对每9秒轮换的四神法则并击碎混沌方尖碑",
+    "en": "Adapt to rotating 4-aspect warp rules & break Obelisks"
+  },
+  "Ascension.Trials.Name.Hive": {
+    "zh": "虫群突触截断试炼",
+    "en": "Synapse Node Severance"
+  },
+  "Ascension.Trials.Hint.Hive": {
+    "zh": "击毁发光突触节点震慑虫群，阻断源源不断的增援",
+    "en": "Sever Synapse Nodes to shock the swarm & stop spawns"
+  },
+  "Ascension.Trials.Name.Tomb": {
+    "zh": "墓穴复苏封锁试炼",
+    "en": "Reanimation Crypt Lock"
+  },
+  "Ascension.Trials.Hint.Tomb": {
+    "zh": "在5秒内打碎倒地死灵留下的绿色复苏核心",
+    "en": "Shatter green Reanimation Cores within 5s"
+  },
+  "Ascension.Trials.Name.Orc": {
+    "zh": "废铁战车狂飙试炼",
+    "en": "Scrap-Wagon Stampede"
+  },
+  "Ascension.Trials.Hint.Orc": {
+    "zh": "躲避横冲直撞的废铁战车，趁其过热熄火猛击引擎",
+    "en": "Dodge charging Scrap-Buggies & smash stalled engines"
+  },
+  "Ascension.Trials.Name.Azure": {
+    "zh": "标记无人机交叉火力试炼",
+    "en": "Markerlight Drone Crossfire"
+  },
+  "Ascension.Trials.Hint.Azure": {
+    "zh": "优先击落青色激光标记无人机以打断磁轨炮锁定",
+    "en": "Shoot Marker-Drones before rail-lances lock on"
+  }
+}

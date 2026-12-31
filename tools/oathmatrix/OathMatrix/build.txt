@@ -1,0 +1,5 @@
+displayName = Three Fronts B - Isolated 24-Legion Oath Matrix Probe
+author = Local QA
+version = 1.0
+modReferences = Warhammer40kMod
+buildIgnore = *.csproj, bin/*, obj/*

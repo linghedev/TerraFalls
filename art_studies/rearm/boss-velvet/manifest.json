@@ -1,0 +1,1081 @@
+{
+  "unit": "VelvetCantorNpc",
+  "title_zh": "丝绒无面咏者",
+  "facing": "3/4 right",
+  "canvas_physical": [
+    160,
+    160
+  ],
+  "canvas_logical": [
+    80,
+    80
+  ],
+  "pixel_pitch": 2,
+  "alpha_mode": "binary_0_255",
+  "chest_abdomen_anchor_physical": [
+    80,
+    80
+  ],
+  "chest_abdomen_anchor_logical": [
+    40,
+    40
+  ],
+  "shared_logical_scale": 0.14583333333333334,
+  "total_unique_colors_across_all_frames": 23,
+  "palette": [
+    {
+      "index": 0,
+      "name": "ink_outline",
+      "source_key_rgb": [
+        22,
+        12,
+        28
+      ],
+      "render_rgb": [
+        20,
+        12,
+        32
+      ],
+      "hex": "#140C20"
+    },
+    {
+      "index": 1,
+      "name": "void_shadow",
+      "source_key_rgb": [
+        36,
+        18,
+        44
+      ],
+      "render_rgb": [
+        38,
+        20,
+        58
+      ],
+      "hex": "#26143A"
+    },
+    {
+      "index": 2,
+      "name": "robe_dark",
+      "source_key_rgb": [
+        52,
+        24,
+        58
+      ],
+      "render_rgb": [
+        64,
+        28,
+        96
+      ],
+      "hex": "#401C60"
+    },
+    {
+      "index": 3,
+      "name": "robe_mid",
+      "source_key_rgb": [
+        72,
+        34,
+        68
+      ],
+      "render_rgb": [
+        98,
+        44,
+        146
+      ],
+      "hex": "#622C92"
+    },
+    {
+      "index": 4,
+      "name": "robe_bright",
+      "source_key_rgb": [
+        100,
+        50,
+        92
+      ],
+      "render_rgb": [
+        138,
+        72,
+        192
+      ],
+      "hex": "#8A48C0"
+    },
+    {
+      "index": 5,
+      "name": "armor_mid",
+      "source_key_rgb": [
+        78,
+        66,
+        86
+      ],
+      "render_rgb": [
+        92,
+        78,
+        120
+      ],
+      "hex": "#5C4E78"
+    },
+    {
+      "index": 6,
+      "name": "armor_hi",
+      "source_key_rgb": [
+        124,
+        110,
+        132
+      ],
+      "render_rgb": [
+        148,
+        134,
+        178
+      ],
+      "hex": "#9486B2"
+    },
+    {
+      "index": 7,
+      "name": "crimson_dark",
+      "source_key_rgb": [
+        92,
+        22,
+        38
+      ],
+      "render_rgb": [
+        106,
+        22,
+        48
+      ],
+      "hex": "#6A1630"
+    },
+    {
+      "index": 8,
+      "name": "crimson_mid",
+      "source_key_rgb": [
+        116,
+        30,
+        46
+      ],
+      "render_rgb": [
+        156,
+        34,
+        66
+      ],
+      "hex": "#9C2242"
+    },
+    {
+      "index": 9,
+      "name": "crimson_bright",
+      "source_key_rgb": [
+        144,
+        46,
+        56
+      ],
+      "render_rgb": [
+        204,
+        54,
+        82
+      ],
+      "hex": "#CC3652"
+    },
+    {
+      "index": 10,
+      "name": "crimson_hi",
+      "source_key_rgb": [
+        174,
+        76,
+        74
+      ],
+      "render_rgb": [
+        234,
+        96,
+        112
+      ],
+      "hex": "#EA6070"
+    },
+    {
+      "index": 11,
+      "name": "bone_deep",
+      "source_key_rgb": [
+        112,
+        92,
+        86
+      ],
+      "render_rgb": [
+        112,
+        92,
+        102
+      ],
+      "hex": "#705C66"
+    },
+    {
+      "index": 12,
+      "name": "bone_shadow",
+      "source_key_rgb": [
+        154,
+        132,
+        112
+      ],
+      "render_rgb": [
+        158,
+        138,
+        130
+      ],
+      "hex": "#9E8A82"
+    },
+    {
+      "index": 13,
+      "name": "bone_mid",
+      "source_key_rgb": [
+        194,
+        170,
+        140
+      ],
+      "render_rgb": [
+        206,
+        188,
+        162
+      ],
+      "hex": "#CEBCA2"
+    },
+    {
+      "index": 14,
+      "name": "bone_bright",
+      "source_key_rgb": [
+        224,
+        206,
+        176
+      ],
+      "render_rgb": [
+        236,
+        222,
+        196
+      ],
+      "hex": "#ECDEC4"
+    },
+    {
+      "index": 15,
+      "name": "bone_spec",
+      "source_key_rgb": [
+        244,
+        234,
+        212
+      ],
+      "render_rgb": [
+        252,
+        246,
+        232
+      ],
+      "hex": "#FCF6E8"
+    },
+    {
+      "index": 16,
+      "name": "gold_dark",
+      "source_key_rgb": [
+        120,
+        78,
+        42
+      ],
+      "render_rgb": [
+        124,
+        78,
+        30
+      ],
+      "hex": "#7C4E1E"
+    },
+    {
+      "index": 17,
+      "name": "gold_mid",
+      "source_key_rgb": [
+        164,
+        114,
+        58
+      ],
+      "render_rgb": [
+        186,
+        130,
+        44
+      ],
+      "hex": "#BA822C"
+    },
+    {
+      "index": 18,
+      "name": "gold_bright",
+      "source_key_rgb": [
+        202,
+        158,
+        88
+      ],
+      "render_rgb": [
+        232,
+        182,
+        68
+      ],
+      "hex": "#E8B644"
+    },
+    {
+      "index": 19,
+      "name": "gold_spec",
+      "source_key_rgb": [
+        232,
+        200,
+        128
+      ],
+      "render_rgb": [
+        252,
+        226,
+        132
+      ],
+      "hex": "#FCE284"
+    },
+    {
+      "index": 20,
+      "name": "rose_deep",
+      "source_key_rgb": [
+        190,
+        36,
+        98
+      ],
+      "render_rgb": [
+        198,
+        34,
+        112
+      ],
+      "hex": "#C62270"
+    },
+    {
+      "index": 21,
+      "name": "rose_hot",
+      "source_key_rgb": [
+        248,
+        68,
+        140
+      ],
+      "render_rgb": [
+        255,
+        76,
+        168
+      ],
+      "hex": "#FF4CA8"
+    },
+    {
+      "index": 22,
+      "name": "rose_core",
+      "source_key_rgb": [
+        255,
+        196,
+        220
+      ],
+      "render_rgb": [
+        255,
+        220,
+        240
+      ],
+      "hex": "#FFDCF0"
+    }
+  ],
+  "provenance": {
+    "raw_generator": "built-in image-generator (Nano Banana)",
+    "style_reference_only": "art_studies/rearm/boss-ref/campaign.png",
+    "sheet1_raw": "raw/sheet1_raw.png",
+    "sheet2_raw": "raw/sheet2_raw.png",
+    "sheet2_identity_reference": "raw/sheet1_raw.png",
+    "skill_processor": "/Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py process",
+    "calibration_script": "scripts/build_boss_velvet.py"
+  },
+  "frames": [
+    {
+      "index": 0,
+      "file": "00.png",
+      "sheet": 1,
+      "grid": [
+        0,
+        0
+      ],
+      "key": "hover_idle",
+      "zh": "悬浮待机",
+      "pose": "Hover",
+      "clean_path": "clean/00.png",
+      "final_path": "final/00.png",
+      "raw_bbox": [
+        100,
+        16,
+        424,
+        496
+      ],
+      "raw_size": [
+        324,
+        480
+      ],
+      "torso_x": 265.5,
+      "rib_center": [
+        268.74,
+        206.16
+      ],
+      "belt_center": [
+        268.35,
+        302.7
+      ],
+      "chest_abdomen_anchor_raw": [
+        268.53,
+        259.26
+      ],
+      "logical_bbox": [
+        15,
+        4,
+        63,
+        74
+      ],
+      "logical_size": [
+        48,
+        70
+      ],
+      "physical_bbox": [
+        30,
+        8,
+        126,
+        148
+      ],
+      "physical_size": [
+        96,
+        140
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 23,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "edges_touched": []
+    },
+    {
+      "index": 1,
+      "file": "01.png",
+      "sheet": 1,
+      "grid": [
+        0,
+        1
+      ],
+      "key": "breath_billow",
+      "zh": "呼吸扬袍",
+      "pose": "Hover",
+      "clean_path": "clean/01.png",
+      "final_path": "final/01.png",
+      "raw_bbox": [
+        60,
+        20,
+        460,
+        492
+      ],
+      "raw_size": [
+        400,
+        472
+      ],
+      "torso_x": 273.5,
+      "rib_center": [
+        274.2,
+        197.75
+      ],
+      "belt_center": [
+        283.85,
+        294.78
+      ],
+      "chest_abdomen_anchor_raw": [
+        279.51,
+        251.12
+      ],
+      "logical_bbox": [
+        8,
+        6,
+        66,
+        75
+      ],
+      "logical_size": [
+        58,
+        69
+      ],
+      "physical_bbox": [
+        16,
+        12,
+        132,
+        150
+      ],
+      "physical_size": [
+        116,
+        138
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 22,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22
+      ],
+      "edges_touched": []
+    },
+    {
+      "index": 2,
+      "file": "02.png",
+      "sheet": 1,
+      "grid": [
+        1,
+        0
+      ],
+      "key": "windup_coil",
+      "zh": "蓄力缩臂",
+      "pose": "Windup",
+      "clean_path": "clean/02.png",
+      "final_path": "final/02.png",
+      "raw_bbox": [
+        56,
+        24,
+        436,
+        484
+      ],
+      "raw_size": [
+        380,
+        460
+      ],
+      "torso_x": 267.5,
+      "rib_center": [
+        271.84,
+        204.6
+      ],
+      "belt_center": [
+        266.8,
+        296.81
+      ],
+      "chest_abdomen_anchor_raw": [
+        269.07,
+        255.32
+      ],
+      "logical_bbox": [
+        9,
+        6,
+        64,
+        73
+      ],
+      "logical_size": [
+        55,
+        67
+      ],
+      "physical_bbox": [
+        18,
+        12,
+        128,
+        146
+      ],
+      "physical_size": [
+        110,
+        134
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 23,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "edges_touched": []
+    },
+    {
+      "index": 3,
+      "file": "03.png",
+      "sheet": 1,
+      "grid": [
+        1,
+        1
+      ],
+      "key": "dash_slash",
+      "zh": "突进挥臂",
+      "pose": "Dash",
+      "clean_path": "clean/03.png",
+      "final_path": "final/03.png",
+      "raw_bbox": [
+        24,
+        36,
+        496,
+        480
+      ],
+      "raw_size": [
+        472,
+        444
+      ],
+      "torso_x": 259.5,
+      "rib_center": [
+        264.13,
+        214.03
+      ],
+      "belt_center": [
+        253.81,
+        305.13
+      ],
+      "chest_abdomen_anchor_raw": [
+        258.45,
+        264.13
+      ],
+      "logical_bbox": [
+        6,
+        7,
+        75,
+        71
+      ],
+      "logical_size": [
+        69,
+        64
+      ],
+      "physical_bbox": [
+        12,
+        14,
+        150,
+        142
+      ],
+      "physical_size": [
+        138,
+        128
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 23,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "edges_touched": []
+    },
+    {
+      "index": 4,
+      "file": "04.png",
+      "sheet": 2,
+      "grid": [
+        0,
+        0
+      ],
+      "key": "chant_unfurl",
+      "zh": "吟唱展开",
+      "pose": "Toll",
+      "clean_path": "clean/04.png",
+      "final_path": "final/04.png",
+      "raw_bbox": [
+        48,
+        21,
+        471,
+        495
+      ],
+      "raw_size": [
+        423,
+        474
+      ],
+      "torso_x": 264.5,
+      "rib_center": [
+        268.18,
+        208.51
+      ],
+      "belt_center": [
+        271.42,
+        304.18
+      ],
+      "chest_abdomen_anchor_raw": [
+        269.96,
+        261.13
+      ],
+      "logical_bbox": [
+        8,
+        5,
+        69,
+        74
+      ],
+      "logical_size": [
+        61,
+        69
+      ],
+      "physical_bbox": [
+        16,
+        10,
+        138,
+        148
+      ],
+      "physical_size": [
+        122,
+        138
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 23,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "edges_touched": []
+    },
+    {
+      "index": 5,
+      "file": "05.png",
+      "sheet": 2,
+      "grid": [
+        0,
+        1
+      ],
+      "key": "phase_ascend",
+      "zh": "升阶",
+      "pose": "Transition",
+      "clean_path": "clean/05.png",
+      "final_path": "final/05.png",
+      "raw_bbox": [
+        58,
+        20,
+        464,
+        490
+      ],
+      "raw_size": [
+        406,
+        470
+      ],
+      "torso_x": 271.5,
+      "rib_center": [
+        273.0,
+        197.81
+      ],
+      "belt_center": [
+        283.1,
+        296.75
+      ],
+      "chest_abdomen_anchor_raw": [
+        278.56,
+        252.23
+      ],
+      "logical_bbox": [
+        8,
+        6,
+        67,
+        74
+      ],
+      "logical_size": [
+        59,
+        68
+      ],
+      "physical_bbox": [
+        16,
+        12,
+        134,
+        148
+      ],
+      "physical_size": [
+        118,
+        136
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 23,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "edges_touched": []
+    },
+    {
+      "index": 6,
+      "file": "06.png",
+      "sheet": 2,
+      "grid": [
+        1,
+        0
+      ],
+      "key": "hurt_recoil",
+      "zh": "受创蜷缩",
+      "pose": "Staggered",
+      "clean_path": "clean/06.png",
+      "final_path": "final/06.png",
+      "raw_bbox": [
+        62,
+        27,
+        427,
+        484
+      ],
+      "raw_size": [
+        365,
+        457
+      ],
+      "torso_x": 252.5,
+      "rib_center": [
+        259.55,
+        206.92
+      ],
+      "belt_center": [
+        266.96,
+        298.87
+      ],
+      "chest_abdomen_anchor_raw": [
+        263.62,
+        257.49
+      ],
+      "logical_bbox": [
+        11,
+        6,
+        64,
+        73
+      ],
+      "logical_size": [
+        53,
+        67
+      ],
+      "physical_bbox": [
+        22,
+        12,
+        128,
+        146
+      ],
+      "physical_size": [
+        106,
+        134
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 21,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "edges_touched": []
+    },
+    {
+      "index": 7,
+      "file": "07.png",
+      "sheet": 2,
+      "grid": [
+        1,
+        1
+      ],
+      "key": "death_bow",
+      "zh": "死亡低头",
+      "pose": "Death",
+      "clean_path": "clean/07.png",
+      "final_path": "final/07.png",
+      "raw_bbox": [
+        72,
+        38,
+        382,
+        488
+      ],
+      "raw_size": [
+        310,
+        450
+      ],
+      "torso_x": 223.0,
+      "rib_center": [
+        239.15,
+        205.23
+      ],
+      "belt_center": [
+        251.74,
+        304.95
+      ],
+      "chest_abdomen_anchor_raw": [
+        246.08,
+        260.07
+      ],
+      "logical_bbox": [
+        15,
+        8,
+        60,
+        73
+      ],
+      "logical_size": [
+        45,
+        65
+      ],
+      "physical_bbox": [
+        30,
+        16,
+        120,
+        146
+      ],
+      "physical_size": [
+        90,
+        130
+      ],
+      "chest_abdomen_physical": [
+        80,
+        80
+      ],
+      "used_color_count": 20,
+      "used_color_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "edges_touched": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+
+[isolated installer fixture]
+PASS original installer detected running tML, refused to replace simulated old build
+PASS corrupted local package refused
+PASS symlink target refused
+PASS old build backed up, exact package installed, repeat idempotent, enabled list preserved
+PASS first installation

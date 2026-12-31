@@ -1,0 +1,3926 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泰拉沦陷 __BUILD_VERSION__ · 战地名录 | Terra Falls __BUILD_VERSION__ Fieldbook</title>
+<style>
+:root {
+  --bg: #0b111c;
+  --bg-elev: #111a2b;
+  --bg-panel: #152035;
+  --bg-hover: #1b2943;
+  --bg-code: #0c1423;
+  --ink: #e8edf5;
+  --ink-2: #b4c2d8;
+  --ink-3: #8395b2;
+  --gold: #dfc07b;
+  --gold-strong: #edd294;
+  --gold-dim: rgba(223, 192, 123, 0.24);
+  --gold-tint: rgba(223, 192, 123, 0.10);
+  --line: rgba(148, 174, 212, 0.16);
+  --line-strong: rgba(223, 192, 123, 0.30);
+
+  --acc-crimson: #e88479;
+  --acc-crimson-bg: rgba(232, 132, 121, 0.14);
+  --acc-cyan: #72c8e6;
+  --acc-cyan-bg: rgba(114, 200, 230, 0.13);
+  --acc-amethyst: #bea0f0;
+  --acc-amethyst-bg: rgba(190, 160, 240, 0.14);
+  --acc-viridian: #6dd4ab;
+  --acc-viridian-bg: rgba(109, 212, 171, 0.13);
+  --acc-amber: #ebb35e;
+  --acc-amber-bg: rgba(235, 179, 94, 0.14);
+  --acc-steel: #9db7dc;
+  --acc-steel-bg: rgba(157, 183, 220, 0.13);
+
+  --font-serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", Georgia, "Times New Roman", serif;
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --radius: 6px;
+  --radius-sm: 4px;
+  --max-w: 1180px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse 90% 420px at 50% -120px, rgba(223, 192, 123, 0.09), transparent 72%),
+    radial-gradient(ellipse 65% 340px at 85% 0%, rgba(114, 200, 230, 0.05), transparent 70%),
+    var(--bg);
+  color: var(--ink);
+}
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-strong);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 200;
+  padding: 8px 14px;
+  background: var(--gold);
+  color: #0b111c;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 12px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(11, 17, 28, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.header-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 12px clamp(14px, 3vw, 28px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: 0;
+  padding: 2px 0;
+  text-align: left;
+  min-width: 0;
+}
+
+.brand-mark {
+  flex: 0 0 auto;
+  width: 26px;
+  height: 26px;
+  color: var(--gold);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 2.2vw, 1.28rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold-strong);
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-size: 0.78rem;
+  color: var(--ink-3);
+  letter-spacing: 0.04em;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--gold-dim);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-elev);
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  padding: 5px 11px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.lang-btn:hover {
+  background: var(--bg-hover);
+  color: var(--ink);
+}
+
+.lang-btn[aria-pressed="true"] {
+  background: var(--gold);
+  color: #0b111c;
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.nav-tab {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-2);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.nav-tab:hover {
+  background: var(--bg-panel);
+  color: var(--ink);
+}
+
+.nav-tab[aria-current="page"] {
+  background: var(--gold-tint);
+  border-color: var(--gold-dim);
+  color: var(--gold-strong);
+  font-weight: 600;
+}
+
+.nav-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+}
+
+.nav-tab[aria-current="page"] .nav-count {
+  color: var(--gold);
+}
+
+.search-wrap {
+  position: relative;
+  flex: 1 1 280px;
+  max-width: 460px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  min-width: 0;
+  padding: 7px 34px 7px 12px;
+  background: var(--bg-elev);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  font-size: 0.88rem;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.search-input::placeholder {
+  color: var(--ink-3);
+}
+
+.search-input:focus {
+  border-color: var(--gold);
+  background: #0e1626;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(223, 192, 123, 0.2);
+}
+
+.search-clear {
+  position: absolute;
+  right: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-3);
+  width: 24px;
+  height: 24px;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.search-clear:hover {
+  color: var(--ink);
+  background: var(--bg-hover);
+}
+
+.search-clear[hidden] {
+  display: none;
+}
+
+/* Main */
+.page-main {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 18px clamp(14px, 3vw, 28px) 52px;
+  min-width: 0;
+}
+
+/* Search summary strip */
+.search-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 9px 14px;
+  margin-bottom: 16px;
+  background: var(--bg-elev);
+  border: 1px solid var(--gold-dim);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+}
+
+.search-strip[hidden] {
+  display: none;
+}
+
+.search-strip-counts {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.scope-chip {
+  border: 1px solid var(--line);
+  background: var(--bg-panel);
+  color: var(--ink-2);
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 120ms ease, color 120ms ease, background 120ms ease;
+}
+
+.scope-chip:hover {
+  border-color: var(--gold-dim);
+  color: var(--ink);
+}
+
+.scope-chip[aria-pressed="true"] {
+  background: var(--gold-tint);
+  border-color: var(--gold);
+  color: var(--gold-strong);
+  font-weight: 600;
+}
+
+/* History / Trail bar */
+.trail-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 0 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.trail-bar[hidden] {
+  display: none;
+}
+
+.trail-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--bg-panel);
+  color: var(--ink);
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--bg-hover);
+  border-color: var(--gold);
+  color: var(--gold-strong);
+}
+
+.btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.btn-gold {
+  background: var(--gold-tint);
+  border-color: var(--gold);
+  color: var(--gold-strong);
+  font-weight: 600;
+}
+
+.btn-gold:hover:not(:disabled) {
+  background: rgba(223, 192, 123, 0.2);
+}
+
+.btn-subtle {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--ink-2);
+}
+
+.btn-subtle:hover:not(:disabled) {
+  background: var(--bg-panel);
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+.trail-crumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: var(--ink-3);
+}
+
+.crumb-btn {
+  border: 0;
+  background: transparent;
+  padding: 2px 4px;
+  border-radius: 3px;
+  color: var(--ink-2);
+  font-size: 0.8rem;
+}
+
+.crumb-btn:hover {
+  color: var(--gold-strong);
+  background: var(--bg-panel);
+}
+
+.crumb-sep {
+  color: var(--ink-3);
+  user-select: none;
+}
+
+/* Typography & Sections */
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.22rem, 2.6vw, 1.56rem);
+  font-weight: 700;
+  color: var(--gold-strong);
+  letter-spacing: 0.03em;
+}
+
+.section-meta {
+  font-size: 0.84rem;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.subhead {
+  margin: 26px 0 12px;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.subhead::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--line);
+}
+
+/* Code / Travel commands */
+.cmd {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 7px;
+  border-radius: 3px;
+  background: var(--bg-code);
+  border: 1px solid var(--gold-dim);
+  color: var(--gold-strong);
+  user-select: all;
+  white-space: nowrap;
+}
+
+.kbd {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--bg-code);
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Badges & Tactical Accents */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--line);
+  background: var(--bg-panel);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.badge-gold { color: var(--gold-strong); background: var(--gold-tint); border-color: var(--gold-dim); }
+.badge-crimson { color: var(--acc-crimson); background: var(--acc-crimson-bg); border-color: rgba(232, 132, 121, 0.35); }
+.badge-cyan { color: var(--acc-cyan); background: var(--acc-cyan-bg); border-color: rgba(114, 200, 230, 0.35); }
+.badge-amethyst { color: var(--acc-amethyst); background: var(--acc-amethyst-bg); border-color: rgba(190, 160, 240, 0.35); }
+.badge-viridian { color: var(--acc-viridian); background: var(--acc-viridian-bg); border-color: rgba(109, 212, 171, 0.35); }
+.badge-amber { color: var(--acc-amber); background: var(--acc-amber-bg); border-color: rgba(235, 179, 94, 0.35); }
+.badge-steel { color: var(--acc-steel); background: var(--acc-steel-bg); border-color: rgba(157, 183, 220, 0.32); }
+
+.tier-1 { color: var(--acc-viridian); background: var(--acc-viridian-bg); border-color: rgba(109, 212, 171, 0.35); }
+.tier-2 { color: var(--acc-amber); background: var(--acc-amber-bg); border-color: rgba(235, 179, 94, 0.38); }
+.tier-3 { color: var(--acc-crimson); background: var(--acc-crimson-bg); border-color: rgba(232, 132, 121, 0.38); }
+
+/* Filter bar */
+.filter-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  font-size: 0.78rem;
+  color: var(--ink-3);
+  margin-right: 4px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.chip {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-2);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 0.81rem;
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.chip:hover {
+  background: var(--bg-panel);
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--gold-tint);
+  border-color: var(--gold);
+  color: var(--gold-strong);
+  font-weight: 600;
+}
+
+.select-input {
+  background: var(--bg-panel);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  padding: 4px 10px;
+  font-size: 0.82rem;
+}
+
+/* Ledger Lists (Structured, Scannable, Zero Overflow, Zero Excessive Cards) */
+.ledger {
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.ledger-head {
+  display: grid;
+  gap: 12px;
+  padding: 8px 12px;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--line-strong);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+  text-transform: uppercase;
+}
+
+.ledger-row {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  padding: 11px 12px;
+  display: grid;
+  gap: 12px;
+  align-items: start;
+  cursor: pointer;
+  transition: background 110ms ease;
+}
+
+.ledger-row:last-child {
+  border-bottom: 0;
+}
+
+.ledger-row:hover {
+  background: var(--bg-panel);
+}
+
+.ledger-factions {
+  grid-template-columns: 112px minmax(180px, 1.35fr) minmax(170px, 1.2fr) minmax(160px, 1fr) 76px;
+}
+
+.ledger-weapons {
+  grid-template-columns: 58px minmax(190px, 1.4fr) 120px 105px minmax(180px, 1.3fr);
+}
+
+.ledger-recipes {
+  grid-template-columns: minmax(175px, 1.15fr) minmax(240px, 2fr) 128px minmax(120px, 0.9fr);
+}
+
+.cell {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.cell-primary {
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.cell-secondary {
+  font-size: 0.8rem;
+  color: var(--ink-3);
+  margin-top: 2px;
+  line-height: 1.35;
+}
+
+.cell-note {
+  font-size: 0.84rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+
+.cell-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--gold-strong);
+}
+
+.inline-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  margin-top: 4px;
+}
+
+/* Start View */
+.briefing-banner {
+  padding: 18px 20px;
+  background: linear-gradient(135deg, rgba(21, 32, 53, 0.94), rgba(14, 22, 38, 0.94));
+  border: 1px solid var(--gold-dim);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius);
+  margin-bottom: 22px;
+}
+
+.briefing-banner h1 {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2.8vw, 1.72rem);
+  color: var(--gold-strong);
+  letter-spacing: 0.03em;
+}
+
+.briefing-banner p {
+  margin: 0 0 14px;
+  color: var(--ink-2);
+  max-width: 72ch;
+}
+
+.stat-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.stat-link {
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elev);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.stat-link:hover {
+  border-color: var(--gold);
+  background: var(--bg-hover);
+}
+
+.stat-link strong {
+  font-family: var(--font-mono);
+  font-size: 1.12rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--gold-strong);
+}
+
+.stat-link span {
+  font-size: 0.85rem;
+  color: var(--ink-2);
+}
+
+.start-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.panel {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  min-width: 0;
+}
+
+.panel-gold {
+  border-color: var(--gold-dim);
+}
+
+.panel h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  color: var(--gold-strong);
+  letter-spacing: 0.02em;
+}
+
+.panel p {
+  margin: 0 0 10px;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+
+.step-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.step-item {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--ink-2);
+}
+
+.step-item:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--gold-tint);
+  border: 1px solid var(--gold-dim);
+  color: var(--gold-strong);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.step-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.kv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.87rem;
+}
+
+.kv-table tr {
+  border-top: 1px solid var(--line);
+}
+
+.kv-table tr:first-child {
+  border-top: 0;
+}
+
+.kv-table th, .kv-table td {
+  padding: 8px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.kv-table th {
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  padding-right: 12px;
+}
+
+.kv-table td {
+  color: var(--ink-2);
+}
+
+.site-row-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 9px 6px;
+  display: grid;
+  grid-template-columns: 98px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+  transition: background 110ms ease;
+}
+
+.site-row-btn:first-child {
+  border-top: 0;
+}
+
+.site-row-btn:hover {
+  background: var(--bg-panel);
+}
+
+.tier-row-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 10px 8px;
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  transition: background 110ms ease;
+}
+
+.tier-row-btn:first-child {
+  border-top: 0;
+}
+
+.tier-row-btn:hover {
+  background: var(--bg-panel);
+}
+
+/* Dossier (Detail View) */
+.dossier-head {
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--line-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dossier-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--ink-3);
+}
+
+.dossier-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.36rem, 3vw, 1.85rem);
+  font-weight: 700;
+  color: var(--gold-strong);
+  line-height: 1.25;
+}
+
+.dossier-alt-title {
+  font-size: 0.94rem;
+  color: var(--ink-3);
+  letter-spacing: 0.02em;
+}
+
+.dossier-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.dossier-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.block {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 15px 17px;
+  min-width: 0;
+}
+
+.block-gold {
+  border-color: var(--gold-dim);
+}
+
+.block-title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.prose-text {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.ctrl-list, .effect-list, .ing-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ctrl-line {
+  padding: 8px 10px;
+  background: var(--bg-panel);
+  border-left: 2px solid var(--gold-dim);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.91rem;
+  color: var(--ink);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.ctrl-key {
+  color: var(--gold-strong);
+  font-weight: 700;
+}
+
+.effect-line {
+  padding-left: 14px;
+  position: relative;
+  font-size: 0.9rem;
+  color: var(--ink-2);
+  line-height: 1.55;
+}
+
+.effect-line::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  background: var(--gold);
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+}
+
+.stat-box {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.stat-box-label {
+  font-size: 0.74rem;
+  color: var(--ink-3);
+  letter-spacing: 0.03em;
+}
+
+.stat-box-val {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--gold-strong);
+}
+
+.link-row {
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--line);
+  background: var(--bg-panel);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.link-row:hover {
+  border-color: var(--gold);
+  background: var(--bg-hover);
+}
+
+.link-row-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.link-row-arrow {
+  flex: 0 0 auto;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.ing-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 10px;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.ing-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ing-name {
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 0.91rem;
+  overflow-wrap: anywhere;
+}
+
+.ing-meta {
+  font-size: 0.78rem;
+  color: var(--ink-3);
+}
+
+.ing-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.ing-qty {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--gold-strong);
+  font-size: 0.92rem;
+}
+
+.mini-recipe {
+  padding: 12px;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mini-recipe-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pager {
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.empty-state {
+  padding: 28px 18px;
+  text-align: center;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink-2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 16px clamp(14px, 3vw, 28px) 32px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 0.78rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-hash {
+  font-family: var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .start-grid,
+  .dossier-grid {
+    grid-template-columns: 1fr;
+  }
+  .ledger-factions {
+    grid-template-columns: 106px minmax(140px, 1.2fr) minmax(130px, 1fr) minmax(120px, 1fr);
+  }
+  .ledger-factions .col-armor {
+    display: none;
+  }
+  .ledger-weapons {
+    grid-template-columns: 52px minmax(150px, 1.4fr) 104px minmax(140px, 1.2fr);
+  }
+  .ledger-weapons .col-class {
+    display: none;
+  }
+  .ledger-recipes {
+    grid-template-columns: minmax(140px, 1.1fr) minmax(180px, 1.8fr) 114px;
+  }
+  .ledger-recipes .col-when {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .ledger-head {
+    display: none;
+  }
+  .ledger-row.ledger-factions,
+  .ledger-row.ledger-weapons,
+  .ledger-row.ledger-recipes {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 12px 10px;
+  }
+  .ledger-factions .col-armor,
+  .ledger-weapons .col-class,
+  .ledger-recipes .col-when {
+    display: block;
+  }
+  .search-wrap {
+    max-width: none;
+    flex-basis: 100%;
+  }
+  .site-row-btn,
+  .tier-row-btn {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #111;
+  }
+  .site-header, .trail-bar, .filter-bar, .pager {
+    display: none;
+  }
+  .block, .panel {
+    border-color: #bbb;
+    background: #fff;
+  }
+  .dossier-title, .section-title, .block-title, .cmd, .cell-num {
+    color: #111;
+  }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main" id="skip-link">跳至正文</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-top">
+      <button type="button" class="brand" id="brand-btn">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,4 15,12 12,20 9,12"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title" id="brand-title">泰拉沦陷 __BUILD_VERSION__ · 战地名录</span>
+          <span class="brand-sub" id="brand-sub">离线双语索引 · 34 势力 · 110 武器 · 259 配方</span>
+        </span>
+      </button>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" id="lang-zh" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" id="lang-en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-bar">
+      <nav class="primary-nav" id="primary-nav" aria-label="主导航">
+        <button type="button" class="nav-tab" data-tab="start" aria-current="page">
+          <span class="nav-label">起步</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="factions">
+          <span class="nav-label">势力</span>
+          <span class="nav-count">34</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="weapons">
+          <span class="nav-label">武库</span>
+          <span class="nav-count">110</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="recipes">
+          <span class="nav-label">配方</span>
+          <span class="nav-count">259</span>
+        </button>
+      </nav>
+
+      <div class="search-wrap">
+        <label class="sr-only" for="search-input" id="search-label">中英双语搜索</label>
+        <input type="search" id="search-input" class="search-input" autocomplete="off" spellcheck="false" placeholder="中英双语检索：联络人、武器、材料、/tf post 27… ( / )">
+        <button type="button" id="search-clear" class="search-clear" aria-label="清空搜索" hidden>×</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="page-main" id="main" tabindex="-1">
+  <div class="search-strip" id="search-strip" hidden aria-live="polite"></div>
+  <div class="trail-bar" id="trail-bar" hidden></div>
+  <div id="view-root"></div>
+</main>
+
+<footer class="footer" id="site-footer">
+  <span id="footer-note">泰拉沦陷 __BUILD_VERSION__ 离线战地名录 · 数据提取自实机双语导出</span>
+  <span class="footer-hash" id="footer-hash"></span>
+</footer>
+
+<script id="registry" type="application/json">__REGISTRY_JSON__</script>
+<script>
+(function () {
+  'use strict';
+
+  var LANDMARKS = [
+    { id: 0, cmd: '/tf site 0', zh: '黑钟城区', en: 'Blackbell Ward', zhNote: '敲响 I、II、III 号钟，提防街头伏击', enNote: 'Ring bells I, II and III in order while handling ambushes' },
+    { id: 1, cmd: '/tf site 1', zh: '圣焰大教堂', en: 'Ember Cathedral', zhNote: '火盆取火，避开余烬并点亮三座香炉', enNote: 'Carry flame from the brazier to light three censers' },
+    { id: 2, cmd: '/tf site 2', zh: '机械工厂', en: 'The Works', zhNote: '恢复三处断路器，接入稳定器，排除过载', enNote: 'Restore three breakers, engage the stabilizer and vent surges' },
+    { id: 3, cmd: '/tf site 3', zh: '地下虫巢', en: 'Underhive', zhNote: '在孵化前清除四簇虫卵', enNote: 'Purge four egg clutches before they hatch' },
+    { id: 4, cmd: '/tf site 4', zh: '折叠王陵', en: 'Folded Sepulchre', zhNote: '使用折叠门与相位棱镜解除三座复苏塔', enNote: 'Use folding gates and the prism to disable three pylons' }
+  ];
+
+  var WEAPON_CATS = [
+    { id: 'sig',      start: 0,  end: 34,  zh: '势力专武', en: 'Signature', accent: 'gold' },
+    { id: 'melee',    start: 34, end: 46,  zh: '近战',     en: 'Melee',     accent: 'crimson' },
+    { id: 'ranged',   start: 46, end: 58,  zh: '远程',     en: 'Ranged',    accent: 'cyan' },
+    { id: 'psychic',  start: 58, end: 70,  zh: '灵能',     en: 'Psychic',   accent: 'amethyst' },
+    { id: 'summon',   start: 70, end: 82,  zh: '召唤',     en: 'Summoning', accent: 'viridian' },
+    { id: 'heavy',    start: 82, end: 94,  zh: '重型',     en: 'Heavy',     accent: 'amber' },
+    { id: 'campaign', start: 94, end: 110, zh: '经典战役', en: 'Campaign',  accent: 'steel' }
+  ];
+
+  var RECIPE_CATS = [
+    { id: 0, zh: '生产、护甲、弹药与信物', en: 'Production, armor, ammo and signals' },
+    { id: 1, zh: '经典武器',               en: 'Campaign weapons' },
+    { id: 2, zh: '锻造武库',               en: 'Forge weapons' },
+    { id: 3, zh: '试炼装备补造',           en: 'Trial equipment refits' }
+  ];
+
+  var STATIONS = {
+    Workbench:     { zh: '工作台',     en: 'Work Bench' },
+    Anvil:         { zh: '铁砧或铅砧', en: 'Iron or Lead Anvil' },
+    ImperialForge: { zh: '帝国铸造台', en: 'Imperial Forge' }
+  };
+
+  var DMG_CLASSES = [
+    { id: 'melee',  zh: '近战', en: 'Melee',  accent: 'crimson' },
+    { id: 'ranged', zh: '远程', en: 'Ranged', accent: 'cyan' },
+    { id: 'magic',  zh: '魔法', en: 'Magic',  accent: 'amethyst' },
+    { id: 'summon', zh: '召唤', en: 'Summon', accent: 'viridian' }
+  ];
+
+  var TIER_RULES = {
+    1: {
+      roman: 'I',
+      zh: '击败任一常规战役首领，或进入困难模式',
+      en: 'Defeat one regular campaign commander, or enter Hardmode'
+    },
+    2: {
+      roman: 'II',
+      zh: '击败三位不同的常规战役首领，或击败任一机械首领',
+      en: 'Defeat three different regular campaign commanders, or a mechanical boss'
+    },
+    3: {
+      roman: 'III',
+      zh: '击败全部六位常规战役首领，或击败世纪之花',
+      en: 'Defeat all six regular campaign commanders, or Plantera'
+    }
+  };
+
+  var UI = {
+    zh: {
+      docTitle: '泰拉沦陷 __BUILD_VERSION__ · 战地名录',
+      skip: '跳至正文',
+      brandTitle: '泰拉沦陷 __BUILD_VERSION__ · 战地名录',
+      brandSub: '离线双语索引 · 34 势力 · 110 武器 · 259 配方',
+      navLabel: '主导航',
+      tabs: { start: '起步', factions: '势力', weapons: '武库', recipes: '配方', all: '全部匹配' },
+      searchLabel: '中英双语搜索',
+      searchPlaceholder: '中英双语检索：联络人、武器、材料、/tf post 27… ( / )',
+      clearSearch: '清空搜索',
+      footerNote: '泰拉沦陷 __BUILD_VERSION__ 离线战地名录 · 数据提取自实机双语导出',
+      binaryHash: '模组校验 SHA-256：',
+      missingDataTitle: '等待注入模组名录数据',
+      missingDataBody: '此文件为离线战地名录模板，由构建脚本注入双语名录数据后即可离线查阅全部 34 支势力、110 件武器与 259 条配方。',
+      back: '返回',
+      forward: '前进',
+      toDirectory: '返回目录',
+      allResults: '全部',
+      searchHitPrefix: '当前匹配：',
+      searchTotal: function (n) { return '共 ' + n + ' 项'; },
+      noMatches: '当前条件下没有匹配条目。',
+      resetFilters: '重置筛选与搜索',
+      jumpOtherPrefix: '其他目录仍有匹配：',
+      startTitle: '泰拉沦陷 __BUILD_VERSION__ · 战地速查',
+      startIntro: '完整收录 34 支势力联络人、委托、三件套圣印战甲与试炼、110 件武器基础数值与键位用法、259 条实机配方及可互换材料组。搜索框支持中英文随时互查，点击任意条目可直接跨页跳转并返回上一结果。',
+      statFactions: '支势力与试炼',
+      statWeapons: '件武器与操作',
+      statRecipes: '条实机配方',
+      firstMissionTitle: '推荐第一趟委托（零战斗起步）',
+      firstMissionIntro: '按 U 或在聊天栏输入 /tf 打开战区星图。首次建议先完成机械神教的导频校准委托，熟悉据点传送与返程指令。',
+      firstSteps: [
+        '机械神教在星图排第 28。输入 /tf post 27 前往机械工厂寻找铸机贤者维里迪亚，或在星图选择「总览 → 第一道命令 → 查看联络人 → 前往据点」。',
+        '与维里迪亚对话，或在据点打开「势力 → 机械神教 → 接受任务」。',
+        '输入 /tf site 4 前往折叠王陵入口，停留 2 秒或在星图点击「发送信号」完成校准。王陵探索可日后再做。',
+        '输入 /tf post 27 回到维里迪亚处汇报，再输入 /tf back 返回本次会话的首次出发点。',
+        '满足 I 级试炼门槛后即可在据点开启试炼，首次获胜领取「铸造世界电弧步枪」与三件圣印战甲。'
+      ],
+      openMechanists: '查看机械神教',
+      openArcRifle: '查看铸造世界电弧步枪',
+      earlyCraftTitle: '营地起步铸造',
+      earlyCraftBody: '在工作台制造「帝国铸造台」即可开启大部分模组装备与后续试炼补造。',
+      openForgeRecipe: '查看帝国铸造台配方',
+      commandsTitle: '常用 /tf 指令与默认键位',
+      commands: [
+        ['/tf', '打开战区星图，与按 U 相同'],
+        ['/tf post 0–33', '星图序号从 1 开始，传送编号从 0 开始。第 28 项机械神教用 /tf post 27。'],
+        ['/tf site 0–4', '传送至五座地标入口，抵达后再决定是否探索'],
+        ['/tf back', '返回本次世界会话的首次星图出发点'],
+        ['/tf status', '查询当前战况与无法传送的原因'],
+        ['/tf act', '按当前战况触发反制或战场交互，与按 J 相同']
+      ],
+      keysLine: '默认快捷键：U 星图 · J 战场反制 · K 选择军团 · G 军团战技 · N 强化面板 · C 主动能力 · X 格挡反击 · 方向+Z 闪避',
+      travelNote: '无法传送时请等待约 1 秒，收起坐骑与抓钩，关闭箱子、对话与 PvP，并确认当前没有进行中的大型战斗。',
+      landmarksTitle: '五座地标传送码',
+      envoysCount: function (n) { return n + ' 位联络人'; },
+      tiersTitle: '势力试炼等级门槛',
+      tierLabel: function (t) { return '等级 ' + TIER_RULES[t].roman; },
+      factionsCount: function (n) { return n + ' 支势力'; },
+      factionsTitle: '34 支势力与圣印战甲',
+      weaponsTitle: '110 件武器图鉴',
+      recipesTitle: '259 条实机配方',
+      allSearchTitle: '双语全局检索结果',
+      filterAll: '全部',
+      filterTier: '试炼等级',
+      filterSite: '所属地标',
+      filterCat: '分类',
+      filterClass: '伤害类型',
+      filterSort: '排序',
+      filterStation: '制作站',
+      filterFlags: '筛选',
+      flagWhen: '仅看带解锁条件',
+      flagAlt: '仅看多条配方',
+      sortIndex: '武库序号 #1–110',
+      sortDmgDesc: '基础伤害由高到低',
+      sortDmgAsc: '基础伤害由低到高',
+      sortName: '名称排序',
+      colJump: '传送码',
+      colFactionEnvoy: '势力与联络人',
+      colTrial: '试炼与等级',
+      colSeal: '势力专武',
+      colArmor: '总防御',
+      colNo: '序号',
+      colWeapon: '武器与分类',
+      colDamage: '基础伤害',
+      colClass: '伤害类型',
+      colSource: '获取途径',
+      colOutput: '成品',
+      colNeeds: '所需材料',
+      colStation: '制作站',
+      colWhen: '解锁条件',
+      colon: '：',
+      byHand: '徒手',
+      noCondition: '无额外前置条件',
+      manaLabel: function (m) { return '法力 ' + m; },
+      defLabel: function (d) { return '防御 ' + d; },
+      altTag: function (i, total) { return '路线 ' + i + '/' + total; },
+      groupTag: function (g) { return '材料组：' + g; },
+      anyOf: '可互换',
+      factionKicker: '势力档案',
+      weaponKicker: '武器档案',
+      recipeKicker: '配方档案',
+      postEnvoy: '据点与联络人',
+      travelCodes: '直达传送码',
+      missionTitle: '据点委托',
+      trialTitle: '势力试炼',
+      tierUnlock: '解锁门槛',
+      sealWeaponTitle: '势力专武',
+      sealArmorTitle: '三件套圣印战甲',
+      armorPieces: ['头盔', '胸甲', '护腿'],
+      armorTotalNote: '三件白板防御总计',
+      setBonusTitle: '完整套装效果',
+      openWeapon: '查看专武详情',
+      openRefit: '补造配方',
+      openFaction: '查看所属势力',
+      openRecipe: '查看配方',
+      controlsTitle: '操作与机制',
+      routeTitle: '获取途径',
+      statsTitle: '基础面板',
+      statDmg: '基础伤害',
+      statMana: '法力消耗',
+      statClass: '伤害类型',
+      statNo: '武库编号',
+      ownerFactionTitle: '所属势力与试炼',
+      recipesForItemTitle: '制作与补造配方',
+      dropOnlyNote: '该武器为正式章节战奖励，无需配方制作。',
+      usedInTitle: '作为材料用于以下配方',
+      showAllUsed: function (n) { return '展开全部 ' + n + ' 条配方'; },
+      filterByIngredient: '在配方目录中筛选此材料',
+      ingredientsTitle: '所需材料',
+      stationWhenTitle: '制作站与前置条件',
+      linkedOutputTitle: '成品关联档案',
+      altRecipesTitle: '同成品的其他配方路线',
+      currentPath: '当前查看',
+      switchPath: '切换此路线',
+      prevItem: '上一项',
+      nextItem: '下一项',
+      qtyLabel: function (n) { return '产出 ×' + n; },
+      firstClearNote: '首次通过该势力试炼直接领取三件套与专武，之后可在同一世界的帝国铸造台单独补造。',
+      showingCount: function (a, b) { return '显示 ' + a + ' / ' + b; },
+      clickSelectHint: '单击指令即可全选',
+      viewSiteFactions: '查看此地标势力'
+    },
+    en: {
+      docTitle: 'Terra Falls __BUILD_VERSION__ · Fieldbook',
+      skip: 'Skip to content',
+      brandTitle: 'Terra Falls __BUILD_VERSION__ · Fieldbook',
+      brandSub: 'Offline bilingual index · 34 factions · 110 weapons · 259 recipes',
+      navLabel: 'Primary navigation',
+      tabs: { start: 'Start', factions: 'Factions', weapons: 'Weapons', recipes: 'Recipes', all: 'All matches' },
+      searchLabel: 'Search in Chinese or English',
+      searchPlaceholder: 'Search Chinese or English: envoy, weapon, material, /tf post 27… ( / )',
+      clearSearch: 'Clear search',
+      footerNote: 'Terra Falls __BUILD_VERSION__ offline fieldbook · Generated from live bilingual exports',
+      binaryHash: 'Mod binary SHA-256: ',
+      missingDataTitle: 'Waiting for registry injection',
+      missingDataBody: 'This file is the offline fieldbook template. Once populated by the build script, it provides full offline lookup for all 34 factions, 110 weapons and 259 recipes.',
+      back: 'Back',
+      forward: 'Forward',
+      toDirectory: 'Directory',
+      allResults: 'All',
+      searchHitPrefix: 'Matches: ',
+      searchTotal: function (n) { return n + ' total'; },
+      noMatches: 'No entries match the current query and filters.',
+      resetFilters: 'Reset search and filters',
+      jumpOtherPrefix: 'Matches exist in other directories: ',
+      startTitle: 'Terra Falls __BUILD_VERSION__ · Quick Reference',
+      startIntro: 'Covers all 34 faction envoys, missions, three-piece seal armor sets and trials, all 110 weapons with exact controls, and all 259 live recipes with alternate paths and ingredient groups. Search works in both Chinese and English at any time.',
+      statFactions: 'factions and trials',
+      statWeapons: 'weapons and controls',
+      statRecipes: 'live recipes',
+      firstMissionTitle: 'Suggested First Mission (Non-Combat)',
+      firstMissionIntro: 'Press U or enter /tf in chat to open the War Atlas. Start with the Mechanists signal calibration to learn post jumps and return travel.',
+      firstSteps: [
+        'Mechanists are row 28 in the Atlas. Enter /tf post 27 to reach Magos-Tech Veridia at The Works, or choose Briefing → First orders → View envoy → Go to post.',
+        'Speak to Veridia or open Factions → Mechanists → Accept while standing at the post.',
+        'Enter /tf site 4 to jump to the Folded Sepulchre gate. Wait 2 seconds or use Signal in the Atlas to calibrate. The landmark puzzle is optional.',
+        'Return with /tf post 27 to report progress. Use /tf back to return to your first session departure point.',
+        'Once a Tier I milestone is met, start the post trial to earn the Forge-World Galvanic Arc-Rifle and three matching seal armor pieces.'
+      ],
+      openMechanists: 'Open Mechanists',
+      openArcRifle: 'Open Forge-World Galvanic Arc-Rifle',
+      earlyCraftTitle: 'Early Camp Crafting',
+      earlyCraftBody: 'Craft an Imperial Forge at a Work Bench to unlock core mod gear and future trial refits.',
+      openForgeRecipe: 'Open Imperial Forge recipe',
+      commandsTitle: 'Core /tf Commands and Default Keys',
+      commands: [
+        ['/tf', 'Open the War Atlas, matching the U key'],
+        ['/tf post 0–33', 'Atlas rows start at 1. Post commands start at 0. Use /tf post 27 for row 28, Mechanists.'],
+        ['/tf site 0–4', 'Travel to one of the five landmark gates'],
+        ['/tf back', 'Return to your first War Atlas departure point this session'],
+        ['/tf status', 'Check field conditions and active travel blockers'],
+        ['/tf act', 'Contextual battlefield counter or interaction, matching J']
+      ],
+      keysLine: 'Default keys: U Atlas · J Counter · K Legion · G Combat art · N Training · C Active ability · X Parry · Direction+Z Dodge',
+      travelNote: 'If travel is blocked, wait about one second, dismount, release grapples, close chests, dialogue and PvP, and finish any major encounter.',
+      landmarksTitle: 'Five Landmark Travel Codes',
+      envoysCount: function (n) { return n + ' envoys'; },
+      tiersTitle: 'Trial Tier Milestones',
+      tierLabel: function (t) { return 'Tier ' + TIER_RULES[t].roman; },
+      factionsCount: function (n) { return n + ' factions'; },
+      factionsTitle: '34 Factions and Seal Sets',
+      weaponsTitle: '110 Weapons Arsenal',
+      recipesTitle: '259 Live Recipes',
+      allSearchTitle: 'Bilingual Search Results',
+      filterAll: 'All',
+      filterTier: 'Trial tier',
+      filterSite: 'Landmark',
+      filterCat: 'Category',
+      filterClass: 'Damage type',
+      filterSort: 'Sort',
+      filterStation: 'Station',
+      filterFlags: 'Filters',
+      flagWhen: 'With conditions',
+      flagAlt: 'Alternate recipes',
+      sortIndex: 'Arsenal #1–110',
+      sortDmgDesc: 'Damage high to low',
+      sortDmgAsc: 'Damage low to high',
+      sortName: 'Name A–Z',
+      colJump: 'Jump',
+      colFactionEnvoy: 'Faction and envoy',
+      colTrial: 'Trial and tier',
+      colSeal: 'Signature weapon',
+      colArmor: 'Defense',
+      colNo: 'No.',
+      colWeapon: 'Weapon and group',
+      colDamage: 'Damage',
+      colClass: 'Class',
+      colSource: 'Source',
+      colOutput: 'Output',
+      colNeeds: 'Ingredients',
+      colStation: 'Station',
+      colWhen: 'Conditions',
+      colon: ': ',
+      byHand: 'By hand',
+      noCondition: 'No extra unlock condition',
+      manaLabel: function (m) { return m + ' mana'; },
+      defLabel: function (d) { return d + ' DEF'; },
+      altTag: function (i, total) { return 'Alt ' + i + '/' + total; },
+      groupTag: function (g) { return 'Group: ' + g; },
+      anyOf: 'Interchangeable',
+      factionKicker: 'Faction dossier',
+      weaponKicker: 'Weapon dossier',
+      recipeKicker: 'Recipe dossier',
+      postEnvoy: 'Post and envoy',
+      travelCodes: 'Travel codes',
+      missionTitle: 'Post mission',
+      trialTitle: 'Faction trial',
+      tierUnlock: 'Unlock milestone',
+      sealWeaponTitle: 'Signature weapon',
+      sealArmorTitle: 'Three-piece seal armor',
+      armorPieces: ['Head', 'Body', 'Legs'],
+      armorTotalNote: 'Combined unmodified defense',
+      setBonusTitle: 'Full set effect',
+      openWeapon: 'Open weapon',
+      openRefit: 'Refit recipe',
+      openFaction: 'Open faction',
+      openRecipe: 'Open recipe',
+      controlsTitle: 'Controls and mechanics',
+      routeTitle: 'Acquisition',
+      statsTitle: 'Base stats',
+      statDmg: 'Base damage',
+      statMana: 'Mana cost',
+      statClass: 'Damage class',
+      statNo: 'Arsenal no.',
+      ownerFactionTitle: 'Faction and trial',
+      recipesForItemTitle: 'Crafting and refit recipes',
+      dropOnlyNote: 'Earned from a formal chapter battle with no crafting recipe.',
+      usedInTitle: 'Used as ingredient in',
+      showAllUsed: function (n) { return 'Show all ' + n + ' recipes'; },
+      filterByIngredient: 'Filter recipes using this item',
+      ingredientsTitle: 'Ingredients',
+      stationWhenTitle: 'Station and conditions',
+      linkedOutputTitle: 'Related archive entry',
+      altRecipesTitle: 'Alternate recipe paths',
+      currentPath: 'Viewing',
+      switchPath: 'View path',
+      prevItem: 'Previous',
+      nextItem: 'Next',
+      qtyLabel: function (n) { return 'Yields ×' + n; },
+      firstClearNote: 'The first clear of a faction trial awards the weapon and all three armor pieces. Reforge individual pieces in the same world at an Imperial Forge.',
+      showingCount: function (a, b) { return 'Showing ' + a + ' of ' + b; },
+      clickSelectHint: 'Click any command to select all',
+      viewSiteFactions: 'View landmark envoys'
+    }
+  };
+
+  /* DOM Helpers (strictly textContent, zero HTML string interpolation) */
+  function clear(el) {
+    while (el.firstChild) {
+      el.removeChild(el.firstChild);
+    }
+  }
+
+  function h(tag, attrs, children) {
+    var el = document.createElement(tag);
+    if (attrs) {
+      for (var k in attrs) {
+        if (!Object.prototype.hasOwnProperty.call(attrs, k)) continue;
+        var v = attrs[k];
+        if (v === undefined || v === null || v === false) continue;
+        if (k === 'class') {
+          el.className = v;
+        } else if (k === 'text') {
+          el.textContent = String(v);
+        } else if (k === 'on') {
+          for (var ev in v) {
+            if (Object.prototype.hasOwnProperty.call(v, ev)) {
+              el.addEventListener(ev, v[ev]);
+            }
+          }
+        } else if (v === true) {
+          el.setAttribute(k, '');
+        } else {
+          el.setAttribute(k, String(v));
+        }
+      }
+    }
+    if (children !== undefined && children !== null) {
+      appendChildSafe(el, children);
+    }
+    return el;
+  }
+
+  function appendChildSafe(parent, child) {
+    if (child === undefined || child === null || child === false) return;
+    if (Array.isArray(child)) {
+      for (var i = 0; i < child.length; i++) {
+        appendChildSafe(parent, child[i]);
+      }
+    } else if (typeof child === 'string' || typeof child === 'number') {
+      parent.appendChild(document.createTextNode(String(child)));
+    } else {
+      parent.appendChild(child);
+    }
+  }
+
+  function norm(str) {
+    return String(str || '').toLowerCase().replace(/\s+/g, ' ').trim();
+  }
+
+  function tokenize(q) {
+    var s = norm(q);
+    return s ? s.split(' ') : [];
+  }
+
+  function matchesTokens(haystack, tokens) {
+    for (var i = 0; i < tokens.length; i++) {
+      if (haystack.indexOf(tokens[i]) === -1) return false;
+    }
+    return true;
+  }
+
+  function pad2(n) {
+    return n < 10 ? '0' + n : String(n);
+  }
+
+  function pad3(n) {
+    if (n < 10) return '00' + n;
+    if (n < 100) return '0' + n;
+    return String(n);
+  }
+
+  function recipeSig(r) {
+    var needs = [];
+    for (var i = 0; i < r.needs.length; i++) {
+      needs.push(r.needs[i].key + ':' + r.needs[i].stack);
+    }
+    return r.key + '|' + r.stack + '|' + needs.join(',') + '|' + r.stations.join(',') + '|' + r.when.length;
+  }
+
+  function parsePost(postStr) {
+    var idx = postStr.indexOf(' · ');
+    if (idx === -1) return { site: postStr, envoy: '' };
+    return { site: postStr.slice(0, idx), envoy: postStr.slice(idx + 3) };
+  }
+
+  function findLandmarkId(siteZh, siteEn) {
+    for (var i = 0; i < LANDMARKS.length; i++) {
+      if (LANDMARKS[i].zh === siteZh || LANDMARKS[i].en === siteEn) return LANDMARKS[i].id;
+    }
+    return -1;
+  }
+
+  function weaponCatOf(i) {
+    for (var c = 0; c < WEAPON_CATS.length; c++) {
+      if (i >= WEAPON_CATS[c].start && i < WEAPON_CATS[c].end) return WEAPON_CATS[c];
+    }
+    return WEAPON_CATS[WEAPON_CATS.length - 1];
+  }
+
+  function dmgClassIdOf(enClass) {
+    var s = norm(enClass);
+    if (s.indexOf('melee') !== -1) return 'melee';
+    if (s.indexOf('ranged') !== -1) return 'ranged';
+    if (s.indexOf('magic') !== -1) return 'magic';
+    if (s.indexOf('summon') !== -1) return 'summon';
+    return 'melee';
+  }
+
+  function dmgClassMeta(id) {
+    for (var i = 0; i < DMG_CLASSES.length; i++) {
+      if (DMG_CLASSES[i].id === id) return DMG_CLASSES[i];
+    }
+    return DMG_CLASSES[0];
+  }
+
+  function stationName(code, lang) {
+    var st = STATIONS[code];
+    return st ? st[lang] : code;
+  }
+
+  function formatNeedText(need) {
+    if (need.members && need.members.length > 0) {
+      return need.members.join(' / ');
+    }
+    return need.group || need.label;
+  }
+
+  /* Build Unified Bilingual Index */
+  function buildIndex(raw) {
+    var zh = raw.zh;
+    var en = raw.en;
+    var armByKey = Object.create(null);
+    var factions = [];
+    var weapons = [];
+    var recipes = [];
+    var recipesByKey = Object.create(null);
+    var usedInByKey = Object.create(null);
+
+    // 1. Weapons (110)
+    for (var wi = 0; wi < zh.arms.length; wi++) {
+      var az = zh.arms[wi];
+      var ae = en.arms[wi];
+      var cat = weaponCatOf(az.i);
+      var clsId = dmgClassIdOf(ae.damageClass);
+      var wObj = {
+        i: az.i,
+        num: az.i + 1,
+        key: az.key,
+        cat: cat,
+        clsId: clsId,
+        damage: az.damage,
+        mana: az.mana,
+        factionId: az.i < 34 ? az.i : -1,
+        zh: az,
+        en: ae,
+        recipeIds: [],
+        usedInIds: [],
+        search: ''
+      };
+      weapons.push(wObj);
+      armByKey[az.key] = wObj;
+    }
+
+    // 2. Pair recipes robustly between zh and en (259)
+    var enUsed = new Array(en.recipes.length);
+    var pairedEn = new Array(zh.recipes.length);
+    for (var ri = 0; ri < zh.recipes.length; ri++) {
+      var rz = zh.recipes[ri];
+      var sig = recipeSig(rz);
+      if (en.recipes[ri] && !enUsed[ri] && recipeSig(en.recipes[ri]) === sig) {
+        pairedEn[ri] = en.recipes[ri];
+        enUsed[ri] = true;
+      } else {
+        for (var rj = 0; rj < en.recipes.length; rj++) {
+          if (!enUsed[rj] && recipeSig(en.recipes[rj]) === sig) {
+            pairedEn[ri] = en.recipes[rj];
+            enUsed[rj] = true;
+            break;
+          }
+        }
+        if (!pairedEn[ri]) pairedEn[ri] = rz;
+      }
+    }
+
+    function recipeCategory(key) {
+      if (key.indexOf('SealHelm') === 0 || key.indexOf('SealBody') === 0 || key.indexOf('SealLegs') === 0) return 3;
+      var w = armByKey[key];
+      if (w && w.i < 34) return 3;
+      if (w && w.i >= 34 && w.i < 94) return 2;
+      if (w) return 1;
+      return 0;
+    }
+
+    function recipeFactionId(key) {
+      var m = /^Seal(?:Weapon|Helm|Body|Legs)(\d\d)$/.exec(key);
+      if (!m) return -1;
+      var n = parseInt(m[1], 10);
+      return n >= 0 && n < 34 ? n : -1;
+    }
+
+    for (var k = 0; k < zh.recipes.length; k++) {
+      var rzh = zh.recipes[k];
+      var ren = pairedEn[k];
+      var rCat = recipeCategory(rzh.key);
+      var fId = recipeFactionId(rzh.key);
+      var wRef = armByKey[rzh.key] || null;
+      var rObj = {
+        idx: k,
+        key: rzh.key,
+        stack: rzh.stack,
+        cat: rCat,
+        stations: rzh.stations,
+        factionId: fId,
+        weaponId: wRef ? wRef.i : -1,
+        altIndex: 1,
+        altTotal: 1,
+        zh: rzh,
+        en: ren,
+        search: ''
+      };
+      recipes.push(rObj);
+      if (!recipesByKey[rzh.key]) recipesByKey[rzh.key] = [];
+      recipesByKey[rzh.key].push(rObj);
+      if (wRef) wRef.recipeIds.push(k);
+    }
+
+    // Assign alternate recipe numbering & sort order matching library.py
+    for (var rk in recipesByKey) {
+      if (!Object.prototype.hasOwnProperty.call(recipesByKey, rk)) continue;
+      var group = recipesByKey[rk];
+      if (group.length > 1) {
+        for (var gi = 0; gi < group.length; gi++) {
+          group[gi].altIndex = gi + 1;
+          group[gi].altTotal = group.length;
+        }
+      }
+    }
+
+    // Build reverse ingredient usage map
+    for (var u = 0; u < recipes.length; u++) {
+      var rec = recipes[u];
+      var seenNeed = Object.create(null);
+      for (var ni = 0; ni < rec.zh.needs.length; ni++) {
+        var nk = rec.zh.needs[ni].key;
+        if (!seenNeed[nk]) {
+          seenNeed[nk] = true;
+          if (!usedInByKey[nk]) usedInByKey[nk] = [];
+          usedInByKey[nk].push(rec.idx);
+          if (armByKey[nk]) armByKey[nk].usedInIds.push(rec.idx);
+        }
+      }
+    }
+
+    // Canonical recipe display order (matches library.py)
+    var orderedRecipes = recipes.slice().sort(function (a, b) {
+      if (a.cat !== b.cat) return a.cat - b.cat;
+      if (a.cat === 0) {
+        var aw = a.stations.indexOf('Workbench') === -1 ? 1 : 0;
+        var bw = b.stations.indexOf('Workbench') === -1 ? 1 : 0;
+        if (aw !== bw) return aw - bw;
+        var af = a.key === 'ImperialForgeItem' ? 0 : 1;
+        var bf = b.key === 'ImperialForgeItem' ? 0 : 1;
+        if (af !== bf) return af - bf;
+        return a.idx - b.idx;
+      }
+      if (a.cat === 1 || a.cat === 2) {
+        var wiA = a.weaponId >= 0 ? a.weaponId : 999;
+        var wiB = b.weaponId >= 0 ? b.weaponId : 999;
+        if (wiA !== wiB) return wiA - wiB;
+        return a.idx - b.idx;
+      }
+      var sfxA = a.key.slice(-2);
+      var sfxB = b.key.slice(-2);
+      if (sfxA !== sfxB) return sfxA < sfxB ? -1 : 1;
+      return a.key < b.key ? -1 : (a.key > b.key ? 1 : a.idx - b.idx);
+    });
+
+    // 3. Factions (34)
+    for (var fi = 0; fi < zh.factions.length; fi++) {
+      var fz = zh.factions[fi];
+      var fe = en.factions[fi];
+      var pz = parsePost(fz.post);
+      var pe = parsePost(fe.post);
+      var siteId = findLandmarkId(pz.site, pe.site);
+      var sfx = pad2(fz.i);
+      var gearRecipeIds = [
+        recipesByKey['SealHelm' + sfx] ? recipesByKey['SealHelm' + sfx][0].idx : -1,
+        recipesByKey['SealBody' + sfx] ? recipesByKey['SealBody' + sfx][0].idx : -1,
+        recipesByKey['SealLegs' + sfx] ? recipesByKey['SealLegs' + sfx][0].idx : -1
+      ];
+      var sealRecipeIds = recipesByKey['SealWeapon' + sfx] ? [recipesByKey['SealWeapon' + sfx][0].idx] : [];
+      var tierRule = TIER_RULES[fz.tier];
+      var fObj = {
+        i: fz.i,
+        cmd: '/tf post ' + fz.i,
+        siteId: siteId,
+        siteCmd: siteId >= 0 ? LANDMARKS[siteId].cmd : '',
+        tier: fz.tier,
+        armor: fz.armor,
+        weaponId: fz.i,
+        gearRecipeIds: gearRecipeIds,
+        sealRecipeIds: sealRecipeIds,
+        postZh: pz,
+        postEn: pe,
+        zh: fz,
+        en: fe,
+        search: norm([
+          '#' + pad2(fz.i + 1), '/tf post ' + fz.i, siteId >= 0 ? LANDMARKS[siteId].cmd : '',
+          fz.label, fe.label, fz.post, fe.post,
+          fz.mission, fe.mission, fz.trial, fe.trial,
+          'tier ' + fz.tier, '等级 ' + fz.tier, 'tier ' + tierRule.roman, tierRule.roman,
+          fz.seal, fe.seal,
+          fz.gear.join(' '), fe.gear.join(' '),
+          fz.set, fe.set
+        ].join(' '))
+      };
+      factions.push(fObj);
+    }
+
+    // 4. Populate bilingual search strings for weapons and recipes
+    for (var wj = 0; wj < weapons.length; wj++) {
+      var w = weapons[wj];
+      var fOwner = w.factionId >= 0 ? factions[w.factionId] : null;
+      var ingBits = [];
+      for (var wr = 0; wr < w.recipeIds.length; wr++) {
+        var rItem = recipes[w.recipeIds[wr]];
+        for (var wn = 0; wn < rItem.zh.needs.length; wn++) {
+          var nz = rItem.zh.needs[wn];
+          var ne = rItem.en.needs[wn];
+          ingBits.push(nz.label, nz.group || '', (nz.members || []).join(' '), ne.label, ne.group || '', (ne.members || []).join(' '));
+        }
+      }
+      w.search = norm([
+        '#' + w.num, w.num, w.key,
+        w.zh.label, w.en.label,
+        w.cat.zh, w.cat.en,
+        w.zh.damageClass, w.en.damageClass,
+        w.zh.controls, w.en.controls,
+        w.zh.route, w.en.route,
+        fOwner ? (fOwner.zh.label + ' ' + fOwner.en.label + ' ' + fOwner.zh.post + ' ' + fOwner.en.post + ' ' + fOwner.cmd) : '',
+        ingBits.join(' ')
+      ].join(' '));
+    }
+
+    for (var rIdx = 0; rIdx < recipes.length; rIdx++) {
+      var rp = recipes[rIdx];
+      var fRef = rp.factionId >= 0 ? factions[rp.factionId] : null;
+      var parts = [
+        rp.key, rp.zh.label, rp.en.label,
+        RECIPE_CATS[rp.cat].zh, RECIPE_CATS[rp.cat].en,
+        rp.zh.when.join(' '), rp.en.when.join(' ')
+      ];
+      for (var si = 0; si < rp.stations.length; si++) {
+        parts.push(rp.stations[si], stationName(rp.stations[si], 'zh'), stationName(rp.stations[si], 'en'));
+      }
+      for (var ni2 = 0; ni2 < rp.zh.needs.length; ni2++) {
+        var nzh = rp.zh.needs[ni2];
+        var nen = rp.en.needs[ni2];
+        parts.push(
+          nzh.key, nzh.label, nzh.group || '', (nzh.members || []).join(' '),
+          nen.label, nen.group || '', (nen.members || []).join(' ')
+        );
+      }
+      if (fRef) {
+        parts.push(fRef.zh.label, fRef.en.label, fRef.zh.post, fRef.en.post, fRef.cmd);
+      }
+      if (rp.weaponId >= 0) {
+        parts.push('#' + (rp.weaponId + 1));
+      }
+      rp.search = norm(parts.join(' '));
+    }
+
+    return {
+      sha256: raw.sha256 || '',
+      factions: factions,
+      weapons: weapons,
+      recipes: recipes,
+      orderedRecipes: orderedRecipes,
+      armByKey: armByKey,
+      recipesByKey: recipesByKey,
+      usedInByKey: usedInByKey
+    };
+  }
+
+  /* Application State (strictly in-memory, zero storage APIs) */
+  var DB = null;
+  var lang = 'zh';
+  var navBack = [];
+  var navForward = [];
+  var expandedUsedIn = Object.create(null);
+
+  function defaultFilters() {
+    return {
+      fTier: 'all',
+      fSite: 'all',
+      wCat: 'all',
+      wClass: 'all',
+      wSort: 'index',
+      rCat: 'all',
+      rStation: 'all',
+      rWhen: false,
+      rAlt: false
+    };
+  }
+
+  var state = {
+    kind: 'dir',
+    tab: 'start',
+    query: '',
+    filters: defaultFilters()
+  };
+
+  function cloneState(s, scrollY) {
+    return {
+      kind: s.kind,
+      tab: s.tab,
+      id: s.id,
+      idx: s.idx,
+      query: s.query,
+      filters: {
+        fTier: s.filters.fTier,
+        fSite: s.filters.fSite,
+        wCat: s.filters.wCat,
+        wClass: s.filters.wClass,
+        wSort: s.filters.wSort,
+        rCat: s.filters.rCat,
+        rStation: s.filters.rStation,
+        rWhen: s.filters.rWhen,
+        rAlt: s.filters.rAlt
+      },
+      scrollY: typeof scrollY === 'number' ? scrollY : window.scrollY
+    };
+  }
+
+  function stateLabel(s) {
+    var t = UI[lang];
+    if (s.kind === 'faction') return DB.factions[s.id][lang].label;
+    if (s.kind === 'weapon') return '#' + (s.id + 1) + ' ' + DB.weapons[s.id][lang].label;
+    if (s.kind === 'recipe') return DB.recipes[s.idx][lang].label;
+    var base = t.tabs[s.tab] || t.tabs.start;
+    if (s.query && s.query.trim()) {
+      return base + ' · ' + s.query.trim();
+    }
+    return base;
+  }
+
+  function navigate(next, opts) {
+    opts = opts || {};
+    if (!opts.replace) {
+      navBack.push(cloneState(state, window.scrollY));
+      if (navBack.length > 60) navBack.shift();
+      navForward = [];
+    }
+    state = cloneState(next, 0);
+    render();
+    if (!opts.keepScroll) {
+      window.scrollTo(0, 0);
+    }
+    if (opts.focusMain) {
+      var m = document.getElementById('main');
+      if (m) m.focus({ preventScroll: true });
+    }
+  }
+
+  function goBack() {
+    if (!navBack.length) return;
+    navForward.push(cloneState(state, window.scrollY));
+    var prev = navBack.pop();
+    var targetY = prev.scrollY || 0;
+    state = cloneState(prev, 0);
+    render();
+    window.requestAnimationFrame(function () {
+      window.scrollTo(0, targetY);
+    });
+  }
+
+  function goForward() {
+    if (!navForward.length) return;
+    navBack.push(cloneState(state, window.scrollY));
+    var nxt = navForward.pop();
+    var targetY = nxt.scrollY || 0;
+    state = cloneState(nxt, 0);
+    render();
+    window.requestAnimationFrame(function () {
+      window.scrollTo(0, targetY);
+    });
+  }
+
+  function jumpToHistory(index) {
+    if (index < 0 || index >= navBack.length) return;
+    navForward.push(cloneState(state, window.scrollY));
+    var target = navBack[index];
+    navBack = navBack.slice(0, index);
+    var targetY = target.scrollY || 0;
+    state = cloneState(target, 0);
+    render();
+    window.requestAnimationFrame(function () {
+      window.scrollTo(0, targetY);
+    });
+  }
+
+  function openFaction(id) {
+    if (id < 0 || id >= DB.factions.length) return;
+    navigate({ kind: 'faction', tab: 'factions', id: id, query: state.query, filters: state.filters }, { focusMain: true });
+  }
+
+  function openWeapon(id) {
+    if (id < 0 || id >= DB.weapons.length) return;
+    navigate({ kind: 'weapon', tab: 'weapons', id: id, query: state.query, filters: state.filters }, { focusMain: true });
+  }
+
+  function openRecipe(idx) {
+    if (idx < 0 || idx >= DB.recipes.length) return;
+    navigate({ kind: 'recipe', tab: 'recipes', idx: idx, query: state.query, filters: state.filters }, { focusMain: true });
+  }
+
+  function openDirectory(tab, filterPatch, queryOverride) {
+    var f = defaultFilters();
+    if (filterPatch) {
+      for (var k in filterPatch) {
+        if (Object.prototype.hasOwnProperty.call(filterPatch, k)) f[k] = filterPatch[k];
+      }
+    }
+    var q = queryOverride !== undefined ? queryOverride : state.query;
+    navigate({ kind: 'dir', tab: tab, query: q, filters: f });
+  }
+
+  function otherLang() {
+    return lang === 'zh' ? 'en' : 'zh';
+  }
+
+  /* Filtering Logic */
+  function getSearchCounts(queryStr) {
+    var tokens = tokenize(queryStr);
+    if (!tokens.length) {
+      return {
+        factions: DB.factions.length,
+        weapons: DB.weapons.length,
+        recipes: DB.orderedRecipes.length
+      };
+    }
+    var fc = 0, wc = 0, rc = 0;
+    for (var i = 0; i < DB.factions.length; i++) {
+      if (matchesTokens(DB.factions[i].search, tokens)) fc++;
+    }
+    for (var j = 0; j < DB.weapons.length; j++) {
+      if (matchesTokens(DB.weapons[j].search, tokens)) wc++;
+    }
+    for (var k = 0; k < DB.orderedRecipes.length; k++) {
+      if (matchesTokens(DB.orderedRecipes[k].search, tokens)) rc++;
+    }
+    return { factions: fc, weapons: wc, recipes: rc };
+  }
+
+  function filterFactions(ignoreFacets) {
+    var tokens = tokenize(state.query);
+    var out = [];
+    for (var i = 0; i < DB.factions.length; i++) {
+      var f = DB.factions[i];
+      if (!ignoreFacets) {
+        if (state.filters.fTier !== 'all' && String(f.tier) !== String(state.filters.fTier)) continue;
+        if (state.filters.fSite !== 'all' && String(f.siteId) !== String(state.filters.fSite)) continue;
+      }
+      if (tokens.length && !matchesTokens(f.search, tokens)) continue;
+      out.push(f);
+    }
+    return out;
+  }
+
+  function filterWeapons(ignoreFacets) {
+    var tokens = tokenize(state.query);
+    var out = [];
+    for (var i = 0; i < DB.weapons.length; i++) {
+      var w = DB.weapons[i];
+      if (!ignoreFacets) {
+        if (state.filters.wCat !== 'all' && w.cat.id !== state.filters.wCat) continue;
+        if (state.filters.wClass !== 'all' && w.clsId !== state.filters.wClass) continue;
+      }
+      if (tokens.length && !matchesTokens(w.search, tokens)) continue;
+      out.push(w);
+    }
+    if (!ignoreFacets) {
+      var sortMode = state.filters.wSort;
+      if (sortMode === 'dmgDesc') {
+        out.sort(function (a, b) { return b.damage - a.damage || a.i - b.i; });
+      } else if (sortMode === 'dmgAsc') {
+        out.sort(function (a, b) { return a.damage - b.damage || a.i - b.i; });
+      } else if (sortMode === 'name') {
+        out.sort(function (a, b) { return a[lang].label.localeCompare(b[lang].label, lang === 'zh' ? 'zh-Hans-CN' : 'en'); });
+      }
+    }
+    return out;
+  }
+
+  function filterRecipes(ignoreFacets) {
+    var tokens = tokenize(state.query);
+    var out = [];
+    for (var i = 0; i < DB.orderedRecipes.length; i++) {
+      var r = DB.orderedRecipes[i];
+      if (!ignoreFacets) {
+        if (state.filters.rCat !== 'all' && String(r.cat) !== String(state.filters.rCat)) continue;
+        if (state.filters.rStation !== 'all' && r.stations.indexOf(state.filters.rStation) === -1) continue;
+        if (state.filters.rWhen && r.zh.when.length === 0) continue;
+        if (state.filters.rAlt && r.altTotal < 2) continue;
+      }
+      if (tokens.length && !matchesTokens(r.search, tokens)) continue;
+      out.push(r);
+    }
+    return out;
+  }
+
+  /* Reusable UI Builders */
+  function makeCmdCode(cmdText) {
+    function selectCommand(e) {
+      if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+      e.stopPropagation();
+      if (e.type === 'keydown') e.preventDefault();
+      var selection = window.getSelection();
+      if (!selection) return;
+      var range = document.createRange();
+      range.selectNodeContents(e.currentTarget);
+      selection.removeAllRanges();
+      selection.addRange(range);
+    }
+    return h('code', {
+      class: 'cmd',
+      text: cmdText,
+      role: 'button',
+      tabindex: '0',
+      title: UI[lang].clickSelectHint,
+      on: { click: selectCommand, keydown: selectCommand }
+    });
+  }
+
+  function renderControlsList(controlsText) {
+    var lines = String(controlsText || '').split('\n');
+    var ul = h('ul', { class: 'ctrl-list' });
+    var keyRe = /^((?:左键|右键|按住左键|按住右键|右键按住|地面右键|空中右键|Left-click|Right-click|Hold left-click|Hold right-click|Hold Right-click|Grounded right-click|Airborne right-click)[^：:]{0,12}[：:])(.*)$/i;
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].trim();
+      if (!line) continue;
+      var m = keyRe.exec(line);
+      var li = h('li', { class: 'ctrl-line' });
+      if (m) {
+        li.appendChild(h('span', { class: 'ctrl-key', text: m[1] }));
+        li.appendChild(document.createTextNode(m[2]));
+      } else {
+        li.textContent = line;
+      }
+      ul.appendChild(li);
+    }
+    return ul;
+  }
+
+  function renderIngredientList(recipe) {
+    var t = UI[lang];
+    var loc = recipe[lang];
+    var ul = h('ul', { class: 'ing-list' });
+    for (var i = 0; i < loc.needs.length; i++) {
+      (function (need) {
+        var displayName = formatNeedText(need);
+        var hasMembers = need.members && need.members.length > 0;
+        var craftTargets = DB.recipesByKey[need.key] || [];
+        var metaBits = [];
+        if (hasMembers && need.group) {
+          metaBits.push(t.anyOf + ' · ' + t.groupTag(need.group));
+        } else if (hasMembers) {
+          metaBits.push(t.anyOf);
+        } else if (need.group) {
+          metaBits.push(t.groupTag(need.group));
+        }
+
+        var right = h('div', { class: 'ing-right' }, [
+          h('span', { class: 'ing-qty', text: '×' + need.stack })
+        ]);
+        if (craftTargets.length > 0) {
+          right.appendChild(h('button', {
+            type: 'button',
+            class: 'btn btn-subtle',
+            text: craftTargets.length > 1 ? t.openRecipe + ' (' + craftTargets.length + ')' : t.openRecipe,
+            on: {
+              click: function () {
+                openRecipe(craftTargets[0].idx);
+              }
+            }
+          }));
+        }
+
+        ul.appendChild(h('li', { class: 'ing-row' }, [
+          h('div', { class: 'ing-main' }, [
+            h('span', { class: 'ing-name', text: displayName }),
+            metaBits.length ? h('span', { class: 'ing-meta', text: metaBits.join(' · ') }) : null
+          ]),
+          right
+        ]));
+      })(loc.needs[i]);
+    }
+    return ul;
+  }
+
+  function formatNeedsCompact(recipe) {
+    var needs = recipe[lang].needs;
+    var parts = [];
+    for (var i = 0; i < needs.length; i++) {
+      parts.push(formatNeedText(needs[i]) + ' ×' + needs[i].stack);
+    }
+    return parts.join(' + ');
+  }
+
+  function formatStations(recipe) {
+    if (!recipe.stations.length) return UI[lang].byHand;
+    var names = [];
+    for (var i = 0; i < recipe.stations.length; i++) {
+      names.push(stationName(recipe.stations[i], lang));
+    }
+    return names.join(' + ');
+  }
+
+  /* Header, Search Strip, Trail Bar */
+  function updateChrome() {
+    var t = UI[lang];
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+    document.title = t.docTitle;
+    document.getElementById('skip-link').textContent = t.skip;
+    document.getElementById('brand-title').textContent = t.brandTitle;
+    document.getElementById('brand-sub').textContent = t.brandSub;
+    document.getElementById('primary-nav').setAttribute('aria-label', t.navLabel);
+    document.getElementById('search-label').textContent = t.searchLabel;
+
+    var input = document.getElementById('search-input');
+    input.placeholder = t.searchPlaceholder;
+    if (input.value !== state.query) input.value = state.query;
+
+    var clearBtn = document.getElementById('search-clear');
+    clearBtn.setAttribute('aria-label', t.clearSearch);
+    clearBtn.hidden = !state.query;
+
+    document.getElementById('lang-zh').setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+    document.getElementById('lang-en').setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
+
+    var tabs = document.querySelectorAll('#primary-nav .nav-tab');
+    var activeTab = state.kind === 'dir' ? state.tab : state.tab;
+    for (var i = 0; i < tabs.length; i++) {
+      var tb = tabs[i];
+      var key = tb.getAttribute('data-tab');
+      tb.querySelector('.nav-label').textContent = t.tabs[key];
+      if (state.kind === 'dir' && activeTab === key) {
+        tb.setAttribute('aria-current', 'page');
+      } else {
+        tb.removeAttribute('aria-current');
+      }
+    }
+
+    document.getElementById('footer-note').textContent = t.footerNote;
+    var hashEl = document.getElementById('footer-hash');
+    hashEl.textContent = DB && DB.sha256 ? t.binaryHash + DB.sha256 : '';
+  }
+
+  function renderSearchStrip() {
+    var strip = document.getElementById('search-strip');
+    clear(strip);
+    if (!DB || !state.query.trim()) {
+      strip.hidden = true;
+      return;
+    }
+    strip.hidden = false;
+    var t = UI[lang];
+    var counts = getSearchCounts(state.query);
+    var total = counts.factions + counts.weapons + counts.recipes;
+
+    strip.appendChild(h('span', { text: t.searchHitPrefix + t.searchTotal(total) }));
+
+    var chips = h('div', { class: 'search-strip-counts' });
+    var scopes = [
+      { id: 'all', label: t.allResults + ' (' + total + ')' },
+      { id: 'factions', label: t.tabs.factions + ' (' + counts.factions + ')' },
+      { id: 'weapons', label: t.tabs.weapons + ' (' + counts.weapons + ')' },
+      { id: 'recipes', label: t.tabs.recipes + ' (' + counts.recipes + ')' }
+    ];
+    for (var i = 0; i < scopes.length; i++) {
+      (function (sc) {
+        var active = state.kind === 'dir' && state.tab === sc.id;
+        chips.appendChild(h('button', {
+          type: 'button',
+          class: 'scope-chip',
+          'aria-pressed': active ? 'true' : 'false',
+          text: sc.label,
+          on: {
+            click: function () {
+              navigate({ kind: 'dir', tab: sc.id, query: state.query, filters: state.filters });
+            }
+          }
+        }));
+      })(scopes[i]);
+    }
+    strip.appendChild(chips);
+  }
+
+  function renderTrailBar() {
+    var bar = document.getElementById('trail-bar');
+    clear(bar);
+    var show = state.kind !== 'dir' || navBack.length > 0 || navForward.length > 0;
+    if (!show) {
+      bar.hidden = true;
+      return;
+    }
+    bar.hidden = false;
+    var t = UI[lang];
+    var actions = h('div', { class: 'trail-actions' });
+
+    var backLabel = t.back;
+    if (navBack.length > 0) {
+      backLabel = '← ' + t.back + '：' + stateLabel(navBack[navBack.length - 1]);
+      if (lang === 'en') backLabel = '← ' + t.back + ': ' + stateLabel(navBack[navBack.length - 1]);
+    } else {
+      backLabel = '← ' + t.back;
+    }
+
+    actions.appendChild(h('button', {
+      type: 'button',
+      class: navBack.length ? 'btn btn-gold' : 'btn',
+      disabled: navBack.length === 0,
+      text: backLabel,
+      on: { click: goBack }
+    }));
+
+    if (navForward.length > 0) {
+      actions.appendChild(h('button', {
+        type: 'button',
+        class: 'btn btn-subtle',
+        text: t.forward + ' →',
+        on: { click: goForward }
+      }));
+    }
+
+    if (state.kind !== 'dir') {
+      actions.appendChild(h('button', {
+        type: 'button',
+        class: 'btn btn-subtle',
+        text: t.toDirectory + ' · ' + t.tabs[state.tab],
+        on: {
+          click: function () {
+            navigate({ kind: 'dir', tab: state.tab, query: state.query, filters: state.filters });
+          }
+        }
+      }));
+    }
+    bar.appendChild(actions);
+
+    if (navBack.length > 0) {
+      var crumbs = h('div', { class: 'trail-crumbs' });
+      var startIdx = Math.max(0, navBack.length - 3);
+      for (var i = startIdx; i < navBack.length; i++) {
+        (function (histIdx) {
+          crumbs.appendChild(h('button', {
+            type: 'button',
+            class: 'crumb-btn',
+            text: stateLabel(navBack[histIdx]),
+            on: { click: function () { jumpToHistory(histIdx); } }
+          }));
+          crumbs.appendChild(h('span', { class: 'crumb-sep', text: '›', 'aria-hidden': 'true' }));
+        })(i);
+      }
+      crumbs.appendChild(h('span', { text: stateLabel(state) }));
+      bar.appendChild(crumbs);
+    }
+  }
+
+  /* Empty State with Cross-Directory Jump Hints */
+  function renderEmptyState(currentTab) {
+    var t = UI[lang];
+    var box = h('div', { class: 'empty-state' }, [
+      h('div', { text: t.noMatches })
+    ]);
+    if (state.query.trim()) {
+      var counts = getSearchCounts(state.query);
+      var altRow = h('div', { class: 'step-actions' });
+      var dirs = ['factions', 'weapons', 'recipes'];
+      var hasAlt = false;
+      for (var i = 0; i < dirs.length; i++) {
+        (function (d) {
+          if (d !== currentTab && counts[d] > 0) {
+            hasAlt = true;
+            altRow.appendChild(h('button', {
+              type: 'button',
+              class: 'btn btn-gold',
+              text: t.tabs[d] + ' (' + counts[d] + ')',
+              on: {
+                click: function () {
+                  openDirectory(d, null, state.query);
+                }
+              }
+            }));
+          }
+        })(dirs[i]);
+      }
+      if (hasAlt) {
+        box.appendChild(h('div', { class: 'cell-secondary', text: t.jumpOtherPrefix }));
+        box.appendChild(altRow);
+      }
+    }
+    box.appendChild(h('button', {
+      type: 'button',
+      class: 'btn',
+      text: t.resetFilters,
+      on: {
+        click: function () {
+          navigate({ kind: 'dir', tab: currentTab === 'all' ? 'factions' : currentTab, query: '', filters: defaultFilters() });
+        }
+      }
+    }));
+    return box;
+  }
+
+  /* View: Start */
+  function renderStartView() {
+    var t = UI[lang];
+    var frag = document.createDocumentFragment();
+
+    // Hero banner
+    frag.appendChild(h('section', { class: 'briefing-banner' }, [
+      h('h1', { text: t.startTitle }),
+      h('p', { text: t.startIntro }),
+      h('div', { class: 'stat-strip' }, [
+        h('button', { type: 'button', class: 'stat-link', on: { click: function () { openDirectory('factions', null, ''); } } }, [
+          h('strong', { text: String(DB.factions.length) }),
+          h('span', { text: t.statFactions })
+        ]),
+        h('button', { type: 'button', class: 'stat-link', on: { click: function () { openDirectory('weapons', null, ''); } } }, [
+          h('strong', { text: String(DB.weapons.length) }),
+          h('span', { text: t.statWeapons })
+        ]),
+        h('button', { type: 'button', class: 'stat-link', on: { click: function () { openDirectory('recipes', null, ''); } } }, [
+          h('strong', { text: String(DB.recipes.length) }),
+          h('span', { text: t.statRecipes })
+        ])
+      ])
+    ]));
+
+    // Main 2-column grid
+    var grid = h('div', { class: 'start-grid' });
+
+    // Left column: First mission + Trial tiers
+    var leftCol = h('div', { class: 'dossier-col' });
+
+    var stepList = h('ol', { class: 'step-list' });
+    for (var si = 0; si < t.firstSteps.length; si++) {
+      var stepBody = h('div', { class: 'step-body' }, [
+        h('span', { text: t.firstSteps[si] })
+      ]);
+      if (si === 0) {
+        stepBody.appendChild(h('div', { class: 'step-actions' }, [
+          makeCmdCode('/tf post 27'),
+          h('button', { type: 'button', class: 'btn btn-gold', text: t.openMechanists, on: { click: function () { openFaction(27); } } })
+        ]));
+      } else if (si === 2) {
+        stepBody.appendChild(h('div', { class: 'step-actions' }, [
+          makeCmdCode('/tf site 4')
+        ]));
+      } else if (si === 3) {
+        stepBody.appendChild(h('div', { class: 'step-actions' }, [
+          makeCmdCode('/tf post 27'),
+          makeCmdCode('/tf back')
+        ]));
+      } else if (si === 4) {
+        stepBody.appendChild(h('div', { class: 'step-actions' }, [
+          h('button', { type: 'button', class: 'btn', text: t.openArcRifle, on: { click: function () { openWeapon(27); } } })
+        ]));
+      }
+      stepList.appendChild(h('li', { class: 'step-item' }, [
+        h('span', { class: 'step-num', text: String(si + 1) }),
+        stepBody
+      ]));
+    }
+
+    var forgeRecipes = DB.recipesByKey.ImperialForgeItem || [];
+    var firstPanel = h('section', { class: 'panel panel-gold' }, [
+      h('h2', { text: t.firstMissionTitle }),
+      h('p', { text: t.firstMissionIntro }),
+      stepList,
+      h('div', { class: 'subhead', text: t.earlyCraftTitle }),
+      h('p', { text: t.earlyCraftBody }),
+      forgeRecipes.length ? h('button', {
+        type: 'button',
+        class: 'btn',
+        text: t.openForgeRecipe,
+        on: { click: function () { openRecipe(forgeRecipes[0].idx); } }
+      }) : null
+    ]);
+    leftCol.appendChild(firstPanel);
+
+    // Trial tiers panel
+    var tierCounts = { 1: 0, 2: 0, 3: 0 };
+    for (var fi = 0; fi < DB.factions.length; fi++) {
+      tierCounts[DB.factions[fi].tier]++;
+    }
+    var tiersPanel = h('section', { class: 'panel' }, [
+      h('h2', { text: t.tiersTitle })
+    ]);
+    [1, 2, 3].forEach(function (tierNum) {
+      tiersPanel.appendChild(h('button', {
+        type: 'button',
+        class: 'tier-row-btn',
+        on: { click: function () { openDirectory('factions', { fTier: String(tierNum) }, ''); } }
+      }, [
+        h('span', { class: 'badge tier-' + tierNum, text: t.tierLabel(tierNum) }),
+        h('span', { class: 'cell-note', text: TIER_RULES[tierNum][lang] }),
+        h('span', { class: 'badge', text: t.factionsCount(tierCounts[tierNum]) })
+      ]));
+    });
+    leftCol.appendChild(tiersPanel);
+    grid.appendChild(leftCol);
+
+    // Right column: Commands + 5 Landmarks
+    var rightCol = h('div', { class: 'dossier-col' });
+
+    var cmdTable = h('table', { class: 'kv-table' });
+    var cmdBody = h('tbody');
+    for (var ci = 0; ci < t.commands.length; ci++) {
+      cmdBody.appendChild(h('tr', null, [
+        h('th', null, [makeCmdCode(t.commands[ci][0])]),
+        h('td', { text: t.commands[ci][1] })
+      ]));
+    }
+    cmdTable.appendChild(cmdBody);
+
+    rightCol.appendChild(h('section', { class: 'panel' }, [
+      h('h2', { text: t.commandsTitle }),
+      cmdTable,
+      h('p', { class: 'cell-secondary', style: 'margin-top:10px;', text: t.keysLine }),
+      h('p', { class: 'cell-secondary', style: 'margin-bottom:0;', text: t.travelNote })
+    ]));
+
+    // Landmarks panel
+    var siteCounts = [0, 0, 0, 0, 0];
+    for (var sfi = 0; sfi < DB.factions.length; sfi++) {
+      var sid = DB.factions[sfi].siteId;
+      if (sid >= 0 && sid < 5) siteCounts[sid]++;
+    }
+    var lmPanel = h('section', { class: 'panel' }, [
+      h('h2', { text: t.landmarksTitle })
+    ]);
+    for (var li = 0; li < LANDMARKS.length; li++) {
+      (function (lm) {
+        lmPanel.appendChild(h('div', {
+          class: 'site-row-btn',
+          role: 'button',
+          tabindex: '0',
+          on: {
+            click: function (e) {
+              if (e.target && e.target.closest && e.target.closest('.cmd')) return;
+              var sel = window.getSelection ? String(window.getSelection()) : '';
+              if (sel) return;
+              openDirectory('factions', { fSite: String(lm.id) }, '');
+            },
+            keydown: function (e) {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                openDirectory('factions', { fSite: String(lm.id) }, '');
+              }
+            }
+          }
+        }, [
+          makeCmdCode(lm.cmd),
+          h('span', { class: 'cell' }, [
+            h('span', { class: 'cell-primary', text: lm[lang] + ' ' }),
+            h('span', { class: 'cell-secondary', text: lm[otherLang()] }),
+            h('div', { class: 'cell-secondary', text: lang === 'zh' ? lm.zhNote : lm.enNote })
+          ]),
+          h('span', { class: 'badge', text: t.envoysCount(siteCounts[lm.id]) })
+        ]));
+      })(LANDMARKS[li]);
+    }
+    rightCol.appendChild(lmPanel);
+    grid.appendChild(rightCol);
+
+    frag.appendChild(grid);
+    return frag;
+  }
+
+  /* View: Factions Directory */
+  function makeLedgerRow(extraClass, onOpen, cells) {
+    return h('div', {
+      class: 'ledger-row ' + extraClass,
+      role: 'button',
+      tabindex: '0',
+      on: {
+        click: function (e) {
+          if (e.target && e.target.closest && e.target.closest('.cmd')) return;
+          var sel = window.getSelection ? String(window.getSelection()) : '';
+          if (sel) return;
+          onOpen();
+        },
+        keydown: function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            onOpen();
+          }
+        }
+      }
+    }, cells);
+  }
+
+  function buildFactionRows(list) {
+    var t = UI[lang];
+    var sec = otherLang();
+    var box = h('div', { class: 'ledger' });
+    box.appendChild(h('div', { class: 'ledger-head ledger-factions', 'aria-hidden': 'true' }, [
+      h('span', { text: t.colJump }),
+      h('span', { text: t.colFactionEnvoy }),
+      h('span', { text: t.colTrial }),
+      h('span', { text: t.colSeal }),
+      h('span', { class: 'col-armor', text: t.colArmor })
+    ]));
+    for (var i = 0; i < list.length; i++) {
+      (function (f) {
+        var loc = f[lang];
+        var alt = f[sec];
+        var w = DB.weapons[f.weaponId];
+        box.appendChild(makeLedgerRow('ledger-factions', function () { openFaction(f.i); }, [
+          h('div', { class: 'cell' }, [
+            makeCmdCode(f.cmd),
+            f.siteCmd ? h('div', { class: 'cell-secondary', text: f.siteCmd }) : null
+          ]),
+          h('div', { class: 'cell' }, [
+            h('div', { class: 'cell-primary', text: '#' + pad2(f.i + 1) + ' · ' + loc.label }),
+            h('div', { class: 'cell-secondary', text: loc.post }),
+            h('div', { class: 'cell-secondary', text: alt.label })
+          ]),
+          h('div', { class: 'cell' }, [
+            h('div', { class: 'inline-tags', style: 'margin-top:0;' }, [
+              h('span', { class: 'badge tier-' + f.tier, text: t.tierLabel(f.tier) })
+            ]),
+            h('div', { class: 'cell-note', style: 'margin-top:4px;', text: loc.trial })
+          ]),
+          h('div', { class: 'cell' }, [
+            h('div', { class: 'cell-primary', text: loc.seal }),
+            h('div', { class: 'cell-secondary', text: '#' + w.num + ' · ' + w.damage + ' · ' + w[lang].damageClass.trim() })
+          ]),
+          h('div', { class: 'cell col-armor' }, [
+            h('span', { class: 'cell-num', text: String(f.armor) }),
+            h('div', { class: 'cell-secondary', text: t.defLabel(f.armor) })
+          ])
+        ]));
+      })(list[i]);
+    }
+    return box;
+  }
+
+  function renderFactionsView() {
+    var t = UI[lang];
+    var list = filterFactions(false);
+    var frag = document.createDocumentFragment();
+
+    frag.appendChild(h('div', { class: 'section-head' }, [
+      h('h1', { class: 'section-title', text: t.factionsTitle }),
+      h('span', { class: 'section-meta', text: t.showingCount(list.length, DB.factions.length) })
+    ]));
+
+    var tierTotals = { 1: 0, 2: 0, 3: 0 };
+    for (var ti = 0; ti < DB.factions.length; ti++) {
+      tierTotals[DB.factions[ti].tier]++;
+    }
+
+    // Filters
+    var filterBar = h('div', { class: 'filter-bar' });
+    var tierRow = h('div', { class: 'filter-row' }, [
+      h('span', { class: 'filter-label', text: t.filterTier })
+    ]);
+    var tierOpts = [
+      { v: 'all', label: t.filterAll },
+      { v: '1', label: t.tierLabel(1) + ' (' + tierTotals[1] + ')' },
+      { v: '2', label: t.tierLabel(2) + ' (' + tierTotals[2] + ')' },
+      { v: '3', label: t.tierLabel(3) + ' (' + tierTotals[3] + ')' }
+    ];
+    tierOpts.forEach(function (opt) {
+      tierRow.appendChild(h('button', {
+        type: 'button',
+        class: 'chip',
+        'aria-pressed': state.filters.fTier === opt.v ? 'true' : 'false',
+        text: opt.label,
+        on: {
+          click: function () {
+            state.filters.fTier = opt.v;
+            render();
+          }
+        }
+      }));
+    });
+    filterBar.appendChild(tierRow);
+
+    var siteRow = h('div', { class: 'filter-row' }, [
+      h('span', { class: 'filter-label', text: t.filterSite })
+    ]);
+    siteRow.appendChild(h('button', {
+      type: 'button',
+      class: 'chip',
+      'aria-pressed': state.filters.fSite === 'all' ? 'true' : 'false',
+      text: t.filterAll,
+      on: { click: function () { state.filters.fSite = 'all'; render(); } }
+    }));
+    LANDMARKS.forEach(function (lm) {
+      siteRow.appendChild(h('button', {
+        type: 'button',
+        class: 'chip',
+        'aria-pressed': state.filters.fSite === String(lm.id) ? 'true' : 'false',
+        text: lm[lang] + ' (' + lm.cmd + ')',
+        on: { click: function () { state.filters.fSite = String(lm.id); render(); } }
+      }));
+    });
+    filterBar.appendChild(siteRow);
+    frag.appendChild(filterBar);
+
+    if (!list.length) {
+      frag.appendChild(renderEmptyState('factions'));
+    } else {
+      frag.appendChild(buildFactionRows(list));
+    }
+    return frag;
+  }
+
+  /* View: Weapons Directory */
+  function buildWeaponRows(list) {
+    var t = UI[lang];
+    var sec = otherLang();
+    var box = h('div', { class: 'ledger' });
+    box.appendChild(h('div', { class: 'ledger-head ledger-weapons', 'aria-hidden': 'true' }, [
+      h('span', { text: t.colNo }),
+      h('span', { text: t.colWeapon }),
+      h('span', { text: t.colDamage }),
+      h('span', { class: 'col-class', text: t.colClass }),
+      h('span', { text: t.colSource })
+    ]));
+    for (var i = 0; i < list.length; i++) {
+      (function (w) {
+        var loc = w[lang];
+        var alt = w[sec];
+        var clsMeta = dmgClassMeta(w.clsId);
+        var sourceText = w.factionId >= 0
+          ? DB.factions[w.factionId][lang].label + ' · ' + DB.factions[w.factionId].cmd
+          : loc.route.split('\n')[0];
+
+        box.appendChild(makeLedgerRow('ledger-weapons', function () { openWeapon(w.i); }, [
+          h('div', { class: 'cell' }, [
+            h('span', { class: 'cell-num', text: '#' + pad3(w.num) })
+          ]),
+          h('div', { class: 'cell' }, [
+            h('div', { class: 'cell-primary', text: loc.label }),
+            h('div', { class: 'cell-secondary', text: alt.label }),
+            h('div', { class: 'inline-tags' }, [
+              h('span', { class: 'badge badge-' + w.cat.accent, text: w.cat[lang] }),
+              w.recipeIds.length > 1 ? h('span', { class: 'badge badge-amber', text: t.altTag(w.recipeIds.length, w.recipeIds.length) }) : null
+            ])
+          ]),
+          h('div', { class: 'cell' }, [
+            h('span', { class: 'cell-num', text: String(w.damage) }),
+            w.mana > 0 ? h('div', { class: 'cell-secondary', text: t.manaLabel(w.mana) }) : null
+          ]),
+          h('div', { class: 'cell col-class' }, [
+            h('span', { class: 'badge badge-' + clsMeta.accent, text: loc.damageClass.trim() })
+          ]),
+          h('div', { class: 'cell' }, [
+            h('div', { class: 'cell-note', text: sourceText })
+          ])
+        ]));
+      })(list[i]);
+    }
+    return box;
+  }
+
+  function renderWeaponsView() {
+    var t = UI[lang];
+    var list = filterWeapons(false);
+    var frag = document.createDocumentFragment();
+
+    frag.appendChild(h('div', { class: 'section-head' }, [
+      h('h1', { class: 'section-title', text: t.weaponsTitle }),
+      h('span', { class: 'section-meta', text: t.showingCount(list.length, DB.weapons.length) })
+    ]));
+
+    var filterBar = h('div', { class: 'filter-bar' });
+    var catRow = h('div', { class: 'filter-row' }, [
+      h('span', { class: 'filter-label', text: t.filterCat })
+    ]);
+    catRow.appendChild(h('button', {
+      type: 'button',
+      class: 'chip',
+      'aria-pressed': state.filters.wCat === 'all' ? 'true' : 'false',
+      text: t.filterAll,
+      on: { click: function () { state.filters.wCat = 'all'; render(); } }
+    }));
+    WEAPON_CATS.forEach(function (c) {
+      catRow.appendChild(h('button', {
+        type: 'button',
+        class: 'chip',
+        'aria-pressed': state.filters.wCat === c.id ? 'true' : 'false',
+        text: c[lang] + ' (' + (c.end - c.start) + ')',
+        on: { click: function () { state.filters.wCat = c.id; render(); } }
+      }));
+    });
+    filterBar.appendChild(catRow);
+
+    var clsRow = h('div', { class: 'filter-row' }, [
+      h('span', { class: 'filter-label', text: t.filterClass })
+    ]);
+    clsRow.appendChild(h('button', {
+      type: 'button',
+      class: 'chip',
+      'aria-pressed': state.filters.wClass === 'all' ? 'true' : 'false',
+      text: t.filterAll,
+      on: { click: function () { state.filters.wClass = 'all'; render(); } }
+    }));
+    DMG_CLASSES.forEach(function (dc) {
+      clsRow.appendChild(h('button', {
+        type: 'button',
+        class: 'chip',
+        'aria-pressed': state.filters.wClass === dc.id ? 'true' : 'false',
+        text: dc[lang],
+        on: { click: function () { state.filters.wClass = dc.id; render(); } }
+      }));
+    });
+
+    var sortSel = h('select', {
+      class: 'select-input',
+      'aria-label': t.filterSort,
+      on: {
+        change: function (e) {
+          state.filters.wSort = e.target.value;
+          render();
+        }
+      }
+    }, [
+      h('option', { value: 'index', text: t.sortIndex }),
+      h('option', { value: 'dmgDesc', text: t.sortDmgDesc }),
+      h('option', { value: 'dmgAsc', text: t.sortDmgAsc }),
+      h('option', { value: 'name', text: t.sortName })
+    ]);
+    sortSel.value = state.filters.wSort;
+    clsRow.appendChild(h('span', { class: 'filter-label', style: 'margin-left:8px;', text: t.filterSort }));
+    clsRow.appendChild(sortSel);
+    filterBar.appendChild(clsRow);
+    frag.appendChild(filterBar);
+
+    if (!list.length) {
+      frag.appendChild(renderEmptyState('weapons'));
+    } else {
+      frag.appendChild(buildWeaponRows(list));
+    }
+    return frag;
+  }
+
+  /* View: Recipes Directory */
+  function buildRecipeRows(list) {
+    var t = UI[lang];
+    var sec = otherLang();
+    var box = h('div', { class: 'ledger' });
+    box.appendChild(h('div', { class: 'ledger-head ledger-recipes', 'aria-hidden': 'true' }, [
+      h('span', { text: t.colOutput }),
+      h('span', { text: t.colNeeds }),
+      h('span', { text: t.colStation }),
+      h('span', { class: 'col-when', text: t.colWhen })
+    ]));
+    for (var i = 0; i < list.length; i++) {
+      (function (r) {
+        var loc = r[lang];
+        var alt = r[sec];
+        var title = loc.label + (r.stack > 1 ? ' ×' + r.stack : '');
+        var whenText = loc.when.length ? loc.when.join(' · ') : '—';
+
+        box.appendChild(makeLedgerRow('ledger-recipes', function () { openRecipe(r.idx); }, [
+          h('div', { class: 'cell' }, [
+            h('div', { class: 'cell-primary', text: title }),
+            h('div', { class: 'cell-secondary', text: alt.label }),
+            h('div', { class: 'inline-tags' }, [
+              r.altTotal > 1 ? h('span', { class: 'badge badge-amber', text: t.altTag(r.altIndex, r.altTotal) }) : null,
+              r.weaponId >= 0 ? h('span', { class: 'badge badge-gold', text: '#' + pad3(r.weaponId + 1) }) : null
+            ])
+          ]),
+          h('div', { class: 'cell' }, [
+            h('div', { class: 'cell-note', text: formatNeedsCompact(r) })
+          ]),
+          h('div', { class: 'cell' }, [
+            h('span', { class: 'badge', text: formatStations(r) })
+          ]),
+          h('div', { class: 'cell col-when' }, [
+            h('div', { class: 'cell-secondary', text: whenText })
+          ])
+        ]));
+      })(list[i]);
+    }
+    return box;
+  }
+
+  function renderRecipesView() {
+    var t = UI[lang];
+    var list = filterRecipes(false);
+    var frag = document.createDocumentFragment();
+
+    frag.appendChild(h('div', { class: 'section-head' }, [
+      h('h1', { class: 'section-title', text: t.recipesTitle }),
+      h('span', { class: 'section-meta', text: t.showingCount(list.length, DB.recipes.length) })
+    ]));
+
+    var catCounts = [0, 0, 0, 0];
+    for (var ci = 0; ci < DB.recipes.length; ci++) catCounts[DB.recipes[ci].cat]++;
+
+    var filterBar = h('div', { class: 'filter-bar' });
+    var catRow = h('div', { class: 'filter-row' }, [
+      h('span', { class: 'filter-label', text: t.filterCat })
+    ]);
+    catRow.appendChild(h('button', {
+      type: 'button',
+      class: 'chip',
+      'aria-pressed': state.filters.rCat === 'all' ? 'true' : 'false',
+      text: t.filterAll,
+      on: { click: function () { state.filters.rCat = 'all'; render(); } }
+    }));
+    RECIPE_CATS.forEach(function (rc) {
+      catRow.appendChild(h('button', {
+        type: 'button',
+        class: 'chip',
+        'aria-pressed': state.filters.rCat === String(rc.id) ? 'true' : 'false',
+        text: rc[lang] + ' (' + catCounts[rc.id] + ')',
+        on: { click: function () { state.filters.rCat = String(rc.id); render(); } }
+      }));
+    });
+    filterBar.appendChild(catRow);
+
+    var stRow = h('div', { class: 'filter-row' }, [
+      h('span', { class: 'filter-label', text: t.filterStation })
+    ]);
+    stRow.appendChild(h('button', {
+      type: 'button',
+      class: 'chip',
+      'aria-pressed': state.filters.rStation === 'all' ? 'true' : 'false',
+      text: t.filterAll,
+      on: { click: function () { state.filters.rStation = 'all'; render(); } }
+    }));
+    ['Workbench', 'Anvil', 'ImperialForge'].forEach(function (stCode) {
+      stRow.appendChild(h('button', {
+        type: 'button',
+        class: 'chip',
+        'aria-pressed': state.filters.rStation === stCode ? 'true' : 'false',
+        text: stationName(stCode, lang),
+        on: { click: function () { state.filters.rStation = stCode; render(); } }
+      }));
+    });
+
+    stRow.appendChild(h('span', { class: 'filter-label', style: 'margin-left:8px;', text: t.filterFlags }));
+    stRow.appendChild(h('button', {
+      type: 'button',
+      class: 'chip',
+      'aria-pressed': state.filters.rWhen ? 'true' : 'false',
+      text: t.flagWhen,
+      on: { click: function () { state.filters.rWhen = !state.filters.rWhen; render(); } }
+    }));
+    stRow.appendChild(h('button', {
+      type: 'button',
+      class: 'chip',
+      'aria-pressed': state.filters.rAlt ? 'true' : 'false',
+      text: t.flagAlt,
+      on: { click: function () { state.filters.rAlt = !state.filters.rAlt; render(); } }
+    }));
+
+    filterBar.appendChild(stRow);
+    frag.appendChild(filterBar);
+
+    if (!list.length) {
+      frag.appendChild(renderEmptyState('recipes'));
+    } else {
+      frag.appendChild(buildRecipeRows(list));
+    }
+    return frag;
+  }
+
+  /* View: Unified All-Directory Search Results */
+  function renderAllSearchView() {
+    var t = UI[lang];
+    var fList = filterFactions(true);
+    var wList = filterWeapons(true);
+    var rList = filterRecipes(true);
+    var total = fList.length + wList.length + rList.length;
+
+    var frag = document.createDocumentFragment();
+    frag.appendChild(h('div', { class: 'section-head' }, [
+      h('h1', { class: 'section-title', text: t.allSearchTitle }),
+      h('span', { class: 'section-meta', text: t.searchTotal(total) })
+    ]));
+
+    if (!total) {
+      frag.appendChild(renderEmptyState('all'));
+      return frag;
+    }
+
+    if (fList.length) {
+      frag.appendChild(h('h2', { class: 'subhead', text: t.tabs.factions + ' · ' + fList.length }));
+      frag.appendChild(buildFactionRows(fList));
+    }
+    if (wList.length) {
+      frag.appendChild(h('h2', { class: 'subhead', text: t.tabs.weapons + ' · ' + wList.length }));
+      frag.appendChild(buildWeaponRows(wList));
+    }
+    if (rList.length) {
+      frag.appendChild(h('h2', { class: 'subhead', text: t.tabs.recipes + ' · ' + rList.length }));
+      frag.appendChild(buildRecipeRows(rList));
+    }
+    return frag;
+  }
+
+  /* Detail Dossier: Faction */
+  function renderFactionDossier(id) {
+    var t = UI[lang];
+    var sec = otherLang();
+    var f = DB.factions[id];
+    var loc = f[lang];
+    var alt = f[sec];
+    var w = DB.weapons[f.weaponId];
+    var clsMeta = dmgClassMeta(w.clsId);
+
+    var frag = document.createDocumentFragment();
+
+    // Header
+    frag.appendChild(h('div', { class: 'dossier-head' }, [
+      h('div', { class: 'dossier-kicker' }, [
+        h('span', { class: 'badge badge-gold', text: t.factionKicker + ' #' + pad2(f.i + 1) }),
+        h('span', { class: 'badge tier-' + f.tier, text: t.tierLabel(f.tier) }),
+        makeCmdCode(f.cmd),
+        f.siteCmd ? makeCmdCode(f.siteCmd) : null
+      ]),
+      h('h1', { class: 'dossier-title', text: loc.label }),
+      h('div', { class: 'dossier-alt-title', text: alt.label + ' · ' + loc.post })
+    ]));
+
+    var grid = h('div', { class: 'dossier-grid' });
+    var mainCol = h('div', { class: 'dossier-col' });
+    var sideCol = h('div', { class: 'dossier-col' });
+
+    // Mission block
+    mainCol.appendChild(h('section', { class: 'block block-gold' }, [
+      h('h2', { class: 'block-title', text: t.missionTitle }),
+      h('p', { class: 'prose-text', text: loc.mission })
+    ]));
+
+    // Trial block
+    mainCol.appendChild(h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title' }, [
+        h('span', { text: t.trialTitle }),
+        h('span', { class: 'badge tier-' + f.tier, text: t.tierLabel(f.tier) })
+      ]),
+      h('p', { class: 'prose-text', style: 'font-weight:600;margin-bottom:6px;', text: loc.trial }),
+      h('p', { class: 'cell-note', style: 'margin:0 0 8px;', text: t.tierUnlock + t.colon + TIER_RULES[f.tier][lang] }),
+      h('p', { class: 'cell-secondary', style: 'margin:0;', text: t.firstClearNote })
+    ]));
+
+    // Signature Weapon block
+    var wActions = h('div', { class: 'step-actions', style: 'margin-top:12px;' }, [
+      h('button', { type: 'button', class: 'btn btn-gold', text: t.openWeapon + ' (#' + w.num + ')', on: { click: function () { openWeapon(w.i); } } })
+    ]);
+    if (f.sealRecipeIds.length) {
+      wActions.appendChild(h('button', {
+        type: 'button',
+        class: 'btn',
+        text: t.openRefit,
+        on: { click: function () { openRecipe(f.sealRecipeIds[0]); } }
+      }));
+    }
+
+    mainCol.appendChild(h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title' }, [
+        h('span', { text: t.sealWeaponTitle }),
+        h('span', { class: 'badge badge-' + clsMeta.accent, text: w[lang].damageClass.trim() + ' · ' + w.damage })
+      ]),
+      h('div', { class: 'cell-primary', style: 'font-size:1.04rem;margin-bottom:2px;', text: w[lang].label }),
+      h('div', { class: 'cell-secondary', style: 'margin-bottom:10px;', text: w[sec].label + (w.mana > 0 ? ' · ' + t.manaLabel(w.mana) : '') }),
+      renderControlsList(w[lang].controls),
+      wActions
+    ]));
+
+    // Side column: Post info & Travel
+    var postBlock = h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title', text: t.postEnvoy }),
+      h('div', { class: 'cell-primary', text: loc.post }),
+      h('div', { class: 'cell-secondary', style: 'margin-bottom:10px;', text: alt.post }),
+      h('div', { class: 'step-actions' }, [
+        makeCmdCode(f.cmd),
+        f.siteCmd ? makeCmdCode(f.siteCmd) : null,
+        f.siteId >= 0 ? h('button', {
+          type: 'button',
+          class: 'btn btn-subtle',
+          text: t.viewSiteFactions,
+          on: { click: function () { openDirectory('factions', { fSite: String(f.siteId) }, ''); } }
+        }) : null
+      ])
+    ]);
+    sideCol.appendChild(postBlock);
+
+    // Side column: 3-piece Seal Armor
+    var armorBlock = h('section', { class: 'block block-gold' }, [
+      h('h2', { class: 'block-title' }, [
+        h('span', { text: t.sealArmorTitle }),
+        h('span', { class: 'badge badge-gold', text: t.defLabel(f.armor) })
+      ]),
+      h('div', { class: 'cell-secondary', style: 'margin-bottom:10px;', text: t.armorTotalNote + t.colon + f.armor })
+    ]);
+
+    var pieceList = h('div', { class: 'dossier-col', style: 'gap:8px;margin-bottom:14px;' });
+    for (var pi = 0; pi < 3; pi++) {
+      (function (slotIdx) {
+        var rId = f.gearRecipeIds[slotIdx];
+        var rec = rId >= 0 ? DB.recipes[rId] : null;
+        pieceList.appendChild(h('button', {
+          type: 'button',
+          class: 'link-row',
+          on: { click: function () { if (rId >= 0) openRecipe(rId); } }
+        }, [
+          h('span', { class: 'link-row-main' }, [
+            h('span', { class: 'cell-secondary', text: t.armorPieces[slotIdx] }),
+            h('span', { class: 'cell-primary', text: loc.gear[slotIdx] }),
+            rec ? h('span', { class: 'cell-secondary', text: formatNeedsCompact(rec) }) : null
+          ]),
+          h('span', { class: 'link-row-arrow', text: '→', 'aria-hidden': 'true' })
+        ]));
+      })(pi);
+    }
+    armorBlock.appendChild(pieceList);
+
+    armorBlock.appendChild(h('h3', { class: 'block-title', style: 'font-size:0.9rem;margin-top:4px;', text: t.setBonusTitle }));
+    var effUl = h('ul', { class: 'effect-list' });
+    var effLines = String(loc.set || '').split('\n');
+    for (var ei = 0; ei < effLines.length; ei++) {
+      if (effLines[ei].trim()) {
+        effUl.appendChild(h('li', { class: 'effect-line', text: effLines[ei].trim() }));
+      }
+    }
+    armorBlock.appendChild(effUl);
+    sideCol.appendChild(armorBlock);
+
+    grid.appendChild(mainCol);
+    grid.appendChild(sideCol);
+    frag.appendChild(grid);
+
+    // Pager
+    frag.appendChild(h('div', { class: 'pager' }, [
+      h('button', {
+        type: 'button',
+        class: 'btn',
+        disabled: f.i === 0,
+        text: f.i > 0 ? '← ' + DB.factions[f.i - 1][lang].label : '← ' + t.prevItem,
+        on: { click: function () { openFaction(f.i - 1); } }
+      }),
+      h('button', {
+        type: 'button',
+        class: 'btn',
+        disabled: f.i === DB.factions.length - 1,
+        text: f.i < DB.factions.length - 1 ? DB.factions[f.i + 1][lang].label + ' →' : t.nextItem + ' →',
+        on: { click: function () { openFaction(f.i + 1); } }
+      })
+    ]));
+
+    return frag;
+  }
+
+  /* Detail Dossier: Weapon */
+  function renderWeaponDossier(id) {
+    var t = UI[lang];
+    var sec = otherLang();
+    var w = DB.weapons[id];
+    var loc = w[lang];
+    var alt = w[sec];
+    var clsMeta = dmgClassMeta(w.clsId);
+
+    var frag = document.createDocumentFragment();
+
+    frag.appendChild(h('div', { class: 'dossier-head' }, [
+      h('div', { class: 'dossier-kicker' }, [
+        h('span', { class: 'badge badge-gold', text: t.weaponKicker + ' #' + pad3(w.num) }),
+        h('span', { class: 'badge badge-' + w.cat.accent, text: w.cat[lang] }),
+        h('span', { class: 'badge badge-' + clsMeta.accent, text: loc.damageClass.trim() })
+      ]),
+      h('h1', { class: 'dossier-title', text: loc.label }),
+      h('div', { class: 'dossier-alt-title', text: alt.label + ' · ' + w.key })
+    ]));
+
+    var grid = h('div', { class: 'dossier-grid' });
+    var mainCol = h('div', { class: 'dossier-col' });
+    var sideCol = h('div', { class: 'dossier-col' });
+
+    // Controls block
+    mainCol.appendChild(h('section', { class: 'block block-gold' }, [
+      h('h2', { class: 'block-title', text: t.controlsTitle }),
+      renderControlsList(loc.controls)
+    ]));
+
+    // Recipes block
+    var recBlock = h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title', text: t.recipesForItemTitle })
+    ]);
+    if (!w.recipeIds.length) {
+      recBlock.appendChild(h('p', { class: 'cell-note', style: 'margin:0;', text: t.dropOnlyNote }));
+    } else {
+      var recStack = h('div', { class: 'dossier-col', style: 'gap:12px;' });
+      for (var ri = 0; ri < w.recipeIds.length; ri++) {
+        (function (rIdx) {
+          var rec = DB.recipes[rIdx];
+          var headLeft = h('div', { class: 'step-actions' }, [
+            rec.altTotal > 1 ? h('span', { class: 'badge badge-amber', text: t.altTag(rec.altIndex, rec.altTotal) }) : null,
+            h('span', { class: 'badge', text: formatStations(rec) }),
+            rec[lang].when.length ? h('span', { class: 'badge badge-crimson', text: rec[lang].when.join(' · ') }) : null
+          ]);
+          recStack.appendChild(h('div', { class: 'mini-recipe' }, [
+            h('div', { class: 'mini-recipe-head' }, [
+              headLeft,
+              h('button', { type: 'button', class: 'btn btn-subtle', text: t.openRecipe + ' →', on: { click: function () { openRecipe(rIdx); } } })
+            ]),
+            renderIngredientList(rec)
+          ]));
+        })(w.recipeIds[ri]);
+      }
+      recBlock.appendChild(recStack);
+    }
+    mainCol.appendChild(recBlock);
+
+    // Used as ingredient in other recipes
+    if (w.usedInIds.length) {
+      mainCol.appendChild(renderUsedInBlock(w.key, w.usedInIds));
+    }
+
+    // Side column: Stats
+    var stats = h('div', { class: 'stat-row' }, [
+      h('div', { class: 'stat-box' }, [
+        h('div', { class: 'stat-box-label', text: t.statDmg }),
+        h('div', { class: 'stat-box-val', text: String(w.damage) })
+      ]),
+      h('div', { class: 'stat-box' }, [
+        h('div', { class: 'stat-box-label', text: t.statNo }),
+        h('div', { class: 'stat-box-val', text: '#' + pad3(w.num) })
+      ])
+    ]);
+    if (w.mana > 0) {
+      stats.appendChild(h('div', { class: 'stat-box' }, [
+        h('div', { class: 'stat-box-label', text: t.statMana }),
+        h('div', { class: 'stat-box-val', text: String(w.mana) })
+      ]));
+    }
+    sideCol.appendChild(h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title', text: t.statsTitle }),
+      stats
+    ]));
+
+    // Side column: Route
+    var routeEl = h('div', { class: 'dossier-col', style: 'gap:6px;' });
+    var routeLines = String(loc.route || '').split('\n');
+    for (var rli = 0; rli < routeLines.length; rli++) {
+      if (routeLines[rli].trim()) {
+        routeEl.appendChild(h('p', { class: 'prose-text', text: routeLines[rli].trim() }));
+      }
+    }
+    sideCol.appendChild(h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title', text: t.routeTitle }),
+      routeEl
+    ]));
+
+    // Side column: Owning faction (if signature weapon)
+    if (w.factionId >= 0) {
+      var fo = DB.factions[w.factionId];
+      sideCol.appendChild(h('section', { class: 'block block-gold' }, [
+        h('h2', { class: 'block-title' }, [
+          h('span', { text: t.ownerFactionTitle }),
+          h('span', { class: 'badge tier-' + fo.tier, text: t.tierLabel(fo.tier) })
+        ]),
+        h('button', {
+          type: 'button',
+          class: 'link-row',
+          on: { click: function () { openFaction(fo.i); } }
+        }, [
+          h('span', { class: 'link-row-main' }, [
+            h('span', { class: 'cell-primary', text: fo[lang].label }),
+            h('span', { class: 'cell-secondary', text: fo[lang].post }),
+            h('span', { class: 'cell-secondary', text: fo[lang].trial })
+          ]),
+          h('span', { class: 'link-row-arrow', text: '→', 'aria-hidden': 'true' })
+        ]),
+        h('div', { class: 'step-actions', style: 'margin-top:10px;' }, [
+          makeCmdCode(fo.cmd),
+          fo.siteCmd ? makeCmdCode(fo.siteCmd) : null
+        ])
+      ]));
+    }
+
+    grid.appendChild(mainCol);
+    grid.appendChild(sideCol);
+    frag.appendChild(grid);
+
+    frag.appendChild(h('div', { class: 'pager' }, [
+      h('button', {
+        type: 'button',
+        class: 'btn',
+        disabled: w.i === 0,
+        text: w.i > 0 ? '← #' + pad3(w.i) + ' ' + DB.weapons[w.i - 1][lang].label : '← ' + t.prevItem,
+        on: { click: function () { openWeapon(w.i - 1); } }
+      }),
+      h('button', {
+        type: 'button',
+        class: 'btn',
+        disabled: w.i === DB.weapons.length - 1,
+        text: w.i < DB.weapons.length - 1 ? '#' + pad3(w.i + 2) + ' ' + DB.weapons[w.i + 1][lang].label + ' →' : t.nextItem + ' →',
+        on: { click: function () { openWeapon(w.i + 1); } }
+      })
+    ]));
+
+    return frag;
+  }
+
+  /* Reusable "Used as ingredient in" block */
+  function renderUsedInBlock(itemKey, recipeIds) {
+    var t = UI[lang];
+    var isExpanded = !!expandedUsedIn[itemKey];
+    var limit = isExpanded ? recipeIds.length : Math.min(8, recipeIds.length);
+    var block = h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title' }, [
+        h('span', { text: t.usedInTitle }),
+        h('span', { class: 'badge', text: String(recipeIds.length) })
+      ])
+    ]);
+    var list = h('div', { class: 'dossier-col', style: 'gap:6px;' });
+    for (var i = 0; i < limit; i++) {
+      (function (rIdx) {
+        var r = DB.recipes[rIdx];
+        list.appendChild(h('button', {
+          type: 'button',
+          class: 'link-row',
+          on: { click: function () { openRecipe(rIdx); } }
+        }, [
+          h('span', { class: 'link-row-main' }, [
+            h('span', { class: 'cell-primary', text: r[lang].label + (r.stack > 1 ? ' ×' + r.stack : '') }),
+            h('span', { class: 'cell-secondary', text: formatStations(r) + (r[lang].when.length ? ' · ' + r[lang].when.join(' · ') : '') })
+          ]),
+          h('span', { class: 'link-row-arrow', text: '→', 'aria-hidden': 'true' })
+        ]));
+      })(recipeIds[i]);
+    }
+    block.appendChild(list);
+
+    var footerActions = h('div', { class: 'step-actions', style: 'margin-top:10px;' });
+    if (!isExpanded && recipeIds.length > limit) {
+      footerActions.appendChild(h('button', {
+        type: 'button',
+        class: 'btn',
+        text: t.showAllUsed(recipeIds.length),
+        on: {
+          click: function () {
+            expandedUsedIn[itemKey] = true;
+            render();
+          }
+        }
+      }));
+    }
+    var firstSample = DB.recipesByKey[itemKey] ? DB.recipesByKey[itemKey][0][lang].label : '';
+    if (firstSample) {
+      footerActions.appendChild(h('button', {
+        type: 'button',
+        class: 'btn btn-subtle',
+        text: t.filterByIngredient,
+        on: {
+          click: function () {
+            openDirectory('recipes', null, firstSample);
+          }
+        }
+      }));
+    }
+    if (footerActions.childNodes.length) {
+      block.appendChild(footerActions);
+    }
+    return block;
+  }
+
+  /* Detail Dossier: Recipe */
+  function renderRecipeDossier(idx) {
+    var t = UI[lang];
+    var sec = otherLang();
+    var r = DB.recipes[idx];
+    var loc = r[lang];
+    var alt = r[sec];
+    var siblings = DB.recipesByKey[r.key] || [r];
+    var usedIn = DB.usedInByKey[r.key] || [];
+
+    var frag = document.createDocumentFragment();
+
+    frag.appendChild(h('div', { class: 'dossier-head' }, [
+      h('div', { class: 'dossier-kicker' }, [
+        h('span', { class: 'badge badge-gold', text: t.recipeKicker }),
+        h('span', { class: 'badge', text: RECIPE_CATS[r.cat][lang] }),
+        h('span', { class: 'badge badge-cyan', text: t.qtyLabel(r.stack) }),
+        r.altTotal > 1 ? h('span', { class: 'badge badge-amber', text: t.altTag(r.altIndex, r.altTotal) }) : null
+      ]),
+      h('h1', { class: 'dossier-title', text: loc.label + (r.stack > 1 ? ' ×' + r.stack : '') }),
+      h('div', { class: 'dossier-alt-title', text: alt.label + ' · ' + r.key })
+    ]));
+
+    var grid = h('div', { class: 'dossier-grid' });
+    var mainCol = h('div', { class: 'dossier-col' });
+    var sideCol = h('div', { class: 'dossier-col' });
+
+    // Ingredients
+    mainCol.appendChild(h('section', { class: 'block block-gold' }, [
+      h('h2', { class: 'block-title', text: t.ingredientsTitle }),
+      renderIngredientList(r)
+    ]));
+
+    // Alternate recipes (when the same output has multiple recipes)
+    if (siblings.length > 1) {
+      var altBlock = h('section', { class: 'block' }, [
+        h('h2', { class: 'block-title', text: t.altRecipesTitle })
+      ]);
+      var altList = h('div', { class: 'dossier-col', style: 'gap:10px;' });
+      for (var si = 0; si < siblings.length; si++) {
+        (function (sib) {
+          var isCur = sib.idx === r.idx;
+          altList.appendChild(h('div', { class: 'mini-recipe' }, [
+            h('div', { class: 'mini-recipe-head' }, [
+              h('div', { class: 'step-actions' }, [
+                h('span', { class: isCur ? 'badge badge-gold' : 'badge badge-amber', text: t.altTag(sib.altIndex, sib.altTotal) }),
+                h('span', { class: 'badge', text: formatStations(sib) })
+              ]),
+              isCur
+                ? h('span', { class: 'badge badge-gold', text: t.currentPath })
+                : h('button', { type: 'button', class: 'btn btn-subtle', text: t.switchPath, on: { click: function () { openRecipe(sib.idx); } } })
+            ]),
+            h('div', { class: 'cell-note', text: formatNeedsCompact(sib) })
+          ]));
+        })(siblings[si]);
+      }
+      altBlock.appendChild(altList);
+      mainCol.appendChild(altBlock);
+    }
+
+    // Used as ingredient in other recipes
+    if (usedIn.length) {
+      mainCol.appendChild(renderUsedInBlock(r.key, usedIn));
+    }
+
+    // Side column: Station & Conditions
+    var stBlock = h('section', { class: 'block' }, [
+      h('h2', { class: 'block-title', text: t.stationWhenTitle }),
+      h('div', { class: 'step-actions', style: 'margin-bottom:10px;' }, [
+        h('span', { class: 'badge badge-gold', text: formatStations(r) })
+      ])
+    ]);
+    if (loc.when.length) {
+      var wUl = h('ul', { class: 'effect-list' });
+      for (var wi = 0; wi < loc.when.length; wi++) {
+        wUl.appendChild(h('li', { class: 'effect-line', text: loc.when[wi] }));
+      }
+      stBlock.appendChild(wUl);
+    } else {
+      stBlock.appendChild(h('p', { class: 'cell-secondary', style: 'margin:0;', text: t.noCondition }));
+    }
+    sideCol.appendChild(stBlock);
+
+    // Side column: Linked Weapon / Faction
+    if (r.weaponId >= 0 || r.factionId >= 0) {
+      var linkBlock = h('section', { class: 'block block-gold' }, [
+        h('h2', { class: 'block-title', text: t.linkedOutputTitle })
+      ]);
+      var linkStack = h('div', { class: 'dossier-col', style: 'gap:8px;' });
+
+      if (r.weaponId >= 0) {
+        var wObj = DB.weapons[r.weaponId];
+        linkStack.appendChild(h('button', {
+          type: 'button',
+          class: 'link-row',
+          on: { click: function () { openWeapon(wObj.i); } }
+        }, [
+          h('span', { class: 'link-row-main' }, [
+            h('span', { class: 'cell-secondary', text: t.openWeapon + ' · #' + pad3(wObj.num) }),
+            h('span', { class: 'cell-primary', text: wObj[lang].label }),
+            h('span', { class: 'cell-secondary', text: wObj.damage + ' · ' + wObj[lang].damageClass.trim() })
+          ]),
+          h('span', { class: 'link-row-arrow', text: '→', 'aria-hidden': 'true' })
+        ]));
+      }
+
+      if (r.factionId >= 0) {
+        var fObj = DB.factions[r.factionId];
+        linkStack.appendChild(h('button', {
+          type: 'button',
+          class: 'link-row',
+          on: { click: function () { openFaction(fObj.i); } }
+        }, [
+          h('span', { class: 'link-row-main' }, [
+            h('span', { class: 'cell-secondary', text: t.openFaction + ' · ' + fObj.cmd }),
+            h('span', { class: 'cell-primary', text: fObj[lang].label }),
+            h('span', { class: 'cell-secondary', text: fObj[lang].post + ' · ' + t.tierLabel(fObj.tier) })
+          ]),
+          h('span', { class: 'link-row-arrow', text: '→', 'aria-hidden': 'true' })
+        ]));
+      }
+
+      linkBlock.appendChild(linkStack);
+      sideCol.appendChild(linkBlock);
+    }
+
+    grid.appendChild(mainCol);
+    grid.appendChild(sideCol);
+    frag.appendChild(grid);
+
+    // Pager along canonical order
+    var pos = -1;
+    for (var op = 0; op < DB.orderedRecipes.length; op++) {
+      if (DB.orderedRecipes[op].idx === r.idx) { pos = op; break; }
+    }
+    if (pos >= 0) {
+      var prevR = pos > 0 ? DB.orderedRecipes[pos - 1] : null;
+      var nextR = pos < DB.orderedRecipes.length - 1 ? DB.orderedRecipes[pos + 1] : null;
+      frag.appendChild(h('div', { class: 'pager' }, [
+        h('button', {
+          type: 'button',
+          class: 'btn',
+          disabled: !prevR,
+          text: prevR ? '← ' + prevR[lang].label : '← ' + t.prevItem,
+          on: { click: function () { if (prevR) openRecipe(prevR.idx); } }
+        }),
+        h('button', {
+          type: 'button',
+          class: 'btn',
+          disabled: !nextR,
+          text: nextR ? nextR[lang].label + ' →' : t.nextItem + ' →',
+          on: { click: function () { if (nextR) openRecipe(nextR.idx); } }
+        })
+      ]));
+    }
+
+    return frag;
+  }
+
+  /* Main Render Dispatcher */
+  function render() {
+    updateChrome();
+    var root = document.getElementById('view-root');
+    clear(root);
+
+    if (!DB) {
+      var t = UI[lang];
+      document.getElementById('search-strip').hidden = true;
+      document.getElementById('trail-bar').hidden = true;
+      root.appendChild(h('section', { class: 'briefing-banner' }, [
+        h('h1', { text: t.missingDataTitle }),
+        h('p', { text: t.missingDataBody })
+      ]));
+      return;
+    }
+
+    renderSearchStrip();
+    renderTrailBar();
+
+    if (state.kind === 'faction') {
+      root.appendChild(renderFactionDossier(state.id));
+    } else if (state.kind === 'weapon') {
+      root.appendChild(renderWeaponDossier(state.id));
+    } else if (state.kind === 'recipe') {
+      root.appendChild(renderRecipeDossier(state.idx));
+    } else if (state.tab === 'start') {
+      root.appendChild(renderStartView());
+    } else if (state.tab === 'all') {
+      root.appendChild(renderAllSearchView());
+    } else if (state.tab === 'factions') {
+      root.appendChild(renderFactionsView());
+    } else if (state.tab === 'weapons') {
+      root.appendChild(renderWeaponsView());
+    } else if (state.tab === 'recipes') {
+      root.appendChild(renderRecipesView());
+    }
+  }
+
+  /* Wire Up Global Events */
+  function bindEvents() {
+    document.getElementById('lang-zh').addEventListener('click', function () {
+      if (lang !== 'zh') { lang = 'zh'; render(); }
+    });
+    document.getElementById('lang-en').addEventListener('click', function () {
+      if (lang !== 'en') { lang = 'en'; render(); }
+    });
+    document.getElementById('brand-btn').addEventListener('click', function () {
+      navigate({ kind: 'dir', tab: 'start', query: '', filters: defaultFilters() });
+    });
+
+    var navBtns = document.querySelectorAll('#primary-nav .nav-tab');
+    for (var i = 0; i < navBtns.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          var targetTab = btn.getAttribute('data-tab');
+          navigate({ kind: 'dir', tab: targetTab, query: state.query, filters: state.filters });
+        });
+      })(navBtns[i]);
+    }
+
+    var searchInput = document.getElementById('search-input');
+    var searchClear = document.getElementById('search-clear');
+
+    searchInput.addEventListener('input', function () {
+      var val = searchInput.value;
+      var hadQuery = !!state.query.trim();
+      var hasQuery = !!val.trim();
+      if (state.kind !== 'dir') {
+        navigate({ kind: 'dir', tab: hasQuery ? 'all' : state.tab, query: val, filters: state.filters });
+        searchInput.focus();
+        return;
+      }
+      state.query = val;
+      if (!hadQuery && hasQuery && state.tab === 'start') {
+        state.tab = 'all';
+      } else if (!hasQuery && state.tab === 'all') {
+        state.tab = 'start';
+      }
+      render();
+    });
+
+    searchClear.addEventListener('click', function () {
+      state.query = '';
+      if (state.kind === 'dir' && state.tab === 'all') {
+        state.tab = 'start';
+      }
+      render();
+      searchInput.focus();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+      var inField = tag === 'input' || tag === 'textarea' || tag === 'select';
+
+      if (e.key === '/' && !inField && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        e.preventDefault();
+        searchInput.focus();
+        searchInput.select();
+        return;
+      }
+
+      if (e.key === 'Escape') {
+        if (document.activeElement === searchInput) {
+          if (state.query) {
+            state.query = '';
+            if (state.kind === 'dir' && state.tab === 'all') state.tab = 'start';
+            render();
+          } else {
+            searchInput.blur();
+          }
+          return;
+        }
+        if (state.kind !== 'dir' && navBack.length > 0) {
+          e.preventDefault();
+          goBack();
+        }
+        return;
+      }
+
+      if (e.altKey && e.key === 'ArrowLeft') {
+        if (navBack.length > 0) {
+          e.preventDefault();
+          goBack();
+        }
+        return;
+      }
+
+      if (e.altKey && e.key === 'ArrowRight') {
+        if (navForward.length > 0) {
+          e.preventDefault();
+          goForward();
+        }
+      }
+    });
+  }
+
+  /* Bootstrap */
+  function init() {
+    bindEvents();
+    var scriptEl = document.getElementById('registry');
+    if (scriptEl) {
+      try {
+        var parsed = JSON.parse(scriptEl.textContent);
+        if (parsed && parsed.zh && parsed.en && Array.isArray(parsed.zh.factions) && Array.isArray(parsed.zh.arms) && Array.isArray(parsed.zh.recipes)) {
+          DB = buildIndex(parsed);
+        }
+      } catch (_err) {
+        DB = null;
+      }
+    }
+    render();
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>

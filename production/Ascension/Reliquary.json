@@ -1,0 +1,526 @@
+{
+  "Ascension.Reliquary.Title": {
+    "zh": "圣匣探索",
+    "en": "Reliquary Expeditions"
+  },
+  "Ascension.Reliquary.Site0": {
+    "zh": "黑钟城区",
+    "en": "Blackbell Ward"
+  },
+  "Ascension.Reliquary.Site1": {
+    "zh": "圣焰大教堂",
+    "en": "Ember Cathedral"
+  },
+  "Ascension.Reliquary.Site2": {
+    "zh": "机械工厂",
+    "en": "The Works"
+  },
+  "Ascension.Reliquary.Site3": {
+    "zh": "地下虫巢",
+    "en": "Underhive"
+  },
+  "Ascension.Reliquary.Site4": {
+    "zh": "折叠王陵",
+    "en": "Folded Sepulchre"
+  },
+  "Ascension.Reliquary.StatusUnavailable": {
+    "zh": "地标尚未生成",
+    "en": "Landmark unavailable"
+  },
+  "Ascension.Reliquary.StatusOtherActive": {
+    "zh": "正在探索：{0}",
+    "en": "Active at: {0}"
+  },
+  "Ascension.Reliquary.StatusReady": {
+    "zh": "{0}：圣匣待探索",
+    "en": "{0}: Ready to explore"
+  },
+  "Ascension.Reliquary.StatusCleared": {
+    "zh": "{0}：已通关（可重玩）",
+    "en": "{0}: Cleared (Replayable)"
+  },
+  "Ascension.Reliquary.StatusSummary": {
+    "zh": "圣匣探索：{0}/{1} 处地标已通关",
+    "en": "Reliquary: {0}/{1} landmarks cleared"
+  },
+  "Ascension.Reliquary.HudTitle": {
+    "zh": "圣匣 · {0}",
+    "en": "Reliquary · {0}"
+  },
+  "Ascension.Reliquary.HudTitleReplay": {
+    "zh": "圣匣重演 · {0}",
+    "en": "Reliquary Replay · {0}"
+  },
+  "Ascension.Reliquary.HudReturn": {
+    "zh": "已离开地标范围，{0}秒后自动撤出",
+    "en": "Outside landmark bounds — withdrawing in {0}s"
+  },
+  "Ascension.Reliquary.ObjOpenCache": {
+    "zh": "圣匣已解锁！前往开启战利品宝匣",
+    "en": "Reliquary Cache unlocked! Open the cache"
+  },
+  "Ascension.Reliquary.ObjCleared": {
+    "zh": "探索完成！圣匣已开启",
+    "en": "Exploration complete! Cache claimed"
+  },
+  "Ascension.Reliquary.ObjCity": {
+    "zh": "依次敲响守望钟 ({0}/{1})",
+    "en": "Toll Watch-Bells in order ({0}/{1})"
+  },
+  "Ascension.Reliquary.ObjCityTimed": {
+    "zh": "沿金色路线赶往下一座钟 ({0}/{1}) · {2}秒",
+    "en": "Follow golden route to next Bell ({0}/{1}) · {2}s"
+  },
+  "Ascension.Reliquary.ObjCathedral": {
+    "zh": "点燃圣火提炉 ({0}/{1}) · 信仰 {2}%",
+    "en": "Light Sanctum Censers ({0}/{1}) · Faith {2}%"
+  },
+  "Ascension.Reliquary.ObjWorksGrid": {
+    "zh": "接通工厂电网 ({0}/{1} MW)",
+    "en": "Route Factory Power Grid ({0}/{1} MW)"
+  },
+  "Ascension.Reliquary.ObjWorksSync": {
+    "zh": "启动并稳住主稳定器 · 同步 {0}%",
+    "en": "Hold Stabilizer lock · Sync {0}%"
+  },
+  "Ascension.Reliquary.ObjWorksFault": {
+    "zh": "电网故障！排泄过载变电站 ({0}/{1} MW · {2}%)",
+    "en": "Grid Fault! Vent overloaded breaker ({0}/{1} MW · {2}%)"
+  },
+  "Ascension.Reliquary.ObjHive": {
+    "zh": "清除虫巢卵簇 ({0}/{1})",
+    "en": "Purge Hive Egg Clutches ({0}/{1})"
+  },
+  "Ascension.Reliquary.ObjHiveMaturing": {
+    "zh": "清除卵簇 ({0}/{1}) · 孵化倒计时 {2}秒",
+    "en": "Purge Clutches ({0}/{1}) · Hatch in {2}s"
+  },
+  "Ascension.Reliquary.ObjTomb": {
+    "zh": "摧毁复苏塔柱 ({0}/{1}) · 已反制复苏 {2}",
+    "en": "Shatter Reanimation Pylons ({0}/{1}) · Countered {2}"
+  },
+  "Ascension.Reliquary.ObjTombCounter": {
+    "zh": "反制复苏光束！({2}处活跃) · 塔柱 {0}/{1} · 反制 {3}",
+    "en": "COUNTER Reanimation! ({2} live) · Pylons {0}/{1} · Countered {3}"
+  },
+  "Ascension.Reliquary.ClueCity": {
+    "zh": "[守望线索] 依次敲响三座古钟：I {0} → II {1} → III {2}。沿金色共鸣路线疾行可获提速，超时会重置钟序。",
+    "en": "[Watch Clue] Toll the three bells in order: I {0} -> II {1} -> III {2}. Ride the golden route for speed before resonance fades."
+  },
+  "Ascension.Reliquary.ClueCathedral": {
+    "zh": "[教堂线索] 从中央长明火盆引取圣火，带往各据点点燃3座冷炉；避开紫色亚空间余烬池以守住信仰与圣火。",
+    "en": "[Cathedral Clue] Draw Sacred Fire from the Eternal Brazier to light 3 cold Censers across posts. Avoid violet Warp Cinders to keep Faith and Flame."
+  },
+  "Ascension.Reliquary.ClueWorks": {
+    "zh": "[工厂线索] 依次合上3座变电站闸门使电网达到12 MW，再启动稳定器；同步期间及时排除红闪过载故障并躲开电弧。",
+    "en": "[Works Clue] Energize 3 Substation Breakers to reach 12 MW, then engage the Stabilizer. Vent flashing red Surge Faults and dodge conduit arcs."
+  },
+  "Ascension.Reliquary.ClueHive": {
+    "zh": "[虫巢线索] 攻击或近身爆破4处据点卵簇。抢在红环孵化倒计时归零前摧毁成熟卵簇可释放信息素削弱周边虫群。",
+    "en": "[Underhive Clue] Attack or plant charges on 4 Egg Clutches across posts. Purging a maturing clutch before hatch weakens nearby brood."
+  },
+  "Ascension.Reliquary.ClueTomb": {
+    "zh": "[王陵线索] 利用折跃空间门穿梭墓室，在首座门后拨动相位棱镜解锁第二组门；击倒守卫后立即攻击或右键反制绿色复苏光束，可将40%相位反噬轰回对应塔柱！",
+    "en": "[Sepulchre Clue] Use Folding-Space Gates to traverse wings and flip the Phase Prism to unlock Pair 2. Attack or right-click green Reanimation Fluxes within 3.5s to counter them and deal 40% Phase-Backlash to their source Pylon!"
+  },
+  "Ascension.Reliquary.MsgStart": {
+    "zh": "圣匣探索开始：{0}！检查线索并完成机关以开启圣匣。",
+    "en": "Reliquary Exploration started at {0}! Inspect clues and complete the landmark rite to unlock the Cache."
+  },
+  "Ascension.Reliquary.MsgStartReplay": {
+    "zh": "重演圣匣探索：{0}！所有机关与线索已重新布置。",
+    "en": "Replaying Reliquary Exploration at {0}! All landmark mechanisms and clues have been reset."
+  },
+  "Ascension.Reliquary.MsgBadSite": {
+    "zh": "无效的地标编号（需为 0~4）。",
+    "en": "Invalid landmark site index (expected 0..4)."
+  },
+  "Ascension.Reliquary.MsgNotClean": {
+    "zh": "请先关闭练习/调试模式再进行圣匣探索。",
+    "en": "Disable practice or debug aids before starting or claiming Reliquary exploration."
+  },
+  "Ascension.Reliquary.MsgBusy": {
+    "zh": "当前已有大型战役或首领战进行中，请结束后再开启圣匣探索。",
+    "en": "Another major event or boss fight is active. Finish it before starting Reliquary exploration."
+  },
+  "Ascension.Reliquary.MsgNoSite": {
+    "zh": "当前世界尚未找到该地标位置。",
+    "en": "That landmark location is not available in this world."
+  },
+  "Ascension.Reliquary.MsgTooFar": {
+    "zh": "距离{0}过远，请先通过星图前往该地标附近再启动探索。",
+    "en": "Too far from {0}. Travel near the landmark via Atlas first."
+  },
+  "Ascension.Reliquary.MsgNotActive": {
+    "zh": "当前没有进行中的圣匣探索。",
+    "en": "No Reliquary exploration is currently active."
+  },
+  "Ascension.Reliquary.MsgNothingNear": {
+    "zh": "附近没有可交互的圣匣机关或复苏光束。",
+    "en": "No interactive Reliquary object or Reanimation Flux within reach."
+  },
+  "Ascension.Reliquary.MsgBearing": {
+    "zh": "[线索指向] 下一目标位于 {0}（{1} {2} 格）。",
+    "en": "[Clue Bearing] Next target at {0} ({1}, {2} tiles)."
+  },
+  "Ascension.Reliquary.DirWest": {
+    "zh": "西",
+    "en": "West"
+  },
+  "Ascension.Reliquary.DirEast": {
+    "zh": "东",
+    "en": "East"
+  },
+  "Ascension.Reliquary.DirUp": {
+    "zh": "上方",
+    "en": "Above"
+  },
+  "Ascension.Reliquary.DirDown": {
+    "zh": "下方",
+    "en": "Below"
+  },
+  "Ascension.Reliquary.MsgWithdraw": {
+    "zh": "已从{0}圣匣探索撤出，临时机关与守卫已清除。",
+    "en": "Withdrew from {0} Reliquary exploration. Temporary objects and guardians cleared."
+  },
+  "Ascension.Reliquary.MsgCacheReady": {
+    "zh": "{0}的圣匣宝匣已解除封印！前往开启领取专属探索遗物。",
+    "en": "The Reliquary Cache at {0} is unsealed! Open it to claim your unique exploration reward."
+  },
+  "Ascension.Reliquary.MsgRewardGranted": {
+    "zh": "获得地标专属探索遗物：{0}！",
+    "en": "Obtained unique landmark exploration relic: {0}!"
+  },
+  "Ascension.Reliquary.MsgReplaySupply": {
+    "zh": "已持有该地标专属遗物，领取重演补给物资包！",
+    "en": "Unique relic already owned — received Reliquary replay supply cache!"
+  },
+  "Ascension.Reliquary.MsgFirstClear": {
+    "zh": "地标探索达成：{0}圣匣已开启！",
+    "en": "Landmark Cleared: {0} Reliquary Cache claimed!"
+  },
+  "Ascension.Reliquary.MsgReplayClear": {
+    "zh": "重演完成：{0}圣匣已重新开启！",
+    "en": "Replay Complete: {0} Reliquary Cache claimed!"
+  },
+  "Ascension.Reliquary.MsgBellAlreadyRung": {
+    "zh": "这座守望钟已经鸣响。",
+    "en": "This Watch-Bell is already ringing."
+  },
+  "Ascension.Reliquary.MsgBellWrongOrder": {
+    "zh": "音阶失谐！需先敲响第 {0} 座钟（位于 {1}）。",
+    "en": "Dissonant chime! Ring Bell {0} first at {1}."
+  },
+  "Ascension.Reliquary.MsgCityBellRung": {
+    "zh": "守望钟鸣响 ({0}/{1})！金色路线已显现，快赶往 {2}！",
+    "en": "Watch-Bell tolled ({0}/{1})! Golden route lit toward {2}!"
+  },
+  "Ascension.Reliquary.MsgCityFaded": {
+    "zh": "钟声共鸣消散，守望钟序列已重置，可重新敲响第 I 座钟。",
+    "en": "Bell resonance faded. Sequence reset — ring Bell I to start the route again."
+  },
+  "Ascension.Reliquary.MsgFlameDrawn": {
+    "zh": "已引取圣火！快将圣火带往冷炉点燃。",
+    "en": "Sacred Fire drawn! Carry it to an unlit Sanctum Censer."
+  },
+  "Ascension.Reliquary.MsgNeedFlame": {
+    "zh": "身上没有圣火，请先从中央长明火盆或已点燃的圣炉取火。",
+    "en": "You carry no Sacred Fire. Draw flame from the Eternal Brazier or a lit Censer first."
+  },
+  "Ascension.Reliquary.MsgCenserLit": {
+    "zh": "{0} 处的圣火提炉已点燃 ({1}/{2})！现可作为新的续火点。",
+    "en": "Sanctum Censer lit at {0} ({1}/{2})! It now serves as a flame refill point."
+  },
+  "Ascension.Reliquary.MsgWorksStatus": {
+    "zh": "主发电机状态：电网 {0}/{1} MW，同步进度 {2}%。",
+    "en": "Central Dynamo status: {0}/{1} MW, synchronization {2}%."
+  },
+  "Ascension.Reliquary.MsgBreakerOn": {
+    "zh": "{0} 变电站已合闸（当前电网 {1}/{2} MW）。",
+    "en": "Substation at {0} energized ({1}/{2} MW)."
+  },
+  "Ascension.Reliquary.MsgBreakerOff": {
+    "zh": "{0} 变电站已断开（当前电网 {1}/{2} MW）。",
+    "en": "Substation at {0} switched off ({1}/{2} MW)."
+  },
+  "Ascension.Reliquary.MsgWorksReady": {
+    "zh": "电网已达 12/12 MW！前往稳定器启动主同步！",
+    "en": "Power grid at 12/12 MW! Engage the Grid Stabilizer to begin sync!"
+  },
+  "Ascension.Reliquary.MsgWorksNeedPower": {
+    "zh": "电力不足（{0}/{1} MW），请先接通全部变电站。",
+    "en": "Insufficient power ({0}/{1} MW). Energize all Substation Breakers first."
+  },
+  "Ascension.Reliquary.MsgWorksSpinUp": {
+    "zh": "稳定器已启动！守住同步进度并及时排除故障变电站！",
+    "en": "Stabilizer engaged! Hold the sync and vent any Surge Faults!"
+  },
+  "Ascension.Reliquary.MsgWorksFault": {
+    "zh": "警告：{0} 变电站发生过载故障！速去排泄或击破电涌火花！",
+    "en": "Warning: Surge Fault at {0} substation! Vent or strike it to restore full sync speed!"
+  },
+  "Ascension.Reliquary.MsgWorksFaultCleared": {
+    "zh": "{0} 过载故障已排除，同步进度大幅跃升！",
+    "en": "Surge Fault cleared at {0}! Grid synchronization surged forward!"
+  },
+  "Ascension.Reliquary.MsgHivePurgedEarly": {
+    "zh": "抢先清除了 {0} 的成熟卵簇 ({1}/{2})！信息素爆散削弱了周边虫群！",
+    "en": "Maturing clutch purged early at {0} ({1}/{2})! Pheromone burst weakened nearby brood!"
+  },
+  "Ascension.Reliquary.MsgHivePurged": {
+    "zh": "已清除 {0} 的虫巢卵簇 ({1}/{2})！",
+    "en": "Hive Egg Clutch purged at {0} ({1}/{2})!"
+  },
+  "Ascension.Reliquary.MsgHiveHatched": {
+    "zh": "{0} 的虫巢卵簇孵化了增援虫群！仍需彻底清除残余卵囊！",
+    "en": "Egg Clutch hatched reinforcements at {0}! Purge the remaining brood sac!"
+  },
+  "Ascension.Reliquary.MsgTombGateLocked": {
+    "zh": "该折跃空间门处于相位封锁状态，请先经由第一组门前往拨动相位棱镜。",
+    "en": "This Folding-Space Gate is phase-locked. Fold through Pair 1 to align the Phase Prism first."
+  },
+  "Ascension.Reliquary.MsgTombGatesUnlocked": {
+    "zh": "相位棱镜已对齐！第二组折跃空间门现已开启！",
+    "en": "Phase Prism aligned! Folding-Space Gate Pair 2 is now open!"
+  },
+  "Ascension.Reliquary.MsgTombFolded": {
+    "zh": "空间折叠跃迁至：{0}！",
+    "en": "Folded through space to: {0}!"
+  },
+  "Ascension.Reliquary.MsgPylonCooling": {
+    "zh": "相位过载脉冲突触冷却中，可直接用武器持续轰击塔柱。",
+    "en": "Phase overload pulse cooling down — keep firing or striking the Pylon directly."
+  },
+  "Ascension.Reliquary.MsgTombPylonShattered": {
+    "zh": "{0} 的复苏塔柱已粉碎 ({1}/{2})！",
+    "en": "Reanimation Pylon shattered at {0} ({1}/{2})!"
+  },
+  "Ascension.Reliquary.MsgTombCountered": {
+    "zh": "复苏已反制（累计 {0} 次）！40% 相位反噬直击源头塔柱！",
+    "en": "Reanimation COUNTERED ({0} total)! 40% Phase-Backlash struck its source Pylon!"
+  },
+  "Ascension.Reliquary.MsgTombRevived": {
+    "zh": "未被反制的复苏协议生效，一名墓穴守卫重新站起！",
+    "en": "Uncountered Reanimation Protocol completed — a Tomb guardian rose again!"
+  },
+  "Ascension.Reliquary.DeathArc": {
+    "zh": "{0} 被机械工厂失控的高压电网电弧贯穿。",
+    "en": "{0} was fried by a runaway conduit arc at The Works."
+  },
+  "Ascension.Reliquary.AnchorLive": {
+    "zh": "折跃锚点已部署：剩余 {0} 秒（右键立即召回）",
+    "en": "Folding Anchor active: {0}s remaining (Right-Click to recall)"
+  },
+  "Ascension.Reliquary.PromptCounter": {
+    "zh": "[右键 / 攻击 / 战场交互] 反制复苏光束（反噬塔柱！）",
+    "en": "[RMB / Attack / Field Action] Counter Reanimation Flux (Backlashes Pylon!)"
+  },
+  "Ascension.Reliquary.PromptClue": {
+    "zh": "[右键 / 战场交互] 查阅地标探索线索",
+    "en": "[RMB / Field Action] Inspect landmark clue"
+  },
+  "Ascension.Reliquary.PromptBell": {
+    "zh": "[右键 / 战场交互] 敲响第 {0} 座守望钟",
+    "en": "[RMB / Field Action] Toll Watch-Bell {0}"
+  },
+  "Ascension.Reliquary.PromptBrazier": {
+    "zh": "[右键 / 战场交互] 引取圣火并恢复信仰",
+    "en": "[RMB / Field Action] Draw Sacred Fire & steady Faith"
+  },
+  "Ascension.Reliquary.PromptCenser": {
+    "zh": "[右键 / 携带圣火靠近] 点燃圣火提炉",
+    "en": "[RMB / Stand near with Flame] Light Sanctum Censer"
+  },
+  "Ascension.Reliquary.PromptDynamo": {
+    "zh": "[右键 / 战场交互] 检查中央发电机负载",
+    "en": "[RMB / Field Action] Check Central Dynamo load"
+  },
+  "Ascension.Reliquary.PromptBreaker": {
+    "zh": "[右键 / 战场交互] 切换变电站供电闸门",
+    "en": "[RMB / Field Action] Toggle Substation Breaker"
+  },
+  "Ascension.Reliquary.PromptFault": {
+    "zh": "[右键 / 攻击 / 战场交互] 排泄过载故障！",
+    "en": "[RMB / Attack / Field Action] Vent Surge Fault!"
+  },
+  "Ascension.Reliquary.PromptStabilizer": {
+    "zh": "[右键 / 战场交互] 启动电网主稳定器",
+    "en": "[RMB / Field Action] Engage Grid Stabilizer"
+  },
+  "Ascension.Reliquary.PromptClutch": {
+    "zh": "[攻击 / 右键装药] 清除虫巢卵簇",
+    "en": "[Attack / RMB bio-charge] Purge Hive Egg Clutch"
+  },
+  "Ascension.Reliquary.PromptGate": {
+    "zh": "[右键 / 战场交互] 穿过折跃空间门",
+    "en": "[RMB / Field Action] Fold through Space Gate"
+  },
+  "Ascension.Reliquary.PromptGateLocked": {
+    "zh": "折跃门已封锁（需先对齐相位棱镜）",
+    "en": "Folding Gate phase-locked (align Phase Prism first)"
+  },
+  "Ascension.Reliquary.PromptPrism": {
+    "zh": "[右键 / 战场交互] 对齐相位棱镜解锁第二组门",
+    "en": "[RMB / Field Action] Align Phase Prism to unlock Gate Pair 2"
+  },
+  "Ascension.Reliquary.PromptPylon": {
+    "zh": "[攻击 / 右键过载] 摧毁复苏塔柱",
+    "en": "[Attack / RMB overload] Shatter Reanimation Pylon"
+  },
+  "Ascension.Reliquary.PromptCache": {
+    "zh": "[右键 / 战场交互] 开启圣匣宝匣领取奖励！",
+    "en": "[RMB / Field Action] Open Reliquary Cache!"
+  },
+  "Ascension.Reliquary.MapNodeClue": {
+    "zh": "探索线索 · {0}",
+    "en": "Clue · {0}"
+  },
+  "Ascension.Reliquary.MapNodeCityBell": {
+    "zh": "守望钟 · {0}",
+    "en": "Watch-Bell · {0}"
+  },
+  "Ascension.Reliquary.MapNodeCathedralBrazier": {
+    "zh": "长明圣火盆 · {0}",
+    "en": "Eternal Brazier · {0}"
+  },
+  "Ascension.Reliquary.MapNodeCathedralCenser": {
+    "zh": "圣火提炉 · {0}",
+    "en": "Sanctum Censer · {0}"
+  },
+  "Ascension.Reliquary.MapNodeWorksDynamo": {
+    "zh": "中央发电机 · {0}",
+    "en": "Central Dynamo · {0}"
+  },
+  "Ascension.Reliquary.MapNodeWorksBreaker": {
+    "zh": "变电站闸门 · {0}",
+    "en": "Substation Breaker · {0}"
+  },
+  "Ascension.Reliquary.MapNodeWorksStabilizer": {
+    "zh": "电网稳定器 · {0}",
+    "en": "Grid Stabilizer · {0}"
+  },
+  "Ascension.Reliquary.MapNodeHiveClutch": {
+    "zh": "虫巢卵簇 · {0}",
+    "en": "Hive Egg Clutch · {0}"
+  },
+  "Ascension.Reliquary.MapNodeTombGate": {
+    "zh": "折跃空间门 · {0}",
+    "en": "Folding-Space Gate · {0}"
+  },
+  "Ascension.Reliquary.MapNodeTombPhasePrism": {
+    "zh": "相位棱镜 · {0}",
+    "en": "Phase Prism · {0}"
+  },
+  "Ascension.Reliquary.MapNodeTombPylon": {
+    "zh": "复苏塔柱 · {0}",
+    "en": "Reanimation Pylon · {0}"
+  },
+  "Ascension.Reliquary.MapNodeCache": {
+    "zh": "圣匣宝匣 · {0}",
+    "en": "Reliquary Cache · {0}"
+  },
+  "Ascension.Reliquary.MapFlux": {
+    "zh": "复苏光束（速去反制！）",
+    "en": "Reanimation Flux (COUNTER!)"
+  },
+  "Items.ReliquaryWatchBell.DisplayName": {
+    "zh": "守望钟铎",
+    "en": "Watch-Tower Carillon"
+  },
+  "Items.ReliquaryWatchBell.Tooltip": {
+    "zh": "黑钟城区圣匣专属探索遗物\n敲响后发出金色共鸣波，震退近身敌人\n赋予自己与附近友军8秒守望疾行（+16%移速、强化跳跃、免疫摔落）与侦测宝藏/敌人感知（10秒冷却）",
+    "en": "Blackbell Ward Reliquary relic\nTolls a golden acoustic ring that repels nearby foes\nGrants self and nearby allies 8s Watch-Route Stride (+16% speed, jump boost, no fall damage) plus creature & treasure sense (10s cooldown)"
+  },
+  "Items.ReliquarySacredCenser.DisplayName": {
+    "zh": "圣火提炉",
+    "en": "Sanctified Flame Censer"
+  },
+  "Items.ReliquarySacredCenser.Tooltip": {
+    "zh": "圣焰大教堂圣匣专属探索饰品\n散发温暖圣堂光芒；生命高于50%时获得+6%减伤与生命再生\n生命跌破45%或陷入灼烧/暗影焰时自动触发圣火净化：驱散火系减益、回复28点生命并灼烧周围敌人（24秒冷却）",
+    "en": "Ember Cathedral Reliquary accessory\nEmits warm sanctuary light; +6% damage reduction and life regen above 50% HP\nAuto-triggers Sanctified Flame Purge below 45% HP or when burning: cleanses fire/shadowflame, heals 28 HP, and scorches nearby foes (24s cooldown)"
+  },
+  "Items.ReliquaryDynamoCoil.DisplayName": {
+    "zh": "伏特电网线圈",
+    "en": "Voltaic Grid Coil"
+  },
+  "Items.ReliquaryDynamoCoil.Tooltip": {
+    "zh": "机械工厂圣匣专属探索饰品\n+10%移动速度，+12%挖掘速度\n移动时积蓄静电，满蓄后下次攻击释放最多跳弹3个目标的连锁电弧（3秒冷却）",
+    "en": "The Works Reliquary accessory\n+10% movement speed and +12% mining speed\nMoving builds static charge; at 100%, your next hit discharges a 3-target Chain Voltaic Arc (3s cooldown)"
+  },
+  "Items.ReliquaryBioGland.DisplayName": {
+    "zh": "突触信息素腺体",
+    "en": "Synaptic Pheromone Gland"
+  },
+  "Items.ReliquaryBioGland.Tooltip": {
+    "zh": "地下虫巢圣匣专属探索饰品\n免疫中毒与剧毒，+1召唤栏位，+8%远程与召唤伤害\n每9秒释放信息素标记最近敌人并附加涂油与剧毒；击杀敌人时爆出酸液孢子云",
+    "en": "Underhive Reliquary accessory\nImmune to Poisoned and Venom, +1 max minion, +8% ranged and summon damage\nMarks the nearest foe every 9s with Oiled & Venom; kills release an acid spore burst"
+  },
+  "Items.ReliquaryPhaseKey.DisplayName": {
+    "zh": "折跃立方匙",
+    "en": "Folding-Space Tesseract"
+  },
+  "Items.ReliquaryPhaseKey.Tooltip": {
+    "zh": "折叠王陵圣匣专属探索遗物\n左键：向光标安全空间折跃（不卡墙），获得短暂相位闪避并在落点释放静滞脉冲（7秒冷却）\n右键：部署持续16秒的个人折跃锚点，再次右键可随时从远处瞬间折返锚点（5秒冷却）",
+    "en": "Folded Sepulchre Reliquary relic\nLeft-Click: Safely fold space toward cursor with brief phase-dodge grace and a stasis pulse (7s cooldown)\nRight-Click: Place a 16s personal Folding Anchor; Right-Click again to fold back to it (5s cooldown)"
+  },
+  "Buffs.ReliquaryStrideBuff.DisplayName": {
+    "zh": "守望疾行",
+    "en": "Watch-Route Stride"
+  },
+  "Buffs.ReliquaryStrideBuff.Description": {
+    "zh": "+16%移动速度，强化跳跃并免疫摔落伤害",
+    "en": "+16% movement speed, boosted jump, and no fall damage"
+  },
+  "Buffs.ReliquaryWatchBuff.DisplayName": {
+    "zh": "钟鸣共鸣",
+    "en": "Watch-Bell Resonance"
+  },
+  "Buffs.ReliquaryWatchBuff.Description": {
+    "zh": "声波共鸣正在标示周围的敌人与隐藏宝藏",
+    "en": "Acoustic resonance reveals nearby enemies and hidden treasure"
+  },
+  "Buffs.ReliquaryFlameBuff.DisplayName": {
+    "zh": "携行圣火",
+    "en": "Carried Sacred Fire"
+  },
+  "Buffs.ReliquaryFlameBuff.Description": {
+    "zh": "圣堂之火照亮四周，可用来点燃冷炉",
+    "en": "Cathedral flame lights your path and can ignite cold Sanctum Censers"
+  },
+  "Buffs.ReliquaryCenserCooldownBuff.DisplayName": {
+    "zh": "圣火余温",
+    "en": "Censer Rekindling"
+  },
+  "Buffs.ReliquaryCenserCooldownBuff.Description": {
+    "zh": "圣火净化正在重新凝聚",
+    "en": "Sanctified Flame Purge is rekindling"
+  },
+  "Buffs.ReliquaryPhaseBuff.DisplayName": {
+    "zh": "折跃相位",
+    "en": "Phase-Fold Shimmer"
+  },
+  "Buffs.ReliquaryPhaseBuff.Description": {
+    "zh": "刚刚穿过空间折叠，移速提升并处于相位缓冲",
+    "en": "Stabilizing after a spatial fold with heightened speed"
+  },
+  "Buffs.ReliquaryFoldCooldownBuff.DisplayName": {
+    "zh": "相位冷却",
+    "en": "Spatial Fold Recharge"
+  },
+  "Buffs.ReliquaryFoldCooldownBuff.Description": {
+    "zh": "折跃立方匙正在重新校准空间坐标",
+    "en": "Folding-Space Tesseract is recalibrating coordinates"
+  },
+  "Projectiles.ReliquaryPulseProj.DisplayName": {
+    "zh": "圣匣共鸣波",
+    "en": "Reliquary Resonance Ring"
+  },
+  "Projectiles.ReliquaryArcProj.DisplayName": {
+    "zh": "伏特连锁电弧",
+    "en": "Voltaic Chain Arc"
+  },
+  "Projectiles.ReliquarySporeProj.DisplayName": {
+    "zh": "突触酸液孢子云",
+    "en": "Synaptic Acid Spore Cloud"
+  }
+}

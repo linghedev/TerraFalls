@@ -1,0 +1,55 @@
+
+[legacy]
+Mode 0 build=0.1.3
+Placed legacy ImperialForge at 2111,299
+forge tiles=6 id=699
+slot 5 5546 BoltRound x37 .75 爆弹
+slot 6 5555 ImperialForgeItem x37 帝国铸造台
+slot 7 5557 Chainsword x1 阿斯塔特链锯剑
+slot 8 5556 Bolter x1 阿斯塔特爆弹枪
+slot 9 5558 Eviscerator x1 剔骨者链锯巨剑
+slot 10 5559 PlasmaGun x1 帝国等离子枪
+slot 11 5554 WarpEssence x37 亚空间精华
+slot 12 5551 CeramiteScrap x37 腐化陶钢碎片
+slot 13 5550 CeramiteBar x37 陶钢锭
+slot 14 5552 NecrodermisShard x37 活体金属碎片
+slot 15 5553 TyranidChitin x37 泰伦甲壳
+PASS
+
+[upgrade]
+Mode 1 build=1.0.0
+forge tiles=6 id=699
+slot 5 5546 BoltRound x37 .75 爆弹
+slot 6 5574 ImperialForgeItem x37 帝国铸造台
+slot 7 5595 Chainsword x1 阿斯塔特链锯剑
+slot 8 5593 Bolter x1 阿斯塔特爆弹枪
+slot 9 5596 Eviscerator x1 双手链锯巨剑·剔骨者
+slot 10 5600 PlasmaGun x1 帝国等离子枪
+slot 11 5573 WarpEssence x37 亚空间精华
+slot 12 5559 CeramiteScrap x37 腐化陶钢碎片
+slot 13 5558 CeramiteBar x37 陶钢锭
+slot 14 5564 NecrodermisShard x37 活体金属碎片
+slot 15 5571 TyranidChitin x37 泰伦甲壳
+Upgraded armor=空中再次跳跃可启动喷射背包，免疫摔伤
++8 防御，+8% 伤害减免，近战及远程伤害提高 15%
+免疫流血与着火 assault=Idle history=0/0
+PASS
+
+[reload]
+Mode 2 build=1.0.0
+forge tiles=6 id=699
+slot 5 5546 BoltRound x37 .75 Bolt Round
+slot 6 5574 ImperialForgeItem x37 Imperial Forge
+slot 7 5595 Chainsword x1 Astartes Chainsword
+slot 8 5593 Bolter x1 Astartes Bolter
+slot 9 5596 Eviscerator x1 Eviscerator
+slot 10 5600 PlasmaGun x1 Imperial Plasma Gun
+slot 11 5573 WarpEssence x37 Warp Essence
+slot 12 5559 CeramiteScrap x37 Warp-Touched Ceramite
+slot 13 5558 CeramiteBar x37 Ceramite Bar
+slot 14 5564 NecrodermisShard x37 Necrodermis Shard
+slot 15 5571 TyranidChitin x37 Tyranid Chitin
+Upgraded armor=Jump again in midair to fire the jets. Negates fall damage
+8 defense, 8% damage reduction, 15% more melee and ranged damage
+Immune to bleeding and fire assault=Idle history=0/0
+PASS

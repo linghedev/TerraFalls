@@ -1,0 +1,741 @@
+{
+  "batch": "armor01",
+  "suits": "00-08",
+  "grid": {
+    "cols": 3,
+    "rows": 3,
+    "order": "row-major"
+  },
+  "status": "completed",
+  "provenance": {
+    "concept_and_prompts": "Neon (design sub-agent original armor concepts, RegaliaSpecs palette mapping, and 3x3 + per-suit prompts)",
+    "raw_artwork_generation": "Parent thread built-in image_gen (generated from Neon prompts into raw/00-08.png)",
+    "postprocess_and_pixel_qc": "Neon (generate2dsprite.py process, binary-alpha magenta-free clean/ export + suit 08 eye restoration, 2x2 logical grid quantization and landmark micro-polish, 1x/4x/silhouette visual QC)"
+  },
+  "references": {
+    "proportion_and_weight": "art_studies/armor/D/pixels/power-idle.png",
+    "faction_palette_legacy": "production/TerraFalls-Armada/check/suits.png",
+    "specs_source": "Warhammer40kMod/Common/Ascension/Regalia/RegaliaSpecs.cs",
+    "atlas_index": "production/TerraFalls-Armada/art/atlas.jsonl"
+  },
+  "files": {
+    "layout_guide": "guides/3x3-layout-guide.png",
+    "raw_sheet": "raw/00-08.png",
+    "raw_prompt": "raw/00-08.prompt.txt",
+    "sheet_prompt": "prompts/sheet-prompt.txt",
+    "per_suit_prompts_md": "prompts/per-suit-prompts.md",
+    "per_suit_index_json": "prompts/suits-00-08.json",
+    "processed_dir": "processed/",
+    "processed_meta": "processed/pipeline-meta.json",
+    "export_script": "checks/build_final.py",
+    "preview_clean_3x3": "checks/clean-3x3-check.png",
+    "preview_final_1x": "checks/final-1x.png",
+    "preview_final_4x": "checks/final-4x.png",
+    "preview_final_silhouette": "checks/final-silhouette.png"
+  },
+  "generate2dsprite_params": {
+    "script": "/Users/linghe/.codex/skills/generate2dsprite/scripts/generate2dsprite.py",
+    "subcommand": "process",
+    "args": {
+      "input": "raw/00-08.png",
+      "output_dir": "processed",
+      "target": "asset",
+      "mode": "single",
+      "rows": 3,
+      "cols": 3,
+      "cell_size": 418,
+      "label_prefix": "suit",
+      "fit_scale": 0.92,
+      "align": "bottom",
+      "shared_scale": true,
+      "component_mode": "largest",
+      "threshold": 100,
+      "edge_threshold": 150,
+      "trim_border": 0,
+      "edge_clean_depth": 3,
+      "component_padding": 0,
+      "min_component_area": 1,
+      "edge_touch_margin": 0,
+      "reject_edge_touch": true
+    },
+    "edge_touch_frames": []
+  },
+  "final_contract": {
+    "canvas": [
+      48,
+      56
+    ],
+    "pitch": 2,
+    "logical_grid": [
+      24,
+      28
+    ],
+    "binary_alpha": true,
+    "bottom_y": 53,
+    "feet_baseline_edge": 54,
+    "visible_height_range": [
+      46,
+      50
+    ],
+    "all_strict_qc_passed": true
+  },
+  "entries": [
+    {
+      "id": "00",
+      "index": 0,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "key": "DarkAngels",
+      "atlas_suit_key": "Regalia00",
+      "atlas_parts": [
+        "SealHelm00",
+        "SealBody00",
+        "SealLegs00"
+      ],
+      "theme_zh": "兜帽",
+      "label_zh": "暗黑天使",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#0D1A18",
+        "shade": "#133A28",
+        "mid": "#185234",
+        "light": "#5D8671",
+        "trim": "#DACEA8",
+        "accent": "#4CF8A8"
+      },
+      "landmarks": {
+        "helmet": "Draped bone-parchment cream monastic hood shadowing dark forest-emerald visor helm, flanked by two compact swept-back cream feather-vane fins on the temples",
+        "pauldrons": "Layered arched forest-emerald pauldrons with bone-cream trim and subtle chevron ridge",
+        "torso": "Bone-cream monastic tabard draped down center chest over segmented dark green plates, dark waist belt, compact green backpack with short rear hood-cloak hem stopping above knees",
+        "legs": "Sturdy forest-emerald greaves with short central cream tabard flap between thighs and flat-soled armored boots",
+        "eyes": "Narrow glowing mint-green (#4CF8A8) eye slit recessed under hood shadow"
+      },
+      "clean_png": "clean/00.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 134,
+        "waist_y": 248,
+        "ankle_y": 366,
+        "bottom_y": 401
+      },
+      "final_png": "final/00.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          6,
+          6,
+          40,
+          54
+        ],
+        "visible_width": 34,
+        "visible_height": 48,
+        "colors": 12,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 313,
+        "uniform_solid_blocks": 313,
+        "edges": []
+      }
+    },
+    {
+      "id": "01",
+      "index": 1,
+      "cell": {
+        "row": 0,
+        "col": 1
+      },
+      "key": "WhiteScars",
+      "atlas_suit_key": "Regalia01",
+      "atlas_parts": [
+        "SealHelm01",
+        "SealBody01",
+        "SealLegs01"
+      ],
+      "theme_zh": "疾风",
+      "label_zh": "白色伤疤",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#1E202A",
+        "shade": "#8A8E96",
+        "mid": "#D8DEE4",
+        "light": "#E4E8EC",
+        "trim": "#C0242A",
+        "accent": "#6EEAFF"
+      },
+      "landmarks": {
+        "helmet": "Sleek sloped storm-white aero-helmet crowned with compact swept-back crimson topknot plume and jagged red cheek-stripe",
+        "pauldrons": "Sharp beveled storm-white pauldrons with crimson lacquer chevron trim",
+        "torso": "Streamlined lamellar white chestplate with diagonal crimson sash, dark waist divider, compact aero-thruster backpack with short red wind-ribbon tucked tightly behind upper back",
+        "legs": "Agile tapered white greaves with crimson knee guards and angular sprint-boots",
+        "eyes": "Razor-thin glowing arctic cyan (#6EEAFF) visor slit"
+      },
+      "clean_png": "clean/01.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 134,
+        "waist_y": 248,
+        "ankle_y": 366,
+        "bottom_y": 401
+      },
+      "final_png": "final/01.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          4,
+          6,
+          38,
+          54
+        ],
+        "visible_width": 34,
+        "visible_height": 48,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 302,
+        "uniform_solid_blocks": 302,
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "index": 2,
+      "cell": {
+        "row": 0,
+        "col": 2
+      },
+      "key": "SpaceWolves",
+      "atlas_suit_key": "Regalia02",
+      "atlas_parts": [
+        "SealHelm02",
+        "SealBody02",
+        "SealLegs02"
+      ],
+      "theme_zh": "狼",
+      "label_zh": "太空野狼",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#1E2228",
+        "shade": "#485C6F",
+        "mid": "#6686A2",
+        "light": "#94AABE",
+        "trim": "#E0B848",
+        "accent": "#87E4FF"
+      },
+      "landmarks": {
+        "helmet": "Angular wolf-snout visored frost-grey helmet pointing right with two short pointed ear-ridges on top",
+        "pauldrons": "Heavy frost steel-blue-grey pauldrons topped with thick dark charcoal-brown wolf-pelt fur collar and burnished gold rim",
+        "torso": "Ornate steel-grey breastplate with carved geometric gold diamond-knot chest band, fur-trimmed waist belt, compact frost-pelt draped cleanly over backpack",
+        "legs": "Rugged frost-grey greaves with notched gold knee fangs and heavy clawed frost-tread boots",
+        "eyes": "Fierce narrow icy-cyan (#87E4FF) eye slit"
+      },
+      "clean_png": "clean/02.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 134,
+        "waist_y": 248,
+        "ankle_y": 366,
+        "bottom_y": 401
+      },
+      "final_png": "final/02.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          6,
+          6,
+          40,
+          54
+        ],
+        "visible_width": 34,
+        "visible_height": 48,
+        "colors": 13,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 307,
+        "uniform_solid_blocks": 307,
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "index": 3,
+      "cell": {
+        "row": 1,
+        "col": 0
+      },
+      "key": "ImperialFists",
+      "atlas_suit_key": "Regalia03",
+      "atlas_parts": [
+        "SealHelm03",
+        "SealBody03",
+        "SealLegs03"
+      ],
+      "theme_zh": "堡垒",
+      "label_zh": "帝国之拳",
+      "heavy_suit": true,
+      "palette": {
+        "outline": "#1C1610",
+        "shade": "#896A1C",
+        "mid": "#D8A624",
+        "light": "#E4C166",
+        "trim": "#24242C",
+        "accent": "#FFE076"
+      },
+      "landmarks": {
+        "helmet": "Heavy flat-topped crenellated bastion siege-helm with matte dark-iron brow guard and high armored gorget collar",
+        "pauldrons": "Massive boxy stepped ochre-yellow fortress block pauldrons framed in thick matte gunmetal-charcoal bevels",
+        "torso": "Thick slab-sided fortress chest reactor plate with horizontal dark-iron brace bars, reinforced belt, and blocky armored siege generator pack",
+        "legs": "Extra-wide fortified pillar greaves with heavy dark-iron knee shields and massive anchored siege sabatons",
+        "eyes": "Narrow warm amber-gold (#FFE076) visor slit recessed under dark iron brow"
+      },
+      "clean_png": "clean/03.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 134,
+        "waist_y": 254,
+        "ankle_y": 366,
+        "bottom_y": 401
+      },
+      "final_png": "final/03.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          4,
+          6,
+          40,
+          54
+        ],
+        "visible_width": 36,
+        "visible_height": 48,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 336,
+        "uniform_solid_blocks": 336,
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "index": 4,
+      "cell": {
+        "row": 1,
+        "col": 1
+      },
+      "key": "BloodAngels",
+      "atlas_suit_key": "Regalia04",
+      "atlas_parts": [
+        "SealHelm04",
+        "SealBody04",
+        "SealLegs04"
+      ],
+      "theme_zh": "天使",
+      "label_zh": "圣血天使",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#220E14",
+        "shade": "#78161D",
+        "mid": "#B61C24",
+        "light": "#CC6066",
+        "trim": "#EABC4A",
+        "accent": "#FF7642"
+      },
+      "landmarks": {
+        "helmet": "Sculpted golden face-mask crimson helmet topped with compact arched golden sunburst-halo crest close to the crown",
+        "pauldrons": "Swept royal-crimson pauldrons edged in sculpted golden feather-fluting",
+        "torso": "Sculpted ornate crimson-and-gold ribbed breastplate with compact neatly folded gold-tipped thruster feather-vanes tucked closely behind backpack (narrow, never wide wings)",
+        "legs": "Agile sculpted crimson greaves with gold shin ridges and winged-anklet armored boots",
+        "eyes": "Sharp glowing solar-amber (#FF7642) eye slit"
+      },
+      "clean_png": "clean/04.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 134,
+        "waist_y": 254,
+        "ankle_y": 366,
+        "bottom_y": 401
+      },
+      "final_png": "final/04.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          6,
+          4,
+          40,
+          54
+        ],
+        "visible_width": 34,
+        "visible_height": 50,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 316,
+        "uniform_solid_blocks": 316,
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "index": 5,
+      "cell": {
+        "row": 1,
+        "col": 2
+      },
+      "key": "IronHands",
+      "atlas_suit_key": "Regalia05",
+      "atlas_parts": [
+        "SealHelm05",
+        "SealBody05",
+        "SealLegs05"
+      ],
+      "theme_zh": "机仆",
+      "label_zh": "钢铁之手",
+      "heavy_suit": true,
+      "palette": {
+        "outline": "#13151D",
+        "shade": "#272C36",
+        "mid": "#363C48",
+        "light": "#72767F",
+        "trim": "#B6C2D0",
+        "accent": "#66CEFF"
+      },
+      "landmarks": {
+        "helmet": "Cylindrical riveted dark-iron helmet with asymmetric machined-silver bionic monocle-lens housing on near eye and heavy ribbed respirator grille",
+        "pauldrons": "Heavy bolted dark-iron slab pauldrons with brushed silver cog-trimmed rims and compact hydraulic collar struts",
+        "torso": "Ribbed industrial bionic chest casing with exposed silver hydraulic piston-cables across abdomen and compact folded servo-strut backpack (no tall antenna)",
+        "legs": "Mechanical piston-strutted bionic greaves with silver shin rods and clamped industrial stomp-boots",
+        "eyes": "Crisp glowing electric diagnostic sky-blue (#66CEFF) bionic optic lens"
+      },
+      "clean_png": "clean/05.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 134,
+        "waist_y": 254,
+        "ankle_y": 366,
+        "bottom_y": 401
+      },
+      "final_png": "final/05.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          6,
+          6,
+          40,
+          54
+        ],
+        "visible_width": 34,
+        "visible_height": 48,
+        "colors": 9,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 313,
+        "uniform_solid_blocks": 313,
+        "edges": []
+      }
+    },
+    {
+      "id": "06",
+      "index": 6,
+      "cell": {
+        "row": 2,
+        "col": 0
+      },
+      "key": "Ultramarines",
+      "atlas_suit_key": "Regalia06",
+      "atlas_parts": [
+        "SealHelm06",
+        "SealBody06",
+        "SealLegs06"
+      ],
+      "theme_zh": "蓝金老兵",
+      "label_zh": "极限战士",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#0F1A28",
+        "shade": "#1A3C73",
+        "mid": "#2254AA",
+        "light": "#6487C4",
+        "trim": "#E6BA4A",
+        "accent": "#74C6FF"
+      },
+      "landmarks": {
+        "helmet": "Classic rounded cobalt-blue tactical helmet crowned with compact antique-gold and ivory transverse centurion ridge crest",
+        "pauldrons": "Iconic large rounded cobalt pauldrons with thick burnished gold trim and a clean vertical white campaign stripe across near pauldron",
+        "torso": "Sloped cobalt breastplate with clean geometric gold chevron-shield breastplate ornament (original, no eagle), leather-gold utility belt, classic twin-vent blue backpack with short tucked command half-cape behind upper back",
+        "legs": "Fluted cobalt greaves with gold knee trims, short ivory front waist strip, broad armored boots",
+        "eyes": "Crisp glowing sky-cyan (#74C6FF) narrow visor slit"
+      },
+      "clean_png": "clean/06.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 140,
+        "waist_y": 264,
+        "ankle_y": 368,
+        "bottom_y": 401
+      },
+      "final_png": "final/06.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          6,
+          4,
+          40,
+          54
+        ],
+        "visible_width": 34,
+        "visible_height": 50,
+        "colors": 14,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 327,
+        "uniform_solid_blocks": 327,
+        "edges": []
+      }
+    },
+    {
+      "id": "07",
+      "index": 7,
+      "cell": {
+        "row": 2,
+        "col": 1
+      },
+      "key": "Salamanders",
+      "atlas_suit_key": "Regalia07",
+      "atlas_parts": [
+        "SealHelm07",
+        "SealBody07",
+        "SealLegs07"
+      ],
+      "theme_zh": "熔炉",
+      "label_zh": "火蜥蜴",
+      "heavy_suit": true,
+      "palette": {
+        "outline": "#0F2219",
+        "shade": "#1A572C",
+        "mid": "#227E3A",
+        "light": "#64A575",
+        "trim": "#E29628",
+        "accent": "#FF862A"
+      },
+      "landmarks": {
+        "helmet": "Thick anvil-browed emerald heavy helmet with hammered copper jaw furnace vents and compact low-profile crown brazier crest glowing softly ember-orange",
+        "pauldrons": "Heavy layered drake-scale emerald pauldrons framed in thick hammered copper-amber rims",
+        "torso": "Heavy emerald chestplate with recessed molten-orange furnace grate across sternum, copper blacksmith apron-belt, compact twin-brazier forge backpack (no detached fire plumes)",
+        "legs": "Thick anvil-plated emerald greaves with copper knee plates and heavy cinder-proof forge sabatons",
+        "eyes": "Intense glowing molten-orange (#FF862A) narrow eye slit"
+      },
+      "clean_png": "clean/07.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 140,
+        "waist_y": 264,
+        "ankle_y": 368,
+        "bottom_y": 401
+      },
+      "final_png": "final/07.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          6,
+          4,
+          40,
+          54
+        ],
+        "visible_width": 34,
+        "visible_height": 50,
+        "colors": 11,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 324,
+        "uniform_solid_blocks": 324,
+        "edges": []
+      }
+    },
+    {
+      "id": "08",
+      "index": 8,
+      "cell": {
+        "row": 2,
+        "col": 2
+      },
+      "key": "RavenGuard",
+      "atlas_suit_key": "Regalia08",
+      "atlas_parts": [
+        "SealHelm08",
+        "SealBody08",
+        "SealLegs08"
+      ],
+      "theme_zh": "暗鸦",
+      "label_zh": "暗鸦守卫",
+      "heavy_suit": false,
+      "palette": {
+        "outline": "#101119",
+        "shade": "#1E212C",
+        "mid": "#282C3A",
+        "light": "#686B75",
+        "trim": "#C0C8D8",
+        "accent": "#8E86F5"
+      },
+      "landmarks": {
+        "helmet": "Sleek elongated conical raven-beak stealth helmet pointing cleanly right with crisp pale-silver ridge highlight",
+        "pauldrons": "Compact low-profile matte-black recon pauldrons with pale silver-ash layered feather-edge trim",
+        "torso": "Streamlined tactical matte-black flak-plate chest with silver harness straps and waist pouches, compact stealth jump-pack with short tattered charcoal shadow-scarf tucked behind upper back clear of legs",
+        "legs": "Lean agile matte-black stealth greaves with pale silver knee accents and quiet curved recon boots",
+        "eyes": "Sharp spectral violet-lavender (#8E86F5) narrow eye slit along beak brow"
+      },
+      "clean_png": "clean/08.png",
+      "clean_size": [
+        418,
+        418
+      ],
+      "clean_lines": {
+        "neck_y": 140,
+        "waist_y": 264,
+        "ankle_y": 368,
+        "bottom_y": 401
+      },
+      "final_png": "final/08.png",
+      "final_size": [
+        48,
+        56
+      ],
+      "final_lines": {
+        "neck_y": 20,
+        "waist_y": 34,
+        "ankle_y": 48,
+        "bottom_y": 53,
+        "feet_baseline_edge": 54
+      },
+      "final_qc": {
+        "strict_2x2_passed": true,
+        "bbox": [
+          4,
+          6,
+          40,
+          54
+        ],
+        "visible_width": 36,
+        "visible_height": 48,
+        "colors": 10,
+        "partial_alpha": 0,
+        "mixed_blocks": 0,
+        "solid_blocks": 311,
+        "uniform_solid_blocks": 311,
+        "edges": []
+      }
+    }
+  ]
+}

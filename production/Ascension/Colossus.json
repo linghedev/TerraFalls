@@ -1,0 +1,342 @@
+{
+  "Ascension.Colossus.Title": {
+    "zh": "巨像泰坦",
+    "en": "Siege Colossus"
+  },
+  "Ascension.Colossus.StageName0": {
+    "zh": "双足腿架与液压基座",
+    "en": "Articulated Leg Struts"
+  },
+  "Ascension.Colossus.StageName1": {
+    "zh": "等离子反应炉与装甲躯干",
+    "en": "Reactor Core & Torso Hull"
+  },
+  "Ascension.Colossus.StageName2": {
+    "zh": "超重型等离子炮与攻城光矛阵列",
+    "en": "Superheavy Ordnance Arrays"
+  },
+  "Ascension.Colossus.StageName3": {
+    "zh": "指挥舰首与神经联接总装",
+    "en": "Command Prow & Commissioning"
+  },
+  "Ascension.Colossus.MatCeramite": {
+    "zh": "陶钢锭",
+    "en": "Ceramite Bar"
+  },
+  "Ascension.Colossus.MatIron": {
+    "zh": "铁/铅锭",
+    "en": "Iron/Lead Bar"
+  },
+  "Ascension.Colossus.MatWire": {
+    "zh": "电线",
+    "en": "Wire"
+  },
+  "Ascension.Colossus.MatNecro": {
+    "zh": "活体金属片",
+    "en": "Necrodermis Shard"
+  },
+  "Ascension.Colossus.MatHallowed": {
+    "zh": "神圣锭",
+    "en": "Hallowed Bar"
+  },
+  "Ascension.Colossus.MatRiftSeal": {
+    "zh": "裂隙印记",
+    "en": "Rift Seal"
+  },
+  "Ascension.Colossus.MatChitin": {
+    "zh": "异虫甲壳",
+    "en": "Tyranid Chitin"
+  },
+  "Ascension.Colossus.MatSynapse": {
+    "zh": "虫巢突触",
+    "en": "Hive Synapse"
+  },
+  "Ascension.Colossus.MatSigil": {
+    "zh": "王朝印章",
+    "en": "Dynasty Sigil"
+  },
+  "Ascension.Colossus.MatCog": {
+    "zh": "齿轮",
+    "en": "Cog"
+  },
+  "Ascension.Colossus.MatWarp": {
+    "zh": "亚空间精华",
+    "en": "Warp Essence"
+  },
+  "Ascension.Colossus.MatFang": {
+    "zh": "暴君尖牙",
+    "en": "Tyrant Fang"
+  },
+  "Ascension.Colossus.MatCrown": {
+    "zh": "王冠碎片",
+    "en": "Crown Shard"
+  },
+  "Ascension.Colossus.MatChlorophyte": {
+    "zh": "叶绿锭",
+    "en": "Chlorophyte Bar"
+  },
+  "Ascension.Colossus.StatusNeedMat": {
+    "zh": "船坞阶段 {0}/{1}（{2}）：需投入材料",
+    "en": "Drydock Stage {0}/{1} ({2}): Invest Materials"
+  },
+  "Ascension.Colossus.StatusTask": {
+    "zh": "船坞阶段 {0}/{1}（{2}）：生产进度 {3}%",
+    "en": "Drydock Stage {0}/{1} ({2}): Production {3}%"
+  },
+  "Ascension.Colossus.StatusPiloted": {
+    "zh": "巨像泰坦出击中（驾驶：{0} · 装甲 {1}% · 燃料 {2}%）",
+    "en": "Siege Colossus Active (Pilot: {0} · Hull {1}% · Fuel {2}%)"
+  },
+  "Ascension.Colossus.StatusStationed": {
+    "zh": "巨像泰坦驻场警戒中（装甲 {0}% · 燃料 {1}%）",
+    "en": "Siege Colossus Stationed (Hull {0}% · Fuel {1}%)"
+  },
+  "Ascension.Colossus.StatusRefit": {
+    "zh": "巨像泰坦整备中（剩余 {0} 秒）",
+    "en": "Siege Colossus Refitting ({0}s)"
+  },
+  "Ascension.Colossus.StatusReady": {
+    "zh": "巨像泰坦待命（装甲 {0}% · 燃料 {1}%）",
+    "en": "Siege Colossus Ready (Hull {0}% · Fuel {1}%)"
+  },
+  "Ascension.Colossus.StatusLine": {
+    "zh": "[巨像生产线] {0}",
+    "en": "[Colossus Line] {0}"
+  },
+  "Ascension.Colossus.NeedClean": {
+    "zh": "当前状态无法操作巨像泰坦生产线或机甲。",
+    "en": "You must be alive and outside practice mode to operate the Colossus."
+  },
+  "Ascension.Colossus.AlreadyBuilt": {
+    "zh": "巨像泰坦总装已竣工，可随时部署出击。",
+    "en": "The Siege Colossus is already commissioned and ready for deployment."
+  },
+  "Ascension.Colossus.NeedFactory": {
+    "zh": "请前往机械工厂的泰坦船坞附近再操作。",
+    "en": "Move near the Titan drydock gantry at The Works first."
+  },
+  "Ascension.Colossus.StageAlreadyInvested": {
+    "zh": "当前阶段材料已投入完成，生产任务进度：{0}%。",
+    "en": "Stage materials already invested. Production task progress: {0}%."
+  },
+  "Ascension.Colossus.MissingMaterials": {
+    "zh": "材料不足，当前阶段需要：{0}。",
+    "en": "Insufficient materials. Current stage requires: {0}."
+  },
+  "Ascension.Colossus.Invested": {
+    "zh": "{0} 向泰坦船坞投入了阶段 {1}（{2}）材料，工业总装线已启动！",
+    "en": "{0} delivered Stage {1} ({2}) materials to the Titan drydock. Fabrication started!"
+  },
+  "Ascension.Colossus.NeedInvestFirst": {
+    "zh": "请先投入本阶段材料：{0}。",
+    "en": "Invest this stage's materials first: {0}."
+  },
+  "Ascension.Colossus.CycleStarted": {
+    "zh": "龙门吊机启动：阶段 {0}（{1}）加工与校准进行中。",
+    "en": "Gantry cranes engaged: Stage {0} ({1}) fabrication in progress."
+  },
+  "Ascension.Colossus.CycleBoost": {
+    "zh": "工业压机过载推进：当前生产进度 {0}%。",
+    "en": "Forge press boosted: production progress {0}%."
+  },
+  "Ascension.Colossus.StageDone": {
+    "zh": "泰坦生产线阶段 {0}（{1}）装配完成！",
+    "en": "Titan production Stage {0} ({1}) assembly complete!"
+  },
+  "Ascension.Colossus.Built": {
+    "zh": "巨像泰坦正式竣工下线！船坞锁扣已释放，可部署投入首领战！",
+    "en": "The Siege Colossus is commissioned! Drydock clamps released—ready for boss deployment!"
+  },
+  "Ascension.Colossus.NotBuiltYet": {
+    "zh": "巨像泰坦尚未完成总装，请先在机械工厂完成全部 4 阶段建造。",
+    "en": "The Siege Colossus is not built yet. Complete all 4 stages at The Works first."
+  },
+  "Ascension.Colossus.AlreadyHasRelay": {
+    "zh": "你已持有巨像控制信标。",
+    "en": "You already carry a Colossus Control Relay."
+  },
+  "Ascension.Colossus.RelayGranted": {
+    "zh": "已领取巨像控制信标（左键部署/登机，右键撤回）。",
+    "en": "Received Colossus Control Relay (LMB: Deploy/Board, RMB: Withdraw)."
+  },
+  "Ascension.Colossus.WalkerConflict": {
+    "zh": "请先退出无畏或骑士机甲，不能同时驾驭两台重装步行机。",
+    "en": "Exit your Dreadnought or Knight walker before deploying the Siege Colossus."
+  },
+  "Ascension.Colossus.Occupied": {
+    "zh": "巨像泰坦正由 {0} 驾驶中。",
+    "en": "The Siege Colossus is currently piloted by {0}."
+  },
+  "Ascension.Colossus.DismountFirst": {
+    "zh": "请先离开当前坐骑再登机或部署巨像泰坦。",
+    "en": "Dismount your current mount before deploying or boarding the Colossus."
+  },
+  "Ascension.Colossus.NoSpace": {
+    "zh": "当前位置上方或周边空间不足，无法空投巨像泰坦。",
+    "en": "Insufficient clearance here to drop or mount the Siege Colossus."
+  },
+  "Ascension.Colossus.LowReserve": {
+    "zh": "驻场巨像装甲或燃料过低，请先撤回船坞整备。",
+    "en": "Stationed Colossus hull or fuel too low—withdraw to drydock for refit."
+  },
+  "Ascension.Colossus.Boarded": {
+    "zh": "已接管驻场巨像泰坦驾驶舱。",
+    "en": "Boarded the stationed Siege Colossus cockpit."
+  },
+  "Ascension.Colossus.Refitting": {
+    "zh": "巨像泰坦正在船坞整备修复，还需 {0} 秒。",
+    "en": "Siege Colossus is refitting in drydock ({0}s remaining)."
+  },
+  "Ascension.Colossus.Deploying": {
+    "zh": "{0} 正在空投部署巨像泰坦！",
+    "en": "{0} is deploying the Siege Colossus!"
+  },
+  "Ascension.Colossus.AlreadyDocked": {
+    "zh": "巨像泰坦当前已停泊在机械工厂船坞。",
+    "en": "The Siege Colossus is already docked at The Works."
+  },
+  "Ascension.Colossus.OnlyPilotWithdraw": {
+    "zh": "只有当前驾驶员才能撤回正在驾驶的巨像泰坦。",
+    "en": "Only the active pilot can withdraw a piloted Colossus."
+  },
+  "Ascension.Colossus.Stationed": {
+    "zh": "{0} 已将巨像泰坦驻场警戒，自动火力网启动。",
+    "en": "{0} stationed the Siege Colossus in autonomous overwatch mode."
+  },
+  "Ascension.Colossus.Withdrawn": {
+    "zh": "巨像泰坦已撤回机械工厂船坞进行修复与补给。",
+    "en": "Siege Colossus withdrawn to The Works drydock for repair and refuel."
+  },
+  "Ascension.Colossus.EmergencyWithdraw": {
+    "zh": "巨像泰坦能源或装甲告急，已执行紧急安全撤离！",
+    "en": "Colossus hull or fuel critical—emergency fail-safe withdrawal executed!"
+  },
+  "Ascension.Colossus.LowFuel": {
+    "zh": "警告：巨像反应炉燃料偏低，请适时撤回补给。",
+    "en": "Warning: Colossus reactor fuel low—withdraw to refuel soon."
+  },
+  "Ascension.Colossus.Overheat": {
+    "zh": "热负荷过载！背部散热塔强制泄压中。",
+    "en": "Thermal overload! Dorsal stacks forced-venting."
+  },
+  "Ascension.Colossus.NeedDockedForRefit": {
+    "zh": "请先将巨像泰坦撤回机械工厂船坞后再执行快速整备。",
+    "en": "Withdraw the Colossus to The Works drydock before running an instant refit."
+  },
+  "Ascension.Colossus.AlreadyFull": {
+    "zh": "巨像泰坦装甲、燃料与整备均已满状态。",
+    "en": "Colossus hull, fuel, and readiness are already at maximum."
+  },
+  "Ascension.Colossus.NeedRefitBars": {
+    "zh": "快速整备需要 2 个陶钢锭。",
+    "en": "Instant drydock refit requires 2 Ceramite Bars."
+  },
+  "Ascension.Colossus.RefitDone": {
+    "zh": "船坞快速整备完成：装甲与燃料已恢复至 100%！",
+    "en": "Drydock refit complete: Hull and Fuel restored to 100%!"
+  },
+  "Ascension.Colossus.FactoryHeader": {
+    "zh": "泰坦生产线 {0}/{1} · {2}",
+    "en": "Titan Line {0}/{1} · {2}"
+  },
+  "Ascension.Colossus.TaskProgressLine": {
+    "zh": "总装与校准任务：{0}%（可在船坞加工或击杀强敌推进）",
+    "en": "Assembly & Calibration: {0}% (fabricate here or slay foes)"
+  },
+  "Ascension.Colossus.StationedBar": {
+    "zh": "驻场巨像 · 装甲 {0}% · 燃料 {1}%",
+    "en": "Stationed Colossus · Hull {0}% · Fuel {1}%"
+  },
+  "Ascension.Colossus.HudDrop": {
+    "zh": "空投中",
+    "en": "DROP"
+  },
+  "Ascension.Colossus.HudVent": {
+    "zh": "强制散热",
+    "en": "VENTING"
+  },
+  "Ascension.Colossus.HudLock": {
+    "zh": "光矛蓄能",
+    "en": "SIEGE LOCK"
+  },
+  "Ascension.Colossus.HudFiring": {
+    "zh": "攻城齐射",
+    "en": "SIEGE FIRE"
+  },
+  "Ascension.Colossus.HudOverclock": {
+    "zh": "超频炙热",
+    "en": "OVERCLOCK"
+  },
+  "Ascension.Colossus.HudSiegeReady": {
+    "zh": "光矛就绪",
+    "en": "SIEGE READY"
+  },
+  "Ascension.Colossus.HudHull": {
+    "zh": "装甲 {0}%",
+    "en": "HULL {0}%"
+  },
+  "Ascension.Colossus.HudFuel": {
+    "zh": "燃料 {0}%",
+    "en": "FUEL {0}%"
+  },
+  "Ascension.Colossus.HudWeapons": {
+    "zh": "左键等离子炮 · 右键攻城光矛 · 坐骑键驻场",
+    "en": "LMB Plasma · RMB Siege · Mount Station"
+  },
+  "Ascension.Colossus.BtnStation": {
+    "zh": "驻场",
+    "en": "STATION"
+  },
+  "Ascension.Colossus.BtnWithdraw": {
+    "zh": "撤回",
+    "en": "WITHDRAW"
+  },
+  "Ascension.Colossus.BtnInvest": {
+    "zh": "投入材料",
+    "en": "INVEST"
+  },
+  "Ascension.Colossus.BtnFabricate": {
+    "zh": "启动加工",
+    "en": "FABRICATE"
+  },
+  "Ascension.Colossus.BtnBoost": {
+    "zh": "加速压制",
+    "en": "BOOST"
+  },
+  "Ascension.Colossus.BtnBoard": {
+    "zh": "登机",
+    "en": "BOARD"
+  },
+  "Ascension.Colossus.BtnRefit": {
+    "zh": "陶钢快速整备 (x2)",
+    "en": "QUICK REFIT (2 Ceramite)"
+  },
+  "Items.ColossusControlRelay.DisplayName": {
+    "zh": "巨像控制信标",
+    "en": "Colossus Control Relay"
+  },
+  "Items.ColossusControlRelay.Tooltip": {
+    "zh": "左键：部署 / 登机 / 召回巨像泰坦\n右键：撤回驻场巨像，或在机械工厂船坞推进总装\n驾驶中：左键重型等离子炮，右键肩载攻城光矛，坐骑键驻场（下+坐骑键撤回）",
+    "en": "LMB: Deploy, board, or recall the Siege Colossus\nRMB: Withdraw Colossus, or advance drydock assembly at The Works\nPiloting: LMB Plasma-Rail, RMB Quake-Lance Siege Strike, Mount key Stations (Down+Mount Withdraws)"
+  },
+  "Buffs.ColossusLink.DisplayName": {
+    "zh": "巨像神经联接",
+    "en": "Colossus Neural Link"
+  },
+  "Buffs.ColossusLink.Description": {
+    "zh": "正在驾驭重型攻城巨像：厚重装甲分担 40% 首领伤害并免疫击退与摔伤",
+    "en": "Piloting the Siege Colossus: carapace absorbs 40% incoming damage with knockback and fall immunity"
+  },
+  "Projectiles.ColossusPlasmaShell.DisplayName": {
+    "zh": "巨像等离子磁轨弹",
+    "en": "Colossus Plasma-Rail Shell"
+  },
+  "Projectiles.ColossusSiegeBeam.DisplayName": {
+    "zh": "巨像攻城震地光矛",
+    "en": "Colossus Quake-Lance Beam"
+  },
+  "Projectiles.ColossusShockwave.DisplayName": {
+    "zh": "巨像震荡冲击波",
+    "en": "Colossus Seismic Shockwave"
+  }
+}

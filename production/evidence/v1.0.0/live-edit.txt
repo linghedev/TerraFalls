@@ -1,0 +1,11 @@
+
+[dotnet watch]
+dotnet watch 🔥 Hot reload enabled. For a list of supported edits, see https://aka.ms/dotnet/hot-reload.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types.
+Could not load type 'OptionValue' from assembly 'Steamworks.NET, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' because it contains an object field at offset 0 that is incorrectly aligned or overlapped by a non-object field.
+   at System.Reflection.Metadata.RuntimeTypeMetadataUpdateHandler.ClearCache(Type[] types)
+dotnet watch 🔥 Hot reload of changes succeeded.
+[05:03:49.969] [Main Thread/INFO] [Warhammer40kMod]: 40K hot reload applied
+
+[verdict]
+{"passed":true,"reason":"Straight control, three paired hits, pink split, primary fire and cleanup","ticks":870}

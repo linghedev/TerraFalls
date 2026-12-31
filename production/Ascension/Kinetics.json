@@ -1,0 +1,10 @@
+{
+  "Ascension.Kinetics.Title": {
+    "zh": "战场动态与轮廓表现",
+    "en": "Combat Kinetics & Articulated Silhouettes"
+  },
+  "Ascension.Kinetics.Summary": {
+    "zh": "为 17 种常规敌人与 6 位统帅补全像素对齐装甲部件、起手预警、受击破甲与分族死亡动画。",
+    "en": "Adds pose-aligned pixel parts, attack anticipation tells, armor-break reactions, and species-distinct animated deaths for all 17 regular enemies and 6 commanders."
+  }
+}

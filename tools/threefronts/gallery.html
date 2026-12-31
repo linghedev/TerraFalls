@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>泰拉沦陷 · 三线战役实机图集</title>
+<style>
+:root{--line:#353e4e;--paper:#f6f0df;--dim:#a6b2c4;--tone:#d9b8ff;--gold:#e2b968;--iron:#1e2531;--bg:#10141c;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--paper);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;min-width:280px}button{color:inherit;font:inherit;border:0;padding:0;cursor:pointer;background:none}
+button:focus-visible{outline:2px solid var(--tone);outline-offset:3px}button:hover{color:white}
+main{width:min(100% - 48px,1312px);margin:0 auto;padding:24px 0}
+header,.brand,.line,nav,.shotbar,.tools,.detail,footer,.dialogTools{display:flex;align-items:center}
+header,.shotbar,footer,.dialogTools{justify-content:space-between;gap:16px}
+header{margin:0 0 22px;flex-wrap:wrap}
+.brand{gap:14px}
+.mark{width:38px;height:43px;color:var(--gold);flex-shrink:0}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2vw,29px);line-height:1.3;letter-spacing:.09em;font-weight:800}
+small,.mono,.counter,.index{font-family:"SFMono-Regular",Consolas,monospace;font-variant-numeric:tabular-nums}
+small{font-size:10px;letter-spacing:.21em;color:var(--gold)}
+nav{gap:5px;flex-wrap:wrap}
+nav button,.tools button,.dialogTools button,.arrow{border:1px solid var(--line);border-radius:4px;background:#181e29;min-height:40px;padding:0 14px;font-size:14px;color:var(--dim);font-weight:600}
+nav button:hover,.tools button:hover,.dialogTools button:hover,.arrow:hover{background:var(--iron);border-color:#63718b}
+nav button[aria-pressed=true]{color:var(--tone);border-color:var(--tone);background:#242937}
+nav b{font:700 12px monospace;margin-right:8px}
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) 216px;align-items:stretch;gap:16px}
+.stage{min-width:0}
+#full{position:relative;display:block;width:100%;overflow:hidden;background:#05070a;cursor:zoom-in;aspect-ratio:16/9;border-radius:4px}
+img{display:block;image-rendering:pixelated}#picture{width:100%;height:100%;object-fit:contain}
+.shotbar{margin-top:14px}
+.tools{gap:6px;flex-shrink:0}
+.tools button{text-align:center}
+.arrow{font-size:21px;padding:0;width:41px;line-height:1}
+.counter{color:var(--tone);font-size:12px;font-weight:bold;white-space:nowrap;letter-spacing:.04em}
+.line{gap:14px}h2{font-size:clamp(18px,1.8vw,23px);line-height:1.3;font-weight:650}
+.detail{padding:9px 0 0}
+#tip{color:#c0cada;line-height:1.75;font-size:15px;max-width:56em}
+aside{min-height:0;position:relative}
+#roll{position:absolute;inset:0;overflow-y:auto;display:flex;flex-direction:column;gap:6px;padding:3px 6px 9px 3px;scrollbar-color:#556176 transparent;scrollbar-width:thin}
+.frame{display:flex;gap:10px;flex-shrink:0;padding:6px;border:1px solid transparent;align-items:center;text-align:left;color:var(--dim);border-radius:4px}
+.frame:hover{background:var(--iron)}
+.frame img{width:88px;aspect-ratio:16/9;object-fit:contain;border-radius:2px;background:black;flex-shrink:0}
+.frame[aria-current=true]{color:var(--paper);border-color:var(--tone);background:#232835}
+.frame[aria-current=true] .index{color:var(--tone)}
+.fname{font-size:12px;font-weight:550;line-height:1.45}.index{font-size:10px;display:block;margin-bottom:3px;color:#8995ad}
+footer{flex-wrap:wrap;border-top:1px solid var(--line);margin-top:22px;padding:14px 0 0;font-size:12px;line-height:1.65;color:var(--dim)}
+footer p{max-width:65em}
+footer span{white-space:nowrap;color:#8592a6;font-size:11px}
+dialog{width:100%;max-width:100%;height:100%;max-height:100%;background:#05070a;border:0;margin:0;padding:8px;color:var(--paper)}
+dialog[open]{display:flex;flex-direction:column;gap:10px}dialog::backdrop{background:#05070a}
+.dialogTools{padding:0 4px}
+.dialogTools button{padding:0 10px}
+#large{cursor:zoom-out;flex:1 1 0;min-height:0;min-width:0;display:flex;align-items:center;justify-content:center;overflow:auto}
+#expanded{max-width:100%;max-height:100%;width:1280px;object-fit:contain}
+@media(max-width:960px){
+main{width:calc(100% - 32px);padding:16px 0}header{gap:16px;margin-bottom:14px}
+.viewer{grid-template-columns:1fr;gap:15px}
+aside{min-width:0}#roll{position:static;flex-direction:row;overflow:auto;padding:3px 2px 10px}
+.frame{width:126px;align-items:start;flex-direction:column;gap:5px}.frame img{width:100%}.index{display:inline;margin:0 6px 0 0}
+footer{gap:6px;margin-top:7px}.mark{width:32px;height:38px}
+}
+@media(max-width:650px){
+main{width:calc(100% - 24px);padding:13px 0}nav{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+nav button{padding:0 4px;font-size:13px;min-height:36px}
+.shotbar{gap:6px;margin-top:12px}.tools{gap:4px}.tools button{padding:0 8px}
+.line{gap:4px;flex-direction:column;align-items:flex-start}.counter{font-size:11px}#tip{font-size:14px}
+#zoom{display:none}.dialogTools{font-size:13px}.dialogTools button{min-height:38px;padding:0 7px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<svg aria-hidden="true" class="mark" viewBox="0 0 40 44" fill="currentColor" shape-rendering="crispEdges">
+<path fill-rule="evenodd" d="M2 2H38V28H34V32H30V36H26V40H22V42H18V40H14V36H10V32H6V28H2ZM5 5V26H9V30H13V34H17V37H23V34H27V30H31V26H35V5Z"/>
+<path d="M18 9H22V31H18ZM9 10H14V24H12V21H9ZM26 10H31V21H28V24H26Z"/></svg>
+<div><small>TERRA FALLS &nbsp;/&nbsp; @@VERSION@@</small><h1>泰拉沦陷 · 三线战役</h1></div>
+</div>
+<nav aria-label="切换章节"></nav>
+</header>
+<div class="viewer">
+<section class="stage" aria-label="实机画面">
+<button id="full" aria-label="放大当前实机画面"><img id="picture" alt=""></button>
+<div class="shotbar">
+<div class="line" aria-live="polite" aria-atomic="true"><span class="counter" id="count"></span><h2 id="name"></h2></div>
+<div class="tools"><button class="arrow prev" aria-label="上一张" title="上一张（左方向键）">←</button><button class="arrow next" aria-label="下一张" title="下一张（右方向键）">→</button><button id="zoom">放大</button></div>
+</div>
+<div class="detail"><p id="tip"></p></div>
+</section>
+<aside aria-label="本章缩略图"><div id="roll"></div></aside>
+</div>
+<footer><p><b id="total"></b> 张 1280 × 720 实机原图。「实战」使用预设后期装备、自动瞄准与走位，保留正常伤害。其他测试会用到免伤和加速击杀。用 ← → 翻页，按 Esc 退出放大。</p><span class="mono">BUILD / @@FINGERPRINT@@</span></footer>
+</main>
+<dialog id="viewer" aria-label="查看大图">
+<div class="dialogTools"><strong id="dialogTitle"></strong><div class="tools"><button class="arrow prev" aria-label="上一张">←</button><button class="arrow next" aria-label="下一张">→</button><button id="close">关闭</button></div></div>
+<button id="large" aria-label="关闭大图"><img id="expanded" alt=""></button>
+</dialog>
+<script>
+"use strict";
+const shots=@@CAPTURES@@;
+const png=@@PNGS@@;
+const groups={A:["亚空间降临","#d7b7ff"],B:["帝皇之怒","#f1c579"],C:["虫巢降临","#ffaa89"],UI:["战地手册","#90d6ed"]};
+const $=s=>document.querySelector(s);
+const fmt=n=>String(n).padStart(2,"0");
+const roll=$("#roll"), dialog=$("#viewer");
+let section="", selection=-1;
+$("#total").textContent=shots.length;
+for(const [id,[title]] of Object.entries(groups)){
+ const b=document.createElement("button");
+ b.dataset.section=id;
+ const letter=document.createElement("b"); letter.textContent=id;
+ b.append(letter,document.createTextNode(title));
+ b.onclick=()=>select(shots.findIndex(s=>s.group===id));
+ $("nav").append(b);
+}
+function reveal(btn){
+ const r=roll.getBoundingClientRect(),p=btn.getBoundingClientRect();
+ if(roll.scrollWidth>roll.clientWidth){
+   if(p.left<r.left||p.right>r.right)roll.scrollLeft+=p.left-r.left-(r.width-p.width)/2;
+ }else if(p.top<r.top||p.bottom>r.bottom){
+   roll.scrollTop+=p.top-r.top-(r.height-p.height)/2;
+ }
+}
+function switchTab(group){
+ section=group;
+ document.documentElement.style.setProperty("--tone",groups[group][1]);
+ for(const b of $("nav").children)b.setAttribute("aria-pressed",String(b.dataset.section===group));
+ roll.replaceChildren();
+ let n=0;
+ shots.forEach((item,i)=>{
+   if(item.group!==group)return;
+   const b=document.createElement("button");b.className="frame"; b.dataset.index=i;
+   const img=document.createElement("img");img.alt="";img.src=png[i];
+   const name=document.createElement("span");name.className="fname";
+   const no=document.createElement("span");no.className="index";no.textContent=fmt(++n);
+   name.append(no,document.createTextNode(item.title));
+   b.append(img,name);b.onclick=()=>select(i);roll.append(b);
+ });
+ roll.scrollTop=roll.scrollLeft=0;
+}
+function select(index){
+ selection=(index+shots.length)%shots.length;
+ const s=shots[selection];
+ if(section!==s.group)switchTab(s.group);
+ const list=Array.from(roll.children);
+ const num=list.findIndex(b=>Number(b.dataset.index)===selection);
+ list.forEach((b,i)=>b.setAttribute("aria-current",String(i===num)));
+ $("#name").textContent=s.title;
+ $("#count").textContent=section+" / "+fmt(num+1)+" · "+fmt(list.length);
+ $("#tip").textContent=s.tip;
+ $("#dialogTitle").textContent=s.title;
+ for(const id of ["#picture","#expanded"]){
+   $(id).alt=s.title+"，"+s.tip;
+   $(id).src=png[selection];
+ }
+ reveal(list[num]);
+}
+for(const b of document.querySelectorAll(".prev"))b.onclick=()=>select(selection-1);
+for(const b of document.querySelectorAll(".next"))b.onclick=()=>select(selection+1);
+$("#zoom").onclick=$("#full").onclick=()=>dialog.showModal();
+$("#large").onclick=$("#close").onclick=()=>dialog.close();
+document.addEventListener("keydown",ev=>{
+ if(ev.metaKey||ev.ctrlKey||ev.altKey)return;
+ if(ev.key==="ArrowLeft"||ev.key==="ArrowRight"){
+   ev.preventDefault();select(selection+(ev.key==="ArrowLeft"?-1:1));
+ }
+});
+select(shots.findIndex(s=>s.key==="natural_a_eye"));
+</script>
+</body>
+</html>

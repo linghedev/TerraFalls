@@ -1,0 +1,242 @@
+{
+  "Keybinds.WarAtlas.DisplayName": {
+    "zh": "战区星图",
+    "en": "War Atlas"
+  },
+  "Configs.ExpeditionPolicy.DisplayName": {
+    "zh": "战区施工许可",
+    "en": "Construction permits"
+  },
+  "Configs.ExpeditionPolicy.AllowLegacyConstruction.Label": {
+    "zh": "允许在联机旧世界补建地标",
+    "en": "Allow landmark construction in existing multiplayer worlds"
+  },
+  "Configs.ExpeditionPolicy.AllowLegacyConstruction.Tooltip": {
+    "zh": "开启后，玩家可以在空地补建缺失的地标。完成后可关闭。",
+    "en": "Allow players to add missing landmarks on vacant sites. This can be switched off after building."
+  },
+  "Ascension.Core.Command": {
+    "zh": "打开战区星图，查看战役、势力与装备",
+    "en": "Open the War Atlas for campaigns, factions and gear"
+  },
+  "Ascension.Core.Welcome": {
+    "zh": "[{0}] 战区星图   /tf    ·    /wh40k guide 战地手册",
+    "en": "[{0}] War Atlas  /tf   ·   Field Manual  /wh40k guide"
+  },
+  "Ascension.Core.Total": {
+    "zh": "已完成 {0}/34 个试炼、{1}/26 项战区目标",
+    "en": "{0}/34 trials and {1}/26 theatre objectives complete"
+  },
+  "Ascension.Core.EndDrill": {
+    "zh": "结束演练并关闭无敌、调试飞行、锁时与全解锁，待辅助冷却后再出征。",
+    "en": "End drills and turn off invulnerability, test flight, frozen time and debug unlocks. Let the assist timer expire."
+  },
+  "Ascension.Core.TravelBlocked": {
+    "zh": "请先结束战斗，关闭对话与箱子，收起坐骑和钩爪。传送后稍候即可再次出发。",
+    "en": "Wait for combat and transit to end. Close dialogue and chests, dismount, release hooks and turn off PvP."
+  },
+  "Ascension.Core.NoReturn": {
+    "zh": "本次出行没有返程点。",
+    "en": "No departure point is saved for this trip."
+  },
+  "Ascension.Core.Unsafe": {
+    "zh": "着陆区已被挡住，请从附近据点进入。",
+    "en": "The landing zone is blocked. Travel to a nearby post."
+  },
+  "Ascension.Core.Missing": {
+    "zh": "未发现此地标。旧世界可从星图的地标页补建。",
+    "en": "Landmark absent. In an existing world, build it on the Sites page."
+  },
+  "Ascension.Core.Locked": {
+    "zh": "联机旧世界需由服主在战区施工许可中开启补建。",
+    "en": "The host must enable construction permits for this multiplayer world."
+  },
+  "Ascension.Core.Seal": {
+    "zh": "试炼通过，已授予 {0} 和配套护甲。可在帝国铸造台补造。",
+    "en": "Trial cleared. You receive {0} and matching armor. Reforge lost pieces at an Imperial Forge."
+  },
+  "Ascension.Core.AllFour": {
+    "zh": "四重神域已经瓦解。所有防线收到同一条讯息——天亮了。",
+    "en": "All four domains fall silent. A single message reaches every line. Dawn has broken."
+  },
+  "Ascension.Core.Refit0": {
+    "zh": "通过暗黑天使的势力试炼",
+    "en": "Complete the trial of the Dark Angels"
+  },
+  "Ascension.Core.Refit1": {
+    "zh": "通过白色疤痕的势力试炼",
+    "en": "Complete the trial of the White Scars"
+  },
+  "Ascension.Core.Refit2": {
+    "zh": "通过太空野狼的势力试炼",
+    "en": "Complete the trial of the Space Wolves"
+  },
+  "Ascension.Core.Refit3": {
+    "zh": "通过帝国之拳的势力试炼",
+    "en": "Complete the trial of the Imperial Fists"
+  },
+  "Ascension.Core.Refit4": {
+    "zh": "通过圣血天使的势力试炼",
+    "en": "Complete the trial of the Blood Angels"
+  },
+  "Ascension.Core.Refit5": {
+    "zh": "通过钢铁之手的势力试炼",
+    "en": "Complete the trial of the Iron Hands"
+  },
+  "Ascension.Core.Refit6": {
+    "zh": "通过极限战士的势力试炼",
+    "en": "Complete the trial of the Ultramarines"
+  },
+  "Ascension.Core.Refit7": {
+    "zh": "通过火蜥蜴的势力试炼",
+    "en": "Complete the trial of the Salamanders"
+  },
+  "Ascension.Core.Refit8": {
+    "zh": "通过暗鸦守卫的势力试炼",
+    "en": "Complete the trial of the Raven Guard"
+  },
+  "Ascension.Core.Refit9": {
+    "zh": "通过帝皇之子的势力试炼",
+    "en": "Complete the trial of the Emperor's Children"
+  },
+  "Ascension.Core.Refit10": {
+    "zh": "通过钢铁勇士的势力试炼",
+    "en": "Complete the trial of the Iron Warriors"
+  },
+  "Ascension.Core.Refit11": {
+    "zh": "通过午夜领主的势力试炼",
+    "en": "Complete the trial of the Night Lords"
+  },
+  "Ascension.Core.Refit12": {
+    "zh": "通过吞世者的势力试炼",
+    "en": "Complete the trial of the World Eaters"
+  },
+  "Ascension.Core.Refit13": {
+    "zh": "通过死亡守卫的势力试炼",
+    "en": "Complete the trial of the Death Guard"
+  },
+  "Ascension.Core.Refit14": {
+    "zh": "通过千子的势力试炼",
+    "en": "Complete the trial of the Thousand Sons"
+  },
+  "Ascension.Core.Refit15": {
+    "zh": "通过荷鲁斯之子的势力试炼",
+    "en": "Complete the trial of the Sons of Horus"
+  },
+  "Ascension.Core.Refit16": {
+    "zh": "通过怀言者的势力试炼",
+    "en": "Complete the trial of the Word Bearers"
+  },
+  "Ascension.Core.Refit17": {
+    "zh": "通过阿尔法军团的势力试炼",
+    "en": "Complete the trial of the Alpha Legion"
+  },
+  "Ascension.Core.Refit18": {
+    "zh": "通过黑色圣堂的势力试炼",
+    "en": "Complete the trial of the Black Templars"
+  },
+  "Ascension.Core.Refit19": {
+    "zh": "通过灰骑士的势力试炼",
+    "en": "Complete the trial of the Grey Knights"
+  },
+  "Ascension.Core.Refit20": {
+    "zh": "通过死亡守望的势力试炼",
+    "en": "Complete the trial of the Deathwatch"
+  },
+  "Ascension.Core.Refit21": {
+    "zh": "通过黑色军团的势力试炼",
+    "en": "Complete the trial of the Black Legion"
+  },
+  "Ascension.Core.Refit22": {
+    "zh": "通过鲜血鸦的势力试炼",
+    "en": "Complete the trial of the Blood Ravens"
+  },
+  "Ascension.Core.Refit23": {
+    "zh": "通过鲨人战团的势力试炼",
+    "en": "Complete the trial of the Carcharodons"
+  },
+  "Ascension.Core.F24": {
+    "zh": "帝国卫队",
+    "en": "Imperial Guard"
+  },
+  "Ascension.Core.Refit24": {
+    "zh": "通过帝国卫队的势力试炼",
+    "en": "Complete the trial of the Imperial Guard"
+  },
+  "Ascension.Core.F25": {
+    "zh": "帝皇禁军",
+    "en": "Custodian Guard"
+  },
+  "Ascension.Core.Refit25": {
+    "zh": "通过帝皇禁军的势力试炼",
+    "en": "Complete the trial of the Custodian Guard"
+  },
+  "Ascension.Core.F26": {
+    "zh": "战斗修女",
+    "en": "Sisters of Battle"
+  },
+  "Ascension.Core.Refit26": {
+    "zh": "通过战斗修女的势力试炼",
+    "en": "Complete the trial of the Sisters of Battle"
+  },
+  "Ascension.Core.F27": {
+    "zh": "机械神教",
+    "en": "Mechanists"
+  },
+  "Ascension.Core.Refit27": {
+    "zh": "通过机械神教的势力试炼",
+    "en": "Complete the trial of the Mechanists"
+  },
+  "Ascension.Core.F28": {
+    "zh": "骑士与泰坦军团",
+    "en": "Knights and Titans"
+  },
+  "Ascension.Core.Refit28": {
+    "zh": "通过骑士与泰坦军团的势力试炼",
+    "en": "Complete the trial of the Knights and Titans"
+  },
+  "Ascension.Core.F29": {
+    "zh": "混沌与恶魔",
+    "en": "Forces of Chaos"
+  },
+  "Ascension.Core.Refit29": {
+    "zh": "通过混沌与恶魔的势力试炼",
+    "en": "Complete the trial of the Forces of Chaos"
+  },
+  "Ascension.Core.F30": {
+    "zh": "泰伦虫族",
+    "en": "Hive Swarms"
+  },
+  "Ascension.Core.Refit30": {
+    "zh": "通过泰伦虫族的势力试炼",
+    "en": "Complete the trial of the Hive Swarms"
+  },
+  "Ascension.Core.F31": {
+    "zh": "太空死灵",
+    "en": "Tomb Dynasties"
+  },
+  "Ascension.Core.Refit31": {
+    "zh": "通过太空死灵的势力试炼",
+    "en": "Complete the trial of the Tomb Dynasties"
+  },
+  "Ascension.Core.F32": {
+    "zh": "兽人",
+    "en": "Scrap Clans"
+  },
+  "Ascension.Core.Refit32": {
+    "zh": "通过兽人的势力试炼",
+    "en": "Complete the trial of the Scrap Clans"
+  },
+  "Ascension.Core.F33": {
+    "zh": "钛帝国",
+    "en": "Azure Empire"
+  },
+  "Ascension.Core.Refit33": {
+    "zh": "通过钛帝国的势力试炼",
+    "en": "Complete the trial of the Azure Empire"
+  },
+  "Ascension.Core.Practice": {
+    "zh": "本场已转为演练，不会解锁战绩或发放通关奖励。",
+    "en": "Practice is active for the rest of this encounter. No clear credit or victory rewards."
+  }
+}

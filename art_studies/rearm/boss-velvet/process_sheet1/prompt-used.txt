@@ -1,0 +1,26 @@
+A 2x2 pixel art boss sprite animation sheet (4 equal square cells in 2 rows and 2 columns) of ONE original dark-fantasy boss creature on a 100% solid flat pure magenta (#FF00FF) background.
+
+STYLE REFERENCE ONLY: Match ONLY the chunky 2D game pixel-art rendering technique of /Users/linghe/project/terraria/art_studies/rearm/boss-ref/campaign.png — crisp thick dark purple-black pixel outlines, solid hand-clustered pixel shading with clear dark shadow sides and bright highlights, chunky readable pixel blocks (not HD smooth painting, not noisy dithering), and a cohesive limited 20-26 color palette. Do NOT copy any creature, silhouette, or design from the reference image. Design a 100% ORIGINAL boss.
+
+SUBJECT IDENTITY (Velvet Cantor — Otherworldly Sacred-Choir Wraith Boss):
+- Predatory, tall, slender yet weighty floating dark-fantasy liturgical wraith, viewed in 3/4 perspective FACING RIGHT in all 4 cells.
+- MASK: Smooth elongated oval bone-porcelain faceless mask (strictly faceless: no eyes, no mouth, no nose) with dark hairline cracks and one vertical central vocal slit glowing intensely with a thin razor-bright rose-crimson inner light.
+- HORNS: Tall, sweeping, curved twin bone-and-obsidian horns rising high from the upper crown of the mask like gothic spires, tapering sharply.
+- SHOULDERS & CHEST: Distinct sculpted bone-porcelain cathedral shoulder pauldrons with antique tarnished gold trim; exposed upper torso with curved gold-edged organ-pipe bone ribs over a deep dark shadowed ribcage core.
+- ARMS & CLAWS: Long, gaunt predatory forearms in dark slate-violet and bone plates ending in elongated curved scythe-like talon fingers.
+- ROBES & RIBBONS: Heavy layered tattered robes in deep royal purple and dark crimson-burgundy, draping down into ragged floating spectral tails (no legs, floating mid-air); two distinct long frayed crimson-and-gold liturgical ribbons hanging and trailing down from beneath the shoulders/waist.
+- ANATOMY & LIGHTING: Clear anatomical separation between horns, cracked mask, bone shoulders, gilded organ-ribs, long clawed arms, tattered robes, and two falling ribbons. Strong dark shadow side on left/undersides, warm ivory, antique gold, crimson, and rose-glow highlights on right/upper planes.
+
+4-FRAME 2x2 ACTION POSES (ALL FACING 3/4 RIGHT, SAME CHARACTER, SAME SCALE):
+- Top-left cell: Hover Idle — poised predatory floating stance, upright with subtle forward menace, clawed arms held ready at sides, robes and two ribbons hanging smoothly downward.
+- Top-right cell: Breathing & Robe Billow — slightly lifted chest and bone shoulders as if inhaling a dark hymn, tattered robe hems and both trailing ribbons billowing gently outward and swaying.
+- Bottom-left cell: Charge Windup — coiling back to strike, torso pulled slightly back, both long scythe-clawed arms drawn tightly inward and cocked back near the ribcage, horned mask dipped low, rose vocal slit glowing hotter, ribbons pulled behind.
+- Bottom-right cell: Lunge Slash — predatory forward dash thrust toward the right, torso leaning forward, front long scythe-clawed arm sweeping boldly forward-right in a melee strike (body-only, no detached slash arcs or VFX), robes and two ribbons streaming backward to the left.
+
+STRICT CONTAINMENT & CLEANLINESS RULES:
+- Background is 100% solid flat pure magenta (#FF00FF), zero gradients, zero ground, zero cast shadows, zero scenery.
+- EXACTLY 4 equal invisible quadrants (2x2). NO grid lines, NO borders, NO dividing lines, NO frames, NO boxes.
+- NO text, NO labels, NO numbers, NO symbols, NO emblems, NO logos.
+- NO boxy doll shapes, NO bell-shaped bodies, NO mecha/robot parts, NO nudity.
+- NO detached spell effects, NO floating particles, NO glowing aura rings, NO slash trails, NO fog.
+- In every cell, the boss's torso/chest is centered near the middle of its quadrant, filling about 65-72% of the cell height and width with generous solid magenta margin on all 4 sides. No horn tip, claw, robe hem, or ribbon may touch or cross any cell edge. Identical character height and pixel scale across all 4 cells.

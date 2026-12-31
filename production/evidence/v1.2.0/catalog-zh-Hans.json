@@ -1,0 +1,2980 @@
+{
+  "language": "zh-Hans",
+  "version": "1.2.0",
+  "items": [
+    {
+      "key": "AirstrikePod",
+      "name": "雷翼空袭信标",
+      "texture": "Warhammer40kMod/Content/Items/Support/AirstrikePod",
+      "crate": []
+    },
+    {
+      "key": "AstartesBreastplate",
+      "name": "阿斯塔特动力胸甲",
+      "texture": "Warhammer40kMod/Content/Items/Armor/AstartesBreastplate",
+      "crate": []
+    },
+    {
+      "key": "AstartesGreaves",
+      "name": "阿斯塔特动力护腿",
+      "texture": "Warhammer40kMod/Content/Items/Armor/AstartesGreaves",
+      "crate": []
+    },
+    {
+      "key": "AstartesHelmet",
+      "name": "阿斯塔特动力头盔",
+      "texture": "Warhammer40kMod/Content/Items/Armor/AstartesHelmet",
+      "crate": []
+    },
+    {
+      "key": "BlightCell",
+      "name": "腐蚀储罐",
+      "texture": "Warhammer40kMod/Content/Items/Materials/BlightCell",
+      "crate": []
+    },
+    {
+      "key": "BloodEmber",
+      "name": "浴血余烬",
+      "texture": "Warhammer40kMod/Content/Items/Materials/BloodEmber",
+      "crate": []
+    },
+    {
+      "key": "BloodSigil",
+      "name": "鲜血战印",
+      "texture": "Warhammer40kMod/Content/Items/Relics/BloodSigil",
+      "crate": []
+    },
+    {
+      "key": "BoltRound",
+      "name": ".75 爆弹",
+      "texture": "Warhammer40kMod/Content/Items/Ammo/BoltRound",
+      "crate": []
+    },
+    {
+      "key": "Bolter",
+      "name": "阿斯塔特爆弹枪",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Bolter",
+      "crate": []
+    },
+    {
+      "key": "BroodFang",
+      "name": "虫巢獠牙",
+      "texture": "Warhammer40kMod/Content/Items/Relics/BroodFang",
+      "crate": []
+    },
+    {
+      "key": "BroodMortar",
+      "name": "虫巢孢囊迫击炮",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/SonicBlaster",
+      "crate": []
+    },
+    {
+      "key": "CeramiteBar",
+      "name": "陶钢锭",
+      "texture": "Warhammer40kMod/Content/Items/Materials/CeramiteBar",
+      "crate": []
+    },
+    {
+      "key": "CeramiteScrap",
+      "name": "腐化陶钢碎片",
+      "texture": "Warhammer40kMod/Content/Items/Materials/CeramiteScrap",
+      "crate": []
+    },
+    {
+      "key": "Chainaxe",
+      "name": "恐虐链锯斧",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Chainaxe",
+      "crate": []
+    },
+    {
+      "key": "Chainsword",
+      "name": "阿斯塔特链锯剑",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Chainsword",
+      "crate": []
+    },
+    {
+      "key": "CrownShard",
+      "name": "不朽王冠碎片",
+      "texture": "Warhammer40kMod/Content/Items/Materials/CrownShard",
+      "crate": []
+    },
+    {
+      "key": "DiscordPearl",
+      "name": "失谐珍珠",
+      "texture": "Warhammer40kMod/Content/Items/Materials/DiscordPearl",
+      "crate": []
+    },
+    {
+      "key": "DreadnoughtCore",
+      "name": "无畏机甲核心",
+      "texture": "Warhammer40kMod/Content/Items/Support/DreadnoughtCore",
+      "crate": []
+    },
+    {
+      "key": "DropFlare",
+      "name": "补给空投信标",
+      "texture": "Warhammer40kMod/Content/Items/Support/DropFlare",
+      "crate": []
+    },
+    {
+      "key": "DynastySigil",
+      "name": "王朝密印",
+      "texture": "Warhammer40kMod/Content/Items/Materials/DynastySigil",
+      "crate": []
+    },
+    {
+      "key": "Eviscerator",
+      "name": "双手链锯巨剑·剔骨者",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Eviscerator",
+      "crate": []
+    },
+    {
+      "key": "FieldManual",
+      "name": "泰拉战地手册",
+      "texture": "Warhammer40kMod/Content/Items/Relics/FieldManual",
+      "crate": []
+    },
+    {
+      "key": "GaussFlayer",
+      "name": "高斯剥离枪",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/GaussFlayer",
+      "crate": []
+    },
+    {
+      "key": "HiveLure",
+      "name": "虫巢诱饵",
+      "texture": "Warhammer40kMod/Content/Items/Relics/HiveLure",
+      "crate": []
+    },
+    {
+      "key": "HiveSynapse",
+      "name": "虫巢突触核",
+      "texture": "Warhammer40kMod/Content/Items/Materials/HiveSynapse",
+      "crate": []
+    },
+    {
+      "key": "ImperialForgeItem",
+      "name": "帝国铸造台",
+      "texture": "Warhammer40kMod/Content/Items/Placeables/ImperialForgeItem",
+      "crate": []
+    },
+    {
+      "key": "KnightCore",
+      "name": "帝国骑士核心",
+      "texture": "Warhammer40kMod/Content/Items/Support/KnightCore",
+      "crate": []
+    },
+    {
+      "key": "Lasgun",
+      "name": "帝国激光枪",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Lasgun",
+      "crate": []
+    },
+    {
+      "key": "Meltagun",
+      "name": "热熔枪",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/Meltagun",
+      "crate": []
+    },
+    {
+      "key": "NecrodermisShard",
+      "name": "活体金属碎片",
+      "texture": "Warhammer40kMod/Content/Items/Materials/NecrodermisShard",
+      "crate": []
+    },
+    {
+      "key": "OathGlaive",
+      "name": "誓约战刃",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/StormLance",
+      "crate": []
+    },
+    {
+      "key": "OrbitalTargeter",
+      "name": "轨道打击指示仪",
+      "texture": "Warhammer40kMod/Content/Items/Support/OrbitalTargeter",
+      "crate": []
+    },
+    {
+      "key": "OverchargeCore",
+      "name": "等离子过载核心",
+      "texture": "Warhammer40kMod/Content/Items/Relics/OverchargeCore",
+      "crate": []
+    },
+    {
+      "key": "PlagueCenser",
+      "name": "瘟疫香炉",
+      "texture": "Warhammer40kMod/Content/Items/Relics/PlagueCenser",
+      "crate": []
+    },
+    {
+      "key": "PlasmaGun",
+      "name": "帝国等离子枪",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/PlasmaGun",
+      "crate": []
+    },
+    {
+      "key": "PowerSword",
+      "name": "动力剑",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/PowerSword",
+      "crate": []
+    },
+    {
+      "key": "PrismEye",
+      "name": "万变之羽",
+      "texture": "Warhammer40kMod/Content/Items/Materials/PrismEye",
+      "crate": []
+    },
+    {
+      "key": "RageCog",
+      "name": "狂怒锯轮",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RageCog",
+      "crate": []
+    },
+    {
+      "key": "Resonator",
+      "name": "噪音谐振器",
+      "texture": "Warhammer40kMod/Content/Items/Materials/Resonator",
+      "crate": []
+    },
+    {
+      "key": "RiftSeal",
+      "name": "裂隙封印",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RiftSeal",
+      "crate": []
+    },
+    {
+      "key": "RotHeart",
+      "name": "腐败之心",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RotHeart",
+      "crate": []
+    },
+    {
+      "key": "RoyalCrown",
+      "name": "王朝冠冕",
+      "texture": "Warhammer40kMod/Content/Items/Relics/RoyalCrown",
+      "crate": []
+    },
+    {
+      "key": "RunePlate",
+      "name": "符文甲片",
+      "texture": "Warhammer40kMod/Content/Items/Materials/RunePlate",
+      "crate": []
+    },
+    {
+      "key": "ScoutBreastplate",
+      "name": "侦察兵作战服",
+      "texture": "Warhammer40kMod/Content/Items/Armor/ScoutBreastplate",
+      "crate": []
+    },
+    {
+      "key": "ScoutGreaves",
+      "name": "侦察兵绑腿",
+      "texture": "Warhammer40kMod/Content/Items/Armor/ScoutGreaves",
+      "crate": []
+    },
+    {
+      "key": "ScoutHelmet",
+      "name": "侦察兵兜帽",
+      "texture": "Warhammer40kMod/Content/Items/Armor/ScoutHelmet",
+      "crate": []
+    },
+    {
+      "key": "ShiftingEye",
+      "name": "万变之眼",
+      "texture": "Warhammer40kMod/Content/Items/Relics/ShiftingEye",
+      "crate": []
+    },
+    {
+      "key": "SirenPearl",
+      "name": "诱惑宝珠",
+      "texture": "Warhammer40kMod/Content/Items/Relics/SirenPearl",
+      "crate": []
+    },
+    {
+      "key": "SonicBlaster",
+      "name": "噪音音爆枪",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/SonicBlaster",
+      "crate": []
+    },
+    {
+      "key": "StormLance",
+      "name": "六印风暴长矛",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/StormLance",
+      "crate": []
+    },
+    {
+      "key": "SupplyCrate",
+      "name": "空投补给箱",
+      "texture": "Warhammer40kMod/Content/Items/Support/SupplyCrate",
+      "crate": [
+        {
+          "key": "BoltRound",
+          "name": ".75 爆弹",
+          "min": 65,
+          "max": 90,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Terraria.HealingPotion",
+          "name": "治疗药水",
+          "min": 2,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Terraria.ManaPotion",
+          "name": "魔力药水",
+          "min": 2,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TerminatorBreastplate",
+      "name": "终结者重型胸甲",
+      "texture": "Warhammer40kMod/Content/Items/Armor/TerminatorBreastplate",
+      "crate": []
+    },
+    {
+      "key": "TerminatorGreaves",
+      "name": "终结者动力护腿",
+      "texture": "Warhammer40kMod/Content/Items/Armor/TerminatorGreaves",
+      "crate": []
+    },
+    {
+      "key": "TerminatorHelmet",
+      "name": "终结者重盔",
+      "texture": "Warhammer40kMod/Content/Items/Armor/TerminatorHelmet",
+      "crate": []
+    },
+    {
+      "key": "ThunderHammer",
+      "name": "雷霆战锤",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/ThunderHammer",
+      "crate": []
+    },
+    {
+      "key": "TombKey",
+      "name": "墓穴秘钥",
+      "texture": "Warhammer40kMod/Content/Items/Relics/TombKey",
+      "crate": []
+    },
+    {
+      "key": "TyranidChitin",
+      "name": "泰伦甲壳",
+      "texture": "Warhammer40kMod/Content/Items/Materials/TyranidChitin",
+      "crate": []
+    },
+    {
+      "key": "TyrantFang",
+      "name": "暴君镰爪",
+      "texture": "Warhammer40kMod/Content/Items/Materials/TyrantFang",
+      "crate": []
+    },
+    {
+      "key": "VictoryStandard",
+      "name": "泰拉守望者勋章",
+      "texture": "Warhammer40kMod/Content/Items/Relics/VictoryStandard",
+      "crate": []
+    },
+    {
+      "key": "VigilPrism",
+      "name": "守望棱镜",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/WarpStaff",
+      "crate": []
+    },
+    {
+      "key": "WarpBeacon",
+      "name": "亚空间信标",
+      "texture": "Warhammer40kMod/Content/Items/Relics/WarpBeacon",
+      "crate": []
+    },
+    {
+      "key": "WarpEssence",
+      "name": "亚空间精华",
+      "texture": "Warhammer40kMod/Content/Items/Materials/WarpEssence",
+      "crate": []
+    },
+    {
+      "key": "WarpStaff",
+      "name": "亚空间火焰法杖",
+      "texture": "Warhammer40kMod/Content/Items/Weapons/WarpStaff",
+      "crate": []
+    }
+  ],
+  "actors": [
+    {
+      "key": "Berserker",
+      "name": "吞世者狂战士",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "RageCog",
+          "name": "狂怒锯轮",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "BlightBud",
+      "name": "腐生孢囊",
+      "boss": false,
+      "drops": []
+    },
+    {
+      "key": "Bloodthirster",
+      "name": "嗜血狂魔",
+      "boss": true,
+      "drops": [
+        {
+          "key": "BloodEmber",
+          "name": "浴血余烬",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "陶钢锭",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "ChaosSpaceMarine",
+      "name": "混沌星际战士",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5,
+          "conditional": false
+        },
+        {
+          "key": "BoltRound",
+          "name": ".75 爆弹",
+          "min": 12,
+          "max": 24,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "FlayedOne",
+      "name": "死灵剥皮者",
+      "boss": false,
+      "drops": [
+        {
+          "key": "NecrodermisShard",
+          "name": "活体金属碎片",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "GreatUncleanOne",
+      "name": "大不净者",
+      "boss": true,
+      "drops": [
+        {
+          "key": "RotHeart",
+          "name": "腐败之心",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "陶钢锭",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "HiveTyrant",
+      "name": "虫巢暴君",
+      "boss": true,
+      "drops": [
+        {
+          "key": "TyrantFang",
+          "name": "暴君镰爪",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "陶钢锭",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "KeeperOfSecrets",
+      "name": "守密者",
+      "boss": true,
+      "drops": [
+        {
+          "key": "DiscordPearl",
+          "name": "失谐珍珠",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "陶钢锭",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "KhorneBloodletter",
+      "name": "恐虐放血鬼",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 1,
+          "max": 2,
+          "chance": 0.25,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "LordOfChange",
+      "name": "万变魔君",
+      "boss": true,
+      "drops": [
+        {
+          "key": "PrismEye",
+          "name": "万变之羽",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "陶钢锭",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "MirrorShard",
+      "name": "幻象之镜",
+      "boss": false,
+      "drops": []
+    },
+    {
+      "key": "NecronOverlord",
+      "name": "太空死灵霸主",
+      "boss": true,
+      "drops": [
+        {
+          "key": "CrownShard",
+          "name": "不朽王冠碎片",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteBar",
+          "name": "陶钢锭",
+          "min": 3,
+          "max": 7,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "NecronWarrior",
+      "name": "太空死灵战士",
+      "boss": false,
+      "drops": [
+        {
+          "key": "NecrodermisShard",
+          "name": "活体金属碎片",
+          "min": 1,
+          "max": 3,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 1,
+          "max": 2,
+          "chance": 0.25,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "NoiseMarine",
+      "name": "帝皇之子噪音战士",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Resonator",
+          "name": "噪音谐振器",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "NurglePlaguebearer",
+      "name": "纳垢瘟疫携带者",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "Terraria.RottenChunk",
+          "name": "腐肉",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "Nurgling",
+      "name": "纳垢灵",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 1,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "PlagueMarine",
+      "name": "死亡守卫瘟疫战士",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "BlightCell",
+          "name": "腐蚀储罐",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "ReanimationOrb",
+      "name": "复活球",
+      "boss": false,
+      "drops": []
+    },
+    {
+      "key": "RubricMarine",
+      "name": "千子红字战士",
+      "boss": false,
+      "drops": [
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 2,
+          "max": 4,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "RunePlate",
+          "name": "符文甲片",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "Scarab",
+      "name": "冥工圣甲虫",
+      "boss": false,
+      "drops": [
+        {
+          "key": "NecrodermisShard",
+          "name": "活体金属碎片",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "SlaaneshDaemonette",
+      "name": "色孽欲魔",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "Termagant",
+      "name": "泰伦枪虫",
+      "boss": false,
+      "drops": [
+        {
+          "key": "TyranidChitin",
+          "name": "泰伦甲壳",
+          "min": 1,
+          "max": 3,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TyranidHormagaunt",
+      "name": "泰伦刀虫",
+      "boss": false,
+      "drops": [
+        {
+          "key": "TyranidChitin",
+          "name": "泰伦甲壳",
+          "min": 1,
+          "max": 3,
+          "chance": 1,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TyranidWarrior",
+      "name": "泰伦武士虫",
+      "boss": false,
+      "drops": [
+        {
+          "key": "TyranidChitin",
+          "name": "泰伦甲壳",
+          "min": 3,
+          "max": 5,
+          "chance": 1,
+          "conditional": false
+        },
+        {
+          "key": "CeramiteScrap",
+          "name": "腐化陶钢碎片",
+          "min": 1,
+          "max": 2,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TzeentchBlueHorror",
+      "name": "奸奇蓝色惧妖",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 1,
+          "chance": 0.333333,
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "key": "TzeentchPinkHorror",
+      "name": "奸奇粉红惧妖",
+      "boss": false,
+      "drops": [
+        {
+          "key": "WarpEssence",
+          "name": "亚空间精华",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5,
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "key": "OathGlaive",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "PowerSword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PowerSword",
+              "name": "动力剑"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 4,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BoltRound",
+      "count": 50,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "火把"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BoltRound",
+      "count": 50,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.MusketBall",
+          "count": 50,
+          "choices": [
+            {
+              "key": "Terraria.MusketBall",
+              "name": "火枪子弹"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteScrap",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CeramiteScrap",
+              "name": "腐化陶钢碎片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 18,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.HellstoneBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.HellstoneBar",
+              "name": "狱石锭"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 20,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 4,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesGreaves",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AstartesHelmet",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Glass",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Glass",
+              "name": "玻璃"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ScoutBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Silk",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Silk",
+              "name": "丝绸"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Lens",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Lens",
+              "name": "晶状体"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ScoutGreaves",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Silk",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Silk",
+              "name": "丝绸"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Lens",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Lens",
+              "name": "晶状体"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ScoutHelmet",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Silk",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Silk",
+              "name": "丝绸"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Lens",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.Lens",
+              "name": "晶状体"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TerminatorBreastplate",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "AstartesBreastplate",
+          "count": 1,
+          "choices": [
+            {
+              "key": "AstartesBreastplate",
+              "name": "阿斯塔特动力胸甲"
+            }
+          ]
+        },
+        {
+          "key": "BloodEmber",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BloodEmber",
+              "name": "浴血余烬"
+            }
+          ]
+        },
+        {
+          "key": "RotHeart",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RotHeart",
+              "name": "腐败之心"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TerminatorGreaves",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "AstartesGreaves",
+          "count": 1,
+          "choices": [
+            {
+              "key": "AstartesGreaves",
+              "name": "阿斯塔特动力护腿"
+            }
+          ]
+        },
+        {
+          "key": "DiscordPearl",
+          "count": 1,
+          "choices": [
+            {
+              "key": "DiscordPearl",
+              "name": "失谐珍珠"
+            }
+          ]
+        },
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "暴君镰爪"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TerminatorHelmet",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "AstartesHelmet",
+          "count": 1,
+          "choices": [
+            {
+              "key": "AstartesHelmet",
+              "name": "阿斯塔特动力头盔"
+            }
+          ]
+        },
+        {
+          "key": "PrismEye",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PrismEye",
+              "name": "万变之羽"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "不朽王冠碎片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CeramiteBar",
+      "count": 2,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteScrap",
+          "count": 3,
+          "choices": [
+            {
+              "key": "CeramiteScrap",
+              "name": "腐化陶钢碎片"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CeramiteBar",
+      "count": 2,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.DemoniteBar",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.DemoniteBar",
+              "name": "魔矿锭"
+            },
+            {
+              "key": "Terraria.CrimtaneBar",
+              "name": "猩红矿锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Obsidian",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Obsidian",
+              "name": "黑曜石"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ImperialForgeItem",
+      "count": 1,
+      "station": "Terraria.WorkBench",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.StoneBlock",
+          "count": 15,
+          "choices": [
+            {
+              "key": "Terraria.StoneBlock",
+              "name": "石块"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "火把"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BloodSigil",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "RageCog",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RageCog",
+              "name": "狂怒锯轮"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BroodFang",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "HiveSynapse",
+          "count": 2,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "虫巢突触核"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 6,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "泰伦甲壳"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FieldManual",
+      "count": 1,
+      "station": "Terraria.WorkBench",
+      "ingredients": [
+        {
+          "key": "Terraria.Wood",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.Wood",
+              "name": "木材"
+            },
+            {
+              "key": "Terraria.Ebonwood",
+              "name": "乌木"
+            },
+            {
+              "key": "Terraria.RichMahogany",
+              "name": "红木"
+            },
+            {
+              "key": "Terraria.Pearlwood",
+              "name": "珍珠木"
+            },
+            {
+              "key": "Terraria.Shadewood",
+              "name": "暗影木"
+            },
+            {
+              "key": "Terraria.SpookyWood",
+              "name": "阴森木"
+            },
+            {
+              "key": "Terraria.BorealWood",
+              "name": "针叶木"
+            },
+            {
+              "key": "Terraria.PalmWood",
+              "name": "棕榈木"
+            },
+            {
+              "key": "Terraria.AshWood",
+              "name": "白蜡木"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "火把"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HiveLure",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "TyranidChitin",
+          "count": 3,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "泰伦甲壳"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Gel",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.Gel",
+              "name": "凝胶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HiveLure",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.Stinger",
+          "count": 3,
+          "choices": [
+            {
+              "key": "Terraria.Stinger",
+              "name": "毒刺"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.JungleSpores",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.JungleSpores",
+              "name": "丛林孢子"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Gel",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.Gel",
+              "name": "凝胶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "OverchargeCore",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 2,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PlagueCenser",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "BlightCell",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BlightCell",
+              "name": "腐蚀储罐"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RoyalCrown",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "DynastySigil",
+          "count": 2,
+          "choices": [
+            {
+              "key": "DynastySigil",
+              "name": "王朝密印"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ShiftingEye",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "RunePlate",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RunePlate",
+              "name": "符文甲片"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SirenPearl",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "Resonator",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Resonator",
+              "name": "噪音谐振器"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 3,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TombKey",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "NecrodermisShard",
+          "count": 3,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Glass",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.Glass",
+              "name": "玻璃"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "VictoryStandard",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "BloodEmber",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BloodEmber",
+              "name": "浴血余烬"
+            }
+          ]
+        },
+        {
+          "key": "RotHeart",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RotHeart",
+              "name": "腐败之心"
+            }
+          ]
+        },
+        {
+          "key": "PrismEye",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PrismEye",
+              "name": "万变之羽"
+            }
+          ]
+        },
+        {
+          "key": "DiscordPearl",
+          "count": 1,
+          "choices": [
+            {
+              "key": "DiscordPearl",
+              "name": "失谐珍珠"
+            }
+          ]
+        },
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "暴君镰爪"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "不朽王冠碎片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WarpBeacon",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "WarpEssence",
+          "count": 4,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AirstrikePod",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "HiveSynapse",
+          "count": 1,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "虫巢突触核"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 7,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "BoltRound",
+          "count": 40,
+          "choices": [
+            {
+              "key": "BoltRound",
+              "name": ".75 爆弹"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DreadnoughtCore",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "HiveSynapse",
+          "count": 2,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "虫巢突触核"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 5,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "泰伦甲壳"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DropFlare",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "火把"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "KnightCore",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "暴君镰爪"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "不朽王冠碎片"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 16,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "OrbitalTargeter",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "DynastySigil",
+          "count": 2,
+          "choices": [
+            {
+              "key": "DynastySigil",
+              "name": "王朝密印"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Bolter",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IllegalGunParts",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Terraria.IllegalGunParts",
+              "name": "非法枪械部件"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Bolter",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Obsidian",
+          "count": 12,
+          "choices": [
+            {
+              "key": "Terraria.Obsidian",
+              "name": "黑曜石"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Torch",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.Torch",
+              "name": "火把"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Chainaxe",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Chainsword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Chainsword",
+              "name": "阿斯塔特链锯剑"
+            }
+          ]
+        },
+        {
+          "key": "RageCog",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RageCog",
+              "name": "狂怒锯轮"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Chainsword",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.IronBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Chain",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Chain",
+              "name": "链条"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Eviscerator",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Chainsword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Chainsword",
+              "name": "阿斯塔特链锯剑"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 8,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "泰伦甲壳"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Chain",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.Chain",
+              "name": "链条"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Eviscerator",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Chainsword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Chainsword",
+              "name": "阿斯塔特链锯剑"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.HellstoneBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.HellstoneBar",
+              "name": "狱石锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Chain",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.Chain",
+              "name": "链条"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "GaussFlayer",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Lasgun",
+          "count": 1,
+          "choices": [
+            {
+              "key": "Lasgun",
+              "name": "帝国激光枪"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 8,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        },
+        {
+          "key": "DynastySigil",
+          "count": 2,
+          "choices": [
+            {
+              "key": "DynastySigil",
+              "name": "王朝密印"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Lasgun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Terraria.IronBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.IronBar",
+              "name": "铁锭"
+            },
+            {
+              "key": "Terraria.LeadBar",
+              "name": "铅锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Glass",
+          "count": 6,
+          "choices": [
+            {
+              "key": "Terraria.Glass",
+              "name": "玻璃"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "Meltagun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "HiveSynapse",
+          "count": 2,
+          "choices": [
+            {
+              "key": "HiveSynapse",
+              "name": "虫巢突触核"
+            }
+          ]
+        },
+        {
+          "key": "TyranidChitin",
+          "count": 6,
+          "choices": [
+            {
+              "key": "TyranidChitin",
+              "name": "泰伦甲壳"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.HellstoneBar",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.HellstoneBar",
+              "name": "狱石锭"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PlasmaGun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 6,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.MeteoriteBar",
+          "count": 10,
+          "choices": [
+            {
+              "key": "Terraria.MeteoriteBar",
+              "name": "陨石锭"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PlasmaGun",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 14,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 6,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PowerSword",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 8,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 3,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.Wire",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.Wire",
+              "name": "电线"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SonicBlaster",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "Resonator",
+          "count": 2,
+          "choices": [
+            {
+              "key": "Resonator",
+              "name": "噪音谐振器"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "CeramiteBar",
+          "count": 6,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 4,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "StormLance",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "PowerSword",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PowerSword",
+              "name": "动力剑"
+            }
+          ]
+        },
+        {
+          "key": "BloodEmber",
+          "count": 1,
+          "choices": [
+            {
+              "key": "BloodEmber",
+              "name": "浴血余烬"
+            }
+          ]
+        },
+        {
+          "key": "RotHeart",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RotHeart",
+              "name": "腐败之心"
+            }
+          ]
+        },
+        {
+          "key": "PrismEye",
+          "count": 1,
+          "choices": [
+            {
+              "key": "PrismEye",
+              "name": "万变之羽"
+            }
+          ]
+        },
+        {
+          "key": "DiscordPearl",
+          "count": 1,
+          "choices": [
+            {
+              "key": "DiscordPearl",
+              "name": "失谐珍珠"
+            }
+          ]
+        },
+        {
+          "key": "TyrantFang",
+          "count": 1,
+          "choices": [
+            {
+              "key": "TyrantFang",
+              "name": "暴君镰爪"
+            }
+          ]
+        },
+        {
+          "key": "CrownShard",
+          "count": 1,
+          "choices": [
+            {
+              "key": "CrownShard",
+              "name": "不朽王冠碎片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ThunderHammer",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "CeramiteBar",
+          "count": 12,
+          "choices": [
+            {
+              "key": "CeramiteBar",
+              "name": "陶钢锭"
+            }
+          ]
+        },
+        {
+          "key": "BlightCell",
+          "count": 2,
+          "choices": [
+            {
+              "key": "BlightCell",
+              "name": "腐蚀储罐"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "NecrodermisShard",
+          "count": 5,
+          "choices": [
+            {
+              "key": "NecrodermisShard",
+              "name": "活体金属碎片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WarpStaff",
+      "count": 1,
+      "station": "ImperialForgeItem",
+      "ingredients": [
+        {
+          "key": "RunePlate",
+          "count": 2,
+          "choices": [
+            {
+              "key": "RunePlate",
+              "name": "符文甲片"
+            }
+          ]
+        },
+        {
+          "key": "RiftSeal",
+          "count": 1,
+          "choices": [
+            {
+              "key": "RiftSeal",
+              "name": "裂隙封印"
+            }
+          ]
+        },
+        {
+          "key": "WarpEssence",
+          "count": 6,
+          "choices": [
+            {
+              "key": "WarpEssence",
+              "name": "亚空间精华"
+            }
+          ]
+        },
+        {
+          "key": "Terraria.FallenStar",
+          "count": 5,
+          "choices": [
+            {
+              "key": "Terraria.FallenStar",
+              "name": "坠落之星"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

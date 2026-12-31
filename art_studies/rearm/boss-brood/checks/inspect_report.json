@@ -1,0 +1,297 @@
+{
+  "strict_passed": true,
+  "completed_frame_count": 8,
+  "total_planned_frames": 8,
+  "union_palette_colors": 22,
+  "master_palette_size": 22,
+  "reports": [
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/00.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 13420,
+          "colors": 20,
+          "partial_alpha": 0,
+          "bbox": [
+            36,
+            20,
+            176,
+            174
+          ],
+          "bottom_y": 173,
+          "edges": [],
+          "occupied_blocks": 3355,
+          "mixed_blocks": 0,
+          "solid_blocks": 3355,
+          "uniform_solid_blocks": 3355
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/01.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 13816,
+          "colors": 20,
+          "partial_alpha": 0,
+          "bbox": [
+            38,
+            18,
+            182,
+            176
+          ],
+          "bottom_y": 175,
+          "edges": [],
+          "occupied_blocks": 3454,
+          "mixed_blocks": 0,
+          "solid_blocks": 3454,
+          "uniform_solid_blocks": 3454
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/02.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 12412,
+          "colors": 21,
+          "partial_alpha": 0,
+          "bbox": [
+            36,
+            22,
+            184,
+            176
+          ],
+          "bottom_y": 175,
+          "edges": [],
+          "occupied_blocks": 3103,
+          "mixed_blocks": 0,
+          "solid_blocks": 3103,
+          "uniform_solid_blocks": 3103
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/03.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 13008,
+          "colors": 20,
+          "partial_alpha": 0,
+          "bbox": [
+            18,
+            18,
+            194,
+            172
+          ],
+          "bottom_y": 171,
+          "edges": [],
+          "occupied_blocks": 3252,
+          "mixed_blocks": 0,
+          "solid_blocks": 3252,
+          "uniform_solid_blocks": 3252
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/04.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 13456,
+          "colors": 21,
+          "partial_alpha": 0,
+          "bbox": [
+            32,
+            20,
+            186,
+            174
+          ],
+          "bottom_y": 173,
+          "edges": [],
+          "occupied_blocks": 3364,
+          "mixed_blocks": 0,
+          "solid_blocks": 3364,
+          "uniform_solid_blocks": 3364
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/05.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 14288,
+          "colors": 20,
+          "partial_alpha": 0,
+          "bbox": [
+            24,
+            18,
+            198,
+            172
+          ],
+          "bottom_y": 171,
+          "edges": [],
+          "occupied_blocks": 3572,
+          "mixed_blocks": 0,
+          "solid_blocks": 3572,
+          "uniform_solid_blocks": 3572
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/06.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 13180,
+          "colors": 20,
+          "partial_alpha": 0,
+          "bbox": [
+            28,
+            12,
+            182,
+            176
+          ],
+          "bottom_y": 175,
+          "edges": [],
+          "occupied_blocks": 3295,
+          "mixed_blocks": 0,
+          "solid_blocks": 3295,
+          "uniform_solid_blocks": 3295
+        }
+      ]
+    },
+    {
+      "file": "/Users/linghe/project/terraria/art_studies/rearm/boss-brood/final/07.png",
+      "frame": [
+        208,
+        192
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "pitch": 2,
+      "empty": [],
+      "off_grid": [],
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "visible": 12180,
+          "colors": 18,
+          "partial_alpha": 0,
+          "bbox": [
+            42,
+            26,
+            174,
+            170
+          ],
+          "bottom_y": 169,
+          "edges": [],
+          "occupied_blocks": 3045,
+          "mixed_blocks": 0,
+          "solid_blocks": 3045,
+          "uniform_solid_blocks": 3045
+        }
+      ]
+    }
+  ]
+}
